@@ -15,7 +15,7 @@ ses indices et la façon de recommencer. Pour un exercice dans le terminal, `LAB
 définira les commandes, la remise à zéro et la façon de comparer l'état du terminal
 à ces critères. La rédaction des corrections relève de
 [EDU-002-F04](EDU-002-correction.md), et ce que déclenche une première réussite, de
-`EDU-002-F05`.
+[EDU-002-F05](EDU-002-reussite.md).
 
 ## Deux familles d'exercices
 
@@ -126,8 +126,8 @@ lisibles.
 
 **Réussite.** L'exercice est réussi quand tous ses critères sont atteints lors d'une
 même vérification. Une réussite n'est jamais retirée, ni par un échec ultérieur, ni
-par une nouvelle version. Elle est transmise à la progression une seule fois par
-essai, avec l'identifiant et la version de l'exercice. Les vérifications non
+par une nouvelle version. Un résultat réussi est transmis à la progression une seule
+fois par essai, avec l'identifiant et la version de l'exercice. Les vérifications non
 réussies, les indices ouverts et les commandes tapées ne sont pas transmis.
 
 ## Situations particulières
@@ -214,7 +214,7 @@ un lot suivant montre un besoin.
   ajouter `rm`, pour réparer une erreur sans tout recommencer.
 - **`USER-001` :** importer une ancienne sauvegarde ne doit effacer aucune réussite
   d'exercice.
-- **`EDU-002-F05` :** décider si une leçon terminée le reste quand son exercice de
-  lecture devient un exercice vérifié. Proposition : oui.
+- **[EDU-002-F05](EDU-002-reussite.md) :** décider si une leçon terminée le reste quand
+  son exercice de lecture devient un exercice vérifié. Proposition : oui.
 
 Lot suivant : [EDU-002-F04](EDU-002-correction.md), rédaction des corrections.
