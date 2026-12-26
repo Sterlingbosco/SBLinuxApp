@@ -26,9 +26,8 @@ ni de déploiement Pages.
 | Travailler sur le dépôt | [Contribution](CONTRIBUTING.md) · [Règles partagées](AGENTS.md) · [Sécurité](SECURITY.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
-**Prochaine tâche :** relire les [règles de correction](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-correction.md)
-et confirmer leurs hypothèses, puis spécifier `EDU-002-F05` (événement de réussite),
-avant le terminal simulé. En parallèle, faire essayer la leçon témoin par un débutant
+**Prochaine tâche :** spécifier `EDU-002-F05` (événement de réussite), avant le
+terminal simulé (`LAB-001`). En parallèle, faire essayer la leçon témoin par un débutant
 et la faire relire par un référent Linux avant d'en rédiger d'autres. Le barème XP
 reste un lot distinct.
 

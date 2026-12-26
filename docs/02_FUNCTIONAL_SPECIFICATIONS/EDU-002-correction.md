@@ -1,6 +1,6 @@
 # EDU-002-F04 — Rédiger une correction qui aide à progresser
 
-Phase documentaire 2 · **Proposition à relire** · Priorité Must · MVP.
+Phase documentaire 2 · **Règles acceptées, non développées** · Priorité Must · MVP.
 [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Décisions](../00_PROJECT_AUDIT.md) ·
 [Cahier §1.4](../Cahier_de_charge.md) · [Règles du quiz](EDU-002-quiz.md) ·
 [Règles de l'exercice](EDU-002-exercice.md).
@@ -175,13 +175,14 @@ réponse fausse expliquée, nouvelle tentative possible.
 
 ## Ce qui est décidé, ce qui peut changer
 
-**Déjà fixé :** une explication et un lien pour chaque question envoyée
+**Fixé auparavant :** une explication et un lien pour chaque question envoyée
 ([règles du quiz](EDU-002-quiz.md)) ; au moins une erreur prévue par exercice vérifié, et
 jamais la solution dans ses messages ([règles de l'exercice](EDU-002-exercice.md)).
 
-**Hypothèses réversibles, à confirmer par le mainteneur :**
+**Décidé ensuite (DEC-012) :** sept choix, à revoir si l'essai avec des débutants ou un
+lot suivant montre un besoin.
 
-| Hypothèse | Pourquoi | Autre choix possible |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Quiz : une phrase par mauvais choix, au moins une erreur prévue pour les autres questions | L'apprenant lit une réponse à **son** erreur ; une phrase suffit. | Une seule explication par question, plus rapide à rédiger. |
 | Erreur non prévue dans un quiz : explication générale seule | On ne peut pas prévoir toutes les réponses ; le raisonnement reste expliqué. | Ajouter une phrase comme « Cette réponse n'est pas celle attendue ». |
@@ -197,8 +198,6 @@ jamais la solution dans ses messages ([règles de l'exercice](EDU-002-exercice.m
   l'explication générale de la deuxième question et les points à retrouver.
 - **`LAB-001-F04` :** reconnaître un élément du mauvais type ou au mauvais endroit, pour
   que le bon message s'affiche.
-- **Règles du quiz :** si l'hypothèse sur l'erreur non prévue est confirmée, y préciser
-  que l'explication aborde l'erreur commise « quand elle est prévue ».
 - **Leçon 25 :** afficher un paramètre par ligne et dire que la vraie ligne de commande
   tient sur une seule. **Leçon 29 ou 30 :** enseigner l'écriture de l'adresse après `@`.
 - **Rédaction :** mesurer le temps passé sur une leçon complète avant d'en écrire
