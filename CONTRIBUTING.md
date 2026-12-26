@@ -36,6 +36,13 @@ La commande `devin skills list` permet de vérifier leur découverte si
 l'import de la configuration Claude est actif. Aucun plugin cloud ni
 collaborateur GitHub n'est nécessaire.
 
+Pour demander un avis spécialisé, choisir un nom `ela-…` dans le
+[catalogue des agents](docs/AGENT_CATALOG.md). Exemple : « Demande à
+`ela-pwa` d'analyser la reprise hors ligne de CORE-001, sans modifier de
+fichier. » Les deux outils disposent des mêmes mandats en lecture seule,
+dans leurs formats natifs respectifs. Une skill décrit une méthode ; un
+profil indique à quel spécialiste adresser une question.
+
 L'attribution Claude est désactivée dans les réglages versionnés. L'option
 native `attribution: false` de Devin CLI est un réglage **utilisateur** :
 le dépôt ne modifie pas la configuration globale de la machine. Les règles

@@ -19,6 +19,7 @@ ni de déploiement Pages.
 | Relire la première histoire et ses quatre cas de recette | [Ouvrir une première leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) |
 | Retrouver la méthode et la vision d'origine | [Méthode](docs/recommandation.md) · [Recommandations complémentaires](docs/autres_recommandations.md) |
 | Travailler sur le dépôt | [Contribution](CONTRIBUTING.md) · [Règles partagées](AGENTS.md) · [Sécurité](SECURITY.md) |
+| Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
 **Prochaine tâche :** relire `EDU-001-US01`, puis spécifier `EDU-002-F01`
 (format d'une leçon témoin). Les spécifications fonctionnelles, les maquettes, l'architecture
