@@ -12,7 +12,8 @@ correction suffisante.
 
 **Périmètre.** Les règles du quiz et de l'exercice disent **quand** une correction
 s'affiche. Ce lot dit **ce qu'elle contient et comment l'écrire**. Il ne change ni la
-notation ni les indices. L'événement de réussite relève de `EDU-002-F05`.
+notation ni les indices. L'événement de réussite relève de
+[EDU-002-F05](EDU-002-reussite.md).
 
 ## Trois textes, trois moments
 
@@ -205,4 +206,4 @@ lot suivant montre un besoin.
 - L'essai de la leçon témoin par un débutant peut servir à jouer
   `TEST-EDU-002-41` sur papier, sans attendre le site.
 
-Prochain lot : `EDU-002-F05`, événement de réussite.
+Lot suivant : [EDU-002-F05](EDU-002-reussite.md), événement de réussite.

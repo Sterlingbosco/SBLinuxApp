@@ -26,7 +26,7 @@ Une leçon publiée doit satisfaire les quatre groupes suivants :
 1. Depuis un parcours ou un lien direct, le lecteur ouvre une **leçon publiée**. Le titre, les objectifs et les prérequis précèdent la manipulation. Aucun compte ni matériel implicite n'est demandé.
 2. Il lit l'exemple, tente l'exercice, puis demande un indice ou consulte la correction. Le corrigé explique le raisonnement, pas seulement « vrai » ou « faux ». Les règles sont dans [EDU-002-F03](EDU-002-exercice.md).
 3. Il répond au quiz, reçoit une explication et peut revenir au passage concerné. La consultation du corrigé, un retour en arrière ou un rechargement ne valent pas réussite.
-4. Il peut continuer à lire ou retourner au plan. Les règles de notation et les nouvelles tentatives sont décrites dans [EDU-002-F02](EDU-002-quiz.md) ; l'événement de réussite relève de `EDU-002-F05`, la sauvegarde de `USER-001` et les récompenses de `GAME-001`. Ce lot ne définit ni seuil de score ni attribution d'XP.
+4. Il peut continuer à lire ou retourner au plan. Les règles de notation et les nouvelles tentatives sont décrites dans [EDU-002-F02](EDU-002-quiz.md) ; l'événement de réussite relève de [EDU-002-F05](EDU-002-reussite.md), la sauvegarde de `USER-001` et les récompenses de `GAME-001`. Ce lot ne définit ni seuil de score ni attribution d'XP.
 
 | Situation | Comportement attendu |
 | --- | --- |

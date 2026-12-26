@@ -11,7 +11,7 @@ question évalue.
 
 **Périmètre.** Ce lot définit une tentative, sa notation et son résultat. Il ne
 définit ni la [rédaction des corrections](EDU-002-correction.md) (`EDU-002-F04`), ni ce que déclenche une
-première réussite (`EDU-002-F05`), ni sa sauvegarde (`USER-001`), ni les XP
+[première réussite](EDU-002-reussite.md) (`EDU-002-F05`), ni sa sauvegarde (`USER-001`), ni les XP
 (`GAME-001`).
 
 ## Qu'est-ce qu'une tentative ?
