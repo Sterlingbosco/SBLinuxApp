@@ -120,11 +120,9 @@ DEC-002 révisée.
 commandes citées au §7.1 du cahier. Aucune n'emploie `ip`, reportée avec les
 réseaux du niveau 7. À confirmer en spécifiant `LAB-001-F02`.
 
-**Effet sur la leçon témoin.** Placée en quatrième position, elle peut
-conseiller la leçon 3, qui définit le noyau. Son quiz ne compte qu'une question
-et n'évalue pas l'interprétation de la valeur, alors que DEC-009 demande au
-moins trois questions : le compléter avec `EDU-002-F02`, avant de rédiger
-d'autres leçons sur ce modèle.
+**Effet sur la leçon témoin.** Placée en quatrième position, elle pourra
+conseiller la leçon 3, qui définit le noyau, dès que celle-ci sera publiée. Son
+quiz a été porté à trois questions pour respecter DEC-009.
 
 ## Recette future
 

@@ -1,11 +1,12 @@
 # Du capteur à l'écran : qui fait quoi sous Linux ?
 
 **Leçon témoin en relecture**, non publiée au catalogue. ID éditorial :
-`intro-chemin-temperature` · Français · Parcours *Introduction à Linux* ·
-Niveau 0, débutant · 8 minutes · Aucun prérequis Linux, compte ou matériel.
+`intro-chemin-temperature` · Quiz `intro-chemin-temperature-quiz`, version 1 ·
+Français · Parcours *Introduction à Linux* ·
+Niveau 0, débutant · 10 minutes, à vérifier à l'essai · Aucun prérequis Linux, compte ou matériel.
 
-À la fin, vous pourrez **nommer les trois acteurs d'une lecture de température**
-et **interpréter la valeur fournie dans cet exemple**.
+À la fin, vous pourrez **attribuer son rôle à chaque acteur d'une lecture de
+température** et **convertir en degrés Celsius la valeur lue dans cet exemple**.
 
 ## Pourquoi l'écran affiche-t-il 23,5 °C ?
 
@@ -64,17 +65,40 @@ valeur, et l'**application** affiche le résultat. Pour obtenir ce nombre,
 l'application lit le fichier sous `/sys` au lieu de dialoguer elle-même avec le capteur.
 </details>
 
-## Quiz de transfert
+## Quiz : vérifier ce que vous avez compris
 
-Sur la même carte, la valeur lue reste `23500`, mais on veut maintenant
-afficher « Température : 23,5 degrés » au lieu de « 23,5 °C ». Quel élément
-doit-on modifier pour ce seul changement : **A. le capteur**, **B. le pilote**
-ou **C. l'application** ? Justifiez en une phrase.
+Notez vos trois réponses, puis ouvrez le corrigé. Sur le site, il restera
+masqué jusqu'à l'envoi, et les trois réponses devront être justes. Vous pourrez
+relire la leçon et recommencer autant de fois que vous le voulez.
+
+**1. Quelle température afficher ?** L'armoire a refroidi. Sur la même carte et
+dans la même unité, le programme lit maintenant `8500`. Donnez la température en
+degrés Celsius. *(Objectif : convertir la valeur lue.)*
+
+**2. Qui fait quoi ?** Associez chaque description au **capteur**, au **pilote** ou
+à l'**application**. *(Objectif : attribuer les rôles.)*
+
+- Fait partie du noyau et dialogue avec le composant sur le bus I²C.
+- Tourne en espace utilisateur et lit le fichier sous `/sys`.
+- Réagit à la chaleur de l'armoire.
+
+**3. Que faut-il modifier ?** On veut afficher « Température : 23,5 degrés » au lieu
+de « 23,5 °C ». Pour ce seul changement, faut-il modifier **A. le capteur**,
+**B. le pilote** ou **C. l'application** ? *(Objectif : attribuer les rôles.)*
 
 <details>
-<summary>Vérifier le raisonnement</summary>
+<summary>Comparer mes trois réponses avec le corrigé</summary>
 
-**C, l'application** : seule la présentation change. Remplacer le capteur
+**1. 8,5 °C.** L'unité est le millième de degré : 8 500 ÷ 1 000 = 8,5. Répondre
+**85** revient à diviser par 100 ; répondre **8 500**, à oublier l'unité. Pour
+revoir la conversion, rouvrez l'indice de l'exercice.
+
+**2. Le pilote, l'application, le capteur**, dans l'ordre des descriptions. Si vous
+avez inversé pilote et application, repérez de quel côté du noyau chacun se trouve :
+le pilote est dedans, l'application en dehors. Si vous avez placé le capteur
+ailleurs, cherchez le seul élément physique du schéma.
+
+**3. C, l'application** : seule la présentation change. Remplacer le capteur
 (A) modifierait le dispositif qui mesure ; changer le pilote (B) toucherait
 la couche qui fournit la valeur. Ni l'un ni l'autre n'est nécessaire ici.
 Si vous avez choisi A, demandez-vous si la température physique a changé.
