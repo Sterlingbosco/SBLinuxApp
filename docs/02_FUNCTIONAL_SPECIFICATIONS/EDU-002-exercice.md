@@ -1,6 +1,6 @@
 # EDU-002-F03 — Faire un exercice, demander un indice, vérifier
 
-Phase documentaire 2 · **Proposition à relire** · Priorité Must · MVP.
+Phase documentaire 2 · **Règles acceptées, non développées** · Priorité Must · MVP.
 [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Décisions](../00_PROJECT_AUDIT.md) ·
 [Format d'une leçon](EDU-002-lecon.md) · [Règles du quiz](EDU-002-quiz.md) ·
 [Exercices prévus au lancement](EDU-001-couverture-mvp.md).
@@ -93,7 +93,7 @@ champs ou des choix : le site ne corrige pas de code écrit librement.
 | Droits d'un fichier ou d'un répertoire | Comparés en entier : `chmod 777` ne remplace pas les droits demandés. La consigne les précise donc tous. |
 | Lignes à repérer | Il faut toutes les bonnes lignes et aucune autre. Tout cocher ne réussit pas. |
 | Ordre | Si deux étapes n'ont pas d'ordre imposé entre elles, les deux ordres sont justes. |
-| Valeur | Mêmes règles que le quiz. L'hexadécimal est aussi accepté : `0x48` vaut `72`. |
+| Valeur | Mêmes règles que le quiz, y compris l'hexadécimal : `0x48` vaut `72`. |
 | Texte court | Le corrigé liste toutes les écritures justes, par exemple `sshd` et `sshd.service`. Les majuscules comptent, comme dans une commande Linux ; les espaces au début et à la fin sont ignorés. |
 
 ### Vérifier, être aidé, recommencer
@@ -185,12 +185,13 @@ réponse fausse expliquée, nouvelle tentative possible.
 
 ## Ce qui est décidé, ce qui peut changer
 
-**Déjà décidé :** les deux familles et leur répartition entre les leçons (DEC-006) ;
+**Décidé d'abord :** les deux familles et leur répartition entre les leçons (DEC-006) ;
 un exercice vérifié doit être réussi pour terminer la leçon (DEC-009).
 
-**Hypothèses réversibles, à confirmer par le mainteneur :**
+**Décidé ensuite (DEC-011) :** neuf choix, à revoir si l'essai avec des débutants ou
+un lot suivant montre un besoin.
 
-| Hypothèse | Pourquoi | Autre choix possible |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Il faut atteindre tous les critères | Un résultat partiel ne répond pas à la consigne, et l'apprenant peut corriger. | Un seuil de 80 %, comme le quiz. |
 | Les règles du quiz (DEC-008) s'étendent à l'exercice : le corrigé termine l'essai, une réussite n'est jamais retirée | Une seule règle à retenir ; on ne valide pas en recopiant. | Laisser le corrigé ouvert pendant l'essai. |
@@ -199,7 +200,7 @@ un exercice vérifié doit être réussi pour terminer la leçon (DEC-009).
 | Aucun effet des indices sur la réussite ou les XP | Demander de l'aide ne doit pas être pénalisé. | Réduire les XP, à décider dans `GAME-001`. |
 | Recharger la page remet l'exercice à zéro | Même règle que le quiz ; les exercices du MVP sont courts. | Conserver le travail en cours sur l'appareil. |
 | Seules les réussites sont transmises | Une vérification non réussie fait partie du travail. | Compter les vérifications pour la révision ciblée (`USER-002-F02`). |
-| Une valeur peut s'écrire en hexadécimal dans un exercice | Les adresses d'un Device Tree s'écrivent ainsi. Les règles du quiz (DEC-010) n'en parlent pas. | L'accepter aussi dans le quiz, ou seulement le format décimal partout. |
+| Une valeur peut s'écrire en hexadécimal, dans l'exercice comme dans le quiz | Les adresses d'un Device Tree s'écrivent ainsi, et une même réponse est traitée de la même façon partout. | N'accepter que le format décimal. |
 | Pas de code écrit librement | Une réponse juste mais écrite autrement serait refusée. | Analyser le code saisi, dans une version ultérieure. |
 
 ## Passation
