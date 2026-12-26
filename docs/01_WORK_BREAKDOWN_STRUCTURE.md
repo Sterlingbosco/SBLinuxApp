@@ -26,7 +26,7 @@ leur exigence et ajoutent un suffixe (`LAB-001-F01`, par exemple).
 
 ## Ordre de spécification
 
-1. **Première histoire (EDU-001-US01).** En tant que débutant, je choisis le parcours Introduction et ouvre la première leçon sans compte. Voir la [SFD catalogue](02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) et son prolongement, le [format d'une leçon](02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md), puis les [règles du quiz](02_FUNCTIONAL_SPECIFICATIONS/EDU-002-quiz.md). Ce sont des propositions de conception, pas des fonctionnalités implémentées.
+1. **Première histoire (EDU-001-US01).** En tant que débutant, je choisis le parcours Introduction et ouvre la première leçon sans compte. Voir la [SFD catalogue](02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) et son prolongement, le [format d'une leçon](02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md), puis les [règles du quiz](02_FUNCTIONAL_SPECIFICATIONS/EDU-002-quiz.md) et [de l'exercice](02_FUNCTIONAL_SPECIFICATIONS/EDU-002-exercice.md). Ce sont des propositions de conception, pas des fonctionnalités implémentées.
 2. **Boucle d'apprentissage.** Spécifier EDU-002, LAB-001, USER-001 puis GAME-001 sur une même manipulation. Tester une erreur, sa correction et la reprise le lendemain avant de multiplier les cours.
 3. **Lancement.** Étendre aux quatre parcours et deux projets ; spécifier recherche, PWA, mobilité et pipeline. Relier les critères du §16 à un inventaire du contenu et aux preuves de recette.
 4. **Évolution.** Isoler les spécifications qui nécessitent du matériel, une compilation, un compte ou un service distant. Ne pas les faire entrer comme dépendances cachées du MVP.

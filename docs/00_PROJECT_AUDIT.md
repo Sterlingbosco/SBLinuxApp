@@ -97,10 +97,10 @@ de l'interface.
 | DEC-004 | Acceptée | Licence [MIT](../LICENSE) choisie par le mainteneur pour le projet. Pas de seconde licence CC pour les contenus originaux ; les ressources de tiers conservent leurs propres conditions. |
 | DEC-005 | Exigence du mainteneur | Claude Code et Devin sont des outils locaux : ni auteur, ni co-auteur, ni committer, ni collaborateur GitHub. Cette règle ne retire pas les crédits légitimes de sources ou de contributeurs humains. |
 
-**Décisions du 26 décembre 2026.** Le mainteneur a accepté DEC-006 à DEC-010.
+**Décisions du 26 décembre 2026.** Le mainteneur a accepté DEC-006 à DEC-011.
 Les quatre premières répondent aux questions laissées ouvertes par la WBS ;
-DEC-010 complète les règles du quiz. Accepter une règle ne veut pas dire qu'elle
-est développée ou testée.
+DEC-010 complète les règles du quiz et DEC-011 fixe celles de l'exercice. Accepter
+une règle ne veut pas dire qu'elle est développée ou testée.
 
 | ID | Statut | Choix retenu / alternative écartée |
 | --- | --- | --- |
@@ -109,6 +109,7 @@ est développée ou testée.
 | DEC-008 | Acceptée | Le corrigé du quiz est masqué au début de chaque tentative et s'affiche après l'envoi des réponses. Le révéler avant l'envoi clôt la tentative sans réussite ; une autre peut commencer, avec des réponses vides. Tentatives illimitées et sans pénalité ; une réussite acquise n'est jamais retirée. Laisser le corrigé visible serait plus simple, mais on validerait en recopiant. Limite acceptée : un lecteur peut encore répondre de mémoire. |
 | DEC-009 | Acceptée | Un quiz compte au moins **3 questions** et couvre chaque objectif de la leçon. Il est réussi à partir de **80 %** de bonnes réponses, seuil réglable et à ajuster après un essai avec des débutants. Une leçon est terminée quand son quiz est réussi, ainsi que son exercice s'il est vérifié par l'application ; l'ouvrir ou la faire défiler ne suffit pas. Selon le cahier §6.1, 20 XP récompensent la première réussite du quiz et 10 XP la leçon terminée, une seule fois par identifiant stable. Premier badge, « First Boot » : toutes les leçons publiées du premier module du parcours Introduction à Linux sont terminées ; il reste acquis si une leçon est ajoutée ensuite. |
 | DEC-010 | Acceptée | Sept choix simples pour les [quiz du MVP](02_FUNCTIONAL_SPECIFICATIONS/EDU-002-quiz.md) : réponses non envoyées effacées au rechargement ; mêmes questions, même ordre à chaque tentative ; envoi refusé s'il manque une réponse ; pas de demi-point ; un seul seuil pour tout le site ; trois formes de question ; détail des réponses non transmis. Les alternatives figurent dans la spécification. Le dernier choix est à réexaminer avec la révision ciblée (`USER-002-F02`). |
+| DEC-011 | Acceptée | Neuf choix pour les [exercices du MVP](02_FUNCTIONAL_SPECIFICATIONS/EDU-002-exercice.md) : tous les critères doivent être atteints ; les règles de DEC-008 s'appliquent aussi à l'exercice, donc voir le corrigé avant de réussir termine l'essai et une réussite n'est jamais retirée ; vérification illimitée, travail conservé ; indices disponibles dès le début ; indices sans effet sur la réussite ni les XP ; retour à l'état de départ au rechargement ; seules les réussites sont transmises ; valeurs acceptées en hexadécimal, dans l'exercice **et dans le quiz** ; pas de code écrit librement. Les alternatives figurent dans la spécification. |
 
 Exemple pour DEC-008 et DEC-009 : un quiz de 5 questions est réussi avec
 4 bonnes réponses ; avec 3 ou 4 questions, toutes doivent être justes. Avec

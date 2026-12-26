@@ -1,7 +1,7 @@
 # EDU-002-F02 — Répondre à un quiz, comprendre, recommencer
 
 Phase documentaire 2 · **Règles acceptées, non développées** · Priorité Must · MVP.
-[WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Décisions DEC-008 à DEC-010](../00_PROJECT_AUDIT.md) ·
+[WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Décisions DEC-008 à DEC-011](../00_PROJECT_AUDIT.md) ·
 [Format d'une leçon](EDU-002-lecon.md) · [Quiz de la leçon témoin](exemples/lecture-temperature.md).
 
 **EDU-002-US02.** En tant que débutant qui vient de lire une leçon, je veux
@@ -64,8 +64,10 @@ les quiz du site.
 
 **Valeurs numériques.** L'unité est affichée à côté du champ et lue avec son
 intitulé. `8,5`, `8.5` et `8,50` sont équivalents. Les espaces sont ignorés :
-`8 500` vaut `8500` et reçoit donc une correction, pas un refus. Le corrigé fixe la
-valeur attendue et l'écart accepté, nul par défaut.
+`8 500` vaut `8500` et reçoit donc une correction, pas un refus. Une valeur peut aussi
+s'écrire en hexadécimal, avec le préfixe `0x` : `0x48` vaut `72`, alors que `48` reste
+un nombre décimal. Majuscules et minuscules sont équivalentes : `0x1A` vaut `0x1a`.
+Le corrigé fixe la valeur attendue et l'écart accepté, nul par défaut.
 
 **Correction.** Après l'envoi, chaque question affiche la réponse donnée, la
 bonne réponse, une explication et un lien vers le passage à relire. L'explication
@@ -109,7 +111,7 @@ réponse fausse expliquée, nouvelle tentative possible.
 | --- | --- | --- |
 | EDU-002-T05 : contrôler le contenu d'un quiz | TEST-EDU-002-06 | Quiz de deux questions, objectif sans question, identifiant ou version absents → demander la publication → refus nommant le quiz et ce qui manque. |
 | EDU-002-T06 : noter un envoi | TEST-EDU-002-07 | Quiz de 5 questions → envoyer 4 réponses justes, puis 3 dans une autre tentative → réussi, avec l'objectif de la question fausse nommé, puis non réussi. Quiz de 3 questions, 2 justes → non réussi. |
-| EDU-002-T06 | TEST-EDU-002-08 | Valeur attendue 8,5 → envoyer `8,5`, `8.5` ou `8,50` → juste. Envoyer `8 500` → faux, avec explication. Saisir `abc` → envoi refusé, question nommée, rien n'est compté. |
+| EDU-002-T06 | TEST-EDU-002-08 | Valeur attendue 8,5 → envoyer `8,5`, `8.5` ou `8,50` → juste. Envoyer `8 500` → faux, avec explication. Saisir `abc` → envoi refusé, question nommée, rien n'est compté. Valeur attendue 72 → envoyer `72` ou `0x48` → juste. Envoyer `48` → faux, avec explication. Valeur attendue 26 → envoyer `0x1A` ou `0x1a` → juste. |
 | EDU-002-T07 : gérer les tentatives | TEST-EDU-002-09 | Aucune réponse donnée, puis même essai avec deux réponses → révéler le corrigé → réponses verrouillées, aucune réussite. Recommencer → quiz vide, corrigé masqué. |
 | EDU-002-T07 | TEST-EDU-002-10 | Quiz déjà réussi → envoyer 2 réponses justes sur 3 → score affiché, réussite conservée. |
 | EDU-002-T07 | TEST-EDU-002-11 | Deux réponses données, non envoyées → recharger la page → quiz vide, aucun échec enregistré. |
@@ -138,8 +140,11 @@ débutants ou un lot suivant montre un besoin.
 | Trois formes de question au MVP | Elles couvrent la leçon témoin et restent utilisables au clavier. | Ajouter le choix multiple ou la remise en ordre. |
 | Réponses détaillées non transmises | Moins de données à conserver sur l'appareil. | Les garder pour la révision ciblée ; à réexaminer avec `USER-002-F02`. |
 
+**Ajouté avec l'exercice (DEC-011) :** une valeur peut s'écrire en hexadécimal, pour
+qu'une même réponse soit traitée de la même façon dans le quiz et dans l'exercice.
+
 **Passation.** Point à traiter dans `USER-001` : importer une ancienne sauvegarde ne
 doit pas effacer une réussite plus récente (DEC-008).
 
-Prochain lot : `EDU-002-F03`, exercice et indices, dont dépend le terminal simulé
-(`LAB-001`).
+Lot suivant : [EDU-002-F03](EDU-002-exercice.md), exercice et indices, dont dépend
+le terminal simulé (`LAB-001`).
