@@ -54,7 +54,8 @@ et les identités avant publication (`git log --format=fuller -1`).
 1. Ouvrir une branche dédiée, par exemple `docs/edu-001-catalogue`. Indiquer dans l'issue l'ID, le besoin et une condition de réussite.
 2. Pour un contenu, donner le niveau, la cible, la source primaire et les limites de simulation. Fournir uniquement des éléments redistribuables.
 3. Vérifier les liens relatifs, les IDs et les décisions ; joindre le résultat à la PR. Pour du code futur, joindre les tests définis par sa spécification.
-4. Faire relire avant fusion dans `main`. Utiliser des versions sémantiques pour les futures releases et décrire leurs changements ; ne pas étiqueter un brouillon comme un MVP fonctionnel.
+4. Avant de passer au lot suivant, lancer la [revue spécialisée de fin de lot](AGENTS.md) et attendre ses résultats. Par exemple, pour une leçon sur un capteur Linux, demander séparément un avis pédagogique et un avis technique. Indiquer dans la passation ce qui a été corrigé ou reste à arbitrer. Tant qu'un avis nécessaire manque ou qu'un blocage reste ouvert, ne pas engager le lot suivant.
+5. Faire relire la PR par une personne avant fusion dans `main`. Utiliser des versions sémantiques pour les futures releases et décrire leurs changements ; ne pas étiqueter un brouillon comme un MVP fonctionnel.
 
 La discussion porte sur le contenu, pas sur les personnes. Expliquer un
 désaccord avec un exemple reproductible. Voir aussi le [code de conduite](CODE_OF_CONDUCT.md).

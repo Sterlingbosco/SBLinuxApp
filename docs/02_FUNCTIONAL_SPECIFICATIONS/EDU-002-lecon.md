@@ -49,6 +49,17 @@ Tous les cas portent sur `EDU-002-F01` / `EDU-002-US01`.
 | EDU-002-T03 : relier leçon et navigation | TEST-EDU-002-04 | Dernière leçon publiée suivie d'un brouillon → chercher la suite → retour au plan, sans lien vers le brouillon. |
 | EDU-002-T04 : préserver la lecture dégradée | TEST-EDU-002-05 | Leçon témoin entièrement en cache, réseau coupé et sauvegarde indisponible → refaire l'activité → corrigé lisible et absence de promesse de sauvegarde. |
 
-**Passation.** Relire le témoin avec un débutant et un référent Linux avant de
-produire les autres leçons. Le prochain lot, `EDU-002-F02`, précisera ce qui
+**Revue spécialisée du témoin.** `ela-pedagogie` a confirmé l'alignement
+objectifs/exercice/quiz et signalé un indice trop proche de la réponse.
+L'indice a été remplacé, le vocabulaire simplifié et le retour sur les
+réponses incorrectes complété. `ela-pilotes` a confirmé les rôles et la
+conversion du LM75. Les deux références 6.12 ont été ouvertes et vérifiées ;
+l'unité reste explicitement limitée à cet exemple, car la documentation
+hwmon mentionne aussi des canaux exprimés en millivolts.
+
+**Passation.** La contre-relecture pédagogique confirme les quatre corrections.
+Lors de l'essai avec un débutant, lui demander d'expliquer « noyau » avec ses
+propres mots : le terme peut encore nécessiter une définition. Cette revue
+documentaire ne remplace ni cet essai ni la relecture par un référent Linux
+avant de produire les autres leçons. Le prochain lot, `EDU-002-F02`, précisera ce qui
 constitue une tentative de quiz et quand son résultat devient une réussite.

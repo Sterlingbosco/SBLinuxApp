@@ -25,7 +25,8 @@ LM75                 Pilote lm75 / hwmon            Application
 ```
 
 **Le schéma en mots :** le capteur mesure ; le pilote dans le noyau rend
-la mesure accessible ; le programme en espace utilisateur la lit et l'affiche.
+la mesure accessible ; l'application la lit et l'affiche. Elle tourne en
+**espace utilisateur**, c'est-à-dire en dehors du noyau.
 Le schéma suit la valeur vers l'écran, pas l'ordre de tous les échanges du bus.
 
 **À retenir :** le « fichier » sous `/sys` représente une interface du noyau.
@@ -50,8 +51,8 @@ du schéma. Vous pouvez répondre sans connaître de commande Linux.
 <details>
 <summary>Un indice</summary>
 
-1 °C correspond à 1 000 millièmes de degré. Et si vous remplaciez seulement
-l'écran par une sortie texte, quel acteur changerait sa manière de présenter la valeur ?
+1 °C correspond à 1 000 millièmes de degré. Pour retrouver les rôles, partez
+de la grandeur physique : quel composant est en contact avec son environnement ?
 </details>
 
 <details>
@@ -59,8 +60,8 @@ l'écran par une sortie texte, quel acteur changerait sa manière de présenter 
 
 23 500 ÷ 1 000 = **23,5 °C**. Répondre **23 500 °C** revient à oublier
 l'unité de la fiche. Le **LM75** mesure, le **pilote avec hwmon** expose la
-valeur, et l'**application** affiche le résultat. Le programme n'a pas besoin
-de connaître les registres du capteur pour lire cette interface.
+valeur, et l'**application** affiche le résultat. Pour obtenir ce nombre,
+l'application lit le fichier sous `/sys` au lieu de dialoguer elle-même avec le capteur.
 </details>
 
 ## Quiz de transfert
@@ -76,6 +77,7 @@ ou **C. l'application** ? Justifiez en une phrase.
 **C, l'application** : seule la présentation change. Remplacer le capteur
 (A) modifierait le dispositif qui mesure ; changer le pilote (B) toucherait
 la couche qui fournit la valeur. Ni l'un ni l'autre n'est nécessaire ici.
+Si vous avez choisi A, demandez-vous si la température physique a changé.
 Si vous avez choisi B, revenez au schéma et repérez le premier endroit où
 apparaît le texte destiné à l'utilisateur.
 </details>
