@@ -136,4 +136,4 @@ validation humaine.
 - **`EDU-001` :** garder la liste de tous les identifiants déjà publiés et y comparer les nouveaux
   avant toute publication.
 
-**Suite :** `GAME-001-F03`, badges.
+**Suite :** [GAME-001-F03](GAME-001-badges.md), badges.
