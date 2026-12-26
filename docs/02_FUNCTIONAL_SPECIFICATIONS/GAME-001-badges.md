@@ -165,4 +165,4 @@ humaine.
 
 Les deux premiers reports attendent l'accord du mainteneur sur les choix ci-dessus.
 
-**Suite :** `PROJ-001-F01`, premier projet guidé.
+**Suite :** [PROJ-001-F01](PROJ-001-decouverte-systeme.md), premier projet guidé.
