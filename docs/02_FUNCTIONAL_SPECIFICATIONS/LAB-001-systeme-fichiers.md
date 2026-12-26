@@ -1,6 +1,6 @@
 # LAB-001-F01 — Se repérer dans les fichiers d'un exercice
 
-**Proposition à relire · MVP · Must.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
+**Règles acceptées, non développées · MVP · Must.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
 [Cahier §7.1](../Cahier_de_charge.md) · [Exercice et indices](EDU-002-exercice.md).
 
 **LAB-001-US02.** En tant que débutant, je veux savoir où je travaille et
@@ -61,7 +61,7 @@ Le vérificateur jugera les deux éléments demandés, pas la façon d'y arriver
   le retour au départ et replace le focus sur la consigne, comme dans F03
   du lot EDU-002. La présentation du prompt relève de LAB-001-F03.
 
-**Hypothèse MVP à arbitrer :** fichiers de texte et répertoires ordinaires
+**Décidé pour le MVP (DEC-016) :** fichiers de texte et répertoires ordinaires
 suffisent. Les extraits de `/sys` et `/proc` de la leçon 13 sont des données
 illustratives fournies par l'auteur, jamais les périphériques ou processus de
 l'appareil. Ni liens symboliques, ni montages, ni noyau réel ne sont simulés
