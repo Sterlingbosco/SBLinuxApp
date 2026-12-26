@@ -41,3 +41,5 @@ leur exigence et ajoutent un suffixe (`LAB-001-F01`, par exemple).
 Un prérequis non acquis bloque-t-il la navigation ou affiche-t-il un conseil ?
 Quels seuils valident le quiz et le premier badge ? Ces règles modifient la
 recette : les écrire, puis les faire relire avant d'implémenter les récompenses.
+Réponses acceptées le 26 décembre 2026 : [DEC-007 à DEC-009](00_PROJECT_AUDIT.md),
+et DEC-006 pour la [liste des leçons du lancement](02_FUNCTIONAL_SPECIFICATIONS/EDU-001-couverture-mvp.md).
