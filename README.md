@@ -24,11 +24,10 @@ ni de déploiement Pages.
 | Travailler sur le dépôt | [Contribution](CONTRIBUTING.md) · [Règles partagées](AGENTS.md) · [Sécurité](SECURITY.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
-**Prochaine tâche :** relire les [règles du quiz](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-quiz.md)
-et confirmer leurs hypothèses, puis spécifier `EDU-002-F03` (exercice et
-indices). En parallèle, faire essayer la leçon témoin par un débutant et la faire
-relire par un référent Linux avant d'en rédiger d'autres. Le barème XP reste un
-lot distinct.
+**Prochaine tâche :** spécifier `EDU-002-F03` (exercice et indices), dont dépend
+le terminal simulé. En parallèle, faire essayer la leçon témoin par un débutant et
+la faire relire par un référent Linux avant d'en rédiger d'autres. Le barème XP
+reste un lot distinct.
 
 **Licence :** [MIT](LICENSE) pour les créations originales du projet.
 Les documents, logiciels et illustrations de tiers restent sous leurs

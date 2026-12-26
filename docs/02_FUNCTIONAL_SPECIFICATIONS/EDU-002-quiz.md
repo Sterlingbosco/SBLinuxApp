@@ -1,7 +1,7 @@
 # EDU-002-F02 — Répondre à un quiz, comprendre, recommencer
 
-Phase documentaire 2 · **Proposition à relire** · Priorité Must · MVP.
-[WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Décisions DEC-008 et DEC-009](../00_PROJECT_AUDIT.md) ·
+Phase documentaire 2 · **Règles acceptées, non développées** · Priorité Must · MVP.
+[WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Décisions DEC-008 à DEC-010](../00_PROJECT_AUDIT.md) ·
 [Format d'une leçon](EDU-002-lecon.md) · [Quiz de la leçon témoin](exemples/lecture-temperature.md).
 
 **EDU-002-US02.** En tant que débutant qui vient de lire une leçon, je veux
@@ -125,9 +125,10 @@ réponse fausse expliquée, nouvelle tentative possible.
 illimitées et sans pénalité, réussite jamais retirée, trois questions minimum,
 seuil de 80 % réglable.
 
-**Hypothèses réversibles, à confirmer par le mainteneur :**
+**Décidé ensuite (DEC-010) :** sept choix simples, à revoir si l'essai avec des
+débutants ou un lot suivant montre un besoin.
 
-| Hypothèse | Pourquoi | Autre choix possible |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Recharger la page efface les réponses non envoyées | Un quiz court se refait vite ; rien à conserver. | Garder un brouillon sur l'appareil. |
 | Mêmes questions, même ordre à chaque tentative | Les explications restent simples à écrire et à relire. | Mélanger, ou prévoir une réserve de questions. |
@@ -135,7 +136,7 @@ seuil de 80 % réglable.
 | Pas de demi-point | Le résultat se comprend d'un coup d'œil. | Compter chaque paire d'une association. |
 | Un seul seuil pour tout le site | Une règle unique à expliquer et à ajuster après l'essai. | Un seuil par parcours ou par quiz. |
 | Trois formes de question au MVP | Elles couvrent la leçon témoin et restent utilisables au clavier. | Ajouter le choix multiple ou la remise en ordre. |
-| Réponses détaillées non transmises | Moins de données à conserver sur l'appareil. | Les garder pour la révision ciblée (`USER-002-F02`). |
+| Réponses détaillées non transmises | Moins de données à conserver sur l'appareil. | Les garder pour la révision ciblée ; à réexaminer avec `USER-002-F02`. |
 
 **Passation.** Point à traiter dans `USER-001` : importer une ancienne sauvegarde ne
 doit pas effacer une réussite plus récente (DEC-008).
