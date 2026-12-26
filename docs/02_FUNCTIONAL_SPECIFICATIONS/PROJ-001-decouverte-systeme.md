@@ -328,4 +328,4 @@ Documentation officielle Linux 6.12, consultée le 26 décembre 2026 :
 même version. Ces sources justifient l'unité, le nom du composant et les numéros ; les droits, les
 groupes et les valeurs relevées sont illustratifs.
 
-**Suite :** `PROJ-001-F02`, lire et configurer un Device Tree.
+**Suite :** [PROJ-001-F02](PROJ-001-device-tree.md), lire et configurer un Device Tree.
