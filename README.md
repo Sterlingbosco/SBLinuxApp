@@ -16,14 +16,15 @@ ni de déploiement Pages.
 | Comprendre le produit et le programme des 14 niveaux | [Cahier des charges](docs/Cahier_de_charge.md) |
 | Connaître les limites du MVP et les décisions | [Audit de phase 0](docs/00_PROJECT_AUDIT.md) |
 | Choisir un lot ou retrouver une exigence | [WBS de phase 1](docs/01_WORK_BREAKDOWN_STRUCTURE.md) |
-| Relire la première histoire et ses quatre cas de recette | [Ouvrir une première leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) |
+| Relire l'entrée dans le parcours | [Ouvrir une première leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) |
+| Examiner le format d'une leçon sur un cas concret | [Spécification](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md) · [Du capteur à l'écran : activité et quiz corrigés](docs/02_FUNCTIONAL_SPECIFICATIONS/exemples/lecture-temperature.md) |
 | Retrouver la méthode et la vision d'origine | [Méthode](docs/recommandation.md) · [Recommandations complémentaires](docs/autres_recommandations.md) |
 | Travailler sur le dépôt | [Contribution](CONTRIBUTING.md) · [Règles partagées](AGENTS.md) · [Sécurité](SECURITY.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
-**Prochaine tâche :** relire `EDU-001-US01`, puis spécifier `EDU-002-F01`
-(format d'une leçon témoin). Les spécifications fonctionnelles, les maquettes, l'architecture
-et le référentiel pédagogique précèdent le développement applicatif.
+**Prochaine tâche :** relire la leçon témoin, puis spécifier `EDU-002-F02`
+(tentatives de quiz). Le premier choix à trancher est la place du corrigé
+dans une nouvelle tentative ; le barème XP reste un lot distinct.
 
 **Licence :** [MIT](LICENSE) pour les créations originales du projet.
 Les documents, logiciels et illustrations de tiers restent sous leurs
