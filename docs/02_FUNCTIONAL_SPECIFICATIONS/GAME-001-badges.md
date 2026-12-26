@@ -1,6 +1,6 @@
 # GAME-001-F03 — Obtenir un badge et le garder
 
-**Proposition à relire · MVP · Must.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
+**Règles acceptées, non développées · MVP · Must.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
 [Cahier §§6.3 et 15](../Cahier_de_charge.md) · [Barème](GAME-001-bareme.md) ·
 [Attribution des points](GAME-001-attribution.md) · [Réussites](EDU-002-reussite.md).
 
@@ -130,9 +130,9 @@ débloqués selon les conditions. Aucun de ces cas n'est encore développé ni e
 plus ancienne et contenu inconnu gardé (DEC-019) ; seule une réussite enregistrée donne droit à
 une récompense (DEC-015).
 
-**À arbitrer :**
+**Décidé ensuite (DEC-024) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Quatre badges au lancement | Ceux du cahier dont les cours sont prévus au lancement. | First Boot seulement. |
 | First Boot lié au module Introduction à Linux, même si un module est ajouté avant, **ce qui précise DEC-009** | Le badge garde le même sens pour tous. | Suivre le module placé en premier. |
@@ -155,14 +155,10 @@ humaine.
 
 **Passation.**
 
-- **`GAME-001-F01` :** ajouter la partie « Badges » à la page du barème, après « Vos points ».
-- **`USER-001-F01` :** écrire « module Introduction à Linux terminé » dans l'exemple ; afficher
-  un badge gardé même sans réussite enregistrée, et signaler un badge absent du catalogue.
+- **`GAME-001-F01` et `USER-001-F01` :** page du barème et accueil complétés.
 - **`UI-001` :** dessin des quatre badges, lisible sans couleur.
 - **`EDU-001` :** ajouter les badges aux contrôles de publication ; garder ceux qui sont retirés ;
   indiquer le type « Terminal » des exercices concernés.
 - **`PROJ-001` et cours suivants :** ajouter les badges reportés avec leur contenu.
-
-Les deux premiers reports attendent l'accord du mainteneur sur les choix ci-dessus.
 
 **Suite :** [PROJ-001-F01](PROJ-001-decouverte-systeme.md), premier projet guidé.

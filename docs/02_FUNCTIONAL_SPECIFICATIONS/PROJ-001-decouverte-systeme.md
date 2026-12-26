@@ -1,6 +1,6 @@
 # PROJ-001-F01 — Projet 1 : découvrir un système Linux embarqué
 
-**Proposition à relire · MVP · Must.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
+**Règles acceptées, non développées · MVP · Must.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
 [Cahier §§3.4 et 8](../Cahier_de_charge.md) · [Exercices](EDU-002-exercice.md) ·
 [Corrections](EDU-002-correction.md) · [Terminal simulé](LAB-001-commandes.md) ·
 [Leçons du lancement](EDU-001-couverture-mvp.md).
@@ -10,8 +10,8 @@ explorer seul un petit système et en dresser la fiche, pour relier ce que j'ai 
 par leçon.
 
 **Périmètre.** Ce lot fixe le contenu du projet : système fourni, étapes, réponses attendues et
-corrigé. `PROJ-001-F03` fixera les règles communes aux deux projets : grille d'évaluation,
-enregistrement des étapes, fin du projet, points et place sur l'accueil.
+corrigé. [PROJ-001-F03](PROJ-001-regles-communes.md) fixe les règles communes aux deux projets :
+grille d'évaluation, enregistrement des étapes, fin du projet, points et place sur l'accueil.
 
 ## Le projet en bref
 
@@ -49,7 +49,8 @@ imposé : une étape ouverte trop tôt peut révéler une réponse d'une autre.
 - **La production.** La « Fiche du système » a quatre rubriques : Fichiers, Processus,
   Périphériques et Architecture. Chacune se remplit quand son étape est réussie et indique « À
   compléter » avant. L'élève peut la relire sur la page du projet. L'étape 4 montre aussi les
-  rubriques déjà remplies, car quitter une étape en cours efface son travail.
+  rubriques déjà remplies des trois autres étapes, car quitter une étape en cours efface son
+  travail. Elle ne montre pas la sienne avant la réussite ou le corrigé.
 
 ## Le système fourni
 
@@ -249,8 +250,9 @@ Les six éléments à placer sont donc : capteur LM75 et stockage (matériel) ; 
 - **Titres.** La page a pour titre « Étape 1 : Où sont les fichiers ? », suivi de « réussie »
   s'il y a lieu. Consigne, indices, bilan et corrigé ont chacun un titre de niveau 2.
 - **Après une réussite.** Le focus va au bilan, lu une fois : « Étape 1 réussie. La rubrique
-  Fichiers de votre fiche est remplie. » Suivent « Étape suivante » et « Voir la fiche », qui
-  place le focus sur le titre de la fiche.
+  Fichiers de votre fiche est remplie. Étapes réussies : 1 sur 4. »
+  Suivent « Étape suivante » et « Voir la fiche », qui place le focus sur le titre « Votre
+  production ».
 - **Extraits et liste de `ps`.** Leurs lignes ne passent pas à la ligne, pour garder les
   colonnes : elles défilent dans la zone du terminal, au doigt comme au clavier. À l'étape 3, les
   deux légendes sont aussi écrites dans la page, après le terminal, en texte qui passe à la
@@ -272,7 +274,7 @@ corrigé. Aucun de ces cas n'est encore développé ni exécuté.
 | PROJ-001-T02 | TEST-PROJ-001-04 | Étape 2 → `grep -F ALERTE /var/log/surveillance.log` → la seule ligne de 10:14. Répondre `init`, 97 et `10:16` → 2 sur 3, message sur l'ancien PID. Remplacer 97 par 112 → 3 sur 3, étape réussie. |
 | PROJ-001-T02 | TEST-PROJ-001-05 | Étape 4 ouverte en premier → accessible, étapes 1 à 3 conseillées, aucun schéma. Ordre juste, pilote en espace utilisateur → 1 sur 2, un élément à revoir, non nommé. Nouvel essai, placement juste, application avant pilote → 1 sur 2, message sur `/sys`. |
 | PROJ-001-T03 : dresser la fiche | TEST-PROJ-001-06 | Étapes 1 et 3 réussies → ouvrir la fiche → rubriques Fichiers et Périphériques remplies, les deux autres « À compléter ». Réussir les étapes 2 et 4 → fiche identique à celle de cette page. |
-| PROJ-001-T03 | TEST-PROJ-001-07 | Clavier, lecteur d'écran, 360 px, « Normale » puis « Très grande ». Étape 3 : légendes lisibles dans la page sans défilement de côté ; `cat /extraits/dev.txt` → lignes lisibles, défilement au clavier, retour à la saisie. Étape 1 réussie → focus sur le bilan, réussite et rubrique lues une fois ; « Voir la fiche » → focus sur son titre. Étape 4 : listes lues avec leur élément ; « Monter » → nouvelle position annoncée ; réussir → description lue, dessin ignoré. Page jamais élargie, aucun glisser-déposer. |
+| PROJ-001-T03 | TEST-PROJ-001-07 | Clavier, lecteur d'écran, 360 px, « Normale » puis « Très grande ». Étape 3 : légendes lisibles dans la page sans défilement de côté ; `cat /extraits/dev.txt` → lignes lisibles, défilement au clavier, retour à la saisie. Étape 1 réussie → focus sur le bilan, réussite et rubrique lues une fois ; « Voir la fiche » → focus sur « Votre production ». Étape 4 : listes lues avec leur élément ; « Monter » → nouvelle position annoncée ; réussir → description lue, dessin ignoré. Page jamais élargie, aucun glisser-déposer. |
 | PROJ-001-T01 | TEST-PROJ-001-08 | Projet en cache, réseau coupé → réussir l'étape 1. Étape 2 commencée, recharger → étape au départ. Projet absent du cache → besoin de connexion expliqué, focus sur l'explication, retour proposé. |
 
 ## Décisions et hypothèses
@@ -281,9 +283,9 @@ corrigé. Aucun de ces cas n'est encore développé ni exécuté.
 (DEC-002) ; système fictif et place du projet après la leçon 14 (DEC-006) ; prérequis conseillés
 (DEC-007) ; 150 points par projet (DEC-021).
 
-**À arbitrer :**
+**Décidé ensuite (DEC-025) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Fiche remplie par le site avec les réponses trouvées | Production lisible, sans rien enregistrer de ce que l'élève écrit. Limite : elle est la même pour tous. | Fiche rédigée par l'élève et gardée sur l'appareil. |
 | Schéma construit par association et ordre | Vérifiable par le site et utilisable au clavier. | Dessin libre, comparé au corrigé par l'élève. |
@@ -295,6 +297,9 @@ corrigé. Aucun de ces cas n'est encore développé ni exécuté.
 | Employer le terminal simulé dans un projet, **ce qui étend DEC-016, prévue pour huit leçons** | Mêmes commandes, aucun nouvel outil. | Fournir seulement des extraits à lire. |
 | Système en lecture seule | Le projet consiste à observer. | Ajouter un répertoire où créer des fichiers. |
 
+S'y ajoute, pour les deux projets : 150 points à la fin, aucun par étape. Alternative écartée :
+des points à chaque étape.
+
 **Revue spécialisée.** `ela-terminal-simule` a relevé un point bloquant : les droits des fichiers
 manquaient, ce qui rendait un test ambigu. Ils sont fixés. `ela-linux-utilisateur`,
 `ela-pedagogie`, `ela-projets-guides`, `ela-exigences` et `ela-accessibilite` n'ont rien relevé
@@ -303,12 +308,7 @@ corrigé, la fiche et la lecture à l'écran. Ces avis ne valent pas validation 
 
 **Passation.**
 
-- **`PROJ-001-F03` :** fixer la grille commune ; donner au projet et à chaque étape un identifiant
-  stable et une version ; enregistrer les étapes réussies ; dire ce que devient la fiche quand
-  l'enregistrement est refusé ; attribuer une seule fois les 150 points ; trancher si une étape
-  rapporte des points (proposition : non) ; afficher les projets sur l'accueil ; prévoir le
-  retour à l'étape après une leçon conseillée, et le cas où cette leçon n'est pas disponible
-  hors connexion.
+- **`PROJ-001-F03` :** règles communes, rédigées dans [ce document](PROJ-001-regles-communes.md).
 - **`EDU-001` :** placer le projet dans le plan du parcours Commandes Linux, après la leçon 14,
   sans le compter parmi les leçons ni les exercices.
 - **Leçons 7, 11, 13 et 14 :** enseigner le rôle de `/etc`, `/usr/bin` et `/var/log`, le PID 1,
