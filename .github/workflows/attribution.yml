@@ -13,6 +13,7 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
       - name: Vérifier tous les commits proposés
+        shell: bash
         env:
           BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
           HEAD: ${{ github.event.pull_request.head.sha || github.sha }}
