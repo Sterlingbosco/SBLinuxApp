@@ -17,16 +17,17 @@ ni de déploiement Pages.
 | Connaître les limites du MVP et les décisions | [Audit de phase 0](docs/00_PROJECT_AUDIT.md) |
 | Choisir un lot ou retrouver une exigence | [WBS de phase 1](docs/01_WORK_BREAKDOWN_STRUCTURE.md) |
 | Relire l'entrée dans le parcours | [Ouvrir une première leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) |
-| Voir quelles leçons sont proposées au lancement | [32 leçons, chapitres couverts et reportés](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-couverture-mvp.md) |
+| Voir quelles leçons sont prévues au lancement | [32 leçons, chapitres couverts et reportés](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-couverture-mvp.md) |
 | Examiner le format d'une leçon sur un cas concret | [Spécification](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md) · [Du capteur à l'écran : activité et quiz corrigés](docs/02_FUNCTIONAL_SPECIFICATIONS/exemples/lecture-temperature.md) |
 | Retrouver la méthode et la vision d'origine | [Méthode](docs/recommandation.md) · [Recommandations complémentaires](docs/autres_recommandations.md) |
 | Travailler sur le dépôt | [Contribution](CONTRIBUTING.md) · [Règles partagées](AGENTS.md) · [Sécurité](SECURITY.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
-**Prochaine tâche :** arbitrer les propositions DEC-006 à DEC-009 de
-l'[audit](docs/00_PROJECT_AUDIT.md) et faire essayer la leçon témoin par un
-débutant. Spécifier ensuite `EDU-002-F02` (tentatives de quiz) à partir des
-choix retenus ; le barème XP reste un lot distinct.
+**Prochaine tâche :** spécifier `EDU-002-F02` (tentatives de quiz) selon
+DEC-008 et DEC-009 de l'[audit](docs/00_PROJECT_AUDIT.md), et compléter le quiz
+de la leçon témoin. En parallèle, faire essayer cette leçon par un débutant et
+la faire relire par un référent Linux avant d'en rédiger d'autres. Le barème XP
+reste un lot distinct.
 
 **Licence :** [MIT](LICENSE) pour les créations originales du projet.
 Les documents, logiciels et illustrations de tiers restent sous leurs

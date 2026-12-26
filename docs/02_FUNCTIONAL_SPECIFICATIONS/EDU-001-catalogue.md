@@ -25,8 +25,8 @@ d'une réussite de USER-001. Une consultation ne vaut pas une réussite.
 ## Règles, données et cas alternatifs
 
 - Le catalogue utilise des identifiants stables de parcours, module, chapitre et leçon, une langue, un ordre explicite et un état de publication. Un titre peut être corrigé sans casser les liens ou la progression. Deux IDs identiques ou une référence inexistante doivent faire échouer la validation de contenu avant publication.
-- La durée est indicative et les prérequis sont des liens ou des notions lisibles. **Hypothèse à relire ([DEC-007](../00_PROJECT_AUDIT.md)) :** un prérequis non acquis conseille une leçon précédente sans bloquer un lecteur qui a déjà la compétence.
-- Pour un nouvel invité, absence d'historique ne signifie pas échec. Dans l'hypothèse ci-dessus, afficher « Prérequis conseillé » avec un lien de révision et conserver « Commencer ». Ce conseil n'inscrit aucune réussite dans le suivi.
+- La durée est indicative et les prérequis sont des liens ou des notions lisibles. **Règle acceptée ([DEC-007](../00_PROJECT_AUDIT.md)) :** un prérequis non acquis conseille une leçon précédente sans bloquer un lecteur qui a déjà la compétence.
+- Pour un nouvel invité, absence d'historique ne signifie pas échec. Selon la règle ci-dessus, afficher « Prérequis conseillé » avec un lien de révision et conserver « Commencer ». Ce conseil n'inscrit aucune réussite dans le suivi.
 - Catalogue vide : annoncer « Aucun parcours publié » plutôt qu'un écran en chargement permanent. Un parcours sans leçon publiée ne propose pas d'action « Commencer ».
 - Lien inconnu ou leçon non publiée : expliquer l'indisponibilité et proposer le catalogue ; ne pas afficher un autre cours sous le titre demandé.
 - Stockage indisponible : la lecture reste possible, mais l'interface ne promet pas la reprise. Une leçon déjà mise en cache reste lisible hors connexion ; pour une leçon non disponible, indiquer qu'une connexion est nécessaire.
@@ -44,12 +44,12 @@ pour l'accès hors ligne, de CORE-001.
 | EDU-001-F02 / EDU-001-US01 | EDU-001-T02 : résoudre la première leçon | TEST-EDU-001-02 | Première leçon en brouillon, deuxième publiée → commencer → ouvrir la deuxième, sans exposer le brouillon. |
 | EDU-001-F04 / EDU-001-US01 | EDU-001-T03 : relier catalogue, plan et leçon | TEST-EDU-001-03 | Invité sur écran de 360 px → parcourir le catalogue au clavier → ouvrir la bonne leçon, recharger son URL, retrouver son titre sans XP. |
 | EDU-001-F04 / EDU-001-US01 | EDU-001-T04 : traiter un lien indisponible | TEST-EDU-001-04 | Lien vers une leçon absente → ouvrir → explication et retour catalogue, sans modification des acquis. |
-| EDU-001-F02 / EDU-001-US01 | EDU-001-T05 : présenter les prérequis | TEST-EDU-001-05 | Aucun historique, parcours avec prérequis → ouvrir sa fiche → conseil de révision et action « Commencer » disponibles, sans attribuer ni retirer d'acquis. Cas proposé, conditionné à la validation de la règle. |
+| EDU-001-F02 / EDU-001-US01 | EDU-001-T05 : présenter les prérequis | TEST-EDU-001-05 | Aucun historique, parcours avec prérequis → ouvrir sa fiche → conseil de révision et action « Commencer » disponibles, sans attribuer ni retirer d'acquis. |
 
 Les tâches `EDU-001-T06` et `T07`, qui contrôlent les volumes et la couverture
-du lancement, sont décrites dans la [liste des leçons proposées](EDU-001-couverture-mvp.md).
+du lancement, sont décrites dans la [liste des leçons prévues](EDU-001-couverture-mvp.md).
 
 **Conclusion de relecture :** recommander plutôt que bloquer permet au
-formateur de partager une leçon avec un lecteur déjà compétent. Ce choix
-reste à valider par le mainteneur. La suite du parcours est spécifiée dans
+formateur de partager une leçon avec un lecteur déjà compétent. Le mainteneur
+a retenu ce choix (DEC-007). La suite du parcours est spécifiée dans
 [EDU-002-F01 : format de leçon et témoin](EDU-002-lecon.md).

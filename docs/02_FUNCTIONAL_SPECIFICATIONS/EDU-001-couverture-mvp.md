@@ -1,13 +1,13 @@
 # EDU-001-F04 — Quelles leçons publier au lancement ?
 
-Phase documentaire 2 · **Proposition à arbitrer (DEC-006)** · Priorité Must · MVP.
+Phase documentaire 2 · **Décision acceptée (DEC-006)** · Priorité Must · MVP.
 [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Décisions](../00_PROJECT_AUDIT.md) ·
 [Cahier §§4, 14 et 16](../Cahier_de_charge.md) · [Catalogue](EDU-001-catalogue.md).
 
 Les quatre parcours du MVP s'appuient sur les niveaux 0 à 4 du cahier. Ces
 niveaux comptent **96 chapitres**, pour un objectif d'au moins **30 leçons**.
 Une leçon par chapitre triplerait la rédaction ; ne rien choisir laisserait
-croire que tout le programme est couvert. Cette page propose 32 leçons qui
+croire que tout le programme est couvert. Cette page retient 32 leçons qui
 traitent 71 chapitres et reporte explicitement les 25 autres.
 
 **Règle de tri.** Un chapitre entre au lancement s'il aide à suivre un système
@@ -102,7 +102,7 @@ Reporter n'est pas supprimer : ces chapitres restent au programme.
 
 ## Volumes, modules et projets
 
-| Élément | Minimum du cahier §16 | Proposition |
+| Élément | Minimum du cahier §16 | Prévu |
 | --- | --- | --- |
 | Leçons | 30 | 32 |
 | Quiz | 20 | 32, un par leçon (cahier §5.3) |
@@ -122,8 +122,8 @@ réseaux du niveau 7. À confirmer en spécifiant `LAB-001-F02`.
 
 **Effet sur la leçon témoin.** Placée en quatrième position, elle peut
 conseiller la leçon 3, qui définit le noyau. Son quiz ne compte qu'une question
-et n'évalue pas l'interprétation de la valeur : le compléter avec `EDU-002-F02`
-si la règle des trois questions (DEC-009) est retenue, et avant de rédiger
+et n'évalue pas l'interprétation de la valeur, alors que DEC-009 demande au
+moins trois questions : le compléter avec `EDU-002-F02`, avant de rédiger
 d'autres leçons sur ce modèle.
 
 ## Recette future
@@ -135,7 +135,6 @@ Ces cas portent sur `EDU-001-F04` / `EDU-001-US01`.
 | EDU-001-T06 : contrôler les volumes de lancement | TEST-EDU-001-06 | 29 leçons publiées et une en brouillon, autres volumes atteints → demander la publication du MVP → refus indiquant qu'il manque une leçon ; le brouillon n'est pas compté. Même refus avec 30 leçons mais 14 exercices vérifiés. |
 | EDU-001-T07 : contrôler la couverture annoncée | TEST-EDU-001-07 | Retirer N4.11 du tableau des reports → contrôler cette page → N4.11 est nommé comme ni traité ni reporté. |
 
-**À arbitrer par le mainteneur :** la liste et l'ordre des leçons, les reports
-et le découpage en modules. L'ordre et les durées restent à éprouver avec un
-débutant. Tant que DEC-006 n'est pas acceptée, seule la leçon témoin sert de
-modèle ; ne pas rédiger les autres en série.
+**Reste à éprouver :** l'ordre et les durées, avec un débutant. L'acceptation
+de DEC-006 fixe la liste, pas la qualité des leçons : attendre l'essai et la
+relecture de la leçon témoin avant de rédiger les autres en série.
