@@ -210,11 +210,11 @@ un lot suivant montre un besoin.
   `mkdir` et `touch` ; reproduire l'échec de `mkdir logs` quand un fichier `logs`
   existe ; permettre à l'utilisateur simulé d'écrire dans `/projet` ; expliquer une
   option non prise en charge sans rien modifier ; annoncer la sortie des commandes au
-  lecteur d'écran et permettre de quitter le terminal au clavier. Décider s'il faut
-  ajouter `rm`, pour réparer une erreur sans tout recommencer.
+  lecteur d'écran et permettre de quitter le terminal au clavier. `rm` n'est pas
+  ajoutée (DEC-016) ; un besoin de réparer sans recommencer rouvrirait ce choix.
 - **`USER-001` :** importer une ancienne sauvegarde ne doit effacer aucune réussite
   d'exercice.
-- **[EDU-002-F05](EDU-002-reussite.md) :** décider si une leçon terminée le reste quand
-  son exercice de lecture devient un exercice vérifié. Proposition : oui.
+- **[EDU-002-F05](EDU-002-reussite.md) :** une leçon terminée le reste quand son exercice
+  de lecture devient un exercice vérifié (DEC-015).
 
 Lot suivant : [EDU-002-F04](EDU-002-correction.md), rédaction des corrections.

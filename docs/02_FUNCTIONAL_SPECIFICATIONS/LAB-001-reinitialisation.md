@@ -1,6 +1,6 @@
 # LAB-001-F05 — Recommencer sans crainte
 
-**Proposition à relire · MVP · Must.** [Cahier §7.1](../Cahier_de_charge.md) ·
+**Règles acceptées, non développées · MVP · Must.** [Cahier §7.1](../Cahier_de_charge.md) ·
 [Règles de l'exercice](EDU-002-exercice.md) · [Fichiers](LAB-001-systeme-fichiers.md) ·
 [Saisie et historique](LAB-001-aide-historique.md) · [Vérification](LAB-001-verification.md).
 
@@ -120,9 +120,9 @@ limitée à cet exercice, indices lisibles, réussite conservée, retour au dép
 rechargement comme après avoir quitté la page. Par DEC-013 : aucun historique gardé entre
 deux essais.
 
-**À arbitrer :**
+**Décidé ensuite (DEC-016) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Confirmation seulement s'il y a un travail à perdre | Protège d'un appui par erreur sans gêner le reste du temps. | Jamais de confirmation, avec un bouton « Annuler » ensuite. |
 | Aucune confirmation après une réussite ou un corrigé | L'essai est terminé : il n'y a plus rien à perdre. | Toujours confirmer. |
@@ -143,6 +143,6 @@ valent pas validation humaine.
 **Passation à l'architecture :** fixer une limite pour une ligne très longue, une très
 grande sortie ou un très grand nombre de fichiers.
 
-**Suite :** les cinq fonctions de `LAB-001` sont rédigées. F03 et F04 sont acceptées ; F01,
-F02 (dont l'absence de `rm` et de `ip`) et ce lot restent à valider. Prochain domaine :
+**Suite :** les cinq fonctions de `LAB-001` sont rédigées et
+acceptées (DEC-013, DEC-014 et DEC-016). Domaine suivant :
 `USER-001-F01`, tableau de bord et reprise.

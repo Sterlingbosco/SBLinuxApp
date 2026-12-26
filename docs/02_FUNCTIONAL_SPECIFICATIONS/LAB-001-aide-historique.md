@@ -151,7 +151,7 @@ n'est pas encore développé.
 **Déjà fixé :** l'apprenant demande lui-même la vérification, et recharger ramène
 au départ ([EDU-002-F03](EDU-002-exercice.md), DEC-011) ; isolation par exercice et
 absence de shell hôte ([audit](../00_PROJECT_AUDIT.md), LAB-001). F01 et F02, dont
-ce lot dépend, restent des propositions.
+ce lot dépend, sont acceptées (DEC-016).
 
 **Décidé ensuite (DEC-013) :** cinq choix, à revoir si l'essai avec des débutants
 montre un besoin.

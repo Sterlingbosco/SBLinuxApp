@@ -118,7 +118,7 @@ DEC-002 révisée.
 
 **Effet sur le terminal (LAB-001).** Les leçons utilisent dix des onze
 commandes citées au §7.1 du cahier. Aucune n'emploie `ip`, reportée avec les
-réseaux du niveau 7. À confirmer en spécifiant `LAB-001-F02`.
+réseaux du niveau 7. Confirmé par DEC-016.
 
 **Effet sur la leçon témoin.** Placée en quatrième position, elle pourra
 conseiller la leçon 3, qui définit le noyau, dès que celle-ci sera publiée. Son

@@ -1,6 +1,6 @@
 # LAB-001-F02 — Que puis-je taper dans ce terminal ?
 
-**Proposition à relire · MVP · Must.** [Cahier §7.1](../Cahier_de_charge.md) ·
+**Règles acceptées, non développées · MVP · Must.** [Cahier §7.1](../Cahier_de_charge.md) ·
 [Fichiers virtuels](LAB-001-systeme-fichiers.md) · [Leçons du lancement](EDU-001-couverture-mvp.md).
 
 **LAB-001-US01.** En tant qu'apprenant, je veux repérer les fichiers de
@@ -118,7 +118,7 @@ le futur simulateur, pas dans un terminal de développement.
 
 **Acquis du cadrage :** arborescence virtuelle par exercice, vérification de
 l'état plutôt que du texte tapé et terminal utilisable hors ligne si chargé.
-**À arbitrer :** garder ces dix commandes et ces seules formes pour les huit
+**Décidé (DEC-016) :** garder ces dix commandes et ces seules formes pour les huit
 leçons. `ip` est reportée avec le réseau ; `rm` reste exclue afin que le
 conseil « Recommencer » de la leçon 8 reste exact. Un besoin de réparer un
 fichier sans recommencer justifierait de rouvrir ce choix.

@@ -1,6 +1,6 @@
 # EDU-002-F05 — Reconnaître une réussite, une seule fois
 
-Phase documentaire 2 · **Proposition à relire** · Priorité Must · MVP.
+Phase documentaire 2 · **Règles acceptées, non développées** · Priorité Must · MVP.
 [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Décisions](../00_PROJECT_AUDIT.md) ·
 [Cahier §6.1](../Cahier_de_charge.md) · [Règles du quiz](EDU-002-quiz.md) ·
 [Règles de l'exercice](EDU-002-exercice.md).
@@ -150,7 +150,7 @@ distinguer consultation, tentative et validation.
 | EDU-002-T21 : reconnaître une première réussite | TEST-EDU-002-45 | Leçon témoin, aucun acquis → réussir le quiz → quiz réussi, puis leçon terminée, une fois chacun, avec un seul message. |
 | EDU-002-T21 | TEST-EDU-002-46 | Leçon 8, aucun acquis → réussir l'exercice, fermer, réussir le quiz le lendemain → « il reste le quiz » avec son lien, puis leçon terminée. Même essai en commençant par le quiz → « il reste l'exercice » avec son lien, puis leçon terminée. |
 | EDU-002-T21 | TEST-EDU-002-47 | Leçon 8, aucun acquis → faire défiler la leçon, lire les corrigés, ouvrir un indice, envoyer un quiz à 2 sur 3 → aucune réussite. |
-| EDU-002-T21 | TEST-EDU-002-55 | Quiz et exercice enregistrés, mais enregistrement de la leçon refusé → ouvrir deux fois la leçon, enregistrement rétabli → terminée une seule fois, message sous le titre à la première ouverture. |
+| EDU-002-T21 | TEST-EDU-002-55 | Quiz enregistré, exercice vérifié non réussi ; un nouveau catalogue en fait une lecture, mais l'enregistrement de la leçon est refusé → ouvrir deux fois la leçon, enregistrement rétabli → terminée une seule fois, message sous le titre à la première ouverture. |
 | EDU-002-T21 | TEST-EDU-002-58 | Leçon 8 ouverte dans deux onglets → réussir l'exercice dans l'un, puis le quiz dans l'autre → leçon terminée dès la seconde réussite, une seule fois. |
 | EDU-002-T21 | TEST-EDU-002-59 | Quiz réussi sur un appareil, exercice sur un autre → importer la sauvegarde du second dans le premier → leçon terminée aussitôt et signalée après l'import, sans message à l'ouverture. |
 | EDU-002-T22 : ne pas compter deux fois | TEST-EDU-002-48 | Leçon terminée → refaire le quiz à 3 sur 3, recharger, le refaire à 1 sur 3 → première date et première version conservées, leçon toujours terminée. |
@@ -173,9 +173,9 @@ distinguer consultation, tentative et validation.
 stable (DEC-009) ; une réussite jamais retirée (DEC-008, DEC-011) ; la réussite d'un
 exercice transmise à la progression (DEC-011).
 
-**Hypothèses réversibles, à confirmer par le mainteneur :**
+**Décidé ensuite (DEC-015) :**
 
-| Hypothèse | Pourquoi | Autre choix possible |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Une leçon terminée le reste si son exercice devient vérifié | On ne reprend pas un acquis ; même logique que pour le badge First Boot (DEC-009). | Rouvrir la leçon et demander le nouvel exercice. |
 | Le site réévalue les acquis après un import ou une mise à jour du catalogue, avant d'afficher la progression | Le tableau de bord est juste sans rouvrir la leçon. La consultation seule ne remplit aucun critère (DEC-009). | Attendre la réouverture de chaque leçon. |
@@ -198,6 +198,6 @@ exercice transmise à la progression (DEC-011).
   leçon en est un.
 
 Les cinq fonctions `EDU-002` de la WBS sont rédigées. Le
-[format de leçon](EDU-002-lecon.md) (`F01`) et ce document restent à accepter.
+[format de leçon](EDU-002-lecon.md) (`F01`) reste à accepter.
 
 Prochain lot : `LAB-001-F01`, système de fichiers du terminal simulé.

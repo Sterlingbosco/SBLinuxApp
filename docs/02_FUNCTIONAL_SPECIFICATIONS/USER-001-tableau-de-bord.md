@@ -1,6 +1,6 @@
 # USER-001-F01 — Voir où j'en suis et reprendre
 
-**Proposition à relire · MVP · Must.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
+**Règles acceptées, non développées · MVP · Must.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
 [Cahier §§3.1 et 10.4](../Cahier_de_charge.md) · [Catalogue](EDU-001-catalogue.md) ·
 [Leçons du lancement](EDU-001-couverture-mvp.md) · [Réussites](EDU-002-reussite.md).
 
@@ -132,7 +132,7 @@ le savoir : c'est aussi à cela que sert ce lien.
 | Lecture en cours | Titre de la page présent, « Chargement de votre progression… ». Jamais « 0 leçon » en attendant. |
 | Stockage inaccessible | « Votre progression ne peut pas être lue sur cet appareil. », à la place de « Reprendre », avec « Réessayer » et le lien vers les parcours. Ni totaux, ni première visite. |
 | Lecture possible, écriture refusée | Les acquis enregistrés restent affichés. « Non enregistré sur cet appareil » remplace la phrase sur l'enregistrement. |
-| Données illisibles, ou écrites par une version plus récente du site | Même message que pour un stockage inaccessible. Rien n'est écrit à leur place, pas même la dernière leçon ouverte. Une nouvelle réussite porte « Non enregistré sur cet appareil ». |
+| Données illisibles, ou écrites par une version plus récente du site | Même message que pour un stockage inaccessible. Rien n'est écrit à leur place, pas même la dernière leçon ouverte. Une nouvelle réussite porte « Non enregistré sur cet appareil ». `F02` propose un message plus précis pour une version plus récente : à arbitrer. |
 | Hors connexion, catalogue en cache | La page fonctionne. Une leçon absente du cache porte la mention « Connexion nécessaire ». Si c'est la leçon à reprendre, elle reste proposée avec cette mention et le lien vers les parcours. |
 | Hors connexion, sans catalogue | « Une connexion est nécessaire pour afficher les parcours. » Les acquis sont intacts. |
 | Progression modifiée dans un autre onglet | La page se met à jour quand on y revient. |
@@ -182,7 +182,7 @@ la position dans le parcours.
 | USER-001-T02 | TEST-USER-001-08 | Exercice réussi mais non enregistré → ouvrir le tableau de bord dans un autre onglet → il n'est pas compté. |
 | USER-001-T03 : distinguer vide, attente et erreur | TEST-USER-001-09 | Lecture ralentie, puis stockage refusé → « Chargement », puis « ne peut pas être lue », jamais « 0 leçon » ni première visite ; le catalogue s'ouvre. « Réessayer », toujours refusé → focus sur le bouton, erreur annoncée une fois. Stockage rétabli, réessayer → focus sur le titre de reprise. Aucune leçon publiée → « Aucun parcours publié », sans bouton. |
 | USER-001-T03 | TEST-USER-001-10 | Réseau coupé, catalogue en cache, leçon à reprendre absente du cache → proposée avec « Connexion nécessaire ». Sans catalogue en cache → message de connexion, acquis intacts au retour du réseau. |
-| USER-001-T03 | TEST-USER-001-14 | Quiz et exercice d'une leçon enregistrés, écriture de « leçon terminée » refusée → tableau de bord → « Non enregistré sur cet appareil », leçon ni comptée ni proposée ; la suivante non terminée l'est. Écriture rétablie, recharger → leçon comptée une fois. |
+| USER-001-T03 | TEST-USER-001-14 | Quiz enregistré, exercice vérifié non réussi ; un nouveau catalogue en fait une lecture, écriture de « leçon terminée » refusée → tableau de bord → « Non enregistré sur cet appareil », leçon ni comptée ni proposée ; la suivante non terminée l'est. Écriture rétablie, recharger → leçon comptée une fois. |
 | USER-001-T03 | TEST-USER-001-15 | Données illisibles → ouvrir le tableau de bord, puis une leçon, réussir un quiz → « Non enregistré sur cet appareil » ; données d'origine identiques. |
 | USER-001-T03 | TEST-USER-001-16 | Deux onglets → effacer la progression dans l'un, revenir dans l'autre, focus sur un lien de parcours → première visite, « Progression mise à jour » annoncé une fois, focus sur un titre présent ; recharger → toujours vide. |
 | USER-001-T04 : utiliser la page sans la vue ni la souris | TEST-USER-001-11 | Clavier et lecteur d'écran à 360 px, chargement ralenti → « Chargement », puis « Progression chargée », une fois chacun ; titres dans l'ordre ; première action : « Aller au quiz : Créer une arborescence » ; totaux lus une seule fois, page non élargie. L'activer → focus sur le titre du quiz, qui nomme la leçon. Focus sur ce même bouton, terminer la leçon dans un autre onglet, revenir → mise à jour annoncée une fois, focus sur « Reprendre ». Refaire avec le focus sur un lien inchangé → il y reste. |
@@ -191,18 +191,18 @@ la position dans le parcours.
 
 **Déjà fixé :** ce qui termine une leçon et rapporte des points (DEC-009) ; prérequis qui
 conseillent sans bloquer (DEC-007) ; mode invité, sans compte (audit, `USER-001`). Les
-règles de EDU-002-F05, dont ce lot dépend, restent des propositions.
+règles de EDU-002-F05, dont ce lot dépend, sont acceptées (DEC-015).
 
-**À arbitrer :**
+**Décidé ensuite (DEC-017) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Reprendre la dernière leçon ouverte, avec un lien par parcours | L'élève retrouve ce qu'il faisait, et peut revenir à un autre parcours. | Reprendre la dernière leçon où une réussite a eu lieu. |
 | Mener à l'étape restante seulement si l'autre est réussie, sans retenir l'endroit de la page | Simple, et ne fait jamais sauter la lecture. | Retenir la position de lecture. |
-| Reporter niveau, défis et révisions, **pourtant listés au §3.1** | L'audit les classe en « Should ». Il reste à décider si un premier niveau et un défi guidé sont exigés au lancement (audit §3). | Les avancer dans le MVP. |
+| Reporter niveau, défis et révisions, **pourtant listés au §3.1** | L'audit les classe en « Should ». Le lancement n'exige ni premier niveau ni défi guidé. | Les avancer dans le MVP. |
 | Ne pas mesurer le temps d'apprentissage, **pourtant listé au §3.1** | La mesure serait trompeuse et demanderait de suivre l'activité. | Afficher la durée indicative des leçons terminées. |
 | Compter en leçons ; afficher les deux projets quand `PROJ-001` sera spécifié | Leurs étapes et leur réussite ne sont pas encore définies. | Leur réserver une place dès maintenant. |
-| Pas de page détaillée de progression (§3.5) au MVP | La page d'accueil suffit pour reprendre. **Aucun lot de la WBS ne la porte** : à rattacher si elle est voulue. | L'ajouter à `USER-001`. |
+| Pas de page détaillée de progression (§3.5) au MVP | La page d'accueil suffit pour reprendre. Elle est rattachée à `USER-002-F03`, après le lancement. | L'ajouter à `USER-001`. |
 | Première visite sans totaux ni badges | Rien à montrer, donc rien qui ressemble à un échec. | Afficher « 0 sur 32 ». |
 | « En cours » seulement après une réussite ; un module terminé peut le redevenir | Les états se déduisent des acquis ; rien d'autre à enregistrer. | Compter aussi les leçons ouvertes ; garder « Terminé ». |
 
@@ -225,4 +225,4 @@ humaine.
   conflit, et annoncer les leçons devenues terminées (EDU-002-F05).
 - **`EDU-001` :** garder dans le catalogue le titre et le parcours des leçons retirées.
 
-**Suite :** `USER-001-F02`, sauvegarde locale versionnée.
+**Suite :** [USER-001-F02](USER-001-sauvegarde-locale.md), sauvegarde locale versionnée.

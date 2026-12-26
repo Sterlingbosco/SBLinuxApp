@@ -190,7 +190,7 @@ développé ni exécuté.
 **Déjà fixé** par les règles acceptées de [EDU-002-F03](EDU-002-exercice.md) et DEC-011 :
 juger l'état et non les commandes, droits comparés en entier, éléments en plus acceptés,
 tous les critères requis. Par DEC-012 : textes relus, un seul message par critère. F01
-et F02, dont ce lot dépend, restent des propositions.
+et F02, dont ce lot dépend, sont acceptées (DEC-016).
 
 **Décidé ensuite (DEC-014) :** huit choix, à revoir si l'essai avec des débutants montre
 un besoin.
