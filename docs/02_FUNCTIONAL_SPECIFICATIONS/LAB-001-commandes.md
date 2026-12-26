@@ -90,8 +90,8 @@ aussi la contenir. C'est à l'apprenant d'interpréter la ligne entière.
   « Répertoire créé », nouveau chemin après `cd`, « Fichier vide »,
   « Aucune correspondance » ou cause du refus. Pour plusieurs cibles,
   résumer les créations et nommer celles refusées. Pour une longue sortie,
-  annoncer sa disponibilité, pas toutes ses lignes. Le focus reste dans la
-  saisie ; la sortie se consulte au clavier sans perdre le texte en cours.
+  annoncer sa disponibilité, pas toutes ses lignes. Après Entrée, le focus reste dans
+  la saisie (bouton « Envoyer » : DEC-013) ; la sortie se consulte au clavier sans perdre le texte en cours.
   Les lignes longues défilent dans leur zone ou passent à la ligne, sans
   tronquer le chemin ni élargir la page. Si le scénario est en cache,
   les commandes fonctionnent hors ligne et sans sauvegarde. Sans le scénario,

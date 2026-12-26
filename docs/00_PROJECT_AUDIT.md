@@ -97,10 +97,10 @@ de l'interface.
 | DEC-004 | Acceptée | Licence [MIT](../LICENSE) choisie par le mainteneur pour le projet. Pas de seconde licence CC pour les contenus originaux ; les ressources de tiers conservent leurs propres conditions. |
 | DEC-005 | Exigence du mainteneur | Claude Code et Devin sont des outils locaux : ni auteur, ni co-auteur, ni committer, ni collaborateur GitHub. Cette règle ne retire pas les crédits légitimes de sources ou de contributeurs humains. |
 
-**Décisions du 26 décembre 2026.** Le mainteneur a accepté DEC-006 à DEC-012.
+**Décisions du 26 décembre 2026.** Le mainteneur a accepté DEC-006 à DEC-013.
 Les quatre premières répondent aux questions laissées ouvertes par la WBS ;
-DEC-010 complète les règles du quiz, DEC-011 fixe celles de l'exercice et DEC-012
-celles des corrections. Accepter une règle ne veut pas dire qu'elle est développée
+DEC-010 complète les règles du quiz, DEC-011 fixe celles de l'exercice, DEC-012
+celles des corrections et DEC-013 celles de la saisie dans le terminal simulé. Accepter une règle ne veut pas dire qu'elle est développée
 ou testée.
 
 | ID | Statut | Choix retenu / alternative écartée |
@@ -112,6 +112,7 @@ ou testée.
 | DEC-010 | Acceptée | Sept choix simples pour les [quiz du MVP](02_FUNCTIONAL_SPECIFICATIONS/EDU-002-quiz.md) : réponses non envoyées effacées au rechargement ; mêmes questions, même ordre à chaque tentative ; envoi refusé s'il manque une réponse ; pas de demi-point ; un seul seuil pour tout le site ; trois formes de question ; détail des réponses non transmis. Les alternatives figurent dans la spécification. Le dernier choix est à réexaminer avec la révision ciblée (`USER-002-F02`). |
 | DEC-011 | Acceptée | Neuf choix pour les [exercices du MVP](02_FUNCTIONAL_SPECIFICATIONS/EDU-002-exercice.md) : tous les critères doivent être atteints ; les règles de DEC-008 s'appliquent aussi à l'exercice, donc voir le corrigé avant de réussir termine l'essai et une réussite n'est jamais retirée ; vérification illimitée, travail conservé ; indices disponibles dès le début ; indices sans effet sur la réussite ni les XP ; retour à l'état de départ au rechargement ; seules les réussites sont transmises ; valeurs acceptées en hexadécimal, dans l'exercice **et dans le quiz** ; pas de code écrit librement. Les alternatives figurent dans la spécification. |
 | DEC-012 | Acceptée | Sept choix pour les [corrections du MVP](02_FUNCTIONAL_SPECIFICATIONS/EDU-002-correction.md) : dans un quiz, une phrase par mauvais choix et au moins une erreur prévue pour les autres questions ; erreur non prévue dans un quiz : explication générale seule ; association d'un exercice : un seul critère, nombre de paires à revoir sans les nommer ; textes écrits à l'avance et relus, sans génération automatique ; un seul message par question ou par critère ; 60 mots environ par message ; corrigé du quiz demandé avant l'envoi : réponses non commentées. Les alternatives figurent dans la spécification. |
+| DEC-013 | Acceptée | Cinq choix pour la [saisie dans le terminal simulé](02_FUNCTIONAL_SPECIFICATIONS/LAB-001-aide-historique.md) : compléter seulement les noms de commandes, sur demande et avec confirmation ; aucun historique conservé entre deux essais ; répétitions et lignes refusées gardées dans l'historique ; un seul brouillon, que remplace une ligne rappelée puis modifiée ; focus laissé sur le bouton « Envoyer » après son activation. Les alternatives figurent dans la spécification. Ne tranche ni les fichiers simulés (`LAB-001-F01`), ni la liste des commandes (`LAB-001-F02`). |
 
 Exemple pour DEC-008 et DEC-009 : un quiz de 5 questions est réussi avec
 4 bonnes réponses ; avec 3 ou 4 questions, toutes doivent être justes. Avec
