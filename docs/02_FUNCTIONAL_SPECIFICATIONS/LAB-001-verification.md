@@ -1,6 +1,6 @@
 # LAB-001-F04 — Vérifier le résultat, pas la façon d'y arriver
 
-**Proposition à relire · MVP · Must.** [Cahier §7.1](../Cahier_de_charge.md) ·
+**Règles acceptées, non développées · MVP · Must.** [Cahier §7.1](../Cahier_de_charge.md) ·
 [Règles de l'exercice](EDU-002-exercice.md) · [Corrections](EDU-002-correction.md) ·
 [Fichiers](LAB-001-systeme-fichiers.md) · [Commandes](LAB-001-commandes.md) ·
 [Saisie et historique](LAB-001-aide-historique.md).
@@ -192,9 +192,10 @@ juger l'état et non les commandes, droits comparés en entier, éléments en pl
 tous les critères requis. Par DEC-012 : textes relus, un seul message par critère. F01
 et F02, dont ce lot dépend, restent des propositions.
 
-**À arbitrer :**
+**Décidé ensuite (DEC-014) :** huit choix, à revoir si l'essai avec des débutants montre
+un besoin.
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Quatre sortes de critères et six constats, pas plus | Ils couvrent les huit leçons Terminal ; l'auteur choisit au lieu de programmer. | Des critères écrits en code pour chaque exercice. |
 | « Chemin bloqué » toujours testé en premier, avec un texte commun, et « Majuscules » avant « Mauvais emplacement » | L'élève n'est jamais envoyé vers une correction impossible ou trompeuse. Ce sont deux exceptions à l'ordre de l'auteur (DEC-012). | Refuser la publication si l'auteur ne respecte pas cet ordre. |
@@ -219,4 +220,4 @@ lecture des droits par un champ ou dans son quiz.
 **À sourcer :** effets des droits sur un répertoire et sensibilité à la casse selon le
 système de fichiers. Rien n'a été exécuté sur un vrai Linux.
 
-**Suite :** `LAB-001-F05`, réinitialisation de l'exercice.
+**Suite :** [LAB-001-F05](LAB-001-reinitialisation.md), réinitialisation de l'exercice.

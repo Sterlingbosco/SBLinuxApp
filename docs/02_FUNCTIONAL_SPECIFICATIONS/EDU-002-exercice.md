@@ -176,7 +176,7 @@ réponse fausse expliquée, nouvelle tentative possible.
 | EDU-002-T11 | TEST-EDU-002-31 | Leçon 8 avec un fichier `notes.txt` en plus → réussite. Lignes à repérer, toutes cochées → pas encore atteint. Droits `640` demandés, `777` appliqués → pas encore atteint. |
 | EDU-002-T12 : proposer des indices | TEST-EDU-002-23 | Exercice à deux indices → les demander, puis réussir → ils s'ouvrent dans l'ordre, aucun ne contient la solution complète, la réussite est normale. |
 | EDU-002-T13 : recommencer et consulter le corrigé | TEST-EDU-002-24 | Essai en cours → demander le corrigé → travail verrouillé, aucune réussite. Recommencer → état de départ, corrigé masqué. |
-| EDU-002-T13 | TEST-EDU-002-25 | Exercices de deux leçons modifiés → recommencer le premier → le second est inchangé. |
+| EDU-002-T13 | TEST-EDU-002-25 | Exercices de deux leçons modifiés, chacun dans son onglet → recommencer le premier → le second est inchangé. |
 | EDU-002-T13 | TEST-EDU-002-26 | Exercice réussi → recommencer, échouer, puis recharger la page → état de départ affiché, avec l'indication qu'il est déjà réussi. |
 | EDU-002-T13 | TEST-EDU-002-32 | Exercice réussi en version 1, nouvel essai commencé → publier la version 2, puis vérifier → vérifié avec la version 1, réussite conservée, version 2 au prochain chargement. |
 | EDU-002-T13 | TEST-EDU-002-33 | Exercice ouvert dans deux onglets → réussir dans l'un, puis échouer dans l'autre → une réussite transmise et conservée. |
