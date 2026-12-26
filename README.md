@@ -23,15 +23,15 @@ ni de déploiement Pages.
 | Savoir comment un exercice est vérifié et quand un indice apparaît | [Règles de l'exercice](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-exercice.md) |
 | Écrire une correction qui explique l'erreur | [Règles et exemples de correction](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-correction.md) |
 | Savoir quand une leçon est terminée et ce qui reste acquis | [Règles de réussite](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-reussite.md) |
-| Comprendre le terminal simulé des huit leçons concernées | [Fichiers de l'exercice](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-001-systeme-fichiers.md) · [Commandes proposées et leurs limites](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-001-commandes.md) · [Invite, historique et aide](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-001-aide-historique.md) · [Vérification du résultat](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-001-verification.md) |
+| Comprendre le terminal simulé des huit leçons concernées | [Fichiers de l'exercice](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-001-systeme-fichiers.md) · [Commandes proposées et leurs limites](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-001-commandes.md) · [Invite, historique et aide](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-001-aide-historique.md) · [Vérification du résultat](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-001-verification.md) · [Recommencer](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-001-reinitialisation.md) |
 | Retrouver la méthode et la vision d'origine | [Méthode](docs/recommandation.md) · [Recommandations complémentaires](docs/autres_recommandations.md) |
 | Travailler sur le dépôt | [Contribution](CONTRIBUTING.md) · [Règles partagées](AGENTS.md) · [Sécurité](SECURITY.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
-**Prochaine tâche :** relire [la vérification du résultat dans le terminal](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-001-verification.md),
-puis spécifier la réinitialisation d'un exercice (`LAB-001-F05`). Restent soumis
+**Prochaine tâche :** spécifier le tableau de bord et la reprise (`USER-001-F01`). Restent soumis
 à validation : les hypothèses des [règles de réussite](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-reussite.md),
-les fichiers simulés (`LAB-001-F01`) et la liste des commandes (`LAB-001-F02`). En parallèle, faire essayer la leçon
+les fichiers simulés (`LAB-001-F01`), la liste des commandes (`LAB-001-F02`)
+et la [réinitialisation d'un exercice](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-001-reinitialisation.md) (`LAB-001-F05`). En parallèle, faire essayer la leçon
 témoin par un débutant et la faire relire par un référent Linux avant d'en rédiger
 d'autres. Le barème XP reste un lot distinct.
 

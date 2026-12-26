@@ -179,5 +179,5 @@ aide dépendent de la compilation. La complétion par Tab et la présence de `ma
 restent à sourcer. Rien n'a été exécuté sur une carte.
 
 **Suite :** [LAB-001-F04](LAB-001-verification.md), comparer l'état obtenu aux critères de l'exercice.
-`LAB-001-F05` détaillera la remise à zéro des fichiers ; ce lot ne fixe que
+[LAB-001-F05](LAB-001-reinitialisation.md) détaille la remise à zéro des fichiers ; ce lot ne fixe que
 l'effacement du brouillon et de l'historique.
