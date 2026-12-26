@@ -198,7 +198,7 @@ un lot suivant montre un besoin.
 | Les règles du quiz (DEC-008) s'étendent à l'exercice : le corrigé termine l'essai, une réussite n'est jamais retirée | Une seule règle à retenir ; on ne valide pas en recopiant. | Laisser le corrigé ouvert pendant l'essai. |
 | Vérification illimitée, travail conservé | On apprend une manipulation en la corrigeant. | Un essai par vérification, comme le quiz. |
 | Indices disponibles dès le début | Un débutant bloqué ne doit pas se tromper exprès pour être aidé. | Les débloquer après une première vérification. |
-| Aucun effet des indices sur la réussite ou les XP | Demander de l'aide ne doit pas être pénalisé. | Réduire les XP, à décider dans `GAME-001`. |
+| Aucun effet des indices sur la réussite ou les XP | Demander de l'aide ne doit pas être pénalisé. | Réduire les XP (voir [le barème](GAME-001-bareme.md)). |
 | Recharger la page remet l'exercice à zéro | Même règle que le quiz ; les exercices du MVP sont courts. | Conserver le travail en cours sur l'appareil. |
 | Seules les réussites sont transmises | Une vérification non réussie fait partie du travail. | Compter les vérifications pour la révision ciblée (`USER-002-F02`). |
 | Une valeur peut s'écrire en hexadécimal, dans l'exercice comme dans le quiz | Les adresses d'un Device Tree s'écrivent ainsi, et une même réponse est traitée de la même façon partout. | N'accepter que le format décimal. |

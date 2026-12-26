@@ -1,6 +1,6 @@
 # USER-001-F02 — Garder ma progression sur cet appareil
 
-**Proposition à relire · MVP · Must.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
+**Règles acceptées, non développées · MVP · Must.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
 [Cahier §10.5](../Cahier_de_charge.md) · [Réussites](EDU-002-reussite.md) ·
 [Tableau de bord](USER-001-tableau-de-bord.md) · [Risques](../00_PROJECT_AUDIT.md).
 
@@ -204,16 +204,16 @@ la progression. Aucun de ces cas n'est encore développé ni exécuté.
 transmis (DEC-010) ; réussite acquise seulement une fois enregistrée, fusion et réévaluation
 (DEC-015) ; protection des données illisibles (règle de `USER-001-F01`).
 
-**À arbitrer :**
+**Décidé ensuite (DEC-018) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
-| Recalculer les points au lieu de les enregistrer | Un seul chiffre possible, même après une fusion. Si le barème change, le total change aussi : à trancher dans `GAME-001`. | Enregistrer le total. |
+| Recalculer les points au lieu de les enregistrer | Un seul chiffre possible, même après une fusion. Si le barème change, le total change aussi ([GAME-001-F01](GAME-001-bareme.md)). | Enregistrer le total. |
 | Données illisibles traitées en bloc | Simple et prudent : pas de progression amputée sans le dire. | Récupérer ce qui est lisible et signaler le reste. |
 | Suspendre l'enregistrement si le format est plus récent | Un ancien site pourrait abîmer des données qu'il ne comprend pas. | Lire sans écrire. |
 | Prévenir par une phrase que le navigateur peut effacer | Vrai et utile, sans inquiéter à chaque visite. | Un rappel périodique d'exporter. |
 | Effacement complet seulement, en gardant leçons en cache et préférences | Une règle claire. Ces données ne sont pas des acquis. | Effacer un parcours ou une leçon ; tout supprimer. |
-| Message propre au format plus récent, **à la place du message commun accepté dans `F01`** | Il dit quoi faire : recharger. | Garder « Votre progression ne peut pas être lue ». |
+| Message propre au format plus récent, **qui remplace le message commun de `F01`** | Il dit quoi faire : recharger. | Garder « Votre progression ne peut pas être lue ». |
 | Un onglet ouvert avant une conversion n'écrit plus | Il ne connaît pas le nouveau format. | Recharger automatiquement, au risque de perdre le travail en cours. |
 | Une réussite en attente disparaît si la progression est effacée ailleurs | L'effacement demandé est respecté. | La laisser s'enregistrer. |
 | Garder le score de tous les quiz envoyés, même ratés | Déjà prévu par EDU-002-F02 et F05 ; prépare l'historique. | Garder seulement les acquis, ce qui rouvrirait ces règles. |
@@ -240,7 +240,7 @@ signaler. Ces avis ne valent pas validation humaine.
 - **`USER-001-F03` :** l'export reprend « Ce qui est enregistré » et la version du format.
   Dire si un import est possible quand les données de l'appareil sont illisibles. Appliquer au
   fichier les contrôles de ce lot, avec une taille maximale.
-- **`GAME-001` :** effet d'un changement de barème sur le total recalculé.
+- **`GAME-001` :** l'effet d'un changement de barème est traité dans [F01](GAME-001-bareme.md).
 
 **Sources** consultées le 26 décembre 2026 :
 [limite de sept jours, WebKit, 2020](https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/),

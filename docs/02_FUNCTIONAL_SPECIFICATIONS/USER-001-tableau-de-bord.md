@@ -30,13 +30,12 @@ ferme le navigateur avant le quiz. Mardi, il ouvre le site :
 >   Module Démarrage — 0 sur 6
 >   Module Device Tree — 0 sur 5
 >
-> **210 points (XP)** · Badge First Boot : premier module terminé
+> **310 points (XP)** · Badge First Boot : premier module terminé
 >
 > Votre progression est enregistrée dans ce navigateur, sur cet appareil.
 
-Les 210 XP viennent de DEC-009 : 7 quiz à 20 XP et 7 leçons à 10 XP. L'exercice réussi
-n'en ajoute pas tant que `GAME-001` n'en décide pas autrement. Les noms de modules sont
-provisoires.
+Les 310 points viennent du [barème](GAME-001-bareme.md) : 7 quiz et 5 exercices vérifiés à 20
+points, 7 leçons à 10 points. Les noms de modules sont provisoires.
 
 ## Quelle leçon reprendre ?
 
@@ -102,7 +101,9 @@ Une information absente du MVP n'est pas affichée : ni case vide, ni « bientô
 **Première visite.** Une phrase d'accueil, « Commencer la leçon », les parcours et « J'ai
 une sauvegarde à importer » (`F03`). Le total, les points et les badges n'apparaissent
 qu'après une première réussite. Si le navigateur a effacé ses données, le site ne peut pas
-le savoir : c'est aussi à cela que sert ce lien.
+le savoir : le lien « J'ai une sauvegarde à importer » sert aussi à cela.
+[GAME-001-F01](GAME-001-bareme.md) propose d'ajouter, après les parcours, un lien vers le
+barème : à arbitrer.
 
 ## Règles
 
@@ -132,7 +133,8 @@ le savoir : c'est aussi à cela que sert ce lien.
 | Lecture en cours | Titre de la page présent, « Chargement de votre progression… ». Jamais « 0 leçon » en attendant. |
 | Stockage inaccessible | « Votre progression ne peut pas être lue sur cet appareil. », à la place de « Reprendre », avec « Réessayer » et le lien vers les parcours. Ni totaux, ni première visite. |
 | Lecture possible, écriture refusée | Les acquis enregistrés restent affichés. « Non enregistré sur cet appareil » remplace la phrase sur l'enregistrement. |
-| Données illisibles, ou écrites par une version plus récente du site | Même message que pour un stockage inaccessible. Rien n'est écrit à leur place, pas même la dernière leçon ouverte. Une nouvelle réussite porte « Non enregistré sur cet appareil ». `F02` propose un message plus précis pour une version plus récente : à arbitrer. |
+| Données écrites par une version plus récente du site | Message de [F02](USER-001-sauvegarde-locale.md), qui propose de recharger la page (DEC-018). Rien n'est écrit. |
+| Données illisibles | Même message que pour un stockage inaccessible. Rien n'est écrit à leur place, pas même la dernière leçon ouverte. Une nouvelle réussite porte « Non enregistré sur cet appareil ». |
 | Hors connexion, catalogue en cache | La page fonctionne. Une leçon absente du cache porte la mention « Connexion nécessaire ». Si c'est la leçon à reprendre, elle reste proposée avec cette mention et le lien vers les parcours. |
 | Hors connexion, sans catalogue | « Une connexion est nécessaire pour afficher les parcours. » Les acquis sont intacts. |
 | Progression modifiée dans un autre onglet | La page se met à jour quand on y revient. |

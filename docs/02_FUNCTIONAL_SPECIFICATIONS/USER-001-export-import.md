@@ -1,6 +1,6 @@
 # USER-001-F03 — Emporter ma progression sur un autre appareil
 
-**Proposition à relire · MVP · Must.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
+**Règles acceptées, non développées · MVP · Must.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
 [Cahier §10.5](../Cahier_de_charge.md) · [Réussites](EDU-002-reussite.md) ·
 [Tableau de bord](USER-001-tableau-de-bord.md) ·
 [Sauvegarde sur l'appareil](USER-001-sauvegarde-locale.md).
@@ -199,19 +199,19 @@ ni exécuté. La réunion elle-même est vérifiée par TEST-EDU-002-59, 60, 62 
 ## Décisions et hypothèses
 
 **Déjà fixé :** réunion de deux sauvegardes, refus entier en cas de conflit (DEC-015) ;
-aucun compte ni envoi (DEC-001) ; une sauvegarde invalide ne change rien (audit, `USER-001`).
-Les choix de `F02`, dont ce lot dépend, sont encore à arbitrer.
+aucun compte ni envoi (DEC-001) ; une sauvegarde invalide ne change rien (audit, `USER-001`) ;
+les choix de `F02`, dont ce lot dépend (DEC-018).
 
-**À arbitrer :**
+**Décidé ensuite (DEC-019) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Montrer un résumé avant d'ajouter | L'ajout ne peut pas être annulé ; l'élève voit s'il s'est trompé de fichier. | Importer aussitôt. |
 | Ajouter seulement, sans option « Remplacer » | Aucun import ne peut faire perdre un acquis. Pour remplacer : effacer, puis importer. | Proposer les deux. |
 | Pas d'import tant que les données de l'appareil sont illisibles | Aucune donnée n'est écrasée sans demande claire. | Importer à leur place après confirmation. |
 | Garder la dernière leçon ouverte de l'appareil | L'élève reprend ce qu'il faisait ici. | Prendre celle du fichier. |
 | Fichier sans mot de passe | Ni nom, ni réponse détaillée ; un mot de passe oublié rendrait la sauvegarde inutilisable. | Fichier chiffré. |
-| Préférences hors du fichier, **alors que le §10.5 du cahier les range parmi les données à exporter** | Elles dépendent de l'appareil, comme la taille du texte. | Les inclure : à revoir avec `F04`. |
+| Préférences hors du fichier, **alors que le §10.5 du cahier les range parmi les données à exporter** | Elles dépendent de l'appareil, comme la taille du texte. | Les inclure dans le fichier. |
 | Accepter un fichier modifié à la main s'il est bien formé | La progression ne certifie rien (DEC-014). | Signer le fichier, ce qu'un site statique ne peut pas garantir. |
 | Refuser un import dont le résultat dépasserait la limite de taille | L'élève garde toujours la possibilité d'exporter. | Accepter l'import et perdre l'export. |
 | Garder une leçon terminée sans son quiz réussi | Même règle que pour un fichier modifié. | Refuser le fichier. |
@@ -232,7 +232,7 @@ pas validation humaine.
 
 - **Architecture (DEC-003) :** format du fichier, marque du site absente du téléchargement tel quel,
   taille et nombre d'éléments maximaux, comportement quand l'historique approche de la limite.
-- **`USER-001-F04` :** confirmer que les préférences restent hors du fichier.
+- **`USER-001-F04` :** les préférences restent hors du fichier (DEC-020).
 - **`GAME-001` :** un badge importé reste acquis, même si sa condition a changé.
 
 **Suite :** [USER-001-F04](USER-001-preferences.md), préférences d'affichage.
