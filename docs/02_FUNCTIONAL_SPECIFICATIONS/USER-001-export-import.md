@@ -235,4 +235,4 @@ pas validation humaine.
 - **`USER-001-F04` :** confirmer que les préférences restent hors du fichier.
 - **`GAME-001` :** un badge importé reste acquis, même si sa condition a changé.
 
-**Suite :** `USER-001-F04`, préférences d'affichage.
+**Suite :** [USER-001-F04](USER-001-preferences.md), préférences d'affichage.
