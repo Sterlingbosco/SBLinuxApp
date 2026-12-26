@@ -164,4 +164,4 @@ humaine.
 - **`PROJ-001` :** définir la réussite d'un projet avant d'activer ses 150 points.
 - **`EDU-001` :** ajouter le barème aux contrôles de publication du catalogue.
 
-**Suite :** `GAME-001-F02`, attribution unique.
+**Suite :** [GAME-001-F02](GAME-001-attribution.md), attribution unique.
