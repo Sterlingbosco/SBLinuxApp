@@ -124,7 +124,8 @@ L'auteur garde le même identifiant quand il corrige un quiz ou un exercice.
 Il suit le score et les objectifs à revoir, ou le bilan. Si une même action
 produit deux réussites, un seul message les annonce. À l'ouverture d'une leçon, il se
 place sous le titre. Une animation est facultative ; elle ne porte aucune information
-et disparaît si l'appareil demande de réduire les animations.
+et disparaît si l'appareil, ou le réglage « Animations » du site (DEC-020), demande de
+réduire les animations.
 
 ## Situations particulières
 
@@ -193,9 +194,8 @@ exercice transmise à la progression (DEC-011).
   partir des réussites enregistrées. Pour First Boot, comparer les leçons terminées au
   catalogue, puis enregistrer le badge pour qu'une leçon ajoutée ne le retire pas.
   Après un import, recalculer les points à partir des réussites, sans additionner les
-  totaux. Effacer ensemble réussites, points et badges. Décider si « Exercice réussi »
-  rapporte des points : le cahier prévoit 40 XP pour un TP, sans dire si un exercice de
-  leçon en est un.
+  totaux. Effacer ensemble réussites, points et badges. « Exercice réussi » rapporte
+  20 points ([barème](GAME-001-bareme.md), DEC-021).
 
 Les cinq fonctions `EDU-002` de la WBS sont rédigées. Le
 [format de leçon](EDU-002-lecon.md) (`F01`) reste à accepter.

@@ -1,6 +1,6 @@
 # USER-001-F04 — Régler l'affichage
 
-**Proposition à relire · MVP · Must.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
+**Règles acceptées, non développées · MVP · Must.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
 [Cahier §§10.5 et 10.8](../Cahier_de_charge.md) ·
 [Sauvegarde sur l'appareil](USER-001-sauvegarde-locale.md) ·
 [Export et import](USER-001-export-import.md).
@@ -11,8 +11,8 @@ l'exercice en cours.
 
 **Périmètre.** Deux réglages, demandés par le cahier : taille du texte et animations. Ce lot
 fixe leur comportement ; leur apparence et la composition de l'en-tête relèvent de `UI-001`.
-Le MVP est en français seulement. Ce lot propose aussi un seul thème : il n'y aurait donc rien
-à choisir pour eux.
+Le MVP est en français seulement. Il a aussi un seul thème : il n'y a donc rien à choisir
+pour eux.
 
 ## Exemple : agrandir le texte en plein exercice
 
@@ -106,25 +106,22 @@ exécuté.
 ## Décisions et hypothèses
 
 **Déjà fixé :** réduction du mouvement au MVP (audit, `UI-001`) ; français seul au MVP (audit,
-`I18N-001`).
+`I18N-001`) ; réglages gardés après un effacement (DEC-018) et hors de l'export (DEC-019).
 
-**Repris de lots encore à arbitrer :** réglages gardés après un effacement (`F02`) et hors de
-l'export (`F03`). Si l'un de ces choix change, ce lot change aussi.
+**Décidé ensuite (DEC-020) :**
 
-**À arbitrer :**
-
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Deux réglages seulement, un seul thème | Ce sont ceux que demande le cahier (§10.8). | Ajouter un thème sombre dès le MVP : toutes les couleurs et tous les schémas seraient à vérifier deux fois. |
 | Trois tailles, jusqu'à une fois et demie | Faciles à comprendre et à tester ; le zoom reste disponible au-delà. | Un curseur, ou aller jusqu'à deux fois. |
 | Jamais plus d'animations que ce que demande l'appareil | La demande de l'appareil peut répondre à un besoin de santé. | Permettre de les réactiver sur ce site. |
-| « Toujours réduites » coupe aussi l'animation de réussite, **ce qui complète DEC-015** | La règle acceptée ne cite que la demande de l'appareil. | Garder cette animation. |
+| « Toujours réduites » coupe aussi l'animation de réussite, **ce qui complète DEC-015** | Un seul réglage suffit à arrêter tous les mouvements. | Garder cette animation. |
 | Animation explicative remplacée par des images fixes à étapes | Rien n'est perdu, mais chaque animation demande une seconde version. | Laisser l'élève lancer et arrêter l'animation. |
 | « Affichage » dans l'en-tête de toutes les pages | Réglable sans quitter l'exercice. | Une page de réglages. |
 | « Rétablir » sans confirmation | Deux gestes suffisent à refaire les réglages. Des animations gênantes peuvent toutefois reprendre aussitôt. | Demander confirmation, ou ne rétablir que la taille. |
 | Valeur illisible remplacée sans message | Aucun acquis n'est concerné. | Prévenir l'élève. |
 | Autre onglet mis à jour au retour | Même affichage partout. | Attendre le prochain chargement. |
-| Pas d'export des réglages (**écart au §10.5**) | Ils dépendent de l'écran et se refont vite. Ce lot confirme la proposition de `F03`. | Les ajouter au fichier. |
+| Pas d'export des réglages (**écart au §10.5**) | Ils dépendent de l'écran et se refont vite. Même choix que `F03` (DEC-019). | Les ajouter au fichier. |
 
 **Revue spécialisée.** Aucun point bloquant. `ela-espace-personnel` a fait corriger le réglage
 non enregistré, annulé au retour sur l'onglet, et l'indépendance avec la progression ;
@@ -140,8 +137,6 @@ ne valent pas validation humaine.
   permet pas, revoir la règle du focus avant de développer. Composants extensibles en
   « Très grande ». Images fixes de chaque animation (`UI-001-F04`, `LAB-002-F01`). Ce réglage
   ne remplace pas une commande de pause sur les animations longues.
-- **`EDU-002-F05` :** si le choix est accepté, y ajouter ce réglage à côté de la demande de
-  l'appareil.
 - **Architecture (DEC-003) :** appliquer les réglages avant le premier affichage et les ranger à
   part de la progression. Le cahier (§10.5) propose LocalStorage ; à confirmer.
 
@@ -153,4 +148,4 @@ du navigateur doit permettre d'atteindre ;
 [2.4.11, focus non caché](https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html) ;
 [demande de réduction du mouvement, Media Queries 5](https://www.w3.org/TR/mediaqueries-5/#prefers-reduced-motion).
 
-**Suite :** `GAME-001-F01`, barème des points.
+**Suite :** [GAME-001-F01](GAME-001-bareme.md), barème des points.

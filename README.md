@@ -25,19 +25,18 @@ ni de déploiement Pages.
 | Savoir quand une leçon est terminée et ce qui reste acquis | [Règles de réussite](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-reussite.md) |
 | Comprendre le terminal simulé des huit leçons concernées | [Fichiers de l'exercice](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-001-systeme-fichiers.md) · [Commandes proposées et leurs limites](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-001-commandes.md) · [Invite, historique et aide](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-001-aide-historique.md) · [Vérification du résultat](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-001-verification.md) · [Recommencer](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-001-reinitialisation.md) |
 | Comprendre la page d'accueil et la reprise d'une leçon | [Tableau de bord](docs/02_FUNCTIONAL_SPECIFICATIONS/USER-001-tableau-de-bord.md) · [Sauvegarde sur l'appareil](docs/02_FUNCTIONAL_SPECIFICATIONS/USER-001-sauvegarde-locale.md) · [Export et import](docs/02_FUNCTIONAL_SPECIFICATIONS/USER-001-export-import.md) · [Réglages d'affichage](docs/02_FUNCTIONAL_SPECIFICATIONS/USER-001-preferences.md) |
+| Savoir ce qui rapporte des points | [Barème](docs/02_FUNCTIONAL_SPECIFICATIONS/GAME-001-bareme.md) |
 | Retrouver la méthode et la vision d'origine | [Méthode](docs/recommandation.md) · [Recommandations complémentaires](docs/autres_recommandations.md) |
 | Travailler sur le dépôt | [Contribution](CONTRIBUTING.md) · [Règles partagées](AGENTS.md) · [Sécurité](SECURITY.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
-**Prochaine tâche :** spécifier le barème des points (`GAME-001-F01`).
+**Prochaine tâche :** spécifier l'attribution unique des points (`GAME-001-F02`).
 Restent soumis à validation : le
-[catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`), le [format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md), la
-[sauvegarde locale](docs/02_FUNCTIONAL_SPECIFICATIONS/USER-001-sauvegarde-locale.md) (`USER-001-F02`),
-l'[export et l'import](docs/02_FUNCTIONAL_SPECIFICATIONS/USER-001-export-import.md) (`USER-001-F03`) et les
-[réglages d'affichage](docs/02_FUNCTIONAL_SPECIFICATIONS/USER-001-preferences.md) (`USER-001-F04`).
-En parallèle, faire essayer la leçon
-témoin par un débutant et la faire relire par un référent Linux avant d'en rédiger
-d'autres. Le barème XP reste un lot distinct.
+[catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`), le
+[format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md) et sept choix du
+[barème](docs/02_FUNCTIONAL_SPECIFICATIONS/GAME-001-bareme.md) (`GAME-001-F01`).
+En parallèle, faire essayer la leçon témoin par un débutant et la faire relire par un
+référent Linux avant d'en rédiger d'autres.
 
 **Licence :** [MIT](LICENSE) pour les créations originales du projet.
 Les documents, logiciels et illustrations de tiers restent sous leurs
