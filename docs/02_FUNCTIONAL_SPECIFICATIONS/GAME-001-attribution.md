@@ -1,6 +1,6 @@
 # GAME-001-F02 — Gagner ses points une seule fois
 
-**Proposition à relire · MVP · Must.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
+**Règles acceptées, non développées · MVP · Must.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
 [Cahier §§6.1 et 15](../Cahier_de_charge.md) · [Barème](GAME-001-bareme.md) ·
 [Réussites](EDU-002-reussite.md) · [Sauvegarde](USER-001-sauvegarde-locale.md).
 
@@ -26,15 +26,18 @@ Les 30 points sont les 20 du quiz et les 10 de la leçon.
 ## La règle
 
 **Une réussite enregistrée compte une fois.** Le site ne garde ni total ni liste de
-« points donnés ». Il compte les réussites enregistrées, une par nature (quiz, exercice, leçon)
-et par identifiant, puis applique le barème. Rejouer le même événement n'ajoute donc rien : la
-réussite est déjà là.
+« points donnés ». Il compte les réussites enregistrées, une par nature (quiz, exercice, leçon,
+projet) et par identifiant, puis applique le barème. Rejouer le même événement n'ajoute donc
+rien : la réussite est déjà là. Une étape de projet n'est pas un exercice vérifié du barème :
+elle ne rapporte rien (DEC-025).
 
 | Événement | Points gagnés |
 | --- | --- |
 | Première réussite enregistrée d'un quiz ou d'un exercice vérifié | Oui |
 | Leçon qui devient terminée, y compris grâce à un import ou à un nouveau catalogue | Oui, ceux de la leçon |
-| Réussite apportée par un import et absente de l'appareil | Oui |
+| Projet qui devient terminé, y compris grâce à un import ou à un nouveau catalogue (proposé, `PROJ-001-F03`) | Oui, ceux du projet |
+| Étape de projet réussie, projet non terminé | Non |
+| Réussite du barème apportée par un import et absente de l'appareil | Oui |
 | Rechargement, réimport, nouvelle réussite du même contenu, nouvelle version du contenu | Non |
 | Exercice vérifié, devenu lecture, puis de nouveau vérifié, déjà réussi | Non |
 | Même réussite dans deux onglets | Une seule fois |
@@ -46,8 +49,8 @@ réussite est déjà là.
 nouvel identifiant désigne un nouveau contenu, qui rapporte de nouveau. Deux contrôles avant
 publication évitent les erreurs :
 
-- si l'identifiant d'une leçon publiée, de son quiz ou de son exercice change, la publication
-  demande de confirmer que le contenu est vraiment nouveau ;
+- si l'identifiant d'une leçon publiée, de son quiz, de son exercice, d'un projet ou d'une de ses
+  étapes (proposé, `PROJ-001-F03`) change, la publication demande de confirmer que le contenu est vraiment nouveau ;
 - un identifiant déjà publié n'est jamais réutilisé pour un autre contenu, même après un
   retrait : l'élève verrait « déjà réussi » et ne gagnerait rien.
 
@@ -114,9 +117,9 @@ rapporte pas deux fois les points. Aucun de ces cas n'est encore développé ni 
 total recalculé, enregistrement indivisible (DEC-018) ; import qui ajoute sans remplacer
 (DEC-019) ; barème (DEC-021).
 
-**À arbitrer :**
+**Décidé ensuite (DEC-023) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Annoncer les points à la suite des messages de réussite et d'import, **ce qui complète DEC-015 et DEC-019** | L'élève voit aussitôt l'effet de sa réussite. | Montrer seulement le total sur l'accueil. |
 | Une seule somme par action | Court et facile à lire. | Détailler quiz et leçon. |

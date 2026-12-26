@@ -1,6 +1,6 @@
 # PROJ-001-F02 — Projet 2 : décrire le matériel d'un boîtier
 
-**Proposition à relire · MVP · Must.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
+**Règles acceptées, non développées · MVP · Must.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
 [Cahier §§3.4 et 8, projet 4](../Cahier_de_charge.md) · [Exercices](EDU-002-exercice.md) ·
 [Corrections](EDU-002-correction.md) · [Projet 1](PROJ-001-decouverte-systeme.md) ·
 [Leçons du lancement](EDU-001-couverture-mvp.md).
@@ -50,7 +50,7 @@ autre.
 | 2. Le voyant | Configuration GPIO | Complète la propriété `gpios`. | Champs |
 | 3. Le port de service | Configuration UART | Choisit le port, l'active et retrouve celui de la console. | Champs |
 | 4. Le capteur | Configuration I²C | Active le bus et décrit le LM75. | Champs |
-| 5. Relire avant de livrer | Fichier DTS | Trouve trois erreurs dans le fichier du boîtier 08. | Lignes à repérer et choix |
+| 5. Relire avant de livrer | Fichier DTS | Trouve les erreurs dans le fichier du boîtier 08. | Lignes à repérer et choix |
 
 Le cinquième livrable du cahier, « Compilation DTB », n'est pas demandé au lancement (DEC-002).
 L'étape 5 montre de vrais messages de `dtc`, sans faire croire que le site l'a lancé.
@@ -442,7 +442,7 @@ corrigé. Aucun de ces cas n'est encore développé ni exécuté.
 | PROJ-001-T05 | TEST-PROJ-001-12 | Étape 4 → `reg` : `0x48`, puis 72 dans un nouvel essai → atteint dans les deux cas. 48, puis `0x90` → deux messages différents. Fin du nom : `48` → atteint ; `72` → pas encore atteint. |
 | PROJ-001-T05 | TEST-PROJ-001-13 | Étape 5 ouverte en premier → accessible, avec l'avertissement. Cocher 6 et 21 → message sur une erreur que `dtc` ne signale pas, sans la nommer. Ajouter 13 → atteint. Cocher toutes les lignes → pas encore atteint. |
 | PROJ-001-T06 : compléter le fichier | TEST-PROJ-001-14 | Étapes 2 et 4 réussies → voir le fichier → voyant et capteur présents, port de service « À compléter ». Réussir l'étape 3 → fichier identique au corrigé ; le copier → texte identique, sans mention ajoutée. |
-| PROJ-001-T06 | TEST-PROJ-001-15 | Clavier, lecteur d'écran, 360 px, « Normale » puis « Très grande ». Étape 1 : atteindre « Contrôleur GPIO » par son titre, sans étiquette ni adresse. Étape 2 : les trois contrôleurs proposés sont visibles. Étape 4 : remplir `reg` → focus inchangé, aucune annonce, valeur présente sous « Extrait complété ». Étape 5 : ligne 21 lue avec son numéro, son texte et son nœud, aucune case sur les lignes vides ; réussir → focus sur le bilan, lu une fois ; « Voir le fichier » → focus sur son titre. « Copier le fichier » → confirmation annoncée une fois ; copie refusée → message lu, texte sélectionnable. Code défilant dans son cadre, page jamais élargie. |
+| PROJ-001-T06 | TEST-PROJ-001-15 | Clavier, lecteur d'écran, 360 px, « Normale » puis « Très grande ». Étape 1 : atteindre « Contrôleur GPIO » par son titre, sans étiquette ni adresse. Étape 2 : les trois contrôleurs proposés sont visibles. Étape 4 : remplir `reg` → focus inchangé, aucune annonce, valeur présente sous « Extrait complété ». Étape 5 : ligne 21 lue avec son numéro, son texte et son nœud, aucune case sur les lignes vides ; réussir → focus sur le bilan, lu une fois ; « Voir le fichier » → focus sur « Votre production ». « Copier le fichier » → confirmation annoncée une fois ; copie refusée → message lu, texte sélectionnable. Code défilant dans son cadre, page jamais élargie. |
 | PROJ-001-T05 | TEST-PROJ-001-16 | Projet en cache, réseau coupé → réussir l'étape 2. Étape 3 commencée, recharger → champs vides, étape 2 toujours réussie. Champ vide, « Vérifier » → signalé, sans vérification. « Recommencer » → champs vidés. Projet absent du cache → besoin de connexion expliqué, retour proposé. |
 
 ## Décisions et hypothèses
@@ -451,13 +451,13 @@ corrigé. Aucun de ces cas n'est encore développé ni exécuté.
 (DEC-002) ; GPIO, UART et I²C sur un DTS annoté, après la leçon 32 (DEC-006) ; prérequis
 conseillés (DEC-007) ; 150 points par projet (DEC-021).
 
-**Repris du projet 1, encore à arbitrer :** étapes dans n'importe quel ordre, règles des exercices
+**Repris du projet 1 (DEC-025) :** étapes dans n'importe quel ordre, règles des exercices
 appliquées aux étapes (DEC-011 et DEC-012), production complétée par le site et identique pour
-tous, pas d'épreuve finale distincte. Si l'un de ces choix change, ce projet change aussi.
+tous, pas d'épreuve finale distincte.
 
-**À arbitrer :**
+**Décidé ensuite (DEC-025) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Compléter des champs, sans taper de code, **comme au projet 1** | Le site ne peut pas juger un DTS écrit librement. | Éditeur libre, plus tard (`LAB-002-F02`). |
 | Carte inventée, avec des composants réels et documentés | Aucune carte réelle n'est privilégiée ; les *bindings* existent. | Partir d'une Raspberry Pi ou d'une BeagleBone. |
@@ -474,8 +474,6 @@ code. Ces avis ne valent pas validation humaine.
 
 **Passation.**
 
-- **`PROJ-001-F03` :** mêmes besoins que le projet 1, avec cinq étapes au lieu de quatre et une
-  production différente. Les règles communes ne doivent pas dépendre du nombre d'étapes.
 - **`EDU-001` :** placer le projet à la fin du parcours Bootloader et Device Tree, après la leçon
   32, sans le compter parmi les leçons ni les exercices.
 - **Leçons 29 à 32 :** enseigner l'étiquette, `&nœud { … };`, la valeur qui l'emporte, `status` et
@@ -495,4 +493,4 @@ Consultées le 26 décembre 2026. *Bindings* de Linux 6.12 :
 Syntaxe, `status`, `aliases` et `chosen` :
 [Devicetree Specification 0.4](https://github.com/devicetree-org/devicetree-specification/tree/v0.4/source).
 
-**Suite :** `PROJ-001-F03`, règles communes aux projets.
+**Suite :** [PROJ-001-F03](PROJ-001-regles-communes.md), règles communes aux projets.

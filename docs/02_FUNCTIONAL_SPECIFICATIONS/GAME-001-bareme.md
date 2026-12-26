@@ -1,6 +1,6 @@
 # GAME-001-F01 — Savoir ce qui rapporte des points
 
-**Barème accepté (DEC-021), non développé · autres règles à relire · MVP · Must.**
+**Règles acceptées, non développées · MVP · Must.**
 [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier §6.1](../Cahier_de_charge.md) ·
 [Réussites](EDU-002-reussite.md) · [Leçons du lancement](EDU-001-couverture-mvp.md).
 
@@ -33,14 +33,14 @@ rien.
 | Quiz réussi | 20 | Oui |
 | Exercice vérifié réussi | 20 | Oui. Ajout au cahier, qui ne cite que le TP |
 | Leçon terminée | 10 | Oui |
-| Projet terminé | 150 | Oui, dès que `PROJ-001` aura défini sa réussite |
+| Projet terminé | 150 | Oui, à la fin du projet, sans points par étape ([PROJ-001-F03](PROJ-001-regles-communes.md)) |
 | TP réussi | 40 | Plus tard : travail pratique sur une machine virtuelle ou une carte (`LAB-003`) |
 | Challenge difficile réussi | 100 | Plus tard (`GAME-002-F02`) |
 | Chapitre ou parcours terminé | Aucun | Écart au cahier, qui prévoit 50 et 300 : une leçon ajoutée rendrait ce bonus contestable |
 
 Une leçon rapporte donc 30 points avec un exercice de lecture, 50 avec un exercice vérifié.
-Les 32 leçons prévues, dont 25 avec un exercice vérifié, en rapportent 1 460,
-hors projets.
+Les 32 leçons prévues, dont 25 avec un exercice vérifié, en rapportent 1 460.
+Les deux projets en ajoutent 300.
 
 **Ne rapportent rien :** ouvrir ou lire une leçon, échouer, recommencer un contenu déjà
 réussi, passer du temps, revenir chaque jour. Une réussite marquée « Non enregistré sur cet
@@ -54,8 +54,8 @@ recommencer. Le total ne baisse jamais à cause d'une action d'apprentissage.
 - **Un seul endroit.** Les valeurs sont réunies dans une donnée du catalogue, pas répétées
   dans les leçons ni dans le code. Une leçon qui déclare ses propres points bloque la
   publication.
-- **Lignes présentes.** Seulement les réussites déjà définies : quiz, exercice vérifié et leçon.
-  « Projet » s'ajoute avec `PROJ-001`, avant le lancement ; TP et challenge, plus tard.
+- **Lignes présentes.** Seulement les réussites déjà définies : quiz, exercice vérifié, leçon
+  et projet. TP et challenge viendront plus tard.
 - **Valeurs acceptées.** Un nombre entier, positif ou nul. Une valeur absente, négative ou
   décimale, ou une réussite inconnue, bloque la publication, avec un message qui nomme la
   ligne.
@@ -72,7 +72,7 @@ recommencer. Le total ne baisse jamais à cause d'une action d'apprentissage.
 | Nouvelle version d'un quiz ou d'un exercice déjà réussi | Inchangés. |
 | Un exercice de lecture devient vérifié | 20 points de plus quand l'élève le réussit, même si la leçon était déjà terminée. |
 | Un exercice vérifié devient une lecture | Les 20 points déjà acquis restent. |
-| Leçon retirée du catalogue, ou absente d'un catalogue en retard | Ses points restent comptés. |
+| Leçon ou projet (proposé, `PROJ-001-F03`) retiré du catalogue, ou absent d'un catalogue en retard | Ses points restent comptés. |
 
 ## Ce que voit l'élève
 
@@ -80,15 +80,18 @@ recommencer. Le total ne baisse jamais à cause d'une action d'apprentissage.
   qui comptent au lancement, leur valeur et ce qui n'enlève rien. Les lignes « plus tard » n'y
   figurent pas. La page dit aussi : « Un exercice rapporte des points quand le site peut
   vérifier votre réponse. Les exercices à lire n'en rapportent pas. Relire une leçon ou refaire
-  un contenu déjà réussi non plus. »
-- Quand le total n'est pas affiché, à la première visite ou après une leçon ouverte sans
-  réussite, le même lien est placé après la liste des parcours et avant « Sauvegarde ». Si la
+  un contenu déjà réussi non plus. Un projet rapporte ses points quand toutes ses étapes sont
+  réussies. »
+- Quand le total n'est pas affiché, à la première visite ou tant qu'aucune réussite ne
+  rapporte de points, le même lien est placé après la liste des parcours et avant « Sauvegarde ». Si la
   progression ne peut pas être lue (illisible, inaccessible ou d'une version plus récente), il
   suit le message et ses actions. Il n'apparaît ni pendant la lecture de la progression, ni
   sans catalogue ou sans parcours publié.
 - Cette page montre aussi le détail de son propre total, sous « Vos points », comme dans
-  l'exemple. Sans réussite, elle ne montre que le barème. S'il y a lieu : « Comprend des leçons
-  retirées du catalogue. »
+  l'exemple. Sans réussite qui rapporte des points, elle n'a pas de partie « Vos points ». S'il y
+  a lieu : « Comprend des contenus retirés du catalogue. »
+- Ensuite, une partie « Badges » montre les badges possibles et leur condition
+  ([GAME-001-F03](GAME-001-badges.md)).
 - On écrit « points (XP) » la première fois, puis « points ».
 - Aucun classement, aucune comparaison avec d'autres, aucune somme « encore à gagner ».
 
@@ -103,14 +106,14 @@ recommencer. Le total ne baisse jamais à cause d'une action d'apprentissage.
 ### Clavier, lecteur d'écran et petit écran
 
 - **Arrivée et retour.** Le focus va au titre de la page, « Comment gagner des points ? »,
-  repris dans l'onglet du navigateur. Le barème et « Vos points » ont chacun un titre de niveau
-  2. Un lien « Retour à votre apprentissage » est en haut de la page. Revenir en arrière ramène
-  au lien ; s'il a disparu, le focus suit la règle de retour de `USER-001-F01`.
+  repris dans l'onglet du navigateur. Le barème, « Vos points » et « Badges » ont chacun un titre
+  de niveau 2. Un lien « Retour à votre apprentissage » est en haut de la page. Revenir en
+  arrière ramène au lien ; s'il a disparu, le focus suit la règle de retour de `USER-001-F01`.
 - **Tableaux.** De vrais tableaux, avec en-têtes de colonne et de ligne, ligne « Total »
   comprise. À 360 px, ils tiennent en taille « Normale ». En « Très grande », un tableau trop
   large défile dans son cadre, au doigt comme au clavier, sans élargir la page.
-- **« Réessayer ».** Lecture réussie : focus sur « Vos points », ou sur le titre de la page s'il
-  n'y a aucune réussite. Nouvel échec : focus sur le bouton, erreur annoncée une fois.
+- **« Réessayer ».** Lecture réussie : focus sur « Vos points », ou sur le titre de la page si
+  cette partie est absente. Nouvel échec : focus sur le bouton, erreur annoncée une fois.
 
 ## Recette future
 
@@ -133,9 +136,9 @@ exécuté.
 (DEC-011, DEC-015) ; indices sans effet sur les points (DEC-011) ; total recalculé (DEC-018) ; exercice vérifié à 20 points et aucun bonus de
 chapitre ou de parcours (DEC-021).
 
-**À arbitrer :**
+**Décidé ensuite (DEC-022) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Un barème unique, sans exception par leçon | Simple à expliquer et à vérifier. | Des leçons qui rapportent plus. |
 | Lien vers le barème même sans total affiché, **ajout à la page d'accueil acceptée** | L'élève peut connaître la règle avant de commencer. | Montrer le lien seulement après une réussite. |
@@ -157,11 +160,10 @@ humaine.
 - **`GAME-001-F02` :** ce lot fixe le calcul du total ; `F02` garantit qu'une réussite n'est
   comptée qu'une fois, même si un exercice devient une lecture, puis redevient vérifié. Annoncer
   les points gagnés avec la réussite, sans fenêtre.
-- **`USER-001-F01` :** si le choix est accepté, y ajouter le lien « Comment gagner des
-  points ? » et sa place quand le total n'est pas affiché.
+- **`USER-001-F01` :** lien « Comment gagner des points ? » ajouté à la page d'accueil.
 - **`GAME-001-F03` :** un badge dépend des réussites, pas du total ; un nouveau barème ne donne
   ni ne retire de badge.
-- **`PROJ-001` :** définir la réussite d'un projet avant d'activer ses 150 points.
+- **`PROJ-001` :** la réussite d'un projet est définie dans `PROJ-001-F03`.
 - **`EDU-001` :** ajouter le barème aux contrôles de publication du catalogue.
 
 **Suite :** [GAME-001-F02](GAME-001-attribution.md), attribution unique.

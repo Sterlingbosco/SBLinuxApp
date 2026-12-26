@@ -30,7 +30,8 @@ ferme le navigateur avant le quiz. Mardi, il ouvre le site :
 >   Module Démarrage — 0 sur 6
 >   Module Device Tree — 0 sur 5
 >
-> **310 points (XP)** · Badge First Boot : premier module terminé
+> **310 points (XP)** · Comment gagner des points ?
+> Badge First Boot : module Introduction à Linux terminé
 >
 > Votre progression est enregistrée dans ce navigateur, sur cet appareil.
 
@@ -89,8 +90,8 @@ Le cahier (§3.1) liste onze informations et demande une page sans surcharge.
 | Dernier cours consulté, prochain objectif | Oui | Réunis dans « Reprendre ». |
 | Progression globale | Oui | Leçons terminées sur leçons publiées. |
 | Modules commencés, modules terminés | Oui | État de chaque parcours et, s'il en a plusieurs, de chaque module. |
-| Points XP | Oui | Total fourni par `GAME-001-F02`. |
-| Badges obtenus | Oui | Nom et condition remplie, fournis par `GAME-001-F03`. |
+| Points XP | Oui | Total fourni par [GAME-001-F02](GAME-001-attribution.md). |
+| Badges obtenus | Oui | Nom et condition actuelle, fournis par [GAME-001-F03](GAME-001-badges.md). Un badge gardé est affiché même sans réussite enregistrée ; un badge absent du catalogue est signalé (DEC-024). |
 | Niveau de l'apprenant | Plus tard | `GAME-002-F01`. |
 | Défis disponibles | Plus tard | `GAME-002-F02`. |
 | Recommandations de révision | Plus tard | `USER-002-F02`. |
@@ -100,10 +101,14 @@ Une information absente du MVP n'est pas affichée : ni case vide, ni « bientô
 
 **Première visite.** Une phrase d'accueil, « Commencer la leçon », les parcours et « J'ai
 une sauvegarde à importer » (`F03`). Le total, les points et les badges n'apparaissent
-qu'après une première réussite. Si le navigateur a effacé ses données, le site ne peut pas
-le savoir : le lien « J'ai une sauvegarde à importer » sert aussi à cela.
-[GAME-001-F01](GAME-001-bareme.md) propose d'ajouter, après les parcours, un lien vers le
-barème : à arbitrer.
+qu'après une première réussite, sauf un badge gardé (DEC-024). Si le navigateur a effacé ses
+données, le site ne peut pas le savoir : le lien « J'ai une sauvegarde à importer » sert aussi
+à cela.
+
+Le lien « Comment gagner des points ? » ([GAME-001-F01](GAME-001-bareme.md), DEC-022) est à côté
+du total. Sans total, il suit les parcours, avant « Sauvegarde ». Si la progression
+ne peut pas être lue (illisible, inaccessible ou d'une version plus récente), il suit le message
+et ses actions.
 
 ## Règles
 
@@ -205,7 +210,7 @@ règles de EDU-002-F05, dont ce lot dépend, sont acceptées (DEC-015).
 | Ne pas mesurer le temps d'apprentissage, **pourtant listé au §3.1** | La mesure serait trompeuse et demanderait de suivre l'activité. | Afficher la durée indicative des leçons terminées. |
 | Compter en leçons ; afficher les deux projets quand `PROJ-001` sera spécifié | Leurs étapes et leur réussite ne sont pas encore définies. | Leur réserver une place dès maintenant. |
 | Pas de page détaillée de progression (§3.5) au MVP | La page d'accueil suffit pour reprendre. Elle est rattachée à `USER-002-F03`, après le lancement. | L'ajouter à `USER-001`. |
-| Première visite sans totaux ni badges | Rien à montrer, donc rien qui ressemble à un échec. | Afficher « 0 sur 32 ». |
+| Première visite sans totaux ni badges, sauf un badge gardé (DEC-024) | Rien à montrer, donc rien qui ressemble à un échec. | Afficher « 0 sur 32 ». |
 | « En cours » seulement après une réussite ; un module terminé peut le redevenir | Les états se déduisent des acquis ; rien d'autre à enregistrer. | Compter aussi les leçons ouvertes ; garder « Terminé ». |
 
 **Revue spécialisée.** `ela-ux-navigation` a relevé un point bloquant : la reprise menait au
