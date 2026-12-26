@@ -80,10 +80,17 @@ les mêmes questions dans le même ordre, des réponses vides et le corrigé mas
 Une réussite acquise n'est jamais retirée, ni par un échec ultérieur, ni par une
 modification du quiz ou du seuil.
 
-**Résultat transmis.** À chaque envoi accepté, une seule fois : identifiant du quiz,
-version, nombre de réponses justes, nombre de questions, seuil appliqué, réussite
-ou non. Les réponses détaillées ne sont pas transmises. Un résultat transmis n'est
-jamais recalculé, même si le quiz ou le seuil change.
+**Résultat transmis.** Chaque envoi accepté produit un résultat : identifiant de
+tentative, identifiant et version du quiz, nombre de réponses justes, nombre de
+questions, seuil appliqué, réussite ou non. Les réponses détaillées ne sont pas
+transmises. Le résultat n'est jamais recalculé, même si le quiz ou le seuil change.
+
+L'identifiant de tentative est créé localement, utilisable hors ligne et unique
+entre onglets et appareils (par exemple un UUID). Rejouer le même envoi ou
+exporter puis importer son résultat conserve cet identifiant. « Recommencer »
+puis envoyer crée un autre résultat, même à score identique. Une tentative
+abandonnée, un envoi invalide ou un corrigé révélé avant l'envoi ne produit
+aucun résultat à importer.
 
 ## Situations particulières
 
@@ -144,8 +151,9 @@ débutants ou un lot suivant montre un besoin.
 **Ajouté avec l'exercice (DEC-011) :** une valeur peut s'écrire en hexadécimal, pour
 qu'une même réponse soit traitée de la même façon dans le quiz et dans l'exercice.
 
-**Passation.** Point à traiter dans `USER-001` : importer une ancienne sauvegarde ne
-doit pas effacer une réussite plus récente (DEC-008).
+**Passation.** `USER-001` réunit les résultats par identifiant de tentative, pas
+par score ; la [recette d'import de F05](EDU-002-reussite.md) vérifie que cette
+opération ne duplique pas l'historique et n'efface aucun acquis (DEC-008).
 
 Lot suivant : [EDU-002-F03](EDU-002-exercice.md), exercice et indices, dont dépend
 le terminal simulé (`LAB-001`).

@@ -57,9 +57,11 @@ conversion du LM75. Les deux références 6.12 ont été ouvertes et vérifiées
 l'unité reste explicitement limitée à cet exemple, car la documentation
 hwmon mentionne aussi des canaux exprimés en millivolts.
 
-**Passation.** La contre-relecture pédagogique confirme les quatre corrections.
-Lors de l'essai avec un débutant, lui demander d'expliquer « noyau » avec ses
-propres mots : le terme peut encore nécessiter une définition. Cette revue
-documentaire ne remplace ni cet essai ni la relecture par un référent Linux
+**Passation.** Après relecture par `ela-pedagogie` et `ela-pilotes`, le témoin
+définit le noyau, le distingue du matériel et de l'application dans le schéma,
+et relie chaque correction au passage utile avec un retour. Lors de l'essai
+avec un débutant, lui faire expliquer « noyau » avec ses propres mots et lui
+demander de retrouver son corrigé sans aide. Ces avis ne remplacent ni cet
+essai ni la relecture par un référent Linux
 avant de produire les autres leçons. Le lot suivant, [EDU-002-F02](EDU-002-quiz.md),
 précise ce qui constitue une tentative de quiz et quand elle est réussie.

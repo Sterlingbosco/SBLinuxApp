@@ -9,32 +9,47 @@ Niveau 0, débutant · 10 minutes, à vérifier à l'essai · Aucun prérequis L
 À la fin, vous pourrez **attribuer son rôle à chaque acteur d'une lecture de
 température** et **convertir en degrés Celsius la valeur lue dans cet exemple**.
 
+<a id="chemin-mesure"></a>
+
 ## Pourquoi l'écran affiche-t-il 23,5 °C ?
+
+*En révision : revenir au corrigé de la [question 2](#correction-2) ou de la [question 3](#correction-3).*
 
 Un boîtier surveille la température de son armoire électrique. Sur sa carte,
 un composant numérique, le **LM75**, mesure la température. Une application
 affiche cette mesure. Entre les deux, qui sait parler au composant ?
 
-Le **pilote** est la partie du noyau Linux qui connaît ce capteur. Il communique
-avec lui sur un bus, ici **I²C** : c'est la liaison entre les composants de la
-carte. Linux présente la mesure aux programmes par une interface appelée
-*hwmon*. Dans cet exemple, le programme lit cette interface comme un fichier
-et convertit le nombre reçu pour l'affichage.
+Le **noyau Linux** est la partie du système qui gère le matériel pour les
+programmes. Ici, il contient un **pilote**, du code qui sait dialoguer avec le
+LM75. Le pilote lit le capteur via **I²C**, le bus qui relie le contrôleur
+de la carte au capteur.
+Le noyau rend ensuite la mesure lisible grâce à une interface appelée *hwmon*.
+L'application lit un nombre comme si elle lisait un fichier ; c'est elle qui
+le convertit pour l'affichage.
 
 ```text
-LM75                 Pilote lm75 / hwmon            Application
-[mesure physique] -> [valeur lisible sous /sys] -> [23,5 °C]
+Matériel : capteur LM75
+    ↓ mesure
+Noyau Linux : pilote lm75 et hwmon
+    ↓ valeur lisible : 23500
+Espace utilisateur : application
+    → affichage : 23,5 °C
 ```
 
 **Le schéma en mots :** le capteur mesure ; le pilote dans le noyau rend
-la mesure accessible ; l'application la lit et l'affiche. Elle tourne en
+la mesure accessible (on dit qu'il l'**expose**) ; l'application la lit et
+l'affiche. Elle tourne en
 **espace utilisateur**, c'est-à-dire en dehors du noyau.
 Le schéma suit la valeur vers l'écran, pas l'ordre de tous les échanges du bus.
 
 **À retenir :** le « fichier » sous `/sys` représente une interface du noyau.
 Le lire n'est pas ouvrir un historique de températures enregistré sur disque.
 
+<a id="lecture-valeur"></a>
+
 ## À vous : interpréter une lecture
+
+*En révision : revenir au corrigé de la [question 1](#correction-1).*
 
 **État de départ.** Sur notre carte fictive, le capteur LM75 est associé à
 `hwmon0`. La fiche ci-dessous illustre une lecture, pas une commande à lancer.
@@ -71,9 +86,10 @@ pilote expose la valeur, l'application l'affiche.
 
 ## Quiz : vérifier ce que vous avez compris
 
-Notez vos trois réponses, puis ouvrez le corrigé. Sur le site, il restera
-masqué jusqu'à l'envoi, et les trois réponses devront être justes. Vous pourrez
-relire la leçon et recommencer autant de fois que vous le voulez.
+Pour ce témoin sur papier, notez vos trois réponses avant de lire le corrigé.
+Sur le futur site, il faudra trois réponses justes pour réussir. Vous pourrez
+aussi demander le corrigé avant d'envoyer : la tentative se terminera **sans
+score ni pénalité**. Il sera toujours possible de relire et de recommencer.
 
 **1. Quelle température afficher ?** L'armoire a refroidi. Sur la même carte et
 dans la même unité, le programme lit maintenant `8500`. Donnez la température en
@@ -86,23 +102,29 @@ degrés Celsius. *(Objectif : convertir la valeur lue.)*
 - Tourne en espace utilisateur et lit le fichier sous `/sys`.
 - Réagit à la chaleur de l'armoire.
 
-**3. Que faut-il modifier ?** On veut afficher « Température : 23,5 degrés » au lieu
+**3. Que faut-il modifier ?** Revenons à la première mesure. On veut afficher « Température : 23,5 degrés » au lieu
 de « 23,5 °C ». Pour ce seul changement, faut-il modifier **A. le capteur**,
 **B. le pilote** ou **C. l'application** ? *(Objectif : attribuer les rôles.)*
 
 <details>
 <summary>Comparer mes trois réponses avec le corrigé</summary>
 
+<a id="correction-1"></a>
+
 **1. 8,5 °C.** L'unité est le millième de degré : 8 500 ÷ 1 000 = 8,5. Répondre
-**85** revient à diviser par 100 ; répondre **8 500**, à oublier l'unité.
-*À relire : « À vous : interpréter une lecture », puis l'indice de l'exercice.*
+**85** revient à diviser par 100 ; **8 500** est la valeur lue, pas encore convertie en degrés.
+*À relire : [l'unité de la valeur lue](#lecture-valeur), puis l'indice de l'exercice.*
+
+<a id="correction-2"></a>
 
 **2. Le pilote, l'application, le capteur**, dans l'ordre des descriptions. Le
 pilote rend la mesure accessible depuis le noyau, l'application la lit et l'affiche,
 le capteur mesure. Si vous avez inversé pilote et application, repérez de quel côté
 du noyau chacun se trouve : le pilote est dedans, l'application en dehors. Si vous
 avez placé le capteur ailleurs, cherchez le seul élément physique du schéma.
-*À relire : « Pourquoi l'écran affiche-t-il 23,5 °C ? ».*
+*À relire : [les trois acteurs dans le schéma](#chemin-mesure).*
+
+<a id="correction-3"></a>
 
 **3. C, l'application** : seule la présentation change. Remplacer le capteur
 (A) modifierait le dispositif qui mesure ; changer le pilote (B) toucherait
@@ -110,7 +132,7 @@ la couche qui fournit la valeur. Ni l'un ni l'autre n'est nécessaire ici.
 Si vous avez choisi A, demandez-vous si la température physique a changé.
 Si vous avez choisi B, revenez au schéma et repérez le premier endroit où
 apparaît le texte destiné à l'utilisateur.
-*À relire : « Pourquoi l'écran affiche-t-il 23,5 °C ? ».*
+*À relire : [le rôle de l'application dans l'affichage](#chemin-mesure).*
 </details>
 
 **En résumé :** distinguez la grandeur physique, la valeur exposée par le

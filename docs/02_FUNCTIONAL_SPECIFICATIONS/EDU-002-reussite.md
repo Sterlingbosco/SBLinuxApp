@@ -56,10 +56,29 @@ La leçon témoin a un exercice de lecture : réussir son quiz suffit à la term
 
 ### Ce qui est acquis
 
-**Une seule fois.** Il n'existe qu'une réussite par nature et par identifiant.
-Recommencer, recharger la page, réimporter une sauvegarde ou réussir une nouvelle
-version n'en crée pas une autre : la première date et la première version sont
-conservées.
+**Une seule fois.** La clé d'une réussite est sa nature et l'identifiant stable
+du contenu. Refaire un quiz déjà réussi crée un résultat de tentative, mais ne
+change pas l'acquis enregistré sur cet appareil et ne donne pas de nouveaux XP.
+
+**Réunir deux sauvegardes.** L'historique et les acquis ont deux règles distinctes :
+
+- Historique du quiz : garder une entrée par identifiant de **tentative**. Deux
+  entrées identiques avec le même identifiant n'en font qu'une ; deux identifiants
+  différents restent deux essais. Si le même identifiant porte deux résultats
+  différents, refuser l'import entier, expliquer le conflit et garder les données
+  locales intactes.
+- Acquis enregistrés indépendamment pour la même clé : garder l'enregistrement
+  de la **plus petite version de contenu réussie** (versions entières croissantes).
+  À version égale, ou pour une leçon qui n'a pas de version dans l'acquis, garder
+  la plus ancienne date déclarée (instant enregistré en UTC, affiché dans
+  l'heure locale de l'apprenant). À égalité, les métadonnées
+  conservées sont identiques. La date accompagne l'enregistrement retenu ; on
+  ne prend pas la date d'une version et le numéro d'une autre.
+
+Le même départage s'applique à deux écritures concurrentes. Il donne le même
+acquis quel que soit le sens de fusion, sans prétendre retrouver l'ordre réel
+des actions sur des appareils aux horloges différentes. Aucune date ne peut
+annuler une réussite.
 
 **Jamais retirée.** Un échec, une nouvelle version ou un changement de seuil ne retire
 rien.
@@ -69,11 +88,14 @@ avec la mention « Non enregistré sur cet appareil ». Elle est perdue au recha
 ne donne droit à aucune récompense et pourra se produire de nouveau. Une leçon n'est
 enregistrée comme terminée que si les réussites nécessaires le sont aussi.
 
-**Terminer la leçon dès que tout est acquis.** Après chaque réussite, après un import et
-à l'ouverture de la leçon, le site relit les réussites enregistrées. Si la leçon n'est
-pas terminée alors que tout ce qu'elle demande est acquis, elle se termine, une seule
-fois. Ouvrir la leçon ne fait que le constater. Sans cette règle, un apprenant qui a
-réussi le quiz sur un appareil et l'exercice sur un autre resterait bloqué.
+**Terminer la leçon dès que tout est acquis.** Après une réussite, un import
+ou l'activation d'un nouveau catalogue (même en cache), appliquer les conditions
+du catalogue actif aux acquis enregistrés. Enregistrer une seule fois les leçons
+nouvellement terminées, puis en déduire progression, XP et badges **avant** de
+présenter le tableau de bord. Il n'est pas nécessaire de rouvrir chaque leçon.
+À l'ouverture d'une leçon ou du tableau de bord, rattraper aussi une écriture
+précédemment refusée. Si le stockage refuse toujours l'écriture, afficher
+« Non enregistré sur cet appareil » et ne pas annoncer de récompense acquise.
 
 **Sur l'appareil.** Une réussite sert à la progression locale. Elle n'est envoyée à
 aucun serveur dans le MVP.
@@ -86,7 +108,7 @@ L'auteur garde le même identifiant quand il corrige un quiz ou un exercice.
 | --- | --- | --- |
 | Nouvelle version du quiz ou de l'exercice | Reste terminée | Les réussites déjà acquises comptent toujours. |
 | L'exercice de lecture devient un exercice vérifié | Reste terminée ; le nouvel exercice est proposé | Il faut aussi réussir cet exercice. |
-| L'exercice vérifié devient un exercice de lecture | Reste terminée | Si le quiz est déjà réussi, la leçon se termine à la prochaine ouverture. |
+| L'exercice vérifié devient un exercice de lecture | Reste terminée | Si le quiz est déjà réussi, la leçon se termine dès la prise en compte du nouveau catalogue, même depuis le tableau de bord. |
 
 ### Ce que voit l'apprenant
 
@@ -109,9 +131,9 @@ et disparaît si l'appareil demande de réduire les animations.
 | Situation | Comportement attendu |
 | --- | --- |
 | Hors connexion | Les réussites se produisent et s'enregistrent de la même façon. |
-| Même quiz réussi dans deux onglets | Une seule réussite est conservée, avec la date la plus ancienne et sa version. |
-| Date de l'appareil fausse | La réussite reste valable : la date est une information, pas une condition. |
-| Ancienne sauvegarde importée | Les réussites des deux côtés sont réunies. Pour un doublon, la date la plus ancienne est gardée avec sa version (`USER-001-F03`). |
+| Même quiz réussi dans deux onglets | Deux résultats de tentative, un seul acquis. Si deux acquis ont été enregistrés indépendamment, appliquer le départage version puis date. |
+| Date de l'appareil fausse | La réussite reste valable : l'horloge ne fixe ni la version retenue ni le droit à la récompense. |
+| Ancienne sauvegarde importée | Réunir les historiques et les acquis selon leurs clés respectives (`USER-001-F03`). Réimporter la même sauvegarde ne crée ni tentative, ni réussite, ni récompense supplémentaire. |
 | L'apprenant efface sa progression | Il repart de zéro, et une réussite peut de nouveau se produire. Un autre onglet resté ouvert ne rétablit pas les anciens acquis (`USER-001-F02`). |
 | Leçon retirée du catalogue | La réussite est conservée, sans lien vers la leçon. |
 | Clavier et lecteur d'écran | Le score, ou le bilan, et le message forment un seul bloc : il reçoit le focus et est lu une seule fois. À l'ouverture d'une leçon, le focus ne bouge pas et le message n'est pas annoncé automatiquement ; il est lu à sa place, sous le titre. |
@@ -132,13 +154,17 @@ distinguer consultation, tentative et validation.
 | EDU-002-T21 | TEST-EDU-002-58 | Leçon 8 ouverte dans deux onglets → réussir l'exercice dans l'un, puis le quiz dans l'autre → leçon terminée dès la seconde réussite, une seule fois. |
 | EDU-002-T21 | TEST-EDU-002-59 | Quiz réussi sur un appareil, exercice sur un autre → importer la sauvegarde du second dans le premier → leçon terminée aussitôt et signalée après l'import, sans message à l'ouverture. |
 | EDU-002-T22 : ne pas compter deux fois | TEST-EDU-002-48 | Leçon terminée → refaire le quiz à 3 sur 3, recharger, le refaire à 1 sur 3 → première date et première version conservées, leçon toujours terminée. |
-| EDU-002-T22 | TEST-EDU-002-49 | Même quiz ouvert dans deux onglets → le réussir dans chacun → deux résultats transmis, une seule réussite, avec la date la plus ancienne. |
+| EDU-002-T22 | TEST-EDU-002-49 | Même version du quiz ouverte dans deux onglets → la réussir dans chacun → deux résultats distincts ; si deux acquis concurrents sont écrits, un seul est conservé, avec la plus ancienne date déclarée. |
 | EDU-002-T22 | TEST-EDU-002-50 | Leçon témoin, enregistrement refusé → réussir le quiz → mention « Non enregistré sur cet appareil ». Recharger → ni quiz ni leçon acquis. Enregistrement rétabli, réussir → chaque réussite enregistrée une fois. |
 | EDU-002-T22 | TEST-EDU-002-56 | Exercice réussi → le recommencer, le réussir de nouveau, puis échouer → première date et première version conservées. |
 | EDU-002-T23 : conserver les acquis quand le contenu change | TEST-EDU-002-51 | Quiz réussi en version 1 → publier la version 2 et la réussir → une seule réussite, avec la première date et la version 1. |
 | EDU-002-T23 | TEST-EDU-002-52 | L'exercice de lecture devient vérifié → ouvrir la leçon déjà terminée → elle le reste. Avec un apprenant qui n'avait pas réussi le quiz → quiz et exercice sont demandés. |
 | EDU-002-T23 | TEST-EDU-002-53 | Quiz réussi, exercice vérifié non réussi → l'exercice devient une lecture, ouvrir la leçon deux fois → leçon terminée une seule fois. |
 | EDU-002-T23 | TEST-EDU-002-57 | Leçon terminée → la retirer du catalogue, puis ouvrir la progression → réussite conservée, sans lien. |
+| EDU-002-T22 | TEST-EDU-002-60 | Deux essais distincts à 2/3, dont un déjà présent localement → importer deux fois la même sauvegarde contenant les deux → exactement deux essais, aucun nouvel acquis ni XP. |
+| EDU-002-T22 | TEST-EDU-002-63 | Une sauvegarde contient d'abord un nouvel essai valide, puis un essai dont l'ID existe localement avec un autre score → importer → message de conflit et import refusé en entier : le nouvel essai est absent ; historique, acquis, leçons terminées, XP et badges restent inchangés. |
+| EDU-002-T23 | TEST-EDU-002-61 | Dernière leçon manquante du premier module : quiz acquis, exercice vérifié non réussi → hors connexion, activer le catalogue déjà en cache qui transforme cet exercice en lecture ; consulter uniquement le tableau de bord → leçon terminée, 10 XP de leçon et First Boot, pas de nouveaux XP de quiz. Recharger → aucun gain supplémentaire. |
+| EDU-002-T22 | TEST-EDU-002-62 | Même quiz acquis sur A en v1 le 10 juin et sur B en v2 datée du 1er juin → fusionner A avec B et B avec A, depuis les mêmes états initiaux → dans les deux sens, un acquis v1 daté du 10, sans cumul de récompenses. Refaire avec des dates identiques → toujours v1 ; à version identique et dates différentes → date la plus ancienne. |
 | EDU-002-T24 : annoncer une réussite | TEST-EDU-002-54 | Clavier, lecteur d'écran, 360 px, animations réduites → terminer une leçon par le quiz, puis une autre par l'exercice → score ou bilan et message lus une seule fois, aucune animation, « Leçon suivante » accessible ensuite. Ouvrir une leçon qui se termine à l'ouverture → focus inchangé, message lisible sous le titre. |
 
 ## Ce qui est décidé, ce qui peut changer
@@ -152,13 +178,14 @@ exercice transmise à la progression (DEC-011).
 | Hypothèse | Pourquoi | Autre choix possible |
 | --- | --- | --- |
 | Une leçon terminée le reste si son exercice devient vérifié | On ne reprend pas un acquis ; même logique que pour le badge First Boot (DEC-009). | Rouvrir la leçon et demander le nouvel exercice. |
-| Le site termine une leçon à l'ouverture ou après un import si tout est déjà acquis | L'apprenant n'est jamais bloqué. L'ouverture seule ne suffit toujours pas (DEC-009). | Attendre que l'apprenant réussisse de nouveau le quiz. |
+| Le site réévalue les acquis après un import ou une mise à jour du catalogue, avant d'afficher la progression | Le tableau de bord est juste sans rouvrir la leçon. La consultation seule ne remplit aucun critère (DEC-009). | Attendre la réouverture de chaque leçon. |
 | Seule une réussite enregistrée donne droit à une récompense | Évite de compter deux fois après un enregistrement refusé. | Afficher des points provisoires jusqu'à la fermeture. |
-| La date de l'appareil est conservée | Elle servira à la reprise et à la régularité (`GAME-003`). | Ne garder aucune date. |
+| En cas de doublon indépendant, version la plus petite puis date déclarée la plus ancienne | Le résultat de la fusion ne dépend pas du sens de l'import ; la date reste indicative pour `GAME-003`. | Essayer de reconstituer une chronologie réelle sans horloge commune. |
 | Annonce dans la page, sans fenêtre ni animation obligatoire | Le score et les explications restent lisibles. | Une fenêtre de félicitations. |
 
 ## Passation
 
+- **Revue spécialisée :** `ela-progression-locale` a relu les règles de fusion et de mise à jour du catalogue. Les cas 60 à 63 distinguent réimport, conflit, changement hors ligne et horloges divergentes. Ce sont des critères pour `USER-001` et `GAME-001`, pas des tests de l'application déjà exécutés.
 - **`USER-001` :** enregistrer chaque réussite et chaque résultat de quiz ; réunir deux
   sauvegardes, badges compris ; traiter les écritures venant de deux onglets ; dire
   après un import quelles leçons sont désormais terminées.

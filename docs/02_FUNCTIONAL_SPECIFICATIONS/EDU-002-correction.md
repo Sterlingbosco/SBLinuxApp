@@ -114,7 +114,7 @@ commande inventée est présentée comme un exemple.
 | À éviter | À écrire |
 | --- | --- |
 | « Faux. La réponse est 8,5. » | « 85 correspond à une division par 100. L'unité est le millième de degré : 8 500 ÷ 1 000 = 8,5 °C. » |
-| Dans un quiz : « Vous n'avez pas compris le rôle du pilote. » | « Le pilote est placé hors du noyau. Le schéma le montre à l'intérieur. » |
+| Dans un quiz : « Vous n'avez pas compris le rôle du pilote. » | « Votre réponse place le pilote en espace utilisateur. Dans le schéma, le pilote est à la ligne “Noyau Linux” ; c'est l'application qui lit la valeur en espace utilisateur. » |
 | Dans un exercice : « Tapez `mkdir logs`. » | « `logs` existe, mais c'est un fichier. La consigne demande un répertoire. Recommencez l'exercice pour le remplacer. » |
 
 ### Comment le site choisit
