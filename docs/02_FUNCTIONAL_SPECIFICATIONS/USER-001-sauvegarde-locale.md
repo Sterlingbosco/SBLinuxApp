@@ -126,6 +126,8 @@ supprimés. Cette action est définitive. » Choix, dans l'ordre : « Garder ma 
 « Exporter d'abord » (`F03`) et « Effacer ma progression ».
 
 « Exporter d'abord » n'efface rien : la confirmation reste ouverte et attend un nouveau choix.
+Elle contient les avertissements de [F03](USER-001-export-import.md) : contenu du fichier et,
+s'il y a lieu, réussite non enregistrée qui n'y figurera pas.
 
 Tout ce que liste « Ce qui est enregistré » est supprimé ensemble, restes d'une conversion
 compris. Les leçons en cache, les préférences et les fichiers déjà téléchargés restent.
@@ -193,7 +195,7 @@ la progression. Aucun de ces cas n'est encore développé ni exécuté.
 | USER-001-T07 | TEST-USER-001-31 | Place insuffisante pour convertir → ouvrir le site, réussir un quiz → anciens acquis affichés et intacts, « Non enregistré » pour le nouveau. Place rétablie, « Réessayer » → conversion faite, tout est enregistré une fois. |
 | USER-001-T08 : sortir d'un état illisible | TEST-USER-001-28 | Données illisibles → « Télécharger les données telles quelles » → avertissement lu avant, fichier au contenu identique, données en place, annonce unique, focus sur le bouton, aucune requête réseau. « Repartir de zéro » → aucun nombre de leçons dans la confirmation ; garder → inchangé ; confirmer → première visite, enregistrement de nouveau possible. |
 | USER-001-T08 | TEST-USER-001-32 | Champ du mauvais type → données illisibles, inchangées. Identifiant inconnu contenant des balises, bien formé par ailleurs → affiché comme du texte, sans lien ni effet. |
-| USER-001-T09 : effacer | TEST-USER-001-29 | 7 leçons terminées, donnée témoin d'un autre projet à la même adresse → effacer, « Garder ma progression » → inchangé. « Exporter d'abord » → confirmation ouverte, rien d'effacé. Confirmer → première visite ; leçons en cache, préférences et donnée témoin conservées. Effacement refusé → confirmation fermée, rien n'est supprimé, focus sur le message. |
+| USER-001-T09 : effacer | TEST-USER-001-29 | 7 leçons terminées, donnée témoin d'un autre projet à la même adresse → effacer, « Garder ma progression » → inchangé. Réussite non enregistrée connue de la page → avertissement lu dans la confirmation. « Exporter d'abord » → confirmation ouverte, rien d'effacé. Confirmer → première visite ; leçons en cache, préférences et donnée témoin conservées. Effacement refusé → confirmation fermée, rien n'est supprimé, focus sur le message. |
 | USER-001-T09 | TEST-USER-001-30 | Clavier et lecteur d'écran à 360 px → ouvrir la confirmation → conséquences lues une fois, focus sur « Garder ma progression » ; Tab et Maj+Tab ne passent que par les trois boutons, la lecture libre n'atteint pas le reste de la page ; Échap → retour au bouton. Geste Retour au toucher → fermée, progression intacte. Boutons entiers, l'un sous l'autre. Confirmer → « Progression effacée » et titre lus une fois. |
 
 ## Décisions et hypothèses
@@ -248,4 +250,4 @@ dont les applications ajoutées à l'écran d'accueil ont leur propre compteur ;
 comportement actuel de Safari et l'effet du stockage persistant sur cette limite restent à
 vérifier sur un appareil.
 
-**Suite :** `USER-001-F03`, exporter et importer sa progression.
+**Suite :** [USER-001-F03](USER-001-export-import.md), exporter et importer sa progression.
