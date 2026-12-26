@@ -2,6 +2,7 @@
 
 **Leçon témoin en relecture**, non publiée au catalogue. ID éditorial :
 `intro-chemin-temperature` · Quiz `intro-chemin-temperature-quiz`, version 1 ·
+Exercice de lecture `intro-chemin-temperature-exercice`, version 1 ·
 Français · Parcours *Introduction à Linux* ·
 Niveau 0, débutant · 10 minutes, à vérifier à l'essai · Aucun prérequis Linux, compte ou matériel.
 

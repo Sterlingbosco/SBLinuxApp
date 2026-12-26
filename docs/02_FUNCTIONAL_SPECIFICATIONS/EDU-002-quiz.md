@@ -141,5 +141,5 @@ débutants ou un lot suivant montre un besoin.
 **Passation.** Point à traiter dans `USER-001` : importer une ancienne sauvegarde ne
 doit pas effacer une réussite plus récente (DEC-008).
 
-Prochain lot : `EDU-002-F03`, exercice et indices, dont dépend le terminal simulé
-(`LAB-001`).
+Lot suivant : [EDU-002-F03](EDU-002-exercice.md), exercice et indices, dont dépend
+le terminal simulé (`LAB-001`).
