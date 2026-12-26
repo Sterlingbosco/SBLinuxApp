@@ -23,13 +23,15 @@ ni de déploiement Pages.
 | Savoir comment un exercice est vérifié et quand un indice apparaît | [Règles de l'exercice](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-exercice.md) |
 | Écrire une correction qui explique l'erreur | [Règles et exemples de correction](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-correction.md) |
 | Savoir quand une leçon est terminée et ce qui reste acquis | [Règles de réussite](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-reussite.md) |
+| Comprendre le terminal simulé des huit leçons concernées | [Fichiers de l'exercice](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-001-systeme-fichiers.md) · [Commandes proposées et leurs limites](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-001-commandes.md) |
 | Retrouver la méthode et la vision d'origine | [Méthode](docs/recommandation.md) · [Recommandations complémentaires](docs/autres_recommandations.md) |
 | Travailler sur le dépôt | [Contribution](CONTRIBUTING.md) · [Règles partagées](AGENTS.md) · [Sécurité](SECURITY.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
-**Prochaine tâche :** relire les [règles de réussite](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-reussite.md)
-et confirmer leurs hypothèses, puis spécifier le terminal simulé, en commençant par
-`LAB-001-F01` (système de fichiers virtuel). En parallèle, faire essayer la leçon
+**Prochaine tâche :** relire le périmètre des commandes proposées, puis spécifier
+le prompt, l'historique et l'aide (`LAB-001-F03`). Les hypothèses des
+[règles de réussite](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-reussite.md)
+restent soumises à validation. En parallèle, faire essayer la leçon
 témoin par un débutant et la faire relire par un référent Linux avant d'en rédiger
 d'autres. Le barème XP reste un lot distinct.
 
