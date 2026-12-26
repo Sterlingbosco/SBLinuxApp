@@ -1,0 +1,24 @@
+#!/bin/sh
+set -eu
+
+# CI checks the stored identities; the local hook checks the pending commit.
+if [ "${1:-}" = "--commit" ]; then
+    identities=$(git show -s --no-show-signature --format='%an <%ae>%n%cn <%ce>' "$2")
+    message=$(git show -s --no-show-signature --format=%B "$2")
+    trailers=$(printf '%s\n' "$message" | git interpret-trailers --parse)
+else
+    author=$(git var GIT_AUTHOR_IDENT)
+    committer=$(git var GIT_COMMITTER_IDENT)
+    identities=$(printf '%s\n%s\n' "$author" "$committer")
+    trailers=$(git interpret-trailers --parse "$1")
+fi
+
+coauthors=$(printf '%s\n' "$trailers" | awk 'tolower($0) ~ /^co-authored-by:/ {sub(/^[^:]+:[[:space:]]*/, ""); print}')
+agent='(devin(-ai(-integration)?)?|claude(-code)?)(\[bot\])?'
+name="($agent|devin ai|claude code|claude (opus|sonnet|haiku)( [^<]*)?)"
+email="(noreply@anthropic\\.com|(devin|noreply)@(devin\\.ai|cognition\\.ai)|([0-9]+\\+)?$agent@users\\.noreply\\.github\\.com)"
+
+if printf '%s\n%s\n' "$identities" "$coauthors" | grep -Eiq "^$name[[:space:]]+<|<$email>"; then
+    echo "Attribution refusee : utiliser une identite Git humaine, sans co-auteur assistant." >&2
+    exit 1
+fi

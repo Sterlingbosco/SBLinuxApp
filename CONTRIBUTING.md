@@ -1,0 +1,53 @@
+# Contribuer
+
+Les contributions de conception, de pédagogie et de code sont les
+bienvenues via une branche et une pull request. Commencer par une exigence
+de la [WBS](docs/01_WORK_BREAKDOWN_STRUCTURE.md). Ne pas mélanger une
+correction documentaire avec une décision d'architecture.
+
+## Préparer un clone
+
+Git est le seul prérequis pour la phase actuelle. À la racine du clone :
+
+```sh
+git config --local core.hooksPath .githooks
+git var GIT_AUTHOR_IDENT
+git var GIT_COMMITTER_IDENT
+```
+
+Si une identité est absente ou incorrecte, régler `user.name` et `user.email`
+**localement** sur son propre nom/compte et une adresse vérifiée ou noreply
+GitHub. Ne pas recopier l'identité du propriétaire. Le hook `commit-msg`
+refuse les identités connues des deux assistants dans les auteurs,
+committers et co-auteurs. Le workflow **Attribution** vérifie aussi les
+commits envoyés ; une CI ne remplace pas une règle de protection de branche.
+Le [profil de protection](.github/main-protection.json) prévoit une PR et
+le contrôle « Identités Git » obligatoire sur `main`, y compris pour les
+administrateurs. Il ne nécessite pas de deuxième mainteneur pour approuver
+sa propre PR. Versionner ce fichier ne l'active pas sur GitHub.
+
+## Travailler avec Claude Code ou Devin
+
+Lancer `claude` ou Devin à la racine du clone, sans clé dans le dépôt.
+Claude charge `CLAUDE.md` et importe les mêmes règles que Devin.
+Les deux skills du dépôt sont dans `.claude/skills/` ; essayer
+`/academy-spec EDU-001-US01` ou `/academy-lesson introduction au noyau`.
+La commande `devin skills list` permet de vérifier leur découverte si
+l'import de la configuration Claude est actif. Aucun plugin cloud ni
+collaborateur GitHub n'est nécessaire.
+
+L'attribution Claude est désactivée dans les réglages versionnés. L'option
+native `attribution: false` de Devin CLI est un réglage **utilisateur** :
+le dépôt ne modifie pas la configuration globale de la machine. Les règles
+partagées et le hook s'appliquent au projet. Vérifier le message effectif
+et les identités avant publication (`git log --format=fuller -1`).
+
+## Soumettre une modification
+
+1. Ouvrir une branche dédiée, par exemple `docs/edu-001-catalogue`. Indiquer dans l'issue l'ID, le besoin et une condition de réussite.
+2. Pour un contenu, donner le niveau, la cible, la source primaire et les limites de simulation. Fournir uniquement des éléments redistribuables.
+3. Vérifier les liens relatifs, les IDs et les décisions ; joindre le résultat à la PR. Pour du code futur, joindre les tests définis par sa spécification.
+4. Faire relire avant fusion dans `main`. Utiliser des versions sémantiques pour les futures releases et décrire leurs changements ; ne pas étiqueter un brouillon comme un MVP fonctionnel.
+
+La discussion porte sur le contenu, pas sur les personnes. Expliquer un
+désaccord avec un exemple reproductible. Voir aussi le [code de conduite](CODE_OF_CONDUCT.md).

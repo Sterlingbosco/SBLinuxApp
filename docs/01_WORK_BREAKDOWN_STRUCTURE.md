@@ -1,0 +1,43 @@
+# WBS fonctionnelle — phase documentaire 1
+
+**Entrée :** [audit et décisions DEC-001 à DEC-005](00_PROJECT_AUDIT.md).
+**Sortie :** périmètres de responsabilité et unités de spécification.
+« MVP » indique une cible, jamais un statut d'implémentation. Un ID supprimé
+est marqué retiré et n'est pas réaffecté. Les sous-éléments gardent l'ID de
+leur exigence et ajoutent un suffixe (`LAB-001-F01`, par exemple).
+
+| Domaine / lot | Unités à spécifier | Dépend de | Cible / preuve de sortie |
+| --- | --- | --- | --- |
+| A. Socle · CORE-001 | F01 configuration et chemins Pages ; F02 manifeste ; F03 cycle de cache ; F04 récupération après mise à jour | OSS-001 pour la livraison | MVP : ouvrir une leçon sous le chemin du dépôt hors connexion après cache ; une mise à jour n'efface pas les acquis. |
+| A. Interface · UI-001 | F01 navigation desktop/mobile ; F02 composants et focus ; F03 états vides/erreurs ; F04 illustrations et mouvement réduit | Personas et parcours du cahier §§2–3 | MVP : finir un quiz à 360 px et au clavier sans geste exclusif ni information donnée par la seule couleur. |
+| B. Catalogue · EDU-001 | F01 parcours → module → chapitre → leçon ; F02 prérequis et ordre ; F03 ressources et versions ; F04 catalogue FR | Référentiel du cahier §4 | MVP : quatre parcours, aucun prérequis introuvable et accès direct à la leçon suivante. |
+| B. Leçon et découverte · EDU-002 / EDU-003 | EDU-002-F01 format d'une leçon ; EDU-003-F01 index de recherche ; F02 glossaire et renvois | EDU-001 | MVP : les 30 leçons minimales sont lisibles indépendamment des composants de navigation ; une recherche vide explique comment continuer. |
+| C. Évaluation · EDU-002 | F02 quiz et tentatives ; F03 exercice et indices ; F04 correction ; F05 événement de réussite | EDU-002-F01 | MVP : réponse fausse expliquée, nouvelle tentative possible ; distinguer consultation, tentative et validation. Évaluations de certification ultérieures. |
+| D. Terminal · LAB-001 | F01 système de fichiers virtuel ; F02 commandes autorisées ; F03 prompt, historique et aide ; F04 vérification de l'état attendu ; F05 réinitialisation | Contrat d'exercice EDU-002-F03 | MVP : vérifier le résultat d'une manipulation plutôt que le seul texte tapé ; aucune commande exécutée sur l'hôte. |
+| D. Visualisations · LAB-002 | F01 séquence de démarrage ; F02 nœuds/propriétés DTS ; F03 lien matériel/noyau | EDU-001, UI-001 | Illustrations dans les cours MVP ; simulation de panne et éditeur enrichi après validation d'un besoin. Un validateur pédagogique n'est pas `dtc`. |
+| D. Labs avancés · LAB-003 | F01 exercices Kernel ; F02 drivers ; F03 réseau simulé ; F04 comparaison émulation locale/labo isolé ; F05 compilation réelle | LAB-001, revue sécurité, budget d'exploitation pour F05 | Après MVP : distinguer manipulation simulée, VM et carte physique ; refuser l'exécution réelle tant que l'isolation n'est pas validée. |
+| E. Motivation · GAME-001/002/003 | GAME-001-F01 barème XP ; F02 attribution unique ; F03 badges. GAME-002-F01 niveaux ; F02 défis guidés. GAME-003-F01 régularité | EDU-002-F05, USER-001 | MVP : le même événement rejoué ne rapporte pas deux fois les XP. Défis, seuils de niveaux et streak spécifiés séparément. |
+| F. Invité · USER-001 | F01 tableau de bord et reprise ; F02 sauvegarde locale versionnée ; F03 export/import ; F04 préférences | Identifiants stables EDU-001 ; événements EDU-002 | MVP : rechargement et réimport conservent la progression ; un import invalide n'écrase rien. |
+| F. Suite utilisateur · USER-002/003 | USER-002-F01 notes et favoris ; F02 historique et révisions. USER-003-F01 compte ; F02 consentement et synchronisation | USER-001 ; backend pour USER-003 | Après le parcours essentiel : deux clients peuvent résoudre un conflit sans perdre une tentative ; aucun service distant requis du visiteur MVP. |
+| G. Projets · PROJ-001 | F01 découverte d'un système ; F02 lecture/configuration d'un Device Tree ; F03 étapes, livrable et grille d'évaluation | EDU-001, EDU-002, LAB-002 pour le support visuel | MVP : deux projets guidés, chacun avec production observable et corrigé. Les six autres projets du §8 restent au programme ultérieur. |
+| H. Infrastructure · OPS-001 | F01 contrôles de PR ; F02 build et déploiement Pages ; F03 validation de contenu et dépendances ; F04 stockage/API/observabilité futurs | OSS-001 ; stack validée avant F02 | Gouvernance dès le démarrage ; au MVP déploiement du seul artefact vérifié et sans secrets client. Backend/monitoring distant différés. |
+| I. Contribution · OSS-001 | F01 licence et attribution ; F02 issues/PR et revue ; F03 guide de contribution ; F04 versionnement et notes de livraison | Décision du mainteneur | Dépôt utilisable depuis un clone neuf. Aucun auteur ou co-auteur assistant. Les sources externes restent créditées. |
+| Transverse · I18N-001 | F01 séparation langue/identité ; F02 traduction et contrôle de parité | EDU-001 | FR au MVP, catalogue anglais ultérieur ; traduire un titre ne change pas la clé de progression. |
+
+## Ordre de spécification
+
+1. **Première histoire (EDU-001-US01).** En tant que débutant, je choisis le parcours Introduction et ouvre la première leçon sans compte. Écrire les cas catalogue vide, prérequis et lien direct. C'est la prochaine SFD ; ne pas générer l'application à partir du seul tableau.
+2. **Boucle d'apprentissage.** Spécifier EDU-002, LAB-001, USER-001 puis GAME-001 sur une même manipulation. Tester une erreur, sa correction et la reprise le lendemain avant de multiplier les cours.
+3. **Lancement.** Étendre aux quatre parcours et deux projets ; spécifier recherche, PWA, mobilité et pipeline. Relier les critères du §16 à un inventaire du contenu et aux preuves de recette.
+4. **Évolution.** Isoler les spécifications qui nécessitent du matériel, une compilation, un compte ou un service distant. Ne pas les faire entrer comme dépendances cachées du MVP.
+
+## Exemple de traçabilité à reprendre en phase 2
+
+| Exigence | Fonctionnalité | Histoire | Tâche future | Test futur / résultat attendu |
+| --- | --- | --- | --- | --- |
+| LAB-001 | LAB-001-F02 : commandes autorisées | LAB-001-US01 : repérer les fichiers de l'exercice | LAB-001-T01 : spécifier `ls` sur l'arborescence fournie | TEST-LAB-001-01 : `ls` ne liste que le répertoire courant ; un argument non pris en charge produit une explication sans changer d'état. |
+
+**Questions pour les SFD :** quel événement marque une leçon comme terminée ?
+Un prérequis non acquis bloque-t-il la navigation ou affiche-t-il un conseil ?
+Quels seuils valident le quiz et le premier badge ? Ces règles modifient la
+recette : les écrire, puis les faire relire avant d'implémenter les récompenses.

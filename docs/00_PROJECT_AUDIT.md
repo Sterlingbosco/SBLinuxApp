@@ -1,0 +1,112 @@
+# Audit de cadrage — Embedded Linux Academy
+
+26 décembre 2026 · Phase documentaire 0 · **Périmètre MVP validé par le mainteneur.**
+Ce document audite un projet, pas une application existante. Les critères
+ci-dessous sont des conditions de livraison, pas des résultats de tests.
+
+## 1. Quel produit livrer ?
+
+Le test le plus utile n'est pas « une page de cours s'affiche ». Un étudiant
+doit pouvoir découvrir le rôle du noyau, le distinguer d'un programme au cours
+d'une manipulation, comprendre une réponse incorrecte, puis reprendre au bon
+endroit le lendemain sur le même appareil. Ce parcours peut se faire sans
+compte, sans carte ARM et sans serveur Linux. C'est un bon premier incrément ;
+ce n'est pas, à lui seul, le MVP.
+
+| Source | Rôle dans l'audit |
+| --- | --- |
+| [Cahier des charges v1.0](Cahier_de_charge.md) | Référence produit. §§1–4 : objectifs, publics, cinq espaces et programme ; §§5–9 : expérience, pratique et motivation ; §§10–12 : architecture et qualité ; §§13–20 : livraison, mesures, droits et vision. |
+| [Recommandations de méthode](recommandation.md) | Prescrit l'ordre des livrables, les identifiants stables et la validation de l'audit **avant** la WBS, les spécifications et le code. |
+| [Recommandations complémentaires](autres_recommandations.md) | Reprend le cahier avec un préambule et une conclusion stratégiques : apprendre, pratiquer, progresser, construire. Demande quatre livrables distincts : SFD, architecture, référentiel pédagogique et maquettes. Ce n'est pas un deuxième backlog. |
+
+**Points forts.** Les quatre profils (débutant, intermédiaire, avancé,
+formateur) ont des besoins distincts ; les exercices et projets produisent
+des résultats observables ; les références techniques sont identifiées. La
+séparation entre une simulation, un environnement isolé et une carte réelle
+permet d'être honnête sur ce que l'apprenant sait effectivement réaliser.
+
+## 2. Périmètre recommandé (MoSCoW)
+
+Les identifiants désignent des exigences, non des numéros de sprint.
+Les niveaux du programme (0 à 13), les parcours éditoriaux et les niveaux XP
+ne doivent pas partager un compteur.
+
+| Priorité | ID / source du cahier | Capacité et preuve attendue |
+| --- | --- | --- |
+| Must | EDU-001 · §§3–5, 14, 16 | Quatre parcours en français : introduction, commandes, architecture Kernel, bootloader et Device Tree. Un navigateur neuf permet de choisir un parcours, lire ses prérequis puis suivre ses leçons dans l'ordre. |
+| Must | EDU-002 · §§5, 15–17 | Au lancement : au moins **30 leçons, 20 quiz, 15 exercices interactifs et 2 projets pratiques**. Chaque leçon a des objectifs, une manipulation, un résumé et des références ; chaque réponse évaluée a un retour explicatif. Vérifier les volumes sur le catalogue publié, pas sur des titres vides. |
+| Must | LAB-001 · §§3, 7, 14 | Terminal explicitement « simulé », commandes autorisées et arborescence virtuelle par exercice. Une commande inconnue est expliquée ; réinitialiser un exercice ne change pas son voisin. Aucun shell hôte. |
+| Must | USER-001 · §§3, 9–10, 14–15 | Dashboard invité, reprise locale après fermeture, export/import des données. Une sauvegarde invalide est refusée **sans modifier** la progression existante. Pas de compte requis. |
+| Must | GAME-001 · §§6, 14–15 | XP configurables et badges liés à des apprentissages vérifiés. Recharger une réussite ne doit pas attribuer deux fois sa récompense. Définir avant développement ce qui constitue une nouvelle réussite. |
+| Must | EDU-003 · §§9, 14 | Recherche et glossaire : chercher « Device Tree » permet d'ouvrir une définition ou un contenu pertinent ; une recherche sans résultat propose une issue. |
+| Must | UI-001 · §§5, 10, 12, 16 | Parcours complet au clavier et sur écran de 360 px ; vérifier aussi 768, 1024 et 1440 px. Prévoir focus visible, contrastes AA, libellés et réduction du mouvement ; ne pas certifier WCAG sur la seule foi d'un test automatique. |
+| Must | CORE-001 · §§9–12, 14 | PWA sur GitHub Pages : après une première visite et la mise en cache d'une leçon, fermer, couper le réseau, rouvrir cette leçon et retrouver sa progression. Tester aussi une mise à jour du cache. |
+| Must | OSS-001 · §§10–12, 17–18 | Contenus séparés de l'interface, sources et licences identifiables ; PR, revue et contrôles avant publication. Aucun secret livré ; aucun assistant enregistré comme contributeur du dépôt. |
+| Should | LAB-002, GAME-002 · §§5–7, 15 | Visualisations boot et arbre matériel ; niveaux XP et défis guidés. Livrer des illustrations accessibles pour les notions du MVP même si les éditeurs et simulateurs complets viennent après. |
+| Should | USER-002 · §§6, 9 | Favoris, notes, historique détaillé et révision ciblée : améliorent la reprise, mais ne sont pas requis pour terminer le premier parcours. |
+| Could | GAME-003, I18N-001 · §§6, 9, 13 | Streak bienveillant, défis récurrents et première traduction anglaise. Préparer les identifiants et séparer les langues dès le MVP, sans promettre deux catalogues au lancement. |
+| Won't (MVP) | LAB-003, USER-003 · §§7–8, 13–14, 19 | Pas de compilation réelle, de gestion de comptes ou de synchronisation cloud sur Pages. Émulation, cartes physiques, TP drivers/réseau complets, classements, certificats, collaboration et assistant pédagogique relèvent de versions ultérieures. |
+
+**Couverture au-delà du MVP.** Les niveaux 0 à 4 alimentent les quatre
+parcours initiaux. Conserver au programme le RootFS (5), les drivers (6), le
+réseau (7), les toolchains (8), Buildroot (9), Yocto (10), le temps réel (11),
+la maintenance et la sécurité (12), puis l'intégration industrielle (13).
+Les huit projets du §8 jalonnent cette progression : découverte système,
+RootFS, noyau ARM, Device Tree, driver, Buildroot, communications et système
+industriel final. Ne pas faire dépendre les premiers cours d'un service de VM.
+
+## 3. Écarts à trancher avant de spécifier
+
+| Constat | Proposition et conséquence |
+| --- | --- |
+| §14 annonce quatre *parcours*, §16 quatre *modules* ; aucun minimum précis de contenu par parcours. | Un parcours n'est pas un module. Prévoir au moins un module validable par parcours ; compter séparément les deux dans la recette. |
+| Les deux projets du §16 n'apparaissent pas dans la liste du §14. Plusieurs projets du §8 demandent une compilation réelle. | Maintenir les deux projets au lancement : découverte système et **lecture/configuration pédagogique** d'un Device Tree. Évaluer un schéma et un DTS annoté ; ne pas annoncer une compilation DTB validée. Un TP réel restera distinct. |
+| PWA en phase produit 5 (§13), obligatoire au MVP (§14). Mode connecté au §10.4, reporté au §14. | Le premier incrément n'est pas la version de lancement. Valider le hors-ligne avant publication du MVP ; réserver le mode connecté à une version avec backend. |
+| Niveaux et challenges présents dans la recette (§15), contrairement à la liste courte du §14. | Garder XP/badges obligatoires ; arbitrer si un premier niveau et un défi guidé bloquent la sortie. Ni championnat ni challenge quotidien nécessaires par défaut. |
+| Le §5 demande un quiz par leçon, le §16 vise 20 quiz pour 30 leçons minimum. | Ce sont des minima, pas des plafonds. Si chaque leçon est publiée avec son propre quiz, 30 leçons impliquent au moins 30 quiz ; ne pas dégrader la leçon pour viser le chiffre le plus bas. |
+| Le catalogue de commandes du niveau 1 est plus vaste que la simulation du §7.1. | Distinguer « notion enseignée » et « commande prise en charge ». Publier la liste exacte des commandes/options et tester succès et erreur pour chacune. |
+| Le calendrier produit (§13) et les phases documentaires (recommandations §§4–15) portent des numéros similaires. | Nommer les phases « documentaire » ou « produit ». La première phase documentaire n'est pas l'autorisation de générer une app. |
+
+## 4. Risques, dépendances et vérifications
+
+| Risque | Réduction du risque / preuve demandée |
+| --- | --- |
+| Cours nombreux, techniquement périmés ou imprécis | Avant rédaction en série, faire relire une leçon témoin et son corrigé par un référent Linux ; identifier cible, versions et source primaire. Tester les prérequis avec un débutant. |
+| Perte de progression (éviction navigateur, migrations, import) | Identifiants de contenu stables, sauvegarde versionnée et export utilisateur. Tester la reprise après mise à jour, le stockage indisponible et l'import d'une version inconnue. |
+| Fausse promesse d'exécution, contenus ou entrées non fiables | Séparer les données d'exercice de leur interprétation. Aucune commande système ni contenu actif non revu. Si un labo distant est retenu plus tard : isolation, quotas, expiration et budget avant ouverture. |
+| Pages sous un sous-chemin, liens profonds ou ancien service worker | Construire et tester sous le chemin du dépôt, y compris ouverture directe, navigation hors ligne et remplacement de version. Ne pas mettre de secrets ni d'API privée dans le client. |
+| NFR-01/10/12 difficiles à mesurer | En phase UX/QA, fixer appareil, navigateur, réseau, budget de chargement et scénario de reprise. Tester erreurs, absence de résultat et retour pédagogique en plus du cas nominal. |
+| Accessibilité et volume des éditeurs sur petit écran | Tester un exercice en entier à 360 px et au clavier avant de choisir une bibliothèque ; réserver les outils lourds aux écrans qui en ont besoin. |
+| Publication de ressources sans autorisation | Distinguer code original, cours, médias et dépendances. La licence MIT du projet (DEC-004) ne peut pas accorder de droits sur les ressources de tiers. Référencer plutôt que recopier. |
+| Travail à plusieurs sur les mêmes décisions | Une tâche, une branche, des IDs stables, une revue humaine. Séparer l'assistance à la rédaction de l'identité Git ; vérifier les métadonnées avant tout envoi. |
+
+Les NFR-02/03/07 sont couverts par les parcours mobile, clavier et hors
+ligne ci-dessus. Pour NFR-04/05/06/08/09/11 : demander respectivement un
+contrôle de types, des tests des chemins critiques, une revue des entrées et
+dépendances, l'ajout d'une leçon sans modifier la navigation, un guide
+reproductible depuis un clone neuf, et un catalogue indépendant de la langue
+de l'interface.
+
+## 5. Décisions et ordre des travaux
+
+| ID | Statut | Choix proposé / alternative |
+| --- | --- | --- |
+| DEC-001 | Acceptée | MVP invité statique sur Pages. Un backend dès le lancement permettrait la synchronisation, mais introduirait comptes, exploitation et traitement de données sans servir la première boucle d'apprentissage. |
+| DEC-002 | Acceptée | Conserver les volumes du §16 et les deux projets adaptés ci-dessus. Une démo d'une seule leçon est utile pour tester la conception, mais ne remplace pas la recette du MVP. |
+| DEC-003 | À instruire en architecture | Évaluer React, TypeScript et Vite avec un contenu Markdown + métadonnées. Comparer à un générateur statique ; ne choisir MDX, éditeur riche ou lib d'animation qu'après identification d'un besoin concret. Préférences légères et progression structurée ont des besoins de stockage différents. |
+| DEC-004 | Acceptée | Licence [MIT](../LICENSE) choisie par le mainteneur pour le projet. Pas de seconde licence CC pour les contenus originaux ; les ressources de tiers conservent leurs propres conditions. |
+| DEC-005 | Exigence du mainteneur | Claude Code et Devin sont des outils locaux : ni auteur, ni co-auteur, ni committer, ni collaborateur GitHub. Cette règle ne retire pas les crédits légitimes de sources ou de contributeurs humains. |
+
+**Chemin de décomposition :**
+
+1. Après validation de cet audit : phase documentaire 1, `01_WORK_BREAKDOWN_STRUCTURE.md`. Répartir les exigences entre socle, pédagogie, évaluations, labs, gamification, utilisateur, projets, infrastructure et contribution.
+2. Phases 2–3 : spécifications fonctionnelles par domaine, navigation, maquettes et cas d'erreur mobile. Définir réussite d'un quiz, nouvelle tentative, seuils XP et reprise.
+3. Phases 4–6 : architecture, données et labs. Fixer identifiants, contrats, migrations et limites de simulation **avant** de détailler leur implémentation.
+4. Phase 7 : référentiel pédagogique, ordre des prérequis, une leçon témoin et son évaluation avant production du catalogue.
+5. Phases 8–10 : tâches dépendantes, matrice exigence → fonctionnalité → histoire utilisateur → tâche → test → critère, jalons MVP/1.0/1.5/2.0 et conditions de sortie.
+6. Phase 11 : consolider contexte, règles, backlog, décisions, modèles et critères pour les agents. Les consignes de démarrage du dépôt ne remplacent pas ces livrables.
+
+**Sortie de phase :** périmètre invité/simulé, volumes de lancement et deux
+projets validés ; licence MIT retenue séparément. La [WBS](01_WORK_BREAKDOWN_STRUCTURE.md)
+peut servir de base aux spécifications. Les bibliothèques et seuils de performance
+attendent leur phase. Aucune fonctionnalité ni conformité WCAG n'est déclarée livrée.
