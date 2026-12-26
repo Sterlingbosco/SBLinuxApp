@@ -97,6 +97,23 @@ de l'interface.
 | DEC-004 | Acceptée | Licence [MIT](../LICENSE) choisie par le mainteneur pour le projet. Pas de seconde licence CC pour les contenus originaux ; les ressources de tiers conservent leurs propres conditions. |
 | DEC-005 | Exigence du mainteneur | Claude Code et Devin sont des outils locaux : ni auteur, ni co-auteur, ni committer, ni collaborateur GitHub. Cette règle ne retire pas les crédits légitimes de sources ou de contributeurs humains. |
 
+**Propositions du 26 décembre 2026.** DEC-006 à DEC-009 répondent aux
+questions laissées ouvertes par la WBS. Elles ne sont **pas acceptées** : le
+mainteneur peut les valider, les modifier ou les rejeter une par une.
+
+| ID | Statut | Choix proposé / alternative |
+| --- | --- | --- |
+| DEC-006 | Proposée | Publier au lancement les [32 leçons listées ici](02_FUNCTIONAL_SPECIFICATIONS/EDU-001-couverture-mvp.md) : 71 des 96 chapitres des niveaux 0 à 4, les 25 autres étant reportés. Une leçon par chapitre couvrirait tout, mais triplerait la rédaction avant la première mise en ligne. |
+| DEC-007 | Proposée | Un prérequis non acquis **conseille** une leçon et ne bloque jamais l'accès. Bloquer guiderait davantage un débutant, mais empêcherait un formateur de partager une leçon précise et pénaliserait un lecteur déjà compétent. |
+| DEC-008 | Proposée | Le corrigé du quiz est masqué au début de chaque tentative et s'affiche après l'envoi des réponses. Le révéler avant l'envoi clôt la tentative sans réussite ; une autre peut commencer, avec des réponses vides. Tentatives illimitées et sans pénalité ; une réussite acquise n'est jamais retirée. Laisser le corrigé visible serait plus simple, mais on validerait en recopiant. Limite acceptée : un lecteur peut encore répondre de mémoire. |
+| DEC-009 | Proposée | Un quiz compte au moins **3 questions** et couvre chaque objectif de la leçon. Il est réussi à partir de **80 %** de bonnes réponses, seuil réglable et à ajuster après un essai avec des débutants. Une leçon est terminée quand son quiz est réussi, ainsi que son exercice s'il est vérifié par l'application ; l'ouvrir ou la faire défiler ne suffit pas. Selon le cahier §6.1, 20 XP récompensent la première réussite du quiz et 10 XP la leçon terminée, une seule fois par identifiant stable. Premier badge, « First Boot » : toutes les leçons publiées du premier module du parcours Introduction à Linux sont terminées ; il reste acquis si une leçon est ajoutée ensuite. |
+
+Exemple pour DEC-008 et DEC-009 : un quiz de 5 questions est réussi avec
+4 bonnes réponses ; avec 3 ou 4 questions, toutes doivent être justes. Avec
+2 sur 3, l'apprenant lit les explications, recommence, obtient 3 sur 3 et
+reçoit 20 XP, plus 10 XP si la leçon est alors terminée. Refaire ce quiz,
+recharger la page ou réimporter sa sauvegarde ne rapporte rien de plus.
+
 **Chemin de décomposition :**
 
 1. Après validation de cet audit : phase documentaire 1, `01_WORK_BREAKDOWN_STRUCTURE.md`. Répartir les exigences entre socle, pédagogie, évaluations, labs, gamification, utilisateur, projets, infrastructure et contribution.
