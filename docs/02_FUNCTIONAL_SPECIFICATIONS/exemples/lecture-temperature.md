@@ -64,6 +64,9 @@ de la grandeur physique : quel composant est en contact avec son environnement ?
 l'unité de la fiche. Le **LM75** mesure, le **pilote avec hwmon** expose la
 valeur, et l'**application** affiche le résultat. Pour obtenir ce nombre,
 l'application lit le fichier sous `/sys` au lieu de dialoguer elle-même avec le capteur.
+
+**À retrouver dans votre réponse :** une division par 1 000 ; le capteur mesure, le
+pilote expose la valeur, l'application l'affiche.
 </details>
 
 ## Quiz : vérifier ce que vous avez compris
@@ -91,13 +94,15 @@ de « 23,5 °C ». Pour ce seul changement, faut-il modifier **A. le capteur**,
 <summary>Comparer mes trois réponses avec le corrigé</summary>
 
 **1. 8,5 °C.** L'unité est le millième de degré : 8 500 ÷ 1 000 = 8,5. Répondre
-**85** revient à diviser par 100 ; répondre **8 500**, à oublier l'unité. Pour
-revoir la conversion, rouvrez l'indice de l'exercice.
+**85** revient à diviser par 100 ; répondre **8 500**, à oublier l'unité.
+*À relire : « À vous : interpréter une lecture », puis l'indice de l'exercice.*
 
-**2. Le pilote, l'application, le capteur**, dans l'ordre des descriptions. Si vous
-avez inversé pilote et application, repérez de quel côté du noyau chacun se trouve :
-le pilote est dedans, l'application en dehors. Si vous avez placé le capteur
-ailleurs, cherchez le seul élément physique du schéma.
+**2. Le pilote, l'application, le capteur**, dans l'ordre des descriptions. Le
+pilote rend la mesure accessible depuis le noyau, l'application la lit et l'affiche,
+le capteur mesure. Si vous avez inversé pilote et application, repérez de quel côté
+du noyau chacun se trouve : le pilote est dedans, l'application en dehors. Si vous
+avez placé le capteur ailleurs, cherchez le seul élément physique du schéma.
+*À relire : « Pourquoi l'écran affiche-t-il 23,5 °C ? ».*
 
 **3. C, l'application** : seule la présentation change. Remplacer le capteur
 (A) modifierait le dispositif qui mesure ; changer le pilote (B) toucherait
@@ -105,6 +110,7 @@ la couche qui fournit la valeur. Ni l'un ni l'autre n'est nécessaire ici.
 Si vous avez choisi A, demandez-vous si la température physique a changé.
 Si vous avez choisi B, revenez au schéma et repérez le premier endroit où
 apparaît le texte destiné à l'utilisateur.
+*À relire : « Pourquoi l'écran affiche-t-il 23,5 °C ? ».*
 </details>
 
 **En résumé :** distinguez la grandeur physique, la valeur exposée par le

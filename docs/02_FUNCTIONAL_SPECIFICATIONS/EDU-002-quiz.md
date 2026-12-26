@@ -1,7 +1,7 @@
 # EDU-002-F02 — Répondre à un quiz, comprendre, recommencer
 
 Phase documentaire 2 · **Règles acceptées, non développées** · Priorité Must · MVP.
-[WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Décisions DEC-008 à DEC-011](../00_PROJECT_AUDIT.md) ·
+[WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Décisions DEC-008 à DEC-012](../00_PROJECT_AUDIT.md) ·
 [Format d'une leçon](EDU-002-lecon.md) · [Quiz de la leçon témoin](exemples/lecture-temperature.md).
 
 **EDU-002-US02.** En tant que débutant qui vient de lire une leçon, je veux
@@ -10,7 +10,7 @@ savoir si je peux poursuivre. Le formateur doit voir quel objectif chaque
 question évalue.
 
 **Périmètre.** Ce lot définit une tentative, sa notation et son résultat. Il ne
-définit ni la rédaction des corrections (`EDU-002-F04`), ni ce que déclenche une
+définit ni la [rédaction des corrections](EDU-002-correction.md) (`EDU-002-F04`), ni ce que déclenche une
 première réussite (`EDU-002-F05`), ni sa sauvegarde (`USER-001`), ni les XP
 (`GAME-001`).
 
@@ -71,7 +71,8 @@ Le corrigé fixe la valeur attendue et l'écart accepté, nul par défaut.
 
 **Correction.** Après l'envoi, chaque question affiche la réponse donnée, la
 bonne réponse, une explication et un lien vers le passage à relire. L'explication
-aborde l'erreur commise, pas seulement la bonne réponse. Même en cas de réussite,
+aborde l'erreur commise, quand elle est prévue, et pas seulement la bonne réponse
+([règles de correction](EDU-002-correction.md), DEC-012). Même en cas de réussite,
 l'écran de score nomme l'objectif de chaque question fausse.
 
 **Nouvelle tentative.** Elle est toujours possible, sans délai ni pénalité, avec
