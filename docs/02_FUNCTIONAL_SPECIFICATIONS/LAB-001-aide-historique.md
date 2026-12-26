@@ -1,6 +1,6 @@
 # LAB-001-F03 — Saisir une commande et retrouver son chemin
 
-**Proposition à relire · MVP · Must.** [Cahier §7.1](../Cahier_de_charge.md) ·
+**Règles acceptées, non développées · MVP · Must.** [Cahier §7.1](../Cahier_de_charge.md) ·
 [Fichiers de l'exercice](LAB-001-systeme-fichiers.md) ·
 [Commandes simulées](LAB-001-commandes.md).
 
@@ -96,9 +96,8 @@ la liste des lignes déjà envoyées dans cet essai.
 | Ouvrir l'aide | Titre de l'aide | Le titre |
 | Fermer l'aide ou annuler les suggestions | Bouton d'origine, brouillon intact | — |
 
-« Le focus reste dans la saisie » (F01, F02, tests 08 et 16) vise un envoi par
-Entrée depuis le champ. Le bouton « Envoyer », absent de ces deux lots, suit la
-règle ci-dessus.
+Dans les tests 08 et 16, « focus dans la saisie » vise un envoi par Entrée depuis le
+champ. Le bouton « Envoyer » suit la règle ci-dessus.
 
 - Dans la liste, Haut et Bas parcourent les noms ; Entrée ou un appui sur un nom le
   sélectionne ; Échap ou le bouton « Annuler » referme. Aucune de ces
@@ -154,15 +153,16 @@ au départ ([EDU-002-F03](EDU-002-exercice.md), DEC-011) ; isolation par exercic
 absence de shell hôte ([audit](../00_PROJECT_AUDIT.md), LAB-001). F01 et F02, dont
 ce lot dépend, restent des propositions.
 
-**À arbitrer :**
+**Décidé ensuite (DEC-013) :** cinq choix, à revoir si l'essai avec des débutants
+montre un besoin.
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Compléter seulement les noms de commandes, sur demande et avec confirmation | L'élève écrit lui-même les chemins et les options, qui sont l'objet des leçons. | Compléter aussi les chemins, comme un vrai shell. |
 | Aucun historique entre deux essais | Un essai repart de zéro ; rien de personnel n'est enregistré. | Garder l'historique sur l'appareil. |
 | Garder les répétitions et les lignes refusées | L'élève retrouve sa faute et la corrige. | Ne garder que les commandes acceptées. |
 | Un seul brouillon : modifier une ligne rappelée remplace le précédent | Règle courte et prévisible ; en contrepartie, l'ancien brouillon est perdu. | Conserver les deux textes, avec un parcours plus complexe. |
-| Le focus reste sur « Envoyer » après son activation | Le clavier du téléphone ne recouvre pas la sortie. | Revenir au champ pour enchaîner plus vite. Dans les deux cas, reporter la précision dans F01 et F02. |
+| Le focus reste sur « Envoyer » après son activation | Le clavier du téléphone ne recouvre pas la sortie. | Revenir au champ pour enchaîner plus vite. |
 
 **Revue spécialisée.** `ela-terminal-simule` a fait préciser le brouillon unique,
 la fin d'essai et les cas limites de la complétion. `ela-accessibilite` a relevé
@@ -178,6 +178,6 @@ et [historique](https://www.gnu.org/software/bash/manual/html_node/Bash-History-
 aide dépendent de la compilation. La complétion par Tab et la présence de `man`
 restent à sourcer. Rien n'a été exécuté sur une carte.
 
-**Suite :** `LAB-001-F04`, comparer l'état obtenu aux critères de l'exercice.
+**Suite :** [LAB-001-F04](LAB-001-verification.md), comparer l'état obtenu aux critères de l'exercice.
 `LAB-001-F05` détaillera la remise à zéro des fichiers ; ce lot ne fixe que
 l'effacement du brouillon et de l'historique.

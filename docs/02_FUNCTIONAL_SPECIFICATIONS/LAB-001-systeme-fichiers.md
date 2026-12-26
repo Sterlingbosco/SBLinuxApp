@@ -56,7 +56,7 @@ Le vérificateur jugera les deux éléments demandés, pas la façon d'y arriver
   remplacer ce scénario par un faux répertoire vide.
 - **Lecture sur petit écran.** À 360 px comme au clavier, le chemin courant
   et l'erreur restent lisibles en texte. Après l'envoi d'une commande, annoncer le nouveau
-  chemin ou l'erreur une seule fois, sans déplacer le focus hors de la saisie.
+  chemin ou l'erreur une seule fois, sans déplacer le focus (DEC-013).
   Tab et Maj+Tab permettent de quitter le terminal. « Recommencer » annonce
   le retour au départ et replace le focus sur la consigne, comme dans F03
   du lot EDU-002. La présentation du prompt relève de LAB-001-F03.
