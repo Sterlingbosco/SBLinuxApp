@@ -21,10 +21,15 @@ GitHub. Ne pas recopier l'identité du propriétaire. Le hook `commit-msg`
 refuse les identités connues des deux assistants dans les auteurs,
 committers et co-auteurs. Le workflow **Attribution** vérifie aussi les
 commits envoyés ; une CI ne remplace pas une règle de protection de branche.
+Le workflow **Contrôles du dépôt** refuse des profils d'agents qui ne
+correspondent plus à leur catalogue. Après modification du catalogue, lancer
+`python3 scripts/agents.py` (Windows : `py -3 scripts/agents.py`) et
+versionner les deux formats produits.
 Le [profil de protection](.github/main-protection.json) prévoit une PR et
-le contrôle « Identités Git » obligatoire sur `main`, y compris pour les
-administrateurs. Il ne nécessite pas de deuxième mainteneur pour approuver
-sa propre PR. Versionner ce fichier ne l'active pas sur GitHub.
+les contrôles « Identités Git » et « Profils d'agents » obligatoires sur
+`main`, y compris pour les administrateurs. Il ne nécessite pas de deuxième
+mainteneur pour approuver sa propre PR. Versionner ce fichier ne l'active pas
+sur GitHub : l'appliquer après la fusion d'un nouveau contrôle, jamais avant.
 
 ## Travailler avec Claude Code ou Devin
 
