@@ -21,14 +21,16 @@ ni de déploiement Pages.
 | Examiner le format d'une leçon sur un cas concret | [Spécification](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md) · [Du capteur à l'écran : activité et quiz corrigés](docs/02_FUNCTIONAL_SPECIFICATIONS/exemples/lecture-temperature.md) |
 | Comprendre quand un quiz est réussi et comment recommencer | [Règles du quiz](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-quiz.md) |
 | Savoir comment un exercice est vérifié et quand un indice apparaît | [Règles de l'exercice](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-exercice.md) |
+| Écrire une correction qui explique l'erreur | [Règles et exemples de correction](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-correction.md) |
 | Retrouver la méthode et la vision d'origine | [Méthode](docs/recommandation.md) · [Recommandations complémentaires](docs/autres_recommandations.md) |
 | Travailler sur le dépôt | [Contribution](CONTRIBUTING.md) · [Règles partagées](AGENTS.md) · [Sécurité](SECURITY.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
-**Prochaine tâche :** spécifier `EDU-002-F04` (rédaction des corrections), puis
-`EDU-002-F05` (événement de réussite), avant le terminal simulé. En parallèle, faire
-essayer la leçon témoin par un débutant et la faire relire par un référent Linux
-avant d'en rédiger d'autres. Le barème XP reste un lot distinct.
+**Prochaine tâche :** relire les [règles de correction](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-correction.md)
+et confirmer leurs hypothèses, puis spécifier `EDU-002-F05` (événement de réussite),
+avant le terminal simulé. En parallèle, faire essayer la leçon témoin par un débutant
+et la faire relire par un référent Linux avant d'en rédiger d'autres. Le barème XP
+reste un lot distinct.
 
 **Licence :** [MIT](LICENSE) pour les créations originales du projet.
 Les documents, logiciels et illustrations de tiers restent sous leurs

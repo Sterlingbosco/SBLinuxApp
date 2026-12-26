@@ -13,8 +13,9 @@ l'exercice fait travailler et ce qui compte comme réussi.
 **Périmètre.** Ce lot définit le contenu d'un exercice, ses critères, ses messages,
 ses indices et la façon de recommencer. Pour un exercice dans le terminal, `LAB-001`
 définira les commandes, la remise à zéro et la façon de comparer l'état du terminal
-à ces critères. La rédaction des corrections relève de `EDU-002-F04`, et ce que
-déclenche une première réussite, de `EDU-002-F05`.
+à ces critères. La rédaction des corrections relève de
+[EDU-002-F04](EDU-002-correction.md), et ce que déclenche une première réussite, de
+`EDU-002-F05`.
 
 ## Deux familles d'exercices
 
@@ -216,4 +217,4 @@ un lot suivant montre un besoin.
 - **`EDU-002-F05` :** décider si une leçon terminée le reste quand son exercice de
   lecture devient un exercice vérifié. Proposition : oui.
 
-Prochain lot : `EDU-002-F04`, rédaction des corrections.
+Lot suivant : [EDU-002-F04](EDU-002-correction.md), rédaction des corrections.
