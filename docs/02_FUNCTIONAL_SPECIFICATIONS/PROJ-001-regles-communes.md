@@ -279,4 +279,4 @@ ces choix.
 - **`CORE-001` :** mettre un projet en cache en une fois.
 - **Essai sur téléphone :** onglet déchargé par le navigateur, site installé, retour à l'étape.
 
-**Suite :** `EDU-003-F01`, recherche dans le site.
+**Suite :** [EDU-003-F01](EDU-003-recherche.md), recherche dans le site.
