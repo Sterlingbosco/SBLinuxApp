@@ -47,14 +47,16 @@ ni de déploiement Pages.
 | Savoir comment une version sera publiée | [Versions et notes de livraison](docs/02_FUNCTIONAL_SPECIFICATIONS/OSS-001-versions-livraison.md) |
 | Savoir ce que chaque PR doit réussir | [Contrôles d'une PR](docs/02_FUNCTIONAL_SPECIFICATIONS/OPS-001-controles-pr.md) |
 | Relire les contrôles proposés avant publication | [Contenu et bibliothèques](docs/02_FUNCTIONAL_SPECIFICATIONS/OPS-001-contenu-dependances.md) |
+| Comprendre ce qui préparera une autre langue | [Langue et identifiants](docs/02_FUNCTIONAL_SPECIFICATIONS/I18N-001-langue-identite.md) |
 | Travailler sur le dépôt | [Contribution](CONTRIBUTING.md) · [Règles partagées](AGENTS.md) · [Sécurité](SECURITY.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
-**Prochaine tâche :** séparer la langue et les identifiants (`I18N-001-F01`).
+**Prochaine tâche :** définir les niveaux de points (`GAME-002-F01`).
 Restent soumis à validation : le
 [catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`), le
-[format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md) et les
-[contrôles avant publication](docs/02_FUNCTIONAL_SPECIFICATIONS/OPS-001-contenu-dependances.md) (`OPS-001-F03`).
+[format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md), les
+[contrôles avant publication](docs/02_FUNCTIONAL_SPECIFICATIONS/OPS-001-contenu-dependances.md) (`OPS-001-F03`) et la
+[séparation entre langue et identifiants](docs/02_FUNCTIONAL_SPECIFICATIONS/I18N-001-langue-identite.md) (`I18N-001-F01`).
 Avant la mise en ligne, le mainteneur doit lire les lots fusionnés sans relecture humaine (DEC-043),
 choisir le domaine, ouvrir un contact du projet et contacter la Linux Foundation au sujet de
 [« Linux » dans le nom](docs/02_FUNCTIONAL_SPECIFICATIONS/OSS-001-licence-attribution.md).
