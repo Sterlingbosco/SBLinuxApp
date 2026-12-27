@@ -41,9 +41,9 @@ points, 7 leçons à 10 points. Les noms de modules sont provisoires.
 ## Quelle leçon reprendre ?
 
 Le site retient la **dernière leçon ouverte** : celle dont la page a été chargée en
-dernier. Revenir sur un onglet déjà ouvert ne compte pas, ni ouvrir une leçon depuis un projet, ou
-depuis une recherche lancée dans une leçon ou une étape (DEC-026 et DEC-027). Ouvrir une leçon n'est pas une
-réussite. Le site applique la première ligne qui convient :
+dernier. Revenir sur un onglet déjà ouvert ne compte pas. Ouvrir une leçon depuis un projet, depuis
+une définition, depuis une recherche ouverte dans une leçon ou une étape, ou depuis un glossaire
+ouvert dans une leçon, une étape ou la page d'un projet ne compte pas non plus (DEC-026 à DEC-028). Ouvrir une leçon n'est pas une réussite. Le site applique la première ligne qui convient :
 
 | N° | Situation | Proposition |
 | --- | --- | --- |

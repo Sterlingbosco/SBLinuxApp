@@ -1,6 +1,6 @@
 # EDU-003-F02 — Comprendre un mot sans quitter sa leçon
 
-**Proposition à relire · MVP · Must.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
+**Règles acceptées, non développées · MVP · Must.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
 [Cahier §9.2](../Cahier_de_charge.md) · [Recherche](EDU-003-recherche.md) ·
 [Format de leçon](EDU-002-lecon.md) · [Les 59 notions du lancement](EDU-003-notions.md).
 
@@ -195,9 +195,9 @@ d'ouvrir une définition ou un contenu pertinent. Aucun de ces cas n'est encore 
 **Déjà fixé :** glossaire au lancement (audit §2) ; mots équivalents déclarés ici (DEC-027) ;
 notions liées aux leçons par la recherche (DEC-027).
 
-**À arbitrer :**
+**Décidé ensuite (DEC-028) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Définition ouverte sur place, dans la leçon | L'élève garde le fil et son exercice. | Un lien vers la page du glossaire. |
 | Mot actif à sa première apparition seulement | Un texte qui reste lisible. | À chaque apparition. |
@@ -226,12 +226,10 @@ de recherche. Ces avis ne valent pas validation humaine.
   en recevoir.
 - **`EDU-001` :** notions abordées par chaque leçon et chaque projet, lues dans cette liste ;
   contrôles ci-dessus.
-- **`USER-001-F01` :** si ce choix est accepté, ajouter les définitions et le glossaire aux ouvertures
-  qui ne changent pas « Reprendre ».
 - **`CORE-001` :** glossaire mis en cache et remplacé avec le catalogue et la liste de recherche.
 - **`UI-001` :** aspect d'un mot actif et de sa définition ; accès au glossaire.
 - **Relecture humaine :** chaque leçon se comprend sans ouvrir les définitions.
 - **Relecture Linux :** les 59 définitions, avec les sources qui manquent encore.
 - **Essai sur téléphone :** ouverture d'une définition au milieu d'un texte, nouvel onglet.
 
-**Suite :** `EDU-001-F03`, ressources et versions.
+**Suite :** [EDU-001-F03](EDU-001-ressources.md), ressources et versions.

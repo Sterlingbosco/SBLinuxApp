@@ -52,4 +52,5 @@ du lancement, sont décrites dans la [liste des leçons prévues](EDU-001-couver
 **Conclusion de relecture :** recommander plutôt que bloquer permet au
 formateur de partager une leçon avec un lecteur déjà compétent. Le mainteneur
 a retenu ce choix (DEC-007). La suite du parcours est spécifiée dans
-[EDU-002-F01 : format de leçon et témoin](EDU-002-lecon.md).
+[EDU-002-F01 : format de leçon et témoin](EDU-002-lecon.md). Les documents cités par les leçons
+sont décrits dans [EDU-001-F03 : ressources et versions](EDU-001-ressources.md).
