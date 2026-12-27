@@ -306,7 +306,7 @@ humaine.
   prévient qu'une personne, celle qui a créé, modifié en dernier ou réactivé la
   [planification](https://docs.github.com/en/actions/concepts/workflows-and-actions/notifications-for-workflow-runs) :
   ce doit être le mainteneur désigné.
-- **`OSS-001-F01` :** modèle de crédit d'un élément repris, licences acceptées, courte citation,
+- **`OSS-001-F01`,** traité (DEC-042) : modèle de crédit d'un élément repris, licences acceptées, courte citation,
   messages affichés par un outil, mentions de marques, dont l'usage de « Linux » dans le nom du projet.
 - **`UI-001` :** aspect d'un lien externe ; accès à « Ressources ».
 - **Architecture (DEC-003) :** aucun contenu externe chargé ; adresse d'origine non transmise.
