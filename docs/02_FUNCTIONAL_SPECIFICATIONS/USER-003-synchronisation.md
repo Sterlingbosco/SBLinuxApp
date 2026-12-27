@@ -114,7 +114,7 @@ action :
 | Site plus ancien que les données du compte | « Mettez le site à jour pour recevoir votre progression. » Rien n'est envoyé ni reçu entre-temps ; vos essais continuent d'être enregistrés sur cet appareil. |
 | Essai de quiz contradictoire | Seul cet essai est mis de côté, ses deux versions gardées sur l'appareil ; le reste est réuni. « Un essai de quiz existe en deux versions. Garder celle du compte ou celle de cet appareil ? » Aucune réussite n'est retirée. La version non choisie reste sur l'appareil et dans l'export, marquée « écartée » ; elle ne compte pas. Le choix vaut pour tous les appareils. |
 | Appareil plein, ou résultat trop gros | Règles de `USER-001-F02` ; rien n'est retiré du serveur, et la page l'explique. |
-| Service qui ferme définitivement | Annonce au moins 90 jours avant, export proposé ; les données de l'appareil restent. |
+| Service qui ferme définitivement | Annonce au moins 90 jours avant, sauf urgence de sécurité (`OPS-001-F04`) ; export proposé ; les données de l'appareil restent. |
 
 L'envoi se fait pendant que le site est ouvert. Il n'est pas promis en arrière-plan : tous les navigateurs ne le
 permettent pas.

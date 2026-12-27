@@ -28,7 +28,7 @@ ni de déploiement Pages.
 | Savoir ce qui rapporte des points | [Barème](docs/02_FUNCTIONAL_SPECIFICATIONS/GAME-001-bareme.md) · [Gagner ses points une seule fois](docs/02_FUNCTIONAL_SPECIFICATIONS/GAME-001-attribution.md) · [Badges](docs/02_FUNCTIONAL_SPECIFICATIONS/GAME-001-badges.md) |
 | Voir ce qui est prévu après le lancement | [Niveaux](docs/02_FUNCTIONAL_SPECIFICATIONS/GAME-002-niveaux.md) · [Défis](docs/02_FUNCTIONAL_SPECIFICATIONS/GAME-002-defis.md) · [Régularité](docs/02_FUNCTIONAL_SPECIFICATIONS/GAME-003-regularite.md) · [Notes et favoris](docs/02_FUNCTIONAL_SPECIFICATIONS/USER-002-notes-favoris.md) · [Révisions](docs/02_FUNCTIONAL_SPECIFICATIONS/USER-002-historique-revisions.md) · [Progression détaillée](docs/02_FUNCTIONAL_SPECIFICATIONS/USER-002-progression-detaillee.md) |
 | Voir les laboratoires avancés prévus | [Noyau](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-003-noyau.md) · [Pilotes](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-003-pilotes.md) · [Réseau](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-003-reseau.md) · [Où pratiquer ?](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-003-comparaison.md) · [Compilation réelle](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-003-compilation.md) |
-| Voir ce qu'un service distant demanderait | [Compte](docs/02_FUNCTIONAL_SPECIFICATIONS/USER-003-compte.md) · [Synchronisation](docs/02_FUNCTIONAL_SPECIFICATIONS/USER-003-synchronisation.md) |
+| Voir ce qu'un service distant demanderait | [Compte](docs/02_FUNCTIONAL_SPECIFICATIONS/USER-003-compte.md) · [Synchronisation](docs/02_FUNCTIONAL_SPECIFICATIONS/USER-003-synchronisation.md) · [Exploitation](docs/02_FUNCTIONAL_SPECIFICATIONS/OPS-001-exploitation.md) |
 | Découvrir les projets guidés | [Projet 1 : découvrir un système Linux embarqué](docs/02_FUNCTIONAL_SPECIFICATIONS/PROJ-001-decouverte-systeme.md) · [Projet 2 : décrire le matériel d'un boîtier](docs/02_FUNCTIONAL_SPECIFICATIONS/PROJ-001-device-tree.md) · [Règles communes](docs/02_FUNCTIONAL_SPECIFICATIONS/PROJ-001-regles-communes.md) |
 | Chercher un cours ou comprendre un mot | [Règles de la recherche](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-003-recherche.md) · [Règles du glossaire](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-003-glossaire.md) · [Les 59 notions](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-003-notions.md) |
 | Trouver la documentation officielle, dans la bonne version | [Ressources et versions](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-ressources.md) |
@@ -54,7 +54,7 @@ ni de déploiement Pages.
 | Travailler sur le dépôt | [Contribution](CONTRIBUTING.md) · [Règles partagées](AGENTS.md) · [Sécurité](SECURITY.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
-**Prochaine tâche :** définir l'exploitation d'un service distant (`OPS-001-F04`).
+**Prochaine tâche :** définir la traduction (`I18N-001-F02`).
 Restent soumis à validation : le
 [catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`), le
 [format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md), les

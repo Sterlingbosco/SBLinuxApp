@@ -2,7 +2,7 @@
 
 **Proposition à relire, non développée · après le lancement.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier
 §§10.4 et 10.5](../Cahier_de_charge.md) · [Synchronisation](USER-003-synchronisation.md) ·
-[Sauvegarde](USER-001-sauvegarde-locale.md) · Exploitation (`OPS-001-F04`).
+[Sauvegarde](USER-001-sauvegarde-locale.md) · [Exploitation](OPS-001-exploitation.md).
 
 **USER-003-US01.** En tant qu'apprenant, je veux créer un compte si j'utilise plusieurs appareils, pour y retrouver
 ma progression, et pouvoir le supprimer facilement.
