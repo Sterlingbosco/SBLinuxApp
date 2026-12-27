@@ -1,8 +1,8 @@
 # UI-001-F02 — Utiliser les commandes et retrouver le focus
 
-**Proposition à relire, non développée · MVP · Must.**
+**Règles acceptées, non développées · MVP · Must.**
 [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier §§5.2, 5.3 et 10.8](../Cahier_de_charge.md) ·
-[Décisions](../00_PROJECT_AUDIT.md) · [Navigation proposée](UI-001-navigation.md).
+[Décisions](../00_PROJECT_AUDIT.md) · [Navigation](UI-001-navigation.md).
 
 **UI-001-US02.** En tant qu'apprenant au clavier, au toucher ou avec un lecteur d'écran,
 je veux reconnaître ce que fait chaque commande et retrouver ma place après une action,
@@ -17,8 +17,8 @@ les contrôles, saisir, vérifier, ouvrir une aide ou une confirmation, agrandir
 état de l'action, règles de focus du domaine et préférences USER-001.
 
 **Périmètre.** Contrats des contrôles, cartes de modules, panneaux, confirmations et focus.
-Les choix UI-001-F01 et CORE-001-F03/F04 restent proposés : leurs composants sont décrits
-conditionnellement, sans validation implicite. Pas de bibliothèque de widgets, palette,
+La navigation suit UI-001-F01 (DEC-034) ; le hors-ligne et la mise à jour, CORE-001-F03/F04
+(DEC-032, DEC-033). Pas de bibliothèque de widgets, palette,
 police ou framework choisi, pas de code applicatif. UI-001-F03 précisera les états d'erreur ;
 F04 les illustrations. Les critères et effets des opérations métier ne changent pas.
 
@@ -112,10 +112,11 @@ définition et d'Affichage restent distincts, même si leur présentation est co
 ### Confirmer sans faire perdre sa place
 
 - Ouvrir uniquement dans les cas prévus par le domaine : recommencer avec un travail
-  à perdre, révéler un corrigé avant réussite, effacer la progression ; mise à jour si F04 retenu.
+  à perdre, effacer la progression, repartir de zéro quand les données sont illisibles, mettre à
+  jour (CORE-001-F04). Le corrigé n'en demande pas : son bouton annonce qu'il termine l'essai (EDU-002-F02 et F03).
 - Afficher titre, conséquences et actions complètes. Focus sur le choix qui conserve
-  le travail ou les acquis ; libellés du domaine, par exemple « Garder mon travail »
-  ou « Garder ma progression », pas des réponses ambiguës « Oui » et « Non ».
+  le travail ou les acquis ; libellés du domaine, par exemple « Garder mon travail »,
+  « Garder ma progression » ou « Garder les données », pas des réponses ambiguës « Oui » et « Non ».
 - Tab et Maj+Tab restent dans la fenêtre. Lecture libre, clavier et toucher n'atteignent
   pas le fond. Une seule confirmation applicative à la fois ; un clic à côté ne ferme
   ni ne confirme cette fenêtre.
@@ -134,7 +135,7 @@ reste à vérifier avec les navigateurs retenus, pas à supposer accessible par 
 
 ## Cartes de modules et espace disponible
 
-**Proposition simple pour le plan.** Un module est un groupe ouvert : titre, chapitres
+**Dans le plan.** Un module est un groupe ouvert : titre, chapitres
 et liens de leçons publiées dans l'ordre du catalogue. La carte est un contenant, pas un
 bouton géant qui entoure d'autres liens. Pas de nouvelle page de module ni d'accordéon
 à ouvrir avant de trouver la première leçon. Le passage de module reste adressable selon F01.
@@ -148,7 +149,7 @@ Sur mobile, les cartes et actions se suivent verticalement ; sur grand écran, l
 présentation ne change pas l'ordre de lecture. Titres et libellés longs passent à la ligne.
 Les boutons ne sont pas des cases à hauteur fixe qui coupent leur texte en « Très grande ».
 
-**Cibles proposées.** Viser au moins **44 × 44 pixels CSS de zone active** pour les
+**Cibles.** Viser au moins **44 × 44 pixels CSS de zone active** pour les
 commandes et choix hors d'une phrase, en gardant l'étiquette touchable avec le contrôle.
 C'est un choix de confort, plus exigeant que le minimum 24 × 24 de WCAG 2.5.8 et ses
 exceptions. Les renvois au glossaire et liens dans une phrase restent dans la ligne :
@@ -194,8 +195,8 @@ noter navigateur, appareil, taille, zoom, préférences et jeu de données.
 | UI-001-T07 | TEST-UI-001-20 | Terminal avec brouillon et deux commandes → envoyer par Entrée puis par bouton, rappeler, compléter, Tab → positions définies par LAB-001, pas de complétion sur Tab ni d'annonce double ; le quiz voisin garde ses réponses. |
 | UI-001-T07 | TEST-UI-001-21 | Import : annuler le sélecteur, puis lire un fichier lentement en restant sur le bouton ; refaire en déplaçant le focus pendant la lecture → retour sans message au bouton, puis titre du résumé, puis annonce sans vol de focus. Résumé dans la page ; double appui ne confirme pas un nouveau résumé. |
 | UI-001-T07 | TEST-UI-001-22 | Réussite non enregistrée, bouton Réessayer focalisé → succès : focus sur Enregistré ; échec : bouton. Autre essai, effacement ailleurs : message si le bouton avait le focus, sinon annonce au retour sans déplacement ; aucune résurrection de résultat. |
-| UI-001-T08 : distinguer panneaux et confirmations | TEST-UI-001-23 | Travail en cours → ouvrir Menu, Affichage puis définition dans trois essais → focus conservé pour les deux premiers, sur la notion pour la troisième ; Tab peut sortir, Échap limité à son panneau, fermeture vers la commande ; travail conservé. |
-| UI-001-T08 | TEST-UI-001-24 | Travail terminal à perdre puis effacement de progression → ouvrir les confirmations respectives → choix sûr initial, conséquences lues une fois, fond inaccessible aux trois modes d'entrée, Tab contenu, clic extérieur sans effet. Échap puis Retour : annulation vers le déclencheur, rien effacé. |
+| UI-001-T08 : distinguer panneaux et confirmations | TEST-UI-001-23 | Travail en cours → ouvrir Menu, Affichage puis définition dans trois essais → focus conservé pour les deux premiers, sur la notion pour la troisième ; Tab peut sortir, Échap limité à son panneau, fermeture vers la commande ; travail conservé. Affichage fermé : son bouton et le passage lu sont visibles ensemble. |
+| UI-001-T08 | TEST-UI-001-24 | Travail terminal à perdre puis effacement de progression → ouvrir les confirmations respectives → choix sûr initial, conséquences lues une fois, fond inaccessible aux trois modes d'entrée, Tab contenu, clic extérieur sans effet. Échap puis Retour : annulation vers le déclencheur, rien effacé. Même contrôle pour « Repartir de zéro » avec des données illisibles : focus sur « Garder les données ». |
 | UI-001-T08 | TEST-UI-001-25 | Confirmer un recommencement puis un effacement, avec refus injecté dans deux autres essais → consigne, titre d'accueil ou message métier selon le résultat, aucun focus sur un bouton disparu. Exporter d'abord depuis l'effacement garde la confirmation ouverte et n'efface rien. |
 | UI-001-T09 : présenter les modules et les grands contenus | TEST-UI-001-26 | Plan avec module de plusieurs chapitres, brouillon et progression inaccessible → cartes ouvertes, ordre publié, vraies destinations de leçons, pas de lien global englobant ni de page module inventée ; nombre publié distinct d'un faux total de réussites à zéro. |
 | UI-001-T09 | TEST-UI-001-27 | 360 px « Très grande », puis reflow 320 CSS px et zoom 400 %, noms longs, code et tableau larges → cartes/commandes passent à la ligne, pas de débordement de page, cadres larges parcourus au clavier et au toucher, Tab en sort. Clavier virtuel ouvert : champ et action non recouverts. |
@@ -204,14 +205,16 @@ noter navigateur, appareil, taille, zoom, préférences et jeu de données.
 | UI-001-T10 | TEST-UI-001-30 | Valeur contenant des balises dans un message de recherche, une erreur et une donnée importée inconnue → affichage comme texte, aucune interprétation ni lien arbitraire. Labels et messages restent associés aux bons contrôles après agrandissement et recomposition. |
 | UI-001-T10 | TEST-UI-001-31 | Depuis un plan sur téléphone 360 px au clavier et lecteur d'écran → ouvrir une leçon, finir un quiz, lire l'explication et recommencer ; refaire avec texte agrandi, espacements utilisateur, zoom et animations réduites → tâches possibles, lecture/focus visibles et cohérents, pas de saut d'activité ni mouvement imposé. |
 
-## Décisions et choix proposés
+## Décisions
 
 **Déjà fixé :** objectifs UI du MVP et WCAG 2.2 AA comme référence ; formes de questions,
 corrections et focus EDU-002 (DEC-010 à DEC-012), terminal et recommencement (DEC-016),
 acquis et import (DEC-018 et DEC-019), Affichage (DEC-020), glossaire (DEC-028), pages et
-passages (DEC-030). Les regroupements de UI-001-F01 et cycles CORE-F03/F04 restent ouverts.
+passages (DEC-030), hors-ligne et mise à jour (DEC-032, DEC-033), navigation (DEC-034).
 
-| Choix proposé | Pourquoi | Autre possibilité |
+**Accepté ensuite (DEC-035) :**
+
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Contrôles natifs et groupes nommés, sans widgets maison pour les réponses | Réutiliser clavier et aide technique, garder les nombres acceptés par la formation. | Champs et sélecteurs entièrement personnalisés. |
 | Focus commun documenté par action métier, pas une destination unique | Préserver les contrats de score, bilan, import et terminal déjà fixés. | Un retour systématique au bouton ou au titre de page. |
@@ -219,6 +222,10 @@ passages (DEC-030). Les regroupements de UI-001-F01 et cycles CORE-F03/F04 reste
 | Retours persistants, textuels et annoncés une seule fois | Apprendre de l'erreur sans chercher un message disparu ni subir deux lectures. | Notifications fugitives ou seulement colorées. |
 | Présentations cohérentes, mécaniques distinctes pour panneau, définition et confirmation | Ne pas enfermer le clavier dans Affichage ou transformer l'import en fenêtre. | Une fenêtre générique pour toutes les actions. |
 | Cartes de modules ouvertes dans le plan, liens explicites | Lecture et ordre évidents sur petit écran, pas de contrôles imbriqués. | Module entier cliquable ou replié derrière un accordéon. |
+
+**À arbitrer :** « Recommencer » dans un exercice sans terminal, question laissée ouverte par
+[LAB-001-F05](LAB-001-reinitialisation.md). Proposition : même confirmation qu'au terminal, seulement
+si une réponse a été modifiée. Autre possibilité : recommencer sans confirmation, comme au quiz.
 
 ## Revue et passation
 
@@ -228,8 +235,12 @@ Quatre relectures en lecture seule ont croisé les mandats `ela-accessibilite` /
 `ela-recette` / `ela-catalogue`. Aucun point bloquant n'a été relevé.
 Elles ont fait lever deux ambiguïtés dans les textes amont : l'accord d'import reste
 dans la page, et le focus sur son résumé respecte la condition de lecture longue lorsque
-l'élève est passé à un autre contrôle. Ni ces avis ni les choix proposés ne valent validation
-humaine ou preuve d'accessibilité réelle.
+l'élève est passé à un autre contrôle. Le mainteneur a ensuite accepté
+les choix ci-dessus (DEC-035). Ni ces avis ni cet accord ne valent preuve d'accessibilité réelle.
+
+**Relecture de cohérence du 27 décembre 2026,** avant publication : `ela-exigences` et `ela-accessibilite`.
+Corrigé : pas de
+confirmation avant un corrigé, « Repartir de zéro » ajouté.
 
 - **DEC-003 / réalisation :** vérifier d'abord les contrôles natifs et leurs limites sur la
   matrice retenue ; aucune dépendance d'interface n'est justifiée par ce seul inventaire.
@@ -242,7 +253,7 @@ humaine ou preuve d'accessibilité réelle.
 - **`UI-001-F04` :** alternatives des illustrations et mouvements, sans reporter l'application
   des préférences d'animations réduites déjà acceptées.
 
-**Suite :** arbitrer les composants et la navigation, puis `UI-001-F03`, états vides et erreurs.
+**Suite :** `UI-001-F03`, états vides et erreurs.
 
 ## Sources de conception
 
@@ -252,7 +263,7 @@ Documentation consultée le 27 décembre 2026 ; aucune mesure ou recette produit
   et [contraste non textuel](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast) :
   seuils et exceptions, pas de palette prédéterminée.
 - [WAI, taille minimale des cibles](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum) :
-  minimum AA de 24 pixels et exceptions ; les 44 pixels restent notre proposition de confort.
+  minimum AA de 24 pixels et exceptions ; les 44 pixels sont notre choix de confort.
 - [WAI, fenêtres modales](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/) :
   choix initial, fond inaccessible et retour du focus ; un exemple n'est pas un composant certifié.
 - [WAI, reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow) et

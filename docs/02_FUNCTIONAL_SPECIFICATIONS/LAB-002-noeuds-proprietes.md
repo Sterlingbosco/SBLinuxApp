@@ -1,8 +1,8 @@
 # LAB-002-F02 — Lire les nœuds et propriétés d'un Device Tree
 
-**Proposition à relire, non développée · illustration du MVP.**
+**Règles acceptées, non développées · illustration du MVP.**
 [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier §§5.4 et 7](../Cahier_de_charge.md) ·
-[Décisions](../00_PROJECT_AUDIT.md) · [Illustrations proposées](UI-001-illustrations-mouvement.md).
+[Décisions](../00_PROJECT_AUDIT.md) · [Illustrations](UI-001-illustrations-mouvement.md).
 
 **LAB-002-US02.** En tant que débutant, je veux retrouver dans un extrait DTS le nœud,
 son parent et ses propriétés, pour expliquer les valeurs sans confondre nom, adresse et référence.
@@ -19,7 +19,7 @@ textes et figures fixes ; contexte explicite du fichier montré.
 **Périmètre.** Lecture documentaire, pas éditeur, parseur de DTS arbitraire, compilateur ou
 validateur de schémas. Aucun noyau ni périphérique ne sont exécutés. Aucun champ de code,
 fichier importé ou bouton « Valider le DTS » ajouté. Les images et l'interface restent à produire.
-Les propositions UI-001 et CORE-001-F03/F04 restent ouvertes.
+L'interface, le hors-ligne et la mise à jour suivent DEC-032 à DEC-037.
 
 ## Réutiliser la carte du projet, sans changer son évaluation
 
@@ -162,13 +162,13 @@ annonce un nombre pour l'adresse et un pour la taille : `0x10020000`, puis `0x10
 
 Il n'y a ni réponse à enregistrer, ni score, ni bouton « Vérifier » pour cette lecture.
 
-**Représentation proposée.** Extrait, liste de parenté et explications visibles ensemble
+**Représentation.** Extrait, liste de parenté et explications visibles ensemble
 dans l'ordre de lecture de la page ; seule la réponse à la question de lecture est à ouvrir.
 Tout reste fixe, que les animations soient autorisées ou
 réduites ; pas de chronologie artificielle, de panoramique ou de glisser-déposer.
 Pas de rôle ARIA `tree` ni de widget de sélection pour cette petite illustration : une liste
-imbriquée et des titres suffisent. Les propositions [UI-001-F04](UI-001-illustrations-mouvement.md)
-restent le contrat de référence à arbitrer, sans ajouter de bibliothèque.
+imbriquée et des titres suffisent. [UI-001-F04](UI-001-illustrations-mouvement.md) (DEC-037)
+reste le contrat de référence, sans ajouter de bibliothèque.
 
 Les noms, valeurs et relations sont lisibles sans couleur ni image. À 360 px en « Très grande »,
 les explications passent à la ligne ; le code peut défiler dans son cadre nommé, au toucher et
@@ -207,8 +207,8 @@ limite pas à une liste de mots et ne répète pas intégralement une longue lé
 | Image refusée ou absente | Source, parenté et explication complète restent lisibles ; réessai d'illustration proposé selon UI-001-F04, pas rechargement de l'activité. |
 | Script d'illustration indisponible | Les listes et le texte restent compréhensibles ; aucune promesse de quiz ou terminal fonctionnant sans script. |
 | Progression inaccessible ou préférence non enregistrée | Lecture indépendante ; appliquer USER-001 sans effacer les acquis ou le travail pour réparer un rendu. |
-| Hors connexion | Si CORE-001-F03 est retenu, textes et images nécessaires font partie de la leçon ou du projet qui les contient. Un élément manquant n'est pas masqué par une fausse annonce de complétude. |
-| Version de figure différente de sa source | Ne pas les assembler silencieusement. Les cycles CORE-001-F03/F04 restent proposés, et la disponibilité se constate dans le contexte courant. |
+| Hors connexion | Selon CORE-001-F03, textes et images nécessaires font partie de la leçon ou du projet qui les contient. Un élément manquant n'est pas masqué par une fausse annonce de complétude. |
+| Version de figure différente de sa source | Ne pas les assembler silencieusement. Suivre CORE-001-F03/F04 ; la disponibilité se constate dans le contexte courant. |
 | Source éditoriale incomplète ou discordante | Nommer l'extrait et le contexte manquant avant publication ; pas d'adresse, parenté ou résultat de compilation inventé pour compléter le dessin. |
 | Demande de saisie ou import libre de DTS | Hors périmètre, pas une tentative incorrecte de l'apprenant. Ne pas présenter une comparaison pédagogique comme `dtc` ou `dt-validate`. |
 
@@ -237,19 +237,21 @@ vérifier séparément chaque configuration, pas conclure pour toute une matrice
 | LAB-002-T08 | TEST-LAB-002-20 | Exercice voisin saisi → lire ou copier manuellement l'extrait, ouvrir/fermer Affichage → réponse et passage conservés ; aucun résultat, projet, XP, badge ou Reprendre modifié par la lecture seule, aucune sélection ajoutée à l'export. |
 | LAB-002-T09 : lire sans image ou geste exclusif | TEST-LAB-002-21 | Clavier/lecteur d'écran et toucher, 360 px Très grande, puis 320 CSS px/zoom et autres largeurs → parenté et valeurs comprises sans couleur, listes lisibles, code dans son cadre nommé, Tab libre ; aucun widget d'arbre piégeant les flèches ou le focus. Lecture de la ponctuation activée → `i2c0:`, `&i2c0`, `<50>` et `<0x50>` distingués à l'écoute ; niveau et parent compris pour chaque élément. Animations autorisées → figure toujours fixe. |
 | LAB-002-T09 | TEST-LAB-002-22 | Images puis script indisponibles → lire texte/source, réessayer l'image → même sens, contexte et travail conservés, pas de rechargement ni de blocage de la leçon ou de promesse d'évaluation sans script. |
-| LAB-002-T10 : contrôler les ressources publiées | TEST-LAB-002-23 | Si CORE-001-F03/F04 retenus, image nécessaire manquante ou source d'une autre version → pas de complétude ni de mélange silencieux, texte disponible conservé, acquis intacts ; pas de transfert supposé entre navigateur et application. |
+| LAB-002-T10 : contrôler les ressources publiées | TEST-LAB-002-23 | Hors connexion ou mise à jour (CORE-001-F03/F04), image nécessaire manquante ou source d'une autre version → pas de complétude ni de mélange silencieux, texte disponible conservé, acquis intacts ; pas de transfert supposé entre navigateur et application. |
 | LAB-002-T10 | TEST-LAB-002-24 | Image sans description, propriété déplacée sous un mauvais parent ou contexte éditorial coupé → revue de publication → défaut et source nommés avant publication, sans inventer des données ; contrôle de présence distinct de la relecture technique humaine. |
 | LAB-002-T10 | TEST-LAB-002-25 | Lecture de l'extrait abrégé puis demande d'y importer un DTS libre → limite explicite, aucun parseur/compilateur ou média actif ; fragment non annoncé comme fichier complet, schéma validé ou carte démarrable. |
 | LAB-002-T10 | TEST-LAB-002-26 | Leçons encore planifiées/brouillons → intégrer l'illustration au futur catalogue → pas de route `/soc/...` inventée pour le site ni de lien vers un brouillon ; sources, version et droits conservés, aucun média externe chargé automatiquement. |
 
-## Décisions et choix proposés
+## Décisions
 
 **Déjà fixé :** illustrations LAB-002 au lancement (audit §2), sans compilation annoncée (DEC-002), leçons prévues (DEC-006),
 prérequis conseillés (DEC-007), exercices séparés de la consultation, contexte des fichiers
 initiaux du projet, préférences (DEC-020) et références versionnées (DEC-029).
-Les propositions UI et CORE restent ouvertes.
+Hors-ligne, mise à jour et interface (DEC-032 à DEC-037).
 
-| Choix proposé | Pourquoi | Autre possibilité |
+**Accepté ensuite (DEC-039) :**
+
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Extraits initiaux de la carte existante, explicitement abrégés | Éviter un second modèle ou une fausse recette matérielle. Limite : un élève qui a lu la leçon y a déjà vu une partie des réponses de l'étape 1, dont l'état de `uart0` et de `i2c0`. La valeur `"okay"` et l'alias de la console, utiles aux étapes 3 et 4, sont déjà visibles dans les fichiers du projet. | Inventer une carte différente ou afficher le corrigé comme exemple par défaut. |
 | Petite hiérarchie fixe, source et descriptions visibles | Lecture complète au clavier, sans moteur d'analyse ou widget spécialisé. | Explorateur dynamique de DTS arbitraires. |
@@ -278,6 +280,7 @@ documentairement, sans compilation.
 - ouverture en nouvel onglet, focus et lecture de la ponctuation précisés.
 
 Contre-relecture par `ela-device-tree` et `ela-exigences` : points levés, derniers textes repris.
+Le mainteneur a ensuite accepté les choix ci-dessus (DEC-039).
 
 Ces avis ne remplacent pas la relecture humaine des illustrations, l'essai avec un débutant ou les
 vérifications des fichiers complets.
@@ -293,8 +296,7 @@ vérifications des fichiers complets.
 - **CORE / OPS :** textes et figures de même version, ressources nécessaires complètes,
   sources et licences maintenues ; aucun choix d'architecture tranché par ce dessin.
 
-**Suite :** arbitrer ce contrat et les propositions UI/CORE, puis `LAB-002-F03`,
-lien matériel/noyau illustré.
+**Suite :** `LAB-002-F03`, lien matériel/noyau illustré.
 
 ## Sources de conception
 

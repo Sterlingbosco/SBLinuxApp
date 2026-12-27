@@ -1,9 +1,9 @@
 # CORE-001-F04 — Recevoir une mise à jour sans perdre ses acquis
 
-**Proposition à relire, non développée · MVP · Must.**
+**Règles acceptées, non développées · MVP · Must.**
 [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier §9.5](../Cahier_de_charge.md) ·
 [Décisions](../00_PROJECT_AUDIT.md) · [Adresses](CORE-001-adresses.md) ·
-[Cache proposé](CORE-001-cache.md).
+[Cache](CORE-001-cache.md).
 
 **CORE-001-US04.** En tant qu'apprenant qui retrouve une correction du site, je veux
 choisir quand recharger ma page et comprendre quoi faire si la nouvelle version ne
@@ -19,8 +19,7 @@ peuvent être indisponibles indépendamment.
 **Périmètre.** Préparation et activation d'une version, pages anciennes encore ouvertes,
 échec d'ouverture et retrait des fichiers devenus inutiles. Le format et la conversion
 des acquis restent ceux de [USER-001-F02](USER-001-sauvegarde-locale.md).
-Les six choix de F03 ne sont pas acceptés par ce document : les règles qui s'appuient sur
-son socle et ses unités restent conditionnelles à leur validation. Aucun code, format
+Le socle et les unités sont ceux de F03 (DEC-032). Aucun code, format
 de fichier ou outil PWA n'est choisi ; DEC-003 et le domaine restent ouverts.
 
 ## Exemple : finir le quiz avant de changer de version
@@ -56,7 +55,7 @@ La recherche d'une mise à jour peut accompagner une ouverture en ligne ; pas de
 externe ni de compte. Aucune vérification périodique permanente n'est exigée. Une coupure
 ou l'absence de nouvelle version ne devient pas une erreur de cours.
 
-**Conditions proposées pour annoncer « prête » :**
+**Conditions pour annoncer « prête » :**
 
 - Le socle candidat est complet et cohérent : catalogue, recherche, glossaire, fiches,
   navigation et accès d'accueil nécessaires, dans la même version. Il inclut les fichiers
@@ -84,7 +83,7 @@ de progression refusé.
 
 ## Choisir le rechargement
 
-L'information est non modale, accessible depuis la page sans recouvrir le terminal ou les
+L'information est non modale, placée au début du contenu, accessible depuis la page sans recouvrir le terminal ou les
 commandes. L'apparition d'une version prête ne déplace ni le focus ni le passage lu.
 
 Sur « Ouvrir la nouvelle version », confirmation selon les règles communes de focus :
@@ -115,6 +114,11 @@ ancienne à préserver, un prochain démarrage peut utiliser une version prête 
 une confirmation pour un essai qui n'existe plus. Cela n'autorise jamais un rechargement
 imposé d'une page encore ouverte. Les événements de fermeture ne suffisent pas à prouver
 que toutes les pages sont terminées.
+
+**Avec du réseau, avant l'activation.** Une page non gardée s'ouvre dans sa version publiée, entière,
+sans fichier d'une autre version. Une adresse inconnue du catalogue actif est demandée au site publié
+avant toute explication. Un retrait publié est expliqué si le site répond, même si le catalogue actif
+l'ignore. Rien de cela n'active la candidate ni ne déclare l'unité « Disponible sans connexion ».
 
 Le site ne promet pas de protéger un essai si l'utilisateur ferme le navigateur, recharge
 avec ses commandes natives ou si le système arrête l'application. F01 et EDU-002 s'appliquent ;
@@ -156,7 +160,7 @@ Un rechargement proposé suit toujours l'avertissement de perte du travail tempo
 | Activation refusée avant le rechargement | « La mise à jour n'a pas pu être appliquée. Vous pouvez rester ici et réessayer. » Pas de remise au départ de l'essai. |
 | Nouvelle version activée mais page qui ne démarre pas après rechargement | Si le site peut encore répondre : « Le site n'a pas pu démarrer après la mise à jour. Réessayez sans effacer les données du site. », avec « Réessayer l'ouverture ». Pas de boucle automatique. |
 | Plus aucun fichier permettant au site de répondre | Erreur du navigateur, notamment sans réseau. Ne pas promettre un écran de secours qu'il ne peut pas fournir. |
-| Ancienne page et données saines d'un format plus récent | Suivre USER-001 : rechargement conseillé, reconnexion si nécessaire, pas de proposition de suppression ou de réparation des données. |
+| Ancienne page et données saines d'un format plus récent | Suivre USER-001 : rechargement conseillé, reconnexion si nécessaire, pas de proposition de suppression ou de réparation des données. Avec du réseau, ce rechargement ouvre la version publiée, pas celle du cache, même si la candidate n'est pas prête. Sans réseau, les cours gardés restent lisibles ; les acquis, intacts, attendent la reconnexion. |
 
 Le message de démarrage, s'il peut être fourni, ne doit pas dépendre uniquement du composant
 qui vient d'échouer. Il reste à l'adresse demandée, lisible et actionnable sans page blanche.
@@ -222,25 +226,28 @@ Reprendre la matrice F02 et les cas F03 concernés.
 | CORE-001-T16 : conserver les essais en cours | TEST-CORE-001-40 | Deux onglets au même format de données ; quiz, exercice puis étape commencés en version 1 dans A → activer 2 dans B → A non rechargé, critères et notation 1, résultat identifié en version 1. Nouvelle ouverture : version 2 ; production du projet reconstruite avec cette version, pas la version de l'acquis ancien. |
 | CORE-001-T16 | TEST-CORE-001-41 | Page 1 ouverte, ancienne ressource retirée du serveur après publication → la demander : version 1 gardée servie. Retirer aussi ce fichier du cache pour l'essai → chargement impossible expliqué, travail intact ; aucun fichier 2 incompatible substitué et aucune réussite fondée sur un critère absent. |
 | CORE-001-T15 | TEST-CORE-001-42 | Ancienne recherche affichée ; activer un catalogue qui retire L et rend une autre leçon terminée → lien ancien vers L : retrait expliqué, texte ancien non ouvert. Tableau de bord ouvert sans relire l'autre leçon : conditions recalculées, acquis et points une seule fois ; écriture refusée : pas de faux gain. |
-| CORE-001-T16 | TEST-CORE-001-43 | Page A ancienne, page B convertit les données → A découvre le nouveau format à l'ouverture puis, autre essai, lors d'une écriture → messages USER-001 distincts, aucune écriture, faux zéro ou effacement proposé ; aucun rechargement automatique. |
+| CORE-001-T16 | TEST-CORE-001-43 | Page A ancienne, page B convertit les données → A découvre le nouveau format à l'ouverture puis, autre essai, lors d'une écriture → messages USER-001 distincts, aucune écriture, faux zéro ou effacement proposé ; aucun rechargement automatique. Version 1 active en cache, acquis déjà convertis → recharger avec réseau → version publiée, acquis affichés ; sans réseau → message de reconnexion, données identiques. |
 | CORE-001-T16 | TEST-CORE-001-44 | Page A compatible avec réussite non enregistrée, conversion d'abord refusée puis faite par B → réessayer dans A → même tentative ajoutée une seule fois, pas de seconde conversion. Refaire avec effacement dans B avant le réessai : A ne réintroduit pas l'ancienne réussite. |
 | CORE-001-T15 | TEST-CORE-001-45 | A garde une confirmation pour 2 ; B active 3 → confirmer dans A : pas de retour en 2. Autre essai : un onglet finit de garder une unité 1 pendant la préparation 2 → la dernière vérification exige aussi sa version attendue avant bascule, pas de perte de disponibilité. |
-| CORE-001-T18 : nettoyer sans interruption | TEST-CORE-001-46 | Page ancienne encore ouverte ou suspendue, caches témoins d'un autre projet, acquis et préférences → demander le nettoyage → ressources encore nécessaires ou d'usage incertain gardées, aucun délai ne force leur retrait. Usage terminé établi : seuls nos fichiers obsolètes retirés, témoins et acquis inchangés. |
+| CORE-001-T18 : nettoyer sans interruption | TEST-CORE-001-46 | Page ancienne encore ouverte ou suspendue, caches témoins d'un autre projet, acquis et préférences → demander le nettoyage → ressources encore nécessaires ou d'usage incertain gardées, aucun délai ne force leur retrait. Navigateur entièrement fermé puis rouvert, aucune ancienne page restaurée : seuls nos fichiers obsolètes retirés, témoins et acquis inchangés. |
 | CORE-001-T17 : récupérer après échec | TEST-CORE-001-47 | Nouvelle version activée, anciens fichiers nettoyés selon les règles ; données déjà converties par un autre onglet → provoquer un échec du composant principal au démarrage → fichiers de secours actifs toujours gardés, écran d'échec actionnable, réessai borné à l'ouverture ; aucun retour automatique à l'ancien code ni restauration d'acquis anciens. Autre essai, fichiers de secours supprimés par le navigateur et réseau coupé : erreur du navigateur. |
 | CORE-001-T17 | TEST-CORE-001-48 | Candidate annoncée prête, confirmation ouverte → retirer un de ses fichiers nécessaires avant de confirmer → pas d'activation ni de rechargement, préparation expliquée et réessayable, essai initial intact. Activation refusée malgré fichiers présents : même conservation du travail. |
 | CORE-001-T17 | TEST-CORE-001-49 | Onglet et application à stockages distincts, chacun avec une réussite créée dans son contexte → mettre l'application à jour, fermer et rouvrir sans réseau → sa version et son seul acquis présents ; aucune mise à jour ou progression supposée transférée depuis l'onglet. |
 | CORE-001-T15 | TEST-CORE-001-50 | Clavier, lecteur d'écran, 360 px, « Très grande » → notification, confirmation, annulation, échec puis réessai et rechargement → ordre et focus ci-dessus, aucune interruption imposée à la lecture, aucun contrôle masqué ni annonce répétée. |
 | CORE-001-T18 | TEST-CORE-001-51 | Candidate avec socle de versions mélangées ou fichier de secours absent, ressource d'un ancien exercice écrasée ou manquante, démarrage hors chemin du projet → contrôle de publication et scénario d'ancienne page → défaut bloquant identifié avant mise en ligne. Refaire sous `/SBLinuxApp/` et à la racine d'un domaine d'essai, puis sur l'adresse réelle. |
+| CORE-001-T15 | TEST-CORE-001-52 | Version 1 active, A et L gardées, B non gardée ; la version 2 en ligne modifie B, ajoute C et retire L ; sa préparation est refusée faute de place → avec réseau : B et C s'ouvrent en version 2, L est expliquée, A reste utilisable. Réseau coupé → A et L s'ouvrent en version 1, B et C demandent une connexion. Acquis inchangés. |
 
-## Décisions et choix proposés
+## Décisions
 
 **Déjà fixé :** versions des essais (DEC-008 et DEC-011), acquis jamais retirés et calcul
 avec le catalogue actif (DEC-015), conversion et concurrence (DEC-018), projets entiers
 (DEC-026), catalogue et recherche cohérents et listes figées (DEC-027 et DEC-028), fiches
 avec le catalogue (DEC-029), adresses et retraits (DEC-030), installation et contextes distincts
-(DEC-031). Les choix de préparation de F03 restent ouverts.
+(DEC-031), préparation hors ligne (DEC-032).
 
-| Choix proposé | Pourquoi | Autre possibilité |
+**Accepté ensuite (DEC-033) :**
+
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Préparation en arrière-plan au fil des ouvertures | Ne pas interrompre la formation ni imposer une mise à jour à chaque connexion. | Vérification et préparation entièrement manuelles. |
 | Préserver la disponibilité des unités déjà gardées et toujours publiées avant d'annoncer « prête » | Ne pas perdre un cours préparé pour un trajet. | Activer le seul socle et demander de télécharger à nouveau certains cours. |
@@ -256,8 +263,12 @@ Quatre relectures en lecture seule ont croisé les mandats `ela-pwa` / `ela-ci-p
 ainsi que `ela-exercices` et les règles des projets. Elles ont fait ajouter les fichiers
 de secours aux conditions de préparation et de conservation : un nettoyage ne doit pas
 faire disparaître l'écran qui explique un échec du composant principal.
-Ni ces propositions, ni un avis favorable d'outil ne valent validation humaine ou essai
-d'une mise à jour réelle.
+Le mainteneur a ensuite accepté les choix ci-dessus (DEC-033). Ni cet accord, ni un avis favorable
+d'outil ne valent essai d'une mise à jour réelle.
+
+**Relecture de cohérence du 27 décembre 2026,** avant publication : `ela-pwa`.
+Corrigé : ouverture d'une page avant l'activation et
+rechargement vers la version publiée ajoutés, avec `TEST-CORE-001-52`.
 
 - **DEC-003 / architecture :** prouver activation cohérente, versions par page, rétention des
   fichiers et coexistence d'onglets ; distinguer activation du service worker et choix de
@@ -265,12 +276,11 @@ d'une mise à jour réelle.
 - **`USER-001` :** garder les contrôles de format avant chaque écriture dès la première version ;
   ni l'activation ni un échec de démarrage ne doivent restaurer une sauvegarde ancienne.
 - **`UI-001-F01` à `F03` :** intégrer information de mise à jour, confirmation et erreurs à la
-  navigation commune, avec les parcours clavier et mobile. Les propositions CORE-F03/F04
-  peuvent être relues ensemble ; elles restent à arbitrer.
+  navigation commune, avec les parcours clavier et mobile.
 - **`OPS-001` :** publication reproductible, ressources nécessaires aux anciennes pages,
   correctif compatible et procédure de retour de publication testée sur les données récentes.
 
-**Suite :** arbitrer F03/F04, puis `UI-001-F01`, navigation sur ordinateur et mobile.
+**Suite :** `UI-001-F01`, navigation sur ordinateur et mobile.
 
 ## Sources de conception
 

@@ -1,6 +1,6 @@
 # UI-001-F04 — Comprendre les illustrations, avec ou sans mouvement
 
-**Proposition à relire, non développée · MVP · Must.**
+**Règles acceptées, non développées · MVP · Must.**
 [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier §§5.3, 5.4 et 10.8](../Cahier_de_charge.md) ·
 [Décisions](../00_PROJECT_AUDIT.md) · [Format de leçon](EDU-002-lecon.md) ·
 [Préférences acceptées](USER-001-preferences.md).
@@ -21,7 +21,7 @@ Les images originales restent à produire ou à adapter : ce document n'est pas 
 ni une bibliothèque de médias. Aucun format graphique, moteur d'animation ou framework choisi.
 Les visualisations boot, DTS et noyau/matériel relèvent de LAB-002-F01/F02/F03 ; leurs
 illustrations servent les cours MVP, pas un simulateur de panne ou une compilation réelle.
-Les propositions UI-001-F01/F02/F03 et CORE-001-F03/F04 restent ouvertes.
+L'interface, le hors-ligne et la mise à jour suivent DEC-032 à DEC-036.
 
 ## Exemple : suivre la mesure sans voir les flèches
 
@@ -122,7 +122,7 @@ script. Aucun carrousel générique ou lecteur multimédia complet n'est requis.
 
 ### Si une animation explicative est retenue
 
-**Proposition : lancement volontaire**, une seule lecture, pas de boucle automatique.
+**Lancement volontaire**, une seule lecture, pas de boucle automatique.
 « Lire l'animation » et sa représentation fixe restent identifiables. Une animation de plus
 de cinq secondes a « Pause » et « Reprendre l'animation », sans dépendre du maintien du focus
 ou de la souris. Le départ volontaire ne sert pas à supprimer cette pause.
@@ -130,7 +130,7 @@ ou de la souris. Le départ volontaire ne sert pas à supprimer cette pause.
 
 La pause conserve la phase. Passer au réduit conserve son étape fixe et interdit de
 relancer du mouvement. Revenir à un réglage qui autorise les animations ne les relance
-pas tout seul dans cette proposition. Les changements de phase automatiques ne produisent
+pas tout seul dans ce lot. Les changements de phase automatiques ne produisent
 pas une annonce à chaque image ; le mécanisme complet reste expliqué dans le texte.
 Pas de clignotement ni d'effet stroboscopique proposé, même en mode non réduit.
 
@@ -140,7 +140,7 @@ secondes en parallèle d'un autre contenu. Ils ne remplacent pas DEC-020 par une
 ## Lire sur petit écran et agrandir
 
 Réutiliser [UI-001-F02](UI-001-composants-focus.md) : contrastes, noms, focus visible et
-cibles proposés. Les étiquettes nécessaires suivent la taille du texte ; pas de mots
+cibles de F02. Les étiquettes nécessaires suivent la taille du texte ; pas de mots
 illisibles enfermés dans une petite image. Les relations ne reposent pas sur la couleur seule.
 
 À 360 px en « Très grande », la figure peut se réorganiser si son sens est conservé.
@@ -155,11 +155,12 @@ virtuel ou un dessin superposé. Agrandir le texte ne recommence ni l'illustrati
 ## Fichier absent, hors connexion et droits
 
 La description et la consigne ne dépendent pas de la réussite du chargement de l'image.
-Après un échec constaté, proposition de message local :
+Après un échec constaté, message local :
 « L'illustration n'a pas pu être chargée. L'explication reste disponible dans le texte. »,
 avec « Réessayer l'illustration ». Ce réessai porte sur ce fichier, pas un rechargement
-de page ; il conserve étape, focus selon F02 et travail de l'apprenant.
-Les seuils proposés dans UI-001-F03 ne deviennent pas implicitement une nouvelle règle
+de page ; il conserve étape et travail. Réussite : focus sur le nom de la figure, lu une fois ;
+nouvel échec : focus sur le bouton, erreur annoncée une fois.
+Les seuils de UI-001-F03 ne deviennent pas implicitement une nouvelle règle
 de relance des images, ni un réessai de préparation du cache.
 
 Les fichiers nécessaires, leurs images fixes et descriptions doivent être livrés par le
@@ -167,8 +168,7 @@ site, dans une version cohérente avec le contenu. Une source externe peut être
 n'est pas une image distante, une police ou une page incluse chargée automatiquement.
 Ne redistribuer un visuel tiers qu'avec les droits et crédits nécessaires.
 
-Si le [cache proposé](CORE-001-cache.md) est retenu, ses règles de complétude restent
-entières : afficher le texte ne permet pas de déclarer l'unité complète quand une image
+Les règles de complétude du [cache](CORE-001-cache.md) restent entières : afficher le texte ne permet pas de déclarer l'unité complète quand une image
 nécessaire ou une étape fixe manque. Vérifier tous les fichiers nécessaires avant la promesse
 hors connexion, dans le contexte courant ; pas de transfert supposé entre onglet et application.
 Une illustration indisponible ne remet jamais la progression à zéro.
@@ -211,20 +211,22 @@ sur carte. Noter figure, version, préférences, mode d'entrée, étape initiale
 | UI-001-T18 : parcourir et arrêter | TEST-UI-001-52 | Explication fixe multi-étapes → Précédente/Suivante au clavier et au toucher, y compris aux bornes → rang/titre/texte lus une fois par changement, focus conservé, pas de boucle ni piège Tab, commandes distinguées des étapes de projet. |
 | UI-001-T18 | TEST-UI-001-53 | Animation retenue de plus de cinq secondes → attendre sans la lancer, puis Lire/Pause/Reprendre → départ volontaire, pause durable même après déplacement du focus, reprise même phase ; fin fixe sans boucle. Réduire puis réautoriser : pas de relance automatique ni contournement de la réduction. |
 | UI-001-T19 : rester lisible | TEST-UI-001-54 | Figure dense à 360/768/1024/1440 px, Très grande puis reflow 320 CSS px/zoom/espacements → textes et relations lisibles, contrastes et noms selon F02, pas de couleur seule ni étiquettes rognées ; cadre large accessible et Tab en sort, page sans débordement. |
-| UI-001-T19 | TEST-UI-001-55 | Fichier d'image refusé, exercice saisi → message local et description, Réessayer l'illustration → même travail et étape, pas de rechargement ; succès ou nouvel échec cohérent, focus non perdu. Aucun appel automatique au site externe cité ni diagnostic personnel envoyé. |
-| UI-001-T20 : contrôler livraison et droits | TEST-UI-001-56 | Préparation hors connexion si CORE-001-F03 retenu : image nécessaire ou étape fixe manquante → texte lisible mais unité non annoncée complète. Fichiers présents et cohérents → disponibilité selon CORE-001. Refaire dans l'autre contexte de stockage sans supposer un transfert. |
+| UI-001-T19 | TEST-UI-001-55 | Fichier d'image refusé, exercice saisi → message local et description, Réessayer l'illustration → même travail et étape, pas de rechargement ; succès → focus sur le nom de la figure ; nouvel échec → focus sur le bouton, erreur annoncée une fois. Aucun appel automatique au site externe cité ni diagnostic personnel envoyé. |
+| UI-001-T20 : contrôler livraison et droits | TEST-UI-001-56 | Préparation hors connexion (CORE-001-F03) : image nécessaire ou étape fixe manquante → texte lisible mais unité non annoncée complète. Fichiers présents et cohérents → disponibilité selon CORE-001. Refaire dans l'autre contexte de stockage sans supposer un transfert. |
 | UI-001-T20 | TEST-UI-001-57 | Figure complexe sans description, phase sans texte, source tierce sans droits établis puis figure indispensable marquée décorative → revue de publication → défaut nommé et traité avant publication ; contrôle de présence distinct d'une validation humaine de l'équivalence, des droits et du contenu Linux. |
 | UI-001-T18 | TEST-UI-001-58 | Parcourir, relire et changer de représentation d'une illustration dans une leçon puis un projet → aucun quiz, étape de projet, XP, badge ou Reprendre modifié par ces seules actions ; pas de rang de figure ajouté à l'export de progression. |
-| UI-001-T20 | TEST-UI-001-59 | Si CORE-001-F03/F04 retenus : figure de version 1 affichée, fichier de version 2 reçu tardivement → pas de mélange avec la description de version 1 ni d'ancien résultat réappliqué après une relance ; limites de l'illustration toujours visibles. Dans tous les cas, aucun flash stroboscopique ni script tiers actif admis à la revue. |
+| UI-001-T20 | TEST-UI-001-59 | Mise à jour (CORE-001-F04) : figure de version 1 affichée, fichier de version 2 reçu tardivement → pas de mélange avec la description de version 1 ni d'ancien résultat réappliqué après une relance ; limites de l'illustration toujours visibles. Dans tous les cas, aucun flash stroboscopique ni script tiers actif admis à la revue. |
 
-## Décisions et choix proposés
+## Décisions
 
 **Déjà fixé :** équivalent textuel du format de leçon, périmètres MVP/évolutions de la WBS ;
 animation de réussite facultative (DEC-015), préférences et étapes fixes avec commandes
 (DEC-020), ressources et crédits (DEC-029), chemins et contextes d'installation (DEC-030/031).
-Les autres propositions UI et les cycles CORE-F03/F04 restent ouverts, sans code démarré.
+Hors-ligne, mise à jour et interface (DEC-032 à DEC-036), sans code démarré.
 
-| Choix proposé | Pourquoi | Autre possibilité |
+**Accepté ensuite (DEC-037) :**
+
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Figures fixes d'abord, animation seulement si elle apporte une explication | Compréhensible avec peu de moyens, sans moteur de simulation caché dans le MVP. | Animer chaque figure avant de produire l'équivalent fixe. |
 | Description complète visible près du schéma | Même compréhension sans image, lecteur d'écran ou script d'illustration. | Description uniquement sur demande ou dans une infobulle. |
@@ -240,7 +242,12 @@ Quatre relectures en lecture seule ont croisé les mandats `ela-systeme-visuel` 
 Elles ont fait préciser le conditionnel du cas de changement de version : il ne valide pas
 les cycles CORE-F03/F04. Une future transposition graphique d'un quiz devra conserver
 l'ordre de ses propositions ; aucune figure de quiz n'est ajoutée ici.
-Ces propositions ne valent ni validation humaine ni vérification d'une interface ou des futurs visuels.
+Le mainteneur a ensuite accepté les choix ci-dessus (DEC-037). Cet accord ne vaut pas vérification
+d'une interface ou des futurs visuels.
+
+**Relecture de cohérence du 27 décembre 2026,** avant publication : `ela-exigences` et `ela-accessibilite`.
+Corrigé : focus fixé
+après le réessai d'une image.
 
 - **`LAB-002-F01` :** décliner le contrat sur la séquence de démarrage illustrée, avec ses
   phases et limites ; pas de simulateur de panne ou d'exécution réelle imposé.
@@ -255,7 +262,7 @@ Ces propositions ne valent ni validation humaine ni vérification d'une interfac
 - **DEC-003 :** choisir la réalisation la plus simple capable de ces comportements, pas
   un moteur d'animation à partir de ce seul contrat.
 
-**Suite :** arbitrer le lot UI-001 et le cache/mise à jour, puis `LAB-002-F01`, séquence de
+**Suite :** `LAB-002-F01`, séquence de
 démarrage illustrée du MVP. Les simulateurs enrichis restent hors de cette première déclinaison.
 
 ## Sources de conception

@@ -1,6 +1,6 @@
 # UI-001-F03 — Comprendre un état vide, une attente ou un échec
 
-**Proposition à relire, non développée · MVP · Must.**
+**Règles acceptées, non développées · MVP · Must.**
 [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier §§5 et 10.8](../Cahier_de_charge.md) ·
 [Décisions](../00_PROJECT_AUDIT.md) · [Navigation](UI-001-navigation.md) ·
 [Composants et focus](UI-001-composants-focus.md).
@@ -19,8 +19,8 @@ personnel peuvent être disponibles indépendamment.
 requête validée, état d'essai et focus courant. Un indicateur réseau seul ne suffit pas.
 
 **Périmètre.** Présentation des états, attente, réessais et coexistence des messages.
-Les textes et actions métier déjà fixés restent ceux des documents cités. Les propositions
-UI-001-F01/F02 et CORE-001-F03/F04 restent ouvertes ; ce lot ne les accepte pas.
+Les textes et actions métier déjà fixés restent ceux des documents cités. La navigation,
+les composants, le hors-ligne et la mise à jour suivent DEC-032 à DEC-035.
 Aucun code, service de diagnostic, nouveau stockage ou outil technique n'est choisi.
 
 ## Exemple : réussir sans pouvoir enregistrer tout de suite
@@ -75,7 +75,7 @@ Un texte suffit : les animations réduites ne suppriment pas l'information.
 
 ### Lecture publique longue : relancer volontairement
 
-**Proposition : après 30 secondes**, pour une lecture pure de page, catalogue, index,
+**Après 30 secondes**, pour une lecture pure de page, catalogue, index,
 glossaire ou fiches toujours sans résultat, ajouter :
 « Le chargement prend plus de temps que prévu. Vous pouvez attendre ou relancer. »
 L'action « Relancer le chargement » remplace cette lecture pour l'affichage, à la même
@@ -85,9 +85,10 @@ Ne pas relancer à chaque seconde ou au simple retour du réseau.
 La lecture peut encore aboutir si l'élève continue d'attendre. Le délai ne la transforme
 pas en échec confirmé : il évite une attente sans recours, pas une connexion lente.
 L'information de lenteur est annoncée une seule fois ; son action est présentée sans
-ouvrir une fenêtre ni prendre le focus. Si la lecture finit
-alors que la commande de relance a le focus, suivre le résultat et le focus prévus par F01/F02.
-Les seuils sont des propositions d'interface, pas une garantie de temps d'exécution du navigateur.
+ouvrir une fenêtre ni prendre le focus. Après activation, la commande reste en place et garde le
+focus jusqu'au résultat ; l'attente est annoncée une fois. Si la lecture finit alors que cette
+commande a le focus, suivre le focus prévu par le domaine, sinon par CORE-001-F01.
+Les seuils sont des choix d'interface à mesurer, pas une garantie de temps d'exécution du navigateur.
 
 **Exclusions importantes.** Cette relance ne concerne ni lecture/conversion de progression,
 ni écriture, import, effacement, vérification d'exercice ou préparation de cache.
@@ -106,7 +107,7 @@ Une action déjà confirmée ne redevient pas annulable parce qu'on ferme son me
 | [Quiz](EDU-002-quiz.md), [exercice](EDU-002-exercice.md), [terminal](LAB-001-verification.md) | Une réponse fausse ou un chemin bloqué ne sont pas des pannes du vérificateur. Une commande inconnue ne constitue pas une vérification. Les réussites déjà acquises ne sont pas retirées par un échec ultérieur. |
 | [Progression locale](USER-001-sauvegarde-locale.md) | Inaccessible, illisible et format plus récent n'offrent pas les mêmes solutions. Contrôler le format avant la structure. L'inconnu du catalogue est conservé, pas supprimé pour « corriger » l'affichage. |
 | [Import](USER-001-export-import.md) | Fichier refusé : rien ajouté. Lecture, résumé, aucun ajout nouveau et résultat d'écriture distincts ; résumé dans la page. Refaire les contrôles nécessaires si l'appareil change avant confirmation, sans double confirmation implicite. |
-| [Cache proposé](CORE-001-cache.md), [mise à jour proposée](CORE-001-mise-a-jour.md) | Disponibilité publique et acquis personnels séparés. Réessai de préparation sans rechargement de l'essai. Activation refusée ne remet pas l'exercice au départ. Après activation, pas de restauration d'anciens acquis ni retour automatique à l'ancien code. |
+| [Cache](CORE-001-cache.md), [mise à jour](CORE-001-mise-a-jour.md) | Disponibilité publique et acquis personnels séparés. Réessai de préparation sans rechargement de l'essai. Activation refusée ne remet pas l'exercice au départ. Après activation, pas de restauration d'anciens acquis ni retour automatique à l'ancien code. |
 
 Sans réseau, les liens de sortie d'un message d'indisponibilité ne sont proposés que si
 leur page est disponible, selon F01. Ne pas désactiver les liens ou réessais sur le seul
@@ -114,12 +115,14 @@ indicateur du navigateur ; aucun service externe n'est interrogé pour tester la
 Si le site ne peut pas répondre du tout, le navigateur peut afficher son propre échec :
 aucun écran de secours universel n'est promis.
 
-### Cas technique proposé : impossible de vérifier l'exercice
+### Cas technique : impossible de vérifier l'exercice
 
 Si le programme ou les données de vérification nécessaires ne sont pas utilisables,
 ne pas afficher « Faux », zéro point ou tous les critères « non atteints » à leur place.
-Proposition de message : « La vérification n'a pas pu être effectuée. Votre travail est
-conservé dans cette page. », avec « Réessayer la vérification ».
+Message : « La vérification n'a pas pu être effectuée. Votre travail est
+conservé dans cette page. », avec « Réessayer la vérification ». Le message reçoit le focus et est lu une fois.
+Réessai réussi : focus sur le bilan, ou sur le premier champ refusé. Nouvel échec : focus sur le
+bouton, erreur annoncée une fois.
 
 Ce réessai garde l'état de travail et la version de l'essai ; pas de résultat métier créé
 sans évaluation valide. Il n'autorise ni nouveau critère en cours d'essai ni commande exécutée
@@ -196,9 +199,9 @@ de contenu, durée de lecture injectée, action, focus et issue confirmée.
 | Tâche | Test | État initial → action → résultat attendu |
 | --- | --- | --- |
 | UI-001-T11 : distinguer les états | TEST-UI-001-32 | Lecture du catalogue/progression encore en cours, puis lecture réussie vide et lecture refusée dans des essais séparés → attente, vide légitime et échec distincts ; aucun faux zéro, première visite ou « Aucun parcours » pendant l'attente ou le refus. |
-| UI-001-T12 : attendre et reprendre | TEST-UI-001-33 | Lecture publique retardée dans une page active → à une seconde, attente nommée une fois ; à 30 secondes, message de lenteur annoncé une seule fois et relance sans focus déplacé. Laisser aboutir ou relancer : pas d'échec inventé ni de vieille réponse écrasant la nouvelle. Lecture finie avant le seuil : pas d'annonce d'attente tardive. |
+| UI-001-T12 : attendre et reprendre | TEST-UI-001-33 | Lecture publique retardée dans une page active → à une seconde, attente nommée une fois ; à 30 secondes, message de lenteur annoncé une seule fois et relance sans focus déplacé. Relancer → focus gardé sur la commande jusqu'au résultat. Laisser aboutir ou relancer : pas d'échec inventé ni de vieille réponse écrasant la nouvelle. Lecture finie avant le seuil : pas d'annonce d'attente tardive. |
 | UI-001-T12 | TEST-UI-001-34 | Enregistrement, conversion, import et effacement retardés → dépasser 30 secondes → aucun réessai de mutation offert au seul motif du délai, aucune fausse réussite ou garantie « rien n'a changé ». Résultat confirmé ensuite : appliquer le domaine une seule fois. Fermer un message n'annule pas une action déjà confirmée. |
-| UI-001-T13 : garder le sens pédagogique | TEST-UI-001-35 | Saisie `abc`, nombre valide faux, puis vérification techniquement impossible dans trois essais → refus au champ, résultat noté, puis message technique sans évaluation inventée. Réessai de vérification : travail et version gardés, pas de résultat avant évaluation valide. |
+| UI-001-T13 : garder le sens pédagogique | TEST-UI-001-35 | Saisie `abc`, nombre valide faux, puis vérification techniquement impossible dans trois essais → refus au champ, résultat noté, puis message technique sans évaluation inventée. Réessai de vérification : travail et version gardés, pas de résultat avant évaluation valide. Focus : sur le message, puis sur le bilan ou le premier champ refusé ; nouvel échec → sur le bouton. |
 | UI-001-T11 | TEST-UI-001-36 | Index en préparation, requête A validée, B seulement tapée → préparer puis répondre à A sans l'appeler B. Refaire avec B validée avant la réponse A → résultat B seulement, pas de réponse A tardive à sa place ; champ vide validé retire les résultats selon EDU-003. |
 | UI-001-T11 | TEST-UI-001-37 | En ligne, contenu inexistant puis retiré ; hors ligne, retrait connu puis adresse inconnue d'un ancien catalogue → messages F01 distincts ; pas de « n'existe pas » déduit du seul cache, retrait connu expliqué même si l'ancien texte est gardé. Sorties du message seulement vers pages disponibles. |
 | UI-001-T13 | TEST-UI-001-38 | Progression absente, inaccessible, illisible puis format plus récent de structure inconnue dans quatre essais → première visite seulement pour l'absence confirmée ; solutions USER-001 distinctes, aucun faux zéro ni effacement proposé au format plus récent. Acquis inconnus du catalogue gardés sans lien arbitraire. |
@@ -210,14 +213,16 @@ de contenu, durée de lecture injectée, action, focus et issue confirmée.
 | UI-001-T15 : vérifier les cas limites | TEST-UI-001-44 | Deux erreurs locales et attente longue, clavier/lecteur d'écran, 360 px « Très grande » puis 320 CSS px → commandes distinguables, messages persistants et ordre cohérent, pas de focus masqué ni alerte doublée. Texte reçu ressemblant à une balise, URL ou chemin privé → aucun balisage actif ni diagnostic brut exposé, aucune requête de signalement automatique. |
 | UI-001-T15 | TEST-UI-001-45 | Navigateur et application à stockages distincts, chacun avec ses acquis enregistrés → échec de cache puis de nouvelle ouverture → aucun acquis supposé transféré ou effacé pour réparer. Sans fichiers permettant au site de répondre, erreur du navigateur ; si F04 retenu, secours et réessai selon sa version active, sans ancien code réactivé automatiquement. |
 
-## Décisions et choix proposés
+## Décisions
 
 **Déjà fixé :** textes et limites EDU-002/LAB-001, protections et messages USER-001
 (DEC-010 à DEC-020), recherche/glossaire/ressources (DEC-027 à DEC-029), adresses et
-installation (DEC-030, DEC-031). Les règles ci-dessus ne remplacent pas ces décisions ;
-les propositions UI-F01/F02 et CORE-F03/F04 restent soumises à validation.
+installation (DEC-030, DEC-031). Hors-ligne, mise à jour, navigation et
+composants (DEC-032 à DEC-035). Les règles ci-dessus ne remplacent pas ces décisions.
 
-| Choix proposé | Pourquoi | Autre possibilité |
+**Accepté ensuite (DEC-036) :**
+
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Retours contextuels et persistants, problèmes indépendants visibles ensemble | Comprendre ce qui a échoué sans perdre le score ou un autre avertissement. | Bandeau unique remplaçant le précédent ou notification fugitive. |
 | Information d'attente après une seconde, sauf texte immédiat du domaine | Éviter silence prolongé et annonce après une action déjà finie. | Message immédiat pour toute action, même instantanée. |
@@ -231,7 +236,12 @@ Quatre relectures en lecture seule ont croisé les mandats `ela-ux-navigation` /
 `ela-securite-plateforme`, ainsi que `ela-recherche`, `ela-pwa` et `ela-exercices`.
 Aucun point bloquant n'a été relevé. Elles ont fait préciser l'annonce unique du message
 de lenteur à 30 secondes, distincte de l'attente initiale et sans déplacement de focus.
-Les choix proposés et les cas de recette ne valent ni validation humaine ni tests d'une interface.
+Le mainteneur a ensuite accepté les choix ci-dessus (DEC-036). Ni cet accord ni les cas de recette
+ne valent tests d'une interface.
+
+**Relecture de cohérence du 27 décembre 2026,** avant publication : `ela-exigences` et `ela-accessibilite`.
+Corrigé : focus fixé
+après une relance et après un échec de vérification.
 
 - **`EDU-002` / `LAB-001` :** vérifier le nouveau cas technique sans résultat ni remise
   au départ ; conserver messages de critères, commandes et erreurs pédagogiques.
@@ -239,12 +249,12 @@ Les choix proposés et les cas de recette ne valent ni validation humaine ni tes
   visuel comme échec, annulation ou autorisation de réessai de mutation.
 - **`UI-001-F04` :** alternatives et mouvements des attentes, erreurs et états vides ;
   aucun dessin ou mouvement ne devient la seule explication.
-- **DEC-003 / réalisation :** mesurer les seuils proposés et vérifier abandon d'une lecture
+- **DEC-003 / réalisation :** mesurer les seuils et vérifier abandon d'une lecture
   pour l'affichage, résultats tardifs et focus ; pas de service de suivi ou moteur de relance ajouté.
 - **CORE-F03/F04 :** garder les préparations/activations distinctes de la progression ;
-  ne pas transformer cette proposition de relance en modification du cycle de cache.
+  ne pas transformer cette relance en modification du cycle de cache.
 
-**Suite :** arbitrer les états et réessais, puis `UI-001-F04`, illustrations et mouvement réduit.
+**Suite :** `UI-001-F04`, illustrations et mouvement réduit.
 
 ## Sources de conception
 

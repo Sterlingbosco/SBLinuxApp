@@ -1,6 +1,6 @@
 # CORE-001-F03 — Retrouver ses cours sans connexion
 
-**Proposition à relire, non développée · MVP · Must.**
+**Règles acceptées, non développées · MVP · Must.**
 [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier §9.5](../Cahier_de_charge.md) ·
 [Décisions](../00_PROJECT_AUDIT.md) · [Adresses](CORE-001-adresses.md) ·
 [Installation](CORE-001-installation.md).
@@ -20,7 +20,7 @@ du cache peut être refusé, incomplet ou supprimé par le navigateur.
 Le remplacement d'une version, son activation et sa récupération relèvent de `CORE-001-F04`.
 Les invariants de cohérence nécessaires sont rappelés ici, pas un algorithme de mise à jour.
 La progression relève de `USER-001`. Aucun cache ni service worker n'est implémenté dans ce lot.
-Les choix nouveaux restent des propositions ; DEC-003 et le domaine ne sont pas choisis.
+DEC-003 et le domaine ne sont pas choisis.
 
 ## Exemple : préparer une leçon pour le train
 
@@ -45,7 +45,7 @@ Les éléments sont des fichiers publics du projet, dans une version identifiée
 garde ni écran personnalisé, ni réponses, commandes, historique du terminal, recherche saisie
 ou fichier importé. Les acquis et les préférences restent dans leurs stockages `USER-001`.
 
-| Unité | Contenu nécessaire | Déclenchement proposé |
+| Unité | Contenu nécessaire | Déclenchement retenu |
 | --- | --- | --- |
 | Socle commun | Accueil et section Sauvegarde ; pages des parcours et plans publiés ; recherche et son index ; glossaire et définitions ; fiches Ressources ; page des points ; aide d'installation ; explications d'indisponibilité, retraits et renvois connus ; fichiers de navigation et d'affichage nécessaires. | Première visite en ligne, même depuis l'adresse d'une leçon. Catalogue, index, glossaire et fiches sont préparés ensemble, dans la même version. |
 | Leçon | Page et passages, texte, images et alternatives, quiz et explications, exercice, indices, corrigé, scénario et commandes du terminal simulé si présents, ainsi que les fichiers nécessaires pour les utiliser. | Ouverture de la leçon en ligne, sans attendre un défilement jusqu'au quiz ou au corrigé. Aucune leçon voisine n'est préparée d'office. |
@@ -114,7 +114,7 @@ uniquement pour tester la connexion.
 | Première visite sans rien de gardé | Erreur du navigateur. Le site ne peut pas afficher une aide qu'il n'a jamais fournie. |
 | Socle et unité disponibles dans ce contexte | Même contenu et mêmes critères qu'en ligne. Ouvrir par un lien, une adresse directe, un favori ou l'icône respecte F01 et F02. |
 | Socle disponible, page publiée connue mais non gardée | « Une connexion est nécessaire pour ouvrir cette page. », avec « Réessayer ». Les liens vers recherche et parcours restent utilisables si leurs pages sont disponibles. |
-| Adresse inconnue du catalogue actif gardé | « Elle n'est pas enregistrée sur cet appareil. Vérifiez aussi l'adresse. » Pas de « n'existe pas » sans pouvoir le savoir (DEC-030). |
+| Adresse inconnue du catalogue actif gardé | « Une connexion est nécessaire pour ouvrir cette page. », puis « Elle n'est pas enregistrée sur cet appareil. Vérifiez aussi l'adresse. », avec « Réessayer ». Jamais « n'existe pas » (DEC-030). |
 | Retrait connu du catalogue actif, ancien texte encore gardé | Explication du retrait et remplaçant éventuel selon F01. Ne pas rouvrir l'ancien texte, même depuis des résultats de recherche figés. |
 | Catalogue ancien qui ignore encore le retrait | Le contenu complet qu'il connaît peut encore s'ouvrir. Le site ne promet pas de connaître un retrait publié après la dernière connexion. |
 | Ancienne adresse déclarée ou barre finale manquante, paramètres sans effet sur la page | Même page et passage que selon F01, sans fabriquer un cache par paramètre. |
@@ -134,19 +134,21 @@ leçon d'aide dans un nouvel onglet conserve les règles de « Reprendre » exis
 - **Unités de cours.** Texte, quiz, critères et correction d'une même unité ne mélangent
   pas deux versions. Une page déjà ouverte garde les règles d'évaluation de sa version.
   La disponibilité annoncée pour une nouvelle ouverture doit correspondre au catalogue
-  actif. F04 doit préciser quand activer, conserver ou remplacer les unités.
+  actif. F04 précise quand activer, conserver ou remplacer les unités.
 - **Plusieurs onglets.** Deux préparations simultanées, de la même unité ou d'unités
   différentes, ne retirent pas le contenu complet de l'autre. Un échec dans un onglet
   n'efface ni la réussite ni les fichiers utilisables préparés dans l'autre.
 - **Place insuffisante.** Pas de suppression automatique d'un autre cours utilisable ou
   de progression pour réussir une préparation. L'échec reste visible et réessayable.
-  La proposition n'ajoute pas de gestionnaire de téléchargements ni de bouton d'effacement
+  Ce lot n'ajoute pas de gestionnaire de téléchargements ni de bouton d'effacement
   du cache au MVP ; un tel besoin serait à arbitrer séparément.
 - **Effacement volontaire.** « Effacer ma progression » garde les cours et les préférences
   (DEC-018). Inversement, nettoyer nos seuls fichiers de cache ne doit jamais appeler
   l'effacement des acquis. L'aide n'invite pas à effacer les données du site pour réparer :
   ces commandes du navigateur peuvent supprimer aussi la progression.
 - **Pas de durée garantie.** Le navigateur peut supprimer le stockage ou en refuser l'usage.
+  L'effacement par Safari après sept jours sans interaction (USER-001-F02) peut aussi toucher les
+  cours gardés.
   Cache et progression peuvent partager le quota de l'origine ; leur séparation logique
   n'empêche pas une suppression globale par le navigateur sous pression de stockage.
   Les noms de caches n'isolent pas les autres projets de même origine. Ne pas annoncer
@@ -166,7 +168,7 @@ Les mises à jour des listes ne provoquent pas une annonce par résultat.
 
 « Réessayer la préparation » garde le focus pendant l'attente. Nouvel échec : même bouton,
 message annoncé une fois. Réussite : si le bouton disparaît alors qu'il a le focus, celui-ci
-va au texte « Disponible sans connexion… », lu une fois ; sinon il ne bouge pas. Le retry
+va au texte « Disponible sans connexion… », lu une fois ; sinon il ne bouge pas. Le réessai
 d'une page absente, distinct de cette préparation, suit F01.
 
 À 360 px en taille « Très grande », états et actions passent à la ligne. Pas d'action
@@ -198,7 +200,7 @@ Le passage du réseau à l'arrêt doit être réel pour la recette finale, pas u
 | CORE-001-T11 | TEST-CORE-001-34 | Version 1 utilisable, page et recherche ouvertes → préparer une version 2, interrompre → version 1 toujours cohérente, pas d'activation implicite ni d'effacement des acquis. Après activation contrôlée selon F04, les nouvelles ouvertures suivent le catalogue actif ; les retraits restent prioritaires sur les anciens résultats. |
 | CORE-001-T13 | TEST-CORE-001-35 | Liste de fichiers déclarés sans image nécessaire, correction ou étape ; référence à un autre projet ou à une version incohérente → contrôler avant publication → refus nommant l'unité et l'élément fautif. Un lien externe de source, explicitement non nécessaire au hors-ligne, n'est pas une dépendance à télécharger. |
 
-## Décisions et choix proposés
+## Décisions
 
 **Déjà fixé :** contenu lisible et exercices utilisables quand gardés ; projet entier ou rien
 (DEC-026) ; glossaire et recherche avec le catalogue (DEC-027 et DEC-028) ; fiches avec le
@@ -206,7 +208,9 @@ catalogue, pas de chargement externe automatique (DEC-029) ; adresses et retrait
 installation sans promesse de cache ni partage entre contextes (DEC-031) ; progression
 indépendante et non effacée pour réparer le site (DEC-018 et DEC-019).
 
-| Choix proposé | Pourquoi | Autre possibilité |
+**Accepté ensuite (DEC-032) :**
+
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Socle commun automatiquement gardé dès la première visite | Pouvoir revenir à l'accueil, chercher et choisir sans réseau. | Tout charger à la demande, avec davantage de pages absentes. |
 | Préparation automatique des seuls cours ouverts, projet entier compris | Un usage simple, sans télécharger tout le programme ni ajouter un gestionnaire. | Sélection et téléchargement explicites de parcours entiers. |
@@ -221,8 +225,11 @@ Trois relectures en lecture seule ont croisé les mandats `ela-pwa` / `ela-ci-pa
 `ela-progression-locale` / `ela-securite-plateforme` et `ela-accessibilite` / `ela-exigences`.
 Elles ont fait préciser le cas 29 : une réussite doit être enregistrée dans le contexte de
 l'application avant d'y vérifier sa conservation hors ligne, sans transfert implicite.
-Les choix ci-dessus restent à valider par le mainteneur ; aucun avis d'outil ne constitue
+Le mainteneur a ensuite accepté les choix ci-dessus (DEC-032) ; aucun avis d'outil ne constitue
 un essai réel du hors-ligne.
+
+**Relecture de cohérence du 27 décembre 2026,** avant publication : `ela-pwa`.
+Corrigé : titre, « Réessayer » et limite de Safari repris.
 
 - **`CORE-001-F04` :** activation et récupération, anciennes pages, retrait et remplacement
   d'unités, nettoyage des anciennes versions sans perte d'acquis. Préciser le devenir des
@@ -235,7 +242,7 @@ un essai réel du hors-ligne.
 - **`OPS-001` :** valider les fichiers nécessaires par unité, puis refaire les essais sous
   l'adresse réelle. Conserver un témoin d'un autre projet pour vérifier les limites de nettoyage.
 
-**Suite :** validation des choix, puis `CORE-001-F04`, récupération après mise à jour.
+**Suite :** `CORE-001-F04`, récupération après mise à jour.
 
 ## Sources de conception
 

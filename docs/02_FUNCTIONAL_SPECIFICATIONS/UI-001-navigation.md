@@ -1,6 +1,6 @@
 # UI-001-F01 — Se repérer et circuler dans la formation
 
-**Proposition à relire, non développée · MVP · Must.**
+**Règles acceptées, non développées · MVP · Must.**
 [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier §§5.2 et 5.3](../Cahier_de_charge.md) ·
 [Décisions](../00_PROJECT_AUDIT.md) · [Adresses](CORE-001-adresses.md).
 
@@ -19,8 +19,8 @@ connus, contexte de consultation de l'onglet ; progression seulement pour les ac
 **Périmètre.** Accès communs, navigation locale et adaptation ordinateur/mobile.
 Les composants, mesures de cibles et contrastes relèvent de `UI-001-F02`, les erreurs
 détaillées de `F03`, les illustrations de `F04`. Aucun écran applicatif n'est implémenté.
-Les propositions CORE-001-F03/F04 restent à valider ; ce document ne les accepte pas,
-ne choisit ni framework ni domaine et ne change pas les règles des acquis.
+Le hors-ligne et la mise à jour suivent CORE-001-F03/F04 (DEC-032, DEC-033). Ce document ne choisit
+ni framework ni domaine et ne change pas les règles des acquis.
 
 ## Exemple : consulter une commande et revenir à son exercice
 
@@ -124,7 +124,7 @@ au plan et à son passage de module selon F01. Le chapitre peut être écrit san
 page fictive. Le titre courant est identifiable, sans lien qui ne ferait que recharger l'essai.
 
 « Retour au plan » reste accessible depuis la leçon, indépendamment de l'historique du
-navigateur. Au bas du contenu, proposition : « Leçon précédente », si elle existe, puis
+navigateur. Au bas du contenu : « Leçon précédente », si elle existe, puis
 « Leçon suivante » ; première leçon sans précédent, dernière avec « Retour au plan » à la place
 de la suivante. L'ordre traverse les modules du parcours et ignore les contenus non publiés.
 Les noms de destination accompagnent les liens ; ni lien mort ni bouton grisé en bord de liste.
@@ -137,9 +137,10 @@ vers un quiz jamais lu à tous les boutons « Commencer ».
 
 **Quitter n'est pas sauvegarder.** Près des activités et de leurs liens de sortie, un rappel :
 « Quitter cette page remet le quiz ou l'exercice au début. Les réussites déjà enregistrées
-restent. » Même règle pour une étape. Le fichier d'export ne sauvegarde pas le travail en cours.
-Pas de confirmation supplémentaire à chaque lien ordinaire : les confirmations de correction,
-réinitialisation ou mise à jour gardent leurs périmètres propres. L'accord d'import reste
+restent. » Même règle pour une étape. Dans un exercice à
+terminal, la phrase de LAB-001-F05 en tient lieu. Le fichier d'export ne sauvegarde pas le travail en cours.
+Pas de confirmation supplémentaire à chaque lien ordinaire : les confirmations de
+réinitialisation, d'effacement ou de mise à jour gardent leurs périmètres propres. L'accord d'import reste
 dans la page, sans fenêtre modale (USER-001-F03).
 
 ## Onglets et « Reprendre » : garder les différences utiles
@@ -184,7 +185,8 @@ Les régions de navigation sont nommées : accès principaux, repères du parcou
 à la page affichée porte l'état « page courante », pas un simple lien parent.
 
 Les raccourcis « Aller au contenu » et « Aller à la navigation » permettent d'éviter de
-traverser tous les liens. Ils déplacent le focus **sans réécrire l'adresse** : sur la recherche,
+traverser tous les liens. Le premier mène au titre de niveau 1, le second au premier lien de la
+navigation affichée. Ils déplacent le focus **sans réécrire l'adresse** : sur la recherche,
 un fragment de raccourci ne doit jamais remplacer les mots cherchés. Dans un sommaire de
 leçon, les vrais liens de passage suivent au contraire les adresses de F01.
 
@@ -234,14 +236,16 @@ enregistrée dans le contexte testé, pas supposée transférée d'un autre navi
 | UI-001-T04 | TEST-UI-001-14 | Navigateur puis application installée, chaque contexte avec sa dernière leçon enregistrée → ouvrir les aides par clic, clavier et commandes natives de nouvel onglet → règles de contexte prouvées sans origine dans l'URL ou l'export. Ouvrir une source externe → pas d'adresse d'origine transmise ni d'accès à l'onglet de départ ; si le système change de stockage, aucun acquis supposé transféré. |
 | UI-001-T05 | TEST-UI-001-15 | Lien de navigation vers route inexistante, module sans passage, brouillon, destination de suite absente, page courante mal identifiée → contrôle de contenu et parcours de recette → défaut nommé. Catalogue valide, clavier/lecteur d'écran à 360 px → même ordre de lecture et d'action, lien courant réel et aucun doublon de navigation caché. |
 
-## Décisions et choix proposés
+## Décisions
 
 **Déjà fixé :** accès sans compte et prérequis conseillés (DEC-001, DEC-007), règles de
 changement de page et de réussite (DEC-008, DEC-011, DEC-015, DEC-030), accueil et reprise
 (DEC-017), Affichage en place (DEC-020), projets, recherche, glossaire et sources
-(DEC-026 à DEC-029). Les regroupements d'interface ci-dessous ne sont pas encore acceptés.
+(DEC-026 à DEC-029), hors-ligne et mise à jour (DEC-032, DEC-033).
 
-| Choix proposé | Pourquoi | Autre possibilité |
+**Accepté ensuite (DEC-034) :**
+
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Six accès communs vers les seules pages existantes | Éviter rubriques vides et doublons de pages ; regroupement du §5.2 explicite. | Ajouter des pages Modules, Laboratoire ou Projets avant d'en avoir défini le besoin. |
 | Navigation latérale sur ordinateur, Accueil / Parcours / Menu en bas sur mobile | Respecter le principe du cahier, sans tasser six liens dans une barre. | Même barre supérieure pour tous les écrans. |
@@ -258,9 +262,13 @@ Quatre relectures en lecture seule ont croisé les mandats `ela-ux-navigation` /
 `ela-recherche`, ainsi que `ela-catalogue`, `ela-projets-guides` et `ela-ressources`.
 Elles ont fait préciser l'ordre de lecture des liens immédiatement après le bouton Menu
 et la protection d'une recherche retrouvée dans l'historique après une lecture ordinaire.
-L'accès direct aux Ressources reste proposé ; il ne change pas les règles DEC-029 de reprise.
-Les choix ci-dessus restent à arbitrer par le mainteneur ; ni la description ni un avis
+L'accès direct aux Ressources ne change pas les règles DEC-029 de reprise.
+Le mainteneur a ensuite accepté les choix ci-dessus (DEC-034) ; ni la description ni un avis
 d'outil ne valent essai d'une interface.
+
+**Relecture de cohérence du 27 décembre 2026,** avant publication : `ela-exigences` et `ela-accessibilite`.
+Corrigé : liste des
+confirmations alignée sur les règles acceptées, cibles des raccourcis précisées.
 
 - **`UI-001-F02` :** composants de liens, boutons, menu et repères ; disposition, cibles,
   contraste, focus visible, reflow et contrôle de la barre inférieure avec clavier virtuel.
@@ -270,11 +278,10 @@ d'outil ne valent essai d'une interface.
   la navigation utilisable quand ses données sont présentes, sans inventer de destinations.
 - **DEC-003 / CORE-001 :** prouver la conservation d'origine sans URL ni progression, y
   compris avec les ouvertures natives et la fenêtre installée ; restaurer les focus selon F01.
-  Les choix de cache et mise à jour restent ouverts et ne bloquent pas cette proposition de navigation.
 - **`EDU-001` / `PROJ-001` :** ordre publié, rattachements et place des projets restent la
   source des liens ; les raccourcis ne deviennent pas une seconde liste à maintenir.
 
-**Suite :** arbitrer la navigation, puis `UI-001-F02`, composants et focus.
+**Suite :** `UI-001-F02`, composants et focus.
 
 ## Sources de conception
 

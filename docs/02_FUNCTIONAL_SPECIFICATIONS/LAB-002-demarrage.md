@@ -1,8 +1,8 @@
 # LAB-002-F01 — Suivre une séquence de démarrage illustrée
 
-**Proposition à relire, non développée · illustration du MVP.**
+**Règles acceptées, non développées · illustration du MVP.**
 [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier §§5.4 et 7](../Cahier_de_charge.md) ·
-[Décisions](../00_PROJECT_AUDIT.md) · [Illustrations proposées](UI-001-illustrations-mouvement.md).
+[Décisions](../00_PROJECT_AUDIT.md) · [Illustrations](UI-001-illustrations-mouvement.md).
 
 **LAB-002-US01.** En tant que débutant qui découvre le démarrage, je veux suivre qui
 s'exécute et ce qu'il prépare, pour distinguer un programme chargé d'un programme lancé.
@@ -12,7 +12,7 @@ programme utilisateur et dire ce qu'un message isolé ne permet pas de conclure.
 **Public et prérequis.** Parcours Bootloader et Device Tree, niveau 3 du programme ;
 notions de processeur, mémoire, stockage, noyau et application, rappelées dans le texte.
 Pas de carte, de compte, de logiciel installé ou de ligne de commande requis.
-**Durée de lecture proposée.** Trois à cinq minutes, à vérifier avec un débutant :
+**Durée de lecture visée.** Trois à cinq minutes, à vérifier avec un débutant :
 ce n'est pas une durée mesurée de démarrage.
 
 **Déclencheur.** Ouvrir le passage d'une leçon publiée qui contient cette illustration.
@@ -25,7 +25,7 @@ changer la taille, consulter une aide ou revenir d'un autre onglet ne la remet p
 un émulateur ou un simulateur de panne. Aucune carte ni aucun noyau ne sont exécutés.
 Ni terminal U-Boot, commande hôte, fichier à fournir, compilation, temps mesuré ou journal
 produit par une exécution. Les visuels et l'interface restent à produire.
-Les propositions UI-001 et CORE-001-F03/F04 ne sont pas acceptées par ce lot.
+L'interface, le hors-ligne et la mise à jour suivent DEC-032 à DEC-037.
 
 ## Rattacher le dessin aux apprentissages prévus
 
@@ -43,7 +43,13 @@ pas des adresses ou de nouveaux identifiants de leçons.
 
 Le cours conserve son exercice, son quiz et leurs règles
 [EDU-002](EDU-002-exercice.md). Parcourir les images n'est pas un exercice supplémentaire
-et ne remplace pas la remise en ordre de la leçon 22. Aucun nouveau contenu n'est annoncé
+et ne remplace pas la remise en ordre de la leçon 22.
+
+**Exercices protégés.** L'exercice de la leçon 22 ne reprend ni les six titres ni leur découpage : il
+fait ordonner des événements plus précis, comme « le noyau est en RAM » et « le noyau s'exécute ».
+L'extrait de la leçon 27 ne s'arrête pas à `Starting kernel ...`, déjà expliqué ici.
+
+Aucun nouveau contenu n'est annoncé
 publié du seul fait que cette spécification existe.
 
 ## Hypothèses de la carte pédagogique
@@ -75,8 +81,8 @@ texte explicatif et suite. Le tableau est le storyboard, pas une grille à impos
 | --- | --- | --- |
 | 1 — Le code de départ | Boot ROM, avant Linux | Dans cet exemple, le code du fabricant charge le petit SPL depuis le stockage vers la mémoire interne puis le lance. Linux ne s'exécute pas encore. |
 | 2 — Préparer la RAM externe | SPL, avant Linux | Il prépare la RAM externe, y charge U-Boot complet puis lui passe la main. Le processeur exécute déjà du code ; il n'attend pas Linux pour fonctionner. |
-| 3 — Préparer puis lancer Linux | U-Boot complet, avant Linux | Il place l'image du noyau et le DTB en RAM, prépare les paramètres, puis lance le noyau selon le protocole de la cible. Montrer deux moments distincts : fichiers prêts, puis transfert de contrôle. |
-| 4 — Initialiser et accéder à la racine | Noyau Linux | Le noyau utilise les informations reçues et initialise les sous-systèmes nécessaires. Dans le chemin principal, il monte la racine persistante prévue, puis lance `/sbin/init`. Le système racine est une arborescence, pas un programme. |
+| 3 — Préparer puis lancer Linux | U-Boot complet, avant Linux | Il place l'image du noyau et le DTB en RAM, prépare les paramètres, transmis ici dans le DTB (nœud `/chosen`), puis lance le noyau selon le protocole de la cible. Montrer deux moments distincts : fichiers prêts, puis transfert de contrôle. |
+| 4 — Initialiser et accéder à la racine | Noyau Linux | Le noyau utilise les informations reçues et initialise les sous-systèmes nécessaires. Dans le chemin principal, il monte la racine persistante prévue, puis lance `/sbin/init`, aucun autre programme n'étant demandé par `init=`. Le système racine est une arborescence, pas un programme. |
 | 5 — Le premier programme utilisateur | `/sbin/init`, PID 1, en espace utilisateur | Le programme choisi pour init démarre l'environnement utilisateur et les services. Il n'est pas nécessairement systemd. Le noyau reste actif : il n'est pas remplacé par init. |
 | 6 — Les services et l'application | Programmes en espace utilisateur, avec les services du noyau | Dans l'exemple, init et ses descendants lancent les services nécessaires puis l'application du boîtier. L'apparition d'une application ne prouve pas que tous les périphériques sont correctement configurés. |
 
@@ -136,8 +142,11 @@ principal retenu n'est pas applicable tel quel ; un initramfs peut notamment fou
 
 **Question de lecture, sans saisie ni score.** À l'étape 3, les fichiers du noyau et du DTB
 sont prêts en RAM. Quel programme s'exécute encore avant le transfert ?
-Comparer avec l'explication : c'est U-Boot. La présence des fichiers ne prouve pas que
-Linux a commencé. Cette question ne crée ni tentative ni corrigé d'exercice à révéler.
+
+**« Comparer avec l'explication »,** partie à ouvrir, utilisable sans script : « C'est U-Boot. La
+présence des fichiers ne prouve pas que Linux a commencé. »
+
+Cette question ne crée ni tentative ni corrigé d'exercice à révéler.
 
 **Un message ne suffit pas.** Dans le code ARM de U-Boot 2024.10, `Starting kernel ...`
 est un message du chargeur avant l'appel au noyau. Ce n'est pas un message attestant
@@ -148,7 +157,7 @@ La leçon 27 garde son propre extrait et ses critères : cette figure ne fabriqu
 
 ## Parcourir l'illustration dans une leçon
 
-**Proposition minimale : six états fixes pour tous**, même si les animations sont autorisées.
+**Six états fixes pour tous**, même si les animations sont autorisées.
 Pas d'autoplay, de chronomètre ou de moteur de démarrage à développer pour ce lot.
 Les règles de réduction acceptées sous DEC-020 restent applicables aux autres mouvements.
 
@@ -158,13 +167,13 @@ Les règles de réduction acceptées sous DEC-020 restent applicables aux autres
   Le focus reste sur la commande ; nouveau rang, titre et texte sont lus une fois.
   Aux bornes, pas de boucle ni retrait du contrôle focalisé ; indisponibilité perceptible.
 - Tab et Maj+Tab sortent normalement. Aucun survol, glisser-déposer ou raccourci global requis.
-  Les textes, zones et relations suivent les propositions de [UI-001-F04](UI-001-illustrations-mouvement.md).
+  Les textes, zones et relations suivent [UI-001-F04](UI-001-illustrations-mouvement.md).
 - La position de lecture n'est pas enregistrée dans la progression, exportée ou transformée
   en fragment d'URL. L'illustration est dans la leçon, sans nouvelle page « laboratoire ».
 - Lire, relire ou revenir à une étape ne valide ni quiz, exercice, étape de projet, XP ou badge
   et ne modifie pas « Reprendre ». L'ouverture de la leçon suit, elle, ses règles habituelles.
 - Une aide, un réglage d'affichage ou un retour sur l'onglet conserve l'étape et le travail voisin.
-  Une nouvelle ouverture de la page repart à l'étape 1 proposée ; ne pas promettre de sauvegarde du rang.
+  Une nouvelle ouverture de la page repart à l'étape 1 ; ne pas promettre de sauvegarde du rang.
 
 Les liens vers un autre cours ne sont proposés que si le contenu est publié, avec les règles
 d'ouverture protégeant l'activité en cours. La figure n'ajoute pas une seconde navigation de parcours.
@@ -177,8 +186,8 @@ d'ouverture protégeant l'activité en cours. La figure n'ajoute pas une seconde
 | Script d'illustration indisponible | Le récit complet reste lisible ; ne pas promettre le fonctionnement du quiz ou d'un terminal sans script. |
 | Réduction ou taille modifiée, écriture de préférence refusée | Effet et conservation selon USER-001-F04, sans perte de position, de focus ou de réponse. Aucun mouvement nécessaire pour comprendre. |
 | Progression inaccessible ou d'un format plus récent | Aucun effet sur la lecture du schéma. Les protections USER-001 restent distinctes, sans effacement pour réparer une image. |
-| Hors connexion | Si CORE-001-F03 est retenu, les fichiers nécessaires des six états et leurs textes appartiennent à l'unité de la leçon ; une partie manquante interdit de la déclarer complète. Pas de transfert supposé depuis l'autre contexte navigateur/application. |
-| Illustration ou leçon mise à jour | Ne pas assembler une ancienne explication avec une figure d'une autre version. Les règles proposées de cache/mise à jour ne sont pas validées ici. |
+| Hors connexion | Selon CORE-001-F03, les fichiers nécessaires des six états et leurs textes appartiennent à l'unité de la leçon ; une partie manquante interdit de la déclarer complète. Pas de transfert supposé depuis l'autre contexte navigateur/application. |
+| Illustration ou leçon mise à jour | Ne pas assembler une ancienne explication avec une figure d'une autre version. Les règles de cache et de mise à jour sont celles de CORE-001-F03/F04. |
 | Scénario absent ou contradictoire dans une future publication | Signaler le contenu et la contradiction ; ne pas remplacer silencieusement la carte pédagogique par un autre scénario ni publier une séquence dite universelle. |
 
 Réutiliser les contrôles de lisibilité UI-001 : 360 px en « Très grande », reflow à 320 CSS px,
@@ -207,17 +216,19 @@ par configuration : un essai ne vaut pas validation de toute la matrice.
 | LAB-002-T03 | TEST-LAB-002-07 | Exercice voisin saisi, puis lecture et relecture de la figure → réponse intacte, aucun résultat, XP, badge, projet ou Reprendre modifié par les commandes d'illustration ; pas de rang ajouté à l'export. |
 | LAB-002-T03 | TEST-LAB-002-08 | À l'étape 4, quatre combinaisons appareil/site, modification d'affichage puis retour d'onglet → figure fixe, position et focus conservés selon USER-001 ; 360 px Très grande puis 320 CSS px/zoom et grand écran : acteurs, relations et contrôles lisibles sans couleur seule. |
 | LAB-002-T04 : garder le récit utilisable | TEST-LAB-002-09 | Images puis script d'illustration indisponibles → lecture du récit → mêmes dépendances, variante et limites compréhensibles ; pas de blocage de toute la leçon ni promesse d'exécution Linux. Réessai d'image : pas de rechargement de l'activité. |
-| LAB-002-T04 | TEST-LAB-002-10 | Si CORE-001-F03/F04 retenus, fichier nécessaire d'une étape absent ou version incohérente → pas d'unité annoncée complète ni de mélange de versions ; récit disponible conservé, acquis intacts, contexte navigateur/application respecté. |
-| LAB-002-T05 : contrôler le contenu avant publication | TEST-LAB-002-11 | Scénario sans hypothèses, image sans description ou variante présentant deux PID 1 → revue du contenu → contradiction et contenu nommés avant publication ; présence automatisable distincte de la relecture humaine technique/pédagogique. |
+| LAB-002-T04 | TEST-LAB-002-10 | Hors connexion ou mise à jour (CORE-001-F03/F04), fichier nécessaire d'une étape absent ou version incohérente → pas d'unité annoncée complète ni de mélange de versions ; récit disponible conservé, acquis intacts, contexte navigateur/application respecté. |
+| LAB-002-T05 : contrôler le contenu avant publication | TEST-LAB-002-11 | Scénario sans hypothèses, image sans description variante présentant deux PID 1, ou exercice de la leçon 22 reprenant les six titres dans l'ordre → revue du contenu → contradiction et contenu nommés avant publication ; présence automatisable distincte de la relecture humaine technique/pédagogique. |
 | LAB-002-T05 | TEST-LAB-002-12 | Leçons 22–27 encore planifiées ou en brouillon → intégrer la référence dans le futur catalogue → aucun lien vers un brouillon ni page de laboratoire inventée ; sources/versions et mention illustrative conservées, aucun environnement réel lancé ou téléchargement tiers automatique. |
 
-## Décisions et choix proposés
+## Décisions
 
 **Déjà fixé :** périmètre illustratif LAB-002 de la WBS, leçons planifiées du MVP (DEC-006),
 évaluation séparée de la consultation, préférences (DEC-020), adresses des contenus publiés
-(DEC-030). Les propositions UI-001 et CORE-F03/F04 restent ouvertes.
+(DEC-030), hors-ligne, mise à jour et interface (DEC-032 à DEC-037).
 
-| Choix proposé | Pourquoi | Autre possibilité |
+**Accepté ensuite (DEC-038) :**
+
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Référence pédagogique ARM32 avec SPL, U-Boot 2024.10 et Linux 6.12 | Réutiliser les versions documentaires du projet et expliciter les hypothèses. | Prétendre à une séquence commune à toutes les cartes ou choisir une carte réelle sans validation. |
 | Six cartes fixes avec description complète | Montrer les acteurs et le passage chargé/lancé sans moteur de simulation. | Animation ou simulateur configurable dès ce lot. |
@@ -238,8 +249,13 @@ Quatre relectures en lecture seule ont croisé les mandats `ela-demarrage` /
 
 Le repère de lecture reste à éprouver avec un débutant. La consultation de ce lot est
 datée du 27 décembre, sans redater les références antérieures du projet.
+Le mainteneur a ensuite accepté les choix ci-dessus (DEC-038).
 Ces avis ne remplacent ni la relecture humaine du glossaire et du scénario ni les essais
 des visuels et de l'interface ; ils ne prouvent aucun comportement sur matériel.
+
+**Relecture de cohérence du 27 décembre 2026,** avant publication : `ela-demarrage` et `ela-exigences`.
+Corrigé : exercices des
+leçons 22 et 27 protégés, choix d'init et paramètres précisés.
 
 - **`EDU-002` :** la leçon 22 évalue l'ordre de son exemple et la 24 les entrées du noyau ;
   la figure ne remplace ni leurs questions ni leurs critères.
@@ -252,8 +268,7 @@ des visuels et de l'interface ; ils ne prouvent aucun comportement sur matériel
 - **CORE / OPS :** unités complètes, cohérence des versions, attribution et liens publiés ;
   aucun choix d'architecture ou de domaine tranché par cette illustration.
 
-**Suite :** arbitrer ce scénario et les propositions UI/CORE, puis `LAB-002-F02`,
-nœuds et propriétés du Device Tree illustrés.
+**Suite :** `LAB-002-F02`, nœuds et propriétés du Device Tree illustrés.
 
 ## Sources de conception
 
