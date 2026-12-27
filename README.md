@@ -41,17 +41,16 @@ ni de déploiement Pages.
 | Lire la parenté et les propriétés d'un DTS sans le compiler | [Nœuds et propriétés illustrés](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-002-noeuds-proprietes.md) |
 | Suivre le lien entre un matériel, son pilote et un programme | [Du matériel au noyau](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-002-materiel-noyau.md) |
 | Retrouver la méthode et la vision d'origine | [Méthode](docs/recommandation.md) · [Recommandations complémentaires](docs/autres_recommandations.md) |
+| Savoir ce que l'on peut reprendre et comment le créditer | [Licence, crédits, citations et marques](docs/02_FUNCTIONAL_SPECIFICATIONS/OSS-001-licence-attribution.md) |
 | Travailler sur le dépôt | [Contribution](CONTRIBUTING.md) · [Règles partagées](AGENTS.md) · [Sécurité](SECURITY.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
-**Prochaine tâche :** préciser les règles de licence et d'attribution (`OSS-001-F01`), à partir de
-DEC-004 et DEC-005.
+**Prochaine tâche :** préciser le passage d'une issue à une PR relue (`OSS-001-F02`).
 Restent soumis à validation : le
 [catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`), le
-[format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md), le
-[lien entre matériel et noyau](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-002-materiel-noyau.md) (`LAB-002-F03`) et le choix du domaine avant
-la mise en ligne. Reste aussi à décider si « Recommencer » demande une confirmation dans un exercice
-sans terminal ([composants](docs/02_FUNCTIONAL_SPECIFICATIONS/UI-001-composants-focus.md)).
+[format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md), les
+[règles de licence et de crédit](docs/02_FUNCTIONAL_SPECIFICATIONS/OSS-001-licence-attribution.md)
+(`OSS-001-F01`), et avant la mise en ligne le choix du domaine et l'usage de « Linux » dans le nom.
 Les définitions du
 [glossaire](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-003-glossaire.md) attendent une relecture par une
 personne qui connaît Linux et, pour certaines, une source. Une personne doit aussi ouvrir les adresses

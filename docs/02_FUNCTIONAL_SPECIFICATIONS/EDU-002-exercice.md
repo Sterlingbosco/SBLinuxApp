@@ -122,7 +122,12 @@ et le travail reste visible ; « Recommencer » ouvre un nouvel essai.
 
 **Recommencer.** Cette action est toujours disponible. Elle remet l'exercice, et lui
 seul, dans son état de départ, corrigé masqué. Les indices déjà ouverts restent
-lisibles.
+lisibles. Si une réponse diffère du départ, le site demande d'abord : « Recommencer cet
+exercice ? Vos réponses seront effacées. Vos réussites enregistrées et les indices
+ouverts sont conservés. » Deux choix : « Garder mon travail » et « Recommencer
+l'exercice ». Pas de confirmation si rien n'a changé, après une réussite ou après le
+corrigé (DEC-041). Le terminal suit la même idée, détaillée dans
+[LAB-001-F05](LAB-001-reinitialisation.md).
 
 **Réussite.** L'exercice est réussi quand tous ses critères sont atteints lors d'une
 même vérification. Une réussite n'est jamais retirée, ni par un échec ultérieur, ni
@@ -177,6 +182,7 @@ réponse fausse expliquée, nouvelle tentative possible.
 | EDU-002-T12 : proposer des indices | TEST-EDU-002-23 | Exercice à deux indices → les demander, puis réussir → ils s'ouvrent dans l'ordre, aucun ne contient la solution complète, la réussite est normale. |
 | EDU-002-T13 : recommencer et consulter le corrigé | TEST-EDU-002-24 | Essai en cours → demander le corrigé → travail verrouillé, aucune réussite. Recommencer → état de départ, corrigé masqué. |
 | EDU-002-T13 | TEST-EDU-002-25 | Exercices de deux leçons modifiés, chacun dans son onglet → recommencer le premier → le second est inchangé. |
+| EDU-002-T13 | TEST-EDU-002-64 | Exercice sans terminal, aucune réponse modifiée → recommencer → pas de confirmation, focus sur la consigne. Modifier une réponse, recommencer → confirmation, focus sur « Garder mon travail ». Ce bouton ou Échap → réponse intacte, focus sur « Recommencer ». Confirmer → départ, focus sur la consigne. Après une réussite ou le corrigé → pas de confirmation. |
 | EDU-002-T13 | TEST-EDU-002-26 | Exercice réussi → recommencer, échouer, puis recharger la page → état de départ affiché, avec l'indication qu'il est déjà réussi. |
 | EDU-002-T13 | TEST-EDU-002-32 | Exercice réussi en version 1, nouvel essai commencé → publier la version 2, puis vérifier → vérifié avec la version 1, réussite conservée, version 2 au prochain chargement. |
 | EDU-002-T13 | TEST-EDU-002-33 | Exercice ouvert dans deux onglets → réussir dans l'un, puis échouer dans l'autre → une réussite transmise et conservée. |
@@ -203,6 +209,9 @@ un lot suivant montre un besoin.
 | Seules les réussites sont transmises | Une vérification non réussie fait partie du travail. | Compter les vérifications pour la révision ciblée (`USER-002-F02`). |
 | Une valeur peut s'écrire en hexadécimal, dans l'exercice comme dans le quiz | Les adresses d'un Device Tree s'écrivent ainsi, et une même réponse est traitée de la même façon partout. | N'accepter que le format décimal. |
 | Pas de code écrit librement | Une réponse juste mais écrite autrement serait refusée. | Analyser le code saisi, dans une version ultérieure. |
+
+**Complété ensuite (DEC-041) :** confirmation avant de recommencer, seulement si une réponse diffère
+du départ.
 
 ## Passation
 

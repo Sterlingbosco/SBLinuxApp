@@ -403,7 +403,7 @@ essayé sur une carte.
 | Projet ouvert sans avoir fait le projet 1 | Autorisé : la fiche de câblage suffit. |
 | Étape 5 ouverte en premier | Autorisée. La page conseille les étapes 1 à 4 et prévient que le fichier à relire montre la forme de plusieurs de leurs réponses. |
 | Champ vide | Signalé, sans compter comme une vérification (EDU-002-F03). |
-| « Recommencer » | Les champs de cette étape sont vidés. Les étapes réussies ne changent pas. |
+| « Recommencer » | Confirmation si une réponse diffère du départ, comme pour un exercice (DEC-041). Les champs de cette étape sont vidés. Les étapes réussies ne changent pas. |
 | Page rechargée ou quittée pendant une étape | L'étape reprend au départ. Les étapes réussies et enregistrées le restent (`PROJ-001-F03`). |
 | Hors connexion | Projet en cache : tout fonctionne. Sinon : « Une connexion est nécessaire pour ouvrir ce projet. », avec un retour au parcours. |
 
@@ -449,7 +449,7 @@ corrigé. Aucun de ces cas n'est encore développé ni exécuté.
 | PROJ-001-T05 | TEST-PROJ-001-13 | Étape 5 ouverte en premier → accessible, avec l'avertissement. Cocher 6 et 21 → message sur une erreur que `dtc` ne signale pas, sans la nommer. Ajouter 13 → atteint. Cocher toutes les lignes → pas encore atteint. |
 | PROJ-001-T06 : compléter le fichier | TEST-PROJ-001-14 | Étapes 2 et 4 réussies → voir le fichier → voyant et capteur présents, port de service « À compléter ». Réussir l'étape 3 → fichier identique au corrigé ; le copier → texte identique, sans mention ajoutée. |
 | PROJ-001-T06 | TEST-PROJ-001-15 | Clavier, lecteur d'écran, 360 px, « Normale » puis « Très grande ». Étape 1 : atteindre « Contrôleur GPIO » par son titre, sans étiquette ni adresse. Étape 2 : les trois contrôleurs proposés sont visibles. Étape 4 : remplir `reg` → focus inchangé, aucune annonce, valeur présente sous « Extrait complété ». Étape 5 : ligne 21 lue avec son numéro, son texte et son nœud, aucune case sur les lignes vides ; réussir → focus sur le bilan, lu une fois ; « Voir le fichier » → focus sur « Votre production ». « Copier le fichier » → confirmation annoncée une fois ; copie refusée → message lu, texte sélectionnable. Code défilant dans son cadre, page jamais élargie. |
-| PROJ-001-T05 | TEST-PROJ-001-16 | Projet en cache, réseau coupé → réussir l'étape 2. Étape 3 commencée, recharger → champs vides, étape 2 toujours réussie. Champ vide, « Vérifier » → signalé, sans vérification. « Recommencer » → champs vidés. Projet absent du cache → besoin de connexion expliqué, retour proposé. |
+| PROJ-001-T05 | TEST-PROJ-001-16 | Projet en cache, réseau coupé → réussir l'étape 2. Étape 3 commencée, recharger → champs vides, étape 2 toujours réussie. Champ vide, « Vérifier » → signalé, sans vérification. Remplir un champ, « Recommencer » → confirmation ; confirmer → champs vidés. Projet absent du cache → besoin de connexion expliqué, retour proposé. |
 
 ## Décisions et hypothèses
 

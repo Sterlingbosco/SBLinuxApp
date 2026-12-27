@@ -98,7 +98,7 @@ de l'interface.
 | DEC-004 | Acceptée | Licence [MIT](../LICENSE) choisie par le mainteneur pour le projet. Pas de seconde licence CC pour les contenus originaux ; les ressources de tiers conservent leurs propres conditions. |
 | DEC-005 | Exigence du mainteneur | Claude Code et Devin sont des outils locaux : ni auteur, ni co-auteur, ni committer, ni collaborateur GitHub. Cette règle ne retire pas les crédits légitimes de sources ou de contributeurs humains. |
 
-**Décisions des 26 et 27 décembre 2026.** Le mainteneur a accepté DEC-006 à DEC-039.
+**Décisions des 26 et 27 décembre 2026.** Le mainteneur a accepté DEC-006 à DEC-041.
 Les quatre premières répondent aux questions laissées ouvertes par la WBS ;
 DEC-010 complète les règles du quiz, DEC-011 fixe celles de l'exercice, DEC-012
 celles des corrections, DEC-013 celles de la saisie dans le terminal simulé et DEC-014
@@ -108,8 +108,9 @@ l'export et les réglages ; DEC-021 à DEC-024, sur les points et les badges ; D
 sur les projets ; DEC-027, sur la recherche ; DEC-028, sur le glossaire ; DEC-029, sur les
 ressources ; DEC-030, sur les adresses ; DEC-031, sur l'installation : ces deux
 dernières font suite à la validation du mainteneur après la revue de cohérence. DEC-032 et DEC-033
-portent sur le hors-ligne et la mise à jour ; DEC-034 à DEC-037, sur l'interface ; DEC-038 et
-DEC-039, sur les illustrations du démarrage et du Device Tree. Le domaine et DEC-003 restent à
+portent sur le hors-ligne et la mise à jour ; DEC-034 à DEC-037, sur l'interface ; DEC-038 à
+DEC-040, sur les illustrations du démarrage, du Device Tree et du noyau ; DEC-041, sur « Recommencer ».
+Le domaine et DEC-003 restent à
 décider. Accepter une règle ne veut pas dire qu'elle est développée ou testée.
 
 | ID | Statut | Choix retenu / alternative écartée |
@@ -148,6 +149,8 @@ décider. Accepter une règle ne veut pas dire qu'elle est développée ou test�
 | DEC-037 | Acceptée | Quatre choix pour les [illustrations et le mouvement](02_FUNCTIONAL_SPECIFICATIONS/UI-001-illustrations-mouvement.md) : figures fixes d'abord ; description complète visible ; animation lancée volontairement, sans boucle, avec pause si elle est longue ; réessai de la seule illustration. Les alternatives figurent dans la spécification. |
 | DEC-038 | Acceptée | Quatre choix pour la [séquence de démarrage illustrée](02_FUNCTIONAL_SPECIFICATIONS/LAB-002-demarrage.md) : référence ARM32 avec SPL, U-Boot 2024.10 et Linux 6.12 ; six cartes fixes décrites ; chemin principal sans `/init` d'initramfs, variante à part ; figure placée dans les leçons, sans évaluation. Les alternatives figurent dans la spécification. |
 | DEC-039 | Acceptée | Quatre choix pour les [nœuds et propriétés illustrés](02_FUNCTIONAL_SPECIFICATIONS/LAB-002-noeuds-proprietes.md) : extraits de la carte du projet, abrégés et signalés ; petite hiérarchie fixe ; parenté et références expliquées avant `reg` ; figure jamais proposée en aide à l'étape 1 du projet, dont elle montre une partie des réponses. Les alternatives figurent dans la spécification. |
+| DEC-040 | Acceptée | Cinq choix pour le [lien entre matériel et noyau](02_FUNCTIONAL_SPECIFICATIONS/LAB-002-materiel-noyau.md) : deux figures séparées ; contrôleur I²C puis capteur comme fil conducteur ; tableau « S'il manque un maillon », sans panne à déclencher ; leçon 4 inchangée, figures dans les leçons 15, 16, 19 et 30, une phrase à la leçon 20 ; figures jamais proposées en aide au projet 1, étape 4, ni au projet 2. Les alternatives figurent dans la spécification. |
+| DEC-041 | Acceptée | « Recommencer » dans un [exercice sans terminal](02_FUNCTIONAL_SPECIFICATIONS/EDU-002-exercice.md) demande confirmation seulement si une réponse a été modifiée, donc si elle diffère du départ, **ce qui complète DEC-011 et DEC-035**. Alternative écartée : aucune confirmation, comme au quiz. |
 
 Exemple pour DEC-008 et DEC-009 : un quiz de 5 questions est réussi avec
 4 bonnes réponses ; avec 3 ou 4 questions, toutes doivent être justes. Avec
