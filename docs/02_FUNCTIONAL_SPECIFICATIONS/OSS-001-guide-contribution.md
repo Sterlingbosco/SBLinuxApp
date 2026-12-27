@@ -1,6 +1,6 @@
 # OSS-001-F03 — Un guide pour faire sa première contribution
 
-**Règles acceptées. Guide réécrit dans sa propre PR, lue par le mainteneur.**
+**Règles acceptées. Guide à réécrire dans une PR séparée, que le mainteneur lira.**
 [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier §§11 et 18](../Cahier_de_charge.md) ·
 [Guide actuel](../../CONTRIBUTING.md) · [Issues, PR et revue](OSS-001-issues-pr-revue.md) ·
 [Licence et crédits](OSS-001-licence-attribution.md).
