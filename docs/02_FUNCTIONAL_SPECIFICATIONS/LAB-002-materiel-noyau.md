@@ -1,6 +1,6 @@
 # LAB-002-F03 — Relier un matériel à son pilote, puis à un programme
 
-**Proposition à relire, non développée · illustration du MVP.**
+**Règles acceptées, non développées · illustration du MVP.**
 [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier §§4 et 5.4](../Cahier_de_charge.md) ·
 [Nœuds et propriétés](LAB-002-noeuds-proprietes.md) · [Démarrage](LAB-002-demarrage.md) ·
 [Illustrations](UI-001-illustrations-mouvement.md).
@@ -219,7 +219,7 @@ enrichie. Aucun de ces cas n'est encore développé ni exécuté. Aucun noyau n'
 | LAB-002-T15 | TEST-LAB-002-37 | Image refusée, puis script coupé, puis réseau coupé avec la leçon gardée → même explication lisible, travail intact. « Réessayer l'illustration » → pas de rechargement. |
 | LAB-002-T15 | TEST-LAB-002-38 | Figure sans description, source d'une autre version de Linux, flèche inversée, ou lien vers une leçon en brouillon → relecture avant publication → défaut nommé, figure non publiée. La relecture technique est faite par une personne. |
 
-## Décisions et hypothèses
+## Décisions
 
 **Déjà fixé :** pas de compilation dans le site (DEC-001, DEC-002) ; leçons du lancement (DEC-006) ;
 prérequis conseillés (DEC-007) ; règles des projets et « Reprendre » (DEC-026) ; Linux 6.12 comme
@@ -229,9 +229,9 @@ référence (DEC-029) ; figures fixes, description visible (DEC-037) ; carte du 
 **Hypothèses :** nœud du contrôleur activé (figure 1) ; deux pilotes en place et capteur réellement
 interrogé (figure 2) ; compréhension par un débutant, à vérifier.
 
-**À arbitrer :**
+**Accepté ensuite (DEC-040) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Deux figures : trouver le pilote, puis suivre une lecture | Ce sont deux moments différents ; un seul dessin les mélangerait. | Une grande figure unique. |
 | Le contrôleur I²C, puis le capteur, comme fil conducteur | Le même boîtier sert déjà dans la leçon 4 et les deux projets. | Un autre matériel à chaque leçon. |
@@ -249,7 +249,8 @@ Profils consultés en lecture seule sur le texte complet : `ela-pilotes`, `ela-n
 - leçon 20 sans mot des leçons 28 à 30 ; version courte écrite pour la leçon 15 ;
 - zones, frontière et échec de `probe` ajoutés aux descriptions lues sans l'image.
 
-Ces avis ne valent pas validation humaine.
+Le mainteneur a ensuite accepté les choix ci-dessus (DEC-040). Ni cet accord ni ces avis ne remplacent
+la relecture par une personne qui connaît le noyau.
 
 ## Passation
 

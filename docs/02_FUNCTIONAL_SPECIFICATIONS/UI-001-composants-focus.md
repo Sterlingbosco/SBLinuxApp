@@ -223,9 +223,10 @@ passages (DEC-030), hors-ligne et mise à jour (DEC-032, DEC-033), navigation (D
 | Présentations cohérentes, mécaniques distinctes pour panneau, définition et confirmation | Ne pas enfermer le clavier dans Affichage ou transformer l'import en fenêtre. | Une fenêtre générique pour toutes les actions. |
 | Cartes de modules ouvertes dans le plan, liens explicites | Lecture et ordre évidents sur petit écran, pas de contrôles imbriqués. | Module entier cliquable ou replié derrière un accordéon. |
 
-**À arbitrer :** « Recommencer » dans un exercice sans terminal, question laissée ouverte par
-[LAB-001-F05](LAB-001-reinitialisation.md). Proposition : même confirmation qu'au terminal, seulement
-si une réponse a été modifiée. Autre possibilité : recommencer sans confirmation, comme au quiz.
+**Accepté ensuite (DEC-041) :** « Recommencer » dans un exercice sans terminal demande la même
+confirmation qu'au [terminal](LAB-001-reinitialisation.md), seulement si une réponse a été modifiée.
+La règle est écrite dans [EDU-002-F03](EDU-002-exercice.md). Alternative écartée : recommencer sans
+confirmation, comme au quiz.
 
 ## Revue et passation
 

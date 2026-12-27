@@ -48,10 +48,8 @@ ni de déploiement Pages.
 DEC-004 et DEC-005.
 Restent soumis à validation : le
 [catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`), le
-[format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md), le
-[lien entre matériel et noyau](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-002-materiel-noyau.md) (`LAB-002-F03`) et le choix du domaine avant
-la mise en ligne. Reste aussi à décider si « Recommencer » demande une confirmation dans un exercice
-sans terminal ([composants](docs/02_FUNCTIONAL_SPECIFICATIONS/UI-001-composants-focus.md)).
+[format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md) et le choix du domaine avant
+la mise en ligne.
 Les définitions du
 [glossaire](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-003-glossaire.md) attendent une relecture par une
 personne qui connaît Linux et, pour certaines, une source. Une personne doit aussi ouvrir les adresses
