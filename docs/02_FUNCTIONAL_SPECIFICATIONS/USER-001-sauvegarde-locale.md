@@ -24,7 +24,7 @@ d'affichage de `F04`. La technique de stockage sera choisie en architecture (DEC
 
 | Donnée | Contenu | Sert à |
 | --- | --- | --- |
-| Réussites | Nature, identifiant du contenu, date et, sauf pour une leçon, version | Progression, points |
+| Réussites | Nature (quiz, exercice, leçon, étape de projet, projet), identifiant du contenu, date et, sauf pour une leçon ou un projet, version | Progression, points |
 | Résultats de quiz | Ceux que définit [EDU-002-F02](EDU-002-quiz.md), avec leur identifiant de tentative | Historique des essais, préparé pour `USER-002-F02` |
 | Badges | Identifiant et date | Garder un badge acquis (`GAME-001`) |
 | Version du format | Un nombre entier croissant | Convertir ou refuser |
@@ -43,8 +43,8 @@ Tout reste dans le navigateur. Rien n'est envoyé.
 - **Aussitôt.** Une réussite s'enregistre au moment où elle se produit, sans bouton
   « Enregistrer ».
 - **Ensemble ou pas du tout.** Ce qu'une même action produit forme un seul enregistrement :
-  résultat, réussites, leçon terminée et badge. Une coupure ne laisse pas la moitié.
-- **Leçon terminée après coup.** Quand un nouveau catalogue termine une leçon, cette écriture
+  résultat, réussites, leçon ou projet terminé et badge. Une coupure ne laisse pas la moitié.
+- **Leçon ou projet terminé après coup.** Quand un nouveau catalogue en termine un, cette écriture
   est séparée. Si elle est refusée, les réussites déjà enregistrées restent et le site
   réessaie à la prochaine ouverture (EDU-002-F05).
 - **Confirmé avant d'être annoncé.** Le site n'annonce une réussite comme acquise qu'après
@@ -56,8 +56,8 @@ Tout reste dans le navigateur. Rien n'est envoyé.
 ### Plusieurs onglets
 
 - **Ajouter, jamais remplacer.** Avant d'écrire, un onglet part de ce qui est enregistré à
-  cet instant, pas de ce qu'il avait lu à son ouverture. Lire, calculer (leçon terminée,
-  badge) et écrire forment une seule opération, qu'aucun autre onglet ne peut interrompre.
+  cet instant, pas de ce qu'il avait lu à son ouverture. Lire, calculer (leçon ou projet
+  terminé, badge) et écrire forment une seule opération, qu'aucun autre onglet ne peut interrompre.
   Deux acquis identiques suivent le départage de EDU-002-F05.
 - **Après un effacement.** Un onglet resté ouvert ne réécrit pas les anciens acquis. Une
   réussite non enregistrée, obtenue avant l'effacement, ne peut plus l'être : « Réessayer »
@@ -121,8 +121,9 @@ inaccessible de `F01`, avec « Réessayer » seulement.
 ### Effacer ma progression
 
 L'action se trouve dans « Sauvegarde », pas à côté de « Reprendre ». Confirmation : « Effacer
-votre progression sur cet appareil ? Vos 7 leçons terminées, vos points et vos badges seront
-supprimés. Cette action est définitive. » Choix, dans l'ordre : « Garder ma progression »,
+votre progression sur cet appareil ? Vos 7 leçons terminées, vos projets, vos points et vos badges
+seront supprimés. Cette action est définitive. » Les projets ne sont cités que si une étape au moins
+est réussie, les leçons que s'il y en a. Choix, dans l'ordre : « Garder ma progression »,
 « Exporter d'abord » (`F03`) et « Effacer ma progression ».
 
 « Exporter d'abord » n'efface rien : la confirmation reste ouverte et attend un nouveau choix.

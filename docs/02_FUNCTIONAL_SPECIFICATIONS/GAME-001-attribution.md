@@ -35,7 +35,7 @@ elle ne rapporte rien (DEC-025).
 | --- | --- |
 | Première réussite enregistrée d'un quiz ou d'un exercice vérifié | Oui |
 | Leçon qui devient terminée, y compris grâce à un import ou à un nouveau catalogue | Oui, ceux de la leçon |
-| Projet qui devient terminé, y compris grâce à un import ou à un nouveau catalogue (proposé, `PROJ-001-F03`) | Oui, ceux du projet |
+| Projet qui devient terminé, y compris grâce à un import ou à un nouveau catalogue | Oui, ceux du projet |
 | Étape de projet réussie, projet non terminé | Non |
 | Réussite du barème apportée par un import et absente de l'appareil | Oui |
 | Rechargement, réimport, nouvelle réussite du même contenu, nouvelle version du contenu | Non |
@@ -50,7 +50,7 @@ nouvel identifiant désigne un nouveau contenu, qui rapporte de nouveau. Deux co
 publication évitent les erreurs :
 
 - si l'identifiant d'une leçon publiée, de son quiz, de son exercice, d'un projet ou d'une de ses
-  étapes (proposé, `PROJ-001-F03`) change, la publication demande de confirmer que le contenu est vraiment nouveau ;
+  étapes change, la publication demande de confirmer que le contenu est vraiment nouveau ;
 - un identifiant déjà publié n'est jamais réutilisé pour un autre contenu, même après un
   retrait : l'élève verrait « déjà réussi » et ne gagnerait rien.
 

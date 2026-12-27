@@ -72,7 +72,7 @@ recommencer. Le total ne baisse jamais à cause d'une action d'apprentissage.
 | Nouvelle version d'un quiz ou d'un exercice déjà réussi | Inchangés. |
 | Un exercice de lecture devient vérifié | 20 points de plus quand l'élève le réussit, même si la leçon était déjà terminée. |
 | Un exercice vérifié devient une lecture | Les 20 points déjà acquis restent. |
-| Leçon ou projet (proposé, `PROJ-001-F03`) retiré du catalogue, ou absent d'un catalogue en retard | Ses points restent comptés. |
+| Leçon ou projet retiré du catalogue, ou absent d'un catalogue en retard | Ses points restent comptés. |
 
 ## Ce que voit l'élève
 

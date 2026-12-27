@@ -120,6 +120,10 @@ L'auteur garde le même identifiant quand il corrige un quiz ou un exercice.
 | Dernière étape réussie | « Quiz réussi. Leçon terminée. » ou « Exercice réussi. Leçon terminée. » | « Leçon suivante », ou « Retour au plan » si aucune leçon suivante n'est publiée |
 | Leçon terminée à l'ouverture | « Leçon terminée. Tout ce qu'elle demande est acquis. » | La même |
 
+**Projet à la suite.** Quand la leçon terminée est celle que suit un projet publié, un second lien
+vient après la suite proposée : « Projet : Découvrir un système » (DEC-026,
+[PROJ-001-F03](PROJ-001-regles-communes.md)).
+
 **Annoncer sans interrompre.** Le message s'affiche dans la page, sans fenêtre à fermer.
 Il suit le score et les objectifs à revoir, ou le bilan. Si une même action
 produit deux réussites, un seul message les annonce. À l'ouverture d'une leçon, il se
