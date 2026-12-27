@@ -1,13 +1,13 @@
 # UI-001 — Identité visuelle du lancement
 
-Phase documentaire 3 · **Proposition à arbitrer, rien n'est développé** · Prévu pour la première version,
+Phase documentaire 3 · **Choix acceptés (DEC-058), rien n'est développé** · Prévu pour la première version,
 indispensable (MVP, Must). [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier §5.1](../Cahier_de_charge.md) ·
 [Décisions](../00_PROJECT_AUDIT.md) · [Maquettes](maquettes.md).
 
 **But.** Donner au site un aspect calme, lisible et reconnaissable : un outil de travail pour ingénieur, avec une
 petite part de jeu.
 
-**Ce document propose :** les couleurs, la police, les espaces, les boutons, les états, les cadres de code, les
+**Ce document fixe :** les couleurs, la police, les espaces, les boutons, les états, les cadres de code, les
 schémas, les badges et le signe du site. Les [maquettes](maquettes.md) fixent l'ordre des blocs ; les fiches de la
 phase 2 fixent les règles. En cas de contradiction, la fiche a raison.
 
@@ -248,9 +248,9 @@ l'invite `>_` en blanc. Il dit les deux moitiés du cours : une carte et une lig
 
 ## Comment le vérifier
 
-**Fait pour cette proposition.** Contrastes calculés avec la formule de WCAG 2.2, arrondis vers le bas. Planche
-affichée dans Chrome et regardée. **Pas fait :** aucun essai sur téléphone, avec un lecteur d'écran, ni avec une
-personne qui voit mal les couleurs.
+**Fait pour ce document.** Contrastes calculés avec la formule de WCAG 2.2, arrondis vers le bas. Planche affichée
+dans Chrome et regardée. **Pas fait :** aucun essai sur téléphone, avec un lecteur d'écran, ni avec une personne
+qui voit mal les couleurs.
 
 | Règle | Test futur |
 | --- | --- |
@@ -262,8 +262,8 @@ personne qui voit mal les couleurs.
 | Icônes déclarées et présentes | `TEST-CORE-001-09`, `TEST-CORE-001-10` |
 | Badges : nom, « obtenu », dessin non lu | `TEST-GAME-001-25` |
 
-Six cas nouveaux sont proposés dans
-[UI-001-F02](../02_FUNCTIONAL_SPECIFICATIONS/UI-001-composants-focus.md#tests-proposés-avec-lidentité-visuelle) :
+Six cas nouveaux sont définis dans
+[UI-001-F02](../02_FUNCTIONAL_SPECIFICATIONS/UI-001-composants-focus.md#tests-de-lidentité-visuelle) :
 
 | Règle | Test futur |
 | --- | --- |
@@ -274,9 +274,9 @@ Six cas nouveaux sont proposés dans
 | Refus, « faux » et « Pas encore atteint » distincts en noir et blanc | `TEST-UI-001-64` |
 | Badges, zones, code et terminal distincts en noir et blanc | `TEST-UI-001-65` |
 
-## À arbitrer
+## Choix acceptés (DEC-058)
 
-| Choix proposé | Pourquoi | Alternative |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Fond clair et bleu pétrole | Calme, bien contrasté, éloigné du rouge et du vert des résultats. | Une couleur plus vive, ou un site sombre. |
 | « Faux » en brun-rouge, avec une croix et le mot | Se voit sans crier à la faute. | Rouge vif. |
@@ -310,8 +310,8 @@ Six cas nouveaux sont proposés dans
 | `ela-accessibilite` | Contraste du focus mal annoncé, contraste élevé imposé et description de la planche incomplets. | Valeurs recalculées, règles et description ajoutées. |
 | `ela-licences` | Signe trop proche d'une icône de terminal en petite taille. | Broches gardées, comparaison avant la mise en ligne. |
 
-Contre-relecture favorable. Dernières retouches reprises des textes proposés, sans nouvelle relecture. Aucune
-relecture humaine.
+Contre-relecture favorable. Dernières retouches reprises des textes proposés, sans nouvelle relecture. Le
+mainteneur a accepté les choix (DEC-058). Aucun essai n'a été fait.
 
 ## Passation
 
@@ -321,9 +321,8 @@ relecture humaine.
   dessinée et vérifiée.
 - **Schémas des leçons :** reprendre ces zones et leurs traits, y compris le style neutre (`LAB-002-F01` et
   `F03`).
-- **`USER-001-F01` :** la phrase d'accueil avec « Linux® » n'apparaît qu'à la première visite. Dire si cela
-  suffit, avec la page « Crédits et licences », ou où l'écrire quand l'élève revient.
-- **Après accord :** reporter les choix dans `UI-001-F02`, `UI-001-F04`, `GAME-001-F03` et `CORE-001-F02`.
+- **« Linux® » :** affiché sur l'accueil à la première visite et sur « Crédits et licences » (DEC-058). À revoir
+  si la Linux Foundation demande autre chose.
 - **Après le lancement :** six autres badges, avec leurs cours ou projets ; coloration, avec l'éditeur Device
   Tree. Thème sombre seulement si un besoin est montré.
 

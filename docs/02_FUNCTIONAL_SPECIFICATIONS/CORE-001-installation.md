@@ -105,7 +105,7 @@ chemin de publication unique, sans recopier le chemin de la leçon qui lance l'a
 | Périmètre de navigation (`scope`) | Le chemin du site avec sa barre finale : `/SBLinuxApp/` sur Pages, `/` sur un domaine consacré au projet. Il ne couvre pas les autres dépôts du compte. Ce périmètre ne sépare pas le stockage entre sites de même origine et n'est pas une protection d'accès. |
 | Présentation | Fenêtre autonome (`standalone`) si le navigateur la prend en charge ; sinon, son repli normal. Pas de plein écran imposé ni de verrouillage d'orientation. Navigation interne utilisable sans barre d'adresse. |
 | Icônes | Images originales ou réutilisables avec droits connus, servies par le site, dont des PNG de 192 et 512 pixels. Symbole reconnaissable sur fond clair ou sombre, sans texte de cours ni information personnelle. Pas de déclaration d'icône adaptée au recadrage sans l'avoir conçue et vérifiée ainsi. |
-| Couleurs et langue | Cohérentes avec l'interface en français ; les couleurs et icônes définitives relèvent de UI-001. Elles ne portent pas seules une information. |
+| Couleurs et langue | Cohérentes avec l'interface en français ; fond d'ouverture blanc, barre de l'application bleue et signe du site selon l'[identité visuelle](../03_UX_UI/identite-visuelle.md) (DEC-058). Elles ne portent pas seules une information. |
 
 Le manifeste, ses icônes et l'accueil doivent se charger sous `https` sur l'hébergement réel.
 Les essais locaux autorisés par les navigateurs ne remplacent pas ce contrôle.

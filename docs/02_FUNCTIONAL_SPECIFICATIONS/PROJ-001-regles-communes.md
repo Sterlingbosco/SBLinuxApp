@@ -34,6 +34,8 @@ projet relève de `F01` et `F02`. Aucune règle ne dépend du nombre d'étapes.
 Ces deux réussites suivent les règles de [EDU-002-F05](EDU-002-reussite.md) : acquises une seule
 fois, jamais retirées, réunies de la même façon entre deux onglets ou deux sauvegardes. « Projet
 terminé » se comporte comme « leçon terminée ». Refaire une étape déjà réussie n'écrit rien.
+La première réussite enregistrée d'une étape affiche la même coche animée qu'un exercice
+([identité visuelle](../03_UX_UI/identite-visuelle.md), DEC-058).
 
 **Quand le site vérifie si un projet est terminé :**
 

@@ -844,7 +844,7 @@ autre personne. Cet essai vérifie que l'on comprend les écrans, pas que l'on a
 **Sans les dessins.** Lire à une autre personne, dans l'ordre, les titres, messages et boutons de chaque écran,
 puis son texte « En mots ». Lui demander les mêmes tâches.
 
-Les tests du site fini restent ceux des fiches, surtout TEST-UI-001-01 à TEST-UI-001-45.
+Les tests du site fini restent ceux des fiches, surtout TEST-UI-001-01 à TEST-UI-001-65.
 
 ## Choix acceptés (DEC-057)
 
@@ -877,9 +877,9 @@ relecture. Le mainteneur a accepté les choix (DEC-057). Aucun essai n'a été f
 
 ## Passation
 
-- **[Identité visuelle](identite-visuelle.md) :** proposée, à arbitrer.
+- **[Identité visuelle](identite-visuelle.md) :** acceptée (DEC-058).
 - **DEC-003 :** ces écrans ne choisissent aucun outil. La barre du bas et le clavier virtuel sont à essayer sur de
   vrais téléphones.
 - **Après le lancement :** notes, révisions, défis, niveaux et anglais auront leurs écrans avec leur lot.
 
-**Suite :** arbitrage de l'identité visuelle, puis architecture (phase 4, DEC-003).
+**Suite :** architecture (phase 4, DEC-003).

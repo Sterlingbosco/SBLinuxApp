@@ -250,19 +250,22 @@ confirmer à l'essai : fusion depuis un avis privé avec une branche protégée,
 Contre-relecture favorable des cinq profils. Dernières retouches reprises de leurs textes, sans nouvelle relecture.
 
 **Suite :** chaque fonctionnalité de la WBS a sa fiche ; celle-ci reste à compléter après DEC-003. Choix
-acceptés (DEC-056) ; les maquettes le sont aussi (DEC-057). Viennent l'identité visuelle (phase documentaire 3),
-puis l'architecture avec DEC-003 (phase 4). Le
+acceptés (DEC-056) ; les maquettes et l'identité visuelle aussi
+(DEC-057 et DEC-058). Vient l'architecture avec DEC-003 (phase 4). Le
 mainteneur lit ce lot avant la mise en ligne (DEC-043).
 
 ## Sources
 
 Lues le 27 décembre 2026. GitHub : [workflows pour
-Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages) ;
-[environnements](https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments) ;
+Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
+;
+[environnements](https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments)
+;
 [limites de Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) ;
 [adresses réseau des
 visiteurs](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) ; [copie privée
-temporaire](https://docs.github.com/en/code-security/security-advisories/working-with-repository-security-advisories/collaborating-in-a-temporary-private-fork-to-resolve-a-repository-security-vulnerability) ;
+temporaire](https://docs.github.com/en/code-security/security-advisories/working-with-repository-security-advisories/collaborating-in-a-temporary-private-fork-to-resolve-a-repository-security-vulnerability)
+;
 actions [`deploy-pages`](https://github.com/actions/deploy-pages) et
 [`download-artifact`](https://github.com/actions/download-artifact). Chrome : [redirection de
 port](https://developer.chrome.com/docs/devtools/remote-debugging/local-server).

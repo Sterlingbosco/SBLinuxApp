@@ -18,8 +18,9 @@ les contrôles, saisir, vérifier, ouvrir une aide ou une confirmation, agrandir
 
 **Périmètre.** Contrats des contrôles, cartes de modules, panneaux, confirmations et focus.
 La navigation suit UI-001-F01 (DEC-034) ; le hors-ligne et la mise à jour, CORE-001-F03/F04
-(DEC-032, DEC-033). Pas de bibliothèque de widgets, palette,
-police ou framework choisi, pas de code applicatif. UI-001-F03 précisera les états d'erreur ;
+(DEC-032, DEC-033). Pas de bibliothèque de widgets ni de framework choisi,
+pas de code applicatif ; couleurs et police sont fixées par l'[identité visuelle](../03_UX_UI/identite-visuelle.md)
+(DEC-058). UI-001-F03 précisera les états d'erreur ;
 F04 les illustrations. Les critères et effets des opérations métier ne changent pas.
 
 ## Exemple : une réponse à corriger, pas une interface à deviner
@@ -182,6 +183,12 @@ progressif imposé.
 clavier virtuel est ouvert ou si « Menu » est ouvert. Ni elle ni l'en-tête ne cachent l'élément qui
 reçoit le focus ou le titre du passage demandé. Détails : [maquettes](../03_UX_UI/maquettes.md).
 
+**Aspect (DEC-058).** Un seul bouton plein par bloc ; dans une confirmation, c'est le choix sans risque.
+Un chevron montre qu'un bouton ouvre une partie. Un bouton momentanément sans effet reste lisible, avec
+sa raison à côté. Le focus est un double anneau, blanc puis orange. Une saisie refusée porte « ! », jamais
+la croix de « faux ». « Pas encore atteint » n'a pas de croix. Couleurs, tailles et traits :
+[identité visuelle](../03_UX_UI/identite-visuelle.md).
+
 ## Recette future
 
 `UI-001` → `UI-001-F02` → `UI-001-US02`. Critère WBS : finir un quiz à 360 px et au clavier,
@@ -209,9 +216,9 @@ noter navigateur, appareil, taille, zoom, préférences et jeu de données.
 | UI-001-T10 | TEST-UI-001-30 | Valeur contenant des balises dans un message de recherche, une erreur et une donnée importée inconnue → affichage comme texte, aucune interprétation ni lien arbitraire. Labels et messages restent associés aux bons contrôles après agrandissement et recomposition. |
 | UI-001-T10 | TEST-UI-001-31 | Depuis un plan sur téléphone 360 px au clavier et lecteur d'écran → ouvrir une leçon, finir un quiz, lire l'explication et recommencer ; refaire avec texte agrandi, espacements utilisateur, zoom et animations réduites → tâches possibles, lecture/focus visibles et cohérents, pas de saut d'activité ni mouvement imposé. |
 
-### Tests proposés avec l'identité visuelle
+### Tests de l'identité visuelle
 
-Ils vérifient l'[identité visuelle](../03_UX_UI/identite-visuelle.md), encore **à arbitrer**.
+Ils vérifient l'[identité visuelle](../03_UX_UI/identite-visuelle.md) (DEC-058).
 
 | Tâche | Test | État initial → action → résultat attendu |
 | --- | --- | --- |
