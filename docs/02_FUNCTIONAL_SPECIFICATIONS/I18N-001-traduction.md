@@ -1,7 +1,7 @@
 # I18N-001-F02 — Traduire sans perdre le sens ni l'élève
 
-**Proposition à relire, non développée · après le lancement.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier
-§9.6](../Cahier_de_charge.md) · [Langue et identifiants](I18N-001-langue-identite.md) · [Contrôles avant
+**Règles acceptées (DEC-055), non développées · après le lancement.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
+[Cahier §9.6](../Cahier_de_charge.md) · [Langue et identifiants](I18N-001-langue-identite.md) · [Contrôles avant
 publication](OPS-001-contenu-dependances.md).
 
 **I18N-001-US03.** En tant qu'élève, je veux lire une leçon en anglais quand elle existe, et savoir clairement
@@ -155,12 +155,12 @@ ces essais n'est encore exécuté.**
 **Déjà fixé :** anglais après le lancement (audit) ; adresses `en/` (DEC-030) ; rappel avant de quitter une
 activité (DEC-034).
 
-**S'appuie sur des choix de `F01` encore à arbitrer :** français de référence, version unique, une réussite par
-contenu, rubriques d'adresse non traduites, état de publication par langue.
+**S'appuie sur `F01` :** français de référence, version unique, une réussite par contenu, rubriques d'adresse non
+traduites, état de publication par langue.
 
-**À arbitrer :**
+**Accepté ensuite (DEC-055) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Unité traduite en entier ou absente | Aucun mélange de langues. | Montrer le français à la place des parties manquantes. |
 | Page d'absence pour un contenu publié en français seulement, **ce qui complète DEC-030** | L'élève sait que la leçon existe. | « Cette page n'existe pas. » |

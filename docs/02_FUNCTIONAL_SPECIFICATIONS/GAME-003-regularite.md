@@ -1,16 +1,17 @@
 # GAME-003-F01 — Voir ses jours d'apprentissage, sans pression
 
-**Proposition à relire, non développée · après le lancement.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier
-§6.5](../Cahier_de_charge.md) · [Page d'accueil](USER-001-tableau-de-bord.md) ·
+**Règles acceptées (DEC-050), non développées · après le lancement.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
+[Cahier §6.5](../Cahier_de_charge.md) · [Page d'accueil](USER-001-tableau-de-bord.md) ·
 [Sauvegarde](USER-001-sauvegarde-locale.md) · [Points](GAME-001-bareme.md).
 
 **GAME-003-US01.** En tant qu'apprenant, je veux voir que je reviens régulièrement, pour garder une habitude, sans
 être puni si je m'arrête.
 
-**Prérequis.** Les réussites sont enregistrées avec leur date ; les résultats de quiz le sont sans date
-(`USER-001-F02`).
+**Prérequis.** Les réussites et les quiz envoyés sont enregistrés avec leur date et leur jour local
+(`USER-001-F02`, DEC-050).
 **Déclencheur.** L'ouverture de l'accueil, ou l'enregistrement d'une réussite ou d'un quiz envoyé.
-**Données.** Dates des réussites, déjà enregistrées. La date des quiz envoyés et le jour local seraient à ajouter.
+**Données.** Dates des réussites, déjà enregistrées. La date des quiz envoyés et le jour local le sont aussi, dès
+le lancement (DEC-050).
 
 **Périmètre.** Compter des jours et des semaines d'apprentissage. Ni rappel, ni notification. Le temps passé n'est
 pas mesuré (DEC-017).
@@ -100,12 +101,12 @@ exécuté.**
 **Déjà fixé :** suivi bienveillant (cahier §6.5) ; temps non mesuré (DEC-017) ; aucun point pour le retour
 quotidien (`GAME-001-F01`) ; date déclarée et indicative (DEC-015).
 
-**Constat :** la date acceptée est un instant UTC (`EDU-002-F05`). Elle ne suffit pas pour retrouver le jour local
-après un voyage.
+**Constat :** la date est un instant UTC (`EDU-002-F05`). Elle ne suffit pas après un voyage ; le jour local est
+donc enregistré avec elle.
 
-**À arbitrer :**
+**Accepté ensuite (DEC-050) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Séries en semaines, **écart au cahier §6.5** | Convient à ceux qui apprennent deux fois par semaine. | Jours consécutifs. |
 | Une semaine vide met en pause, deux terminent | Une maladie ou des vacances courtes ne changent rien. | Arrêt à la première semaine vide. |
@@ -120,11 +121,10 @@ après un voyage.
 
 ## Passation
 
-- **Phase documentaire 5 (données) :** prévoir dès le lancement la date des quiz envoyés et, avec chaque date, de
-  quoi retrouver le jour local. Les quiz ratés sans date ne compteront pas.
+- **Phase documentaire 5 (données) :** garder la date et le jour local dans la première version du format.
 - **`EDU-002-F02`, `EDU-002-F05`, `USER-001-F02` et `F03` :** date des quiz envoyés et jour local, à enregistrer,
-  exporter et fusionner. À décider avant la première version du format : ces dates ne se retrouvent pas ensuite.
-- **`USER-001-F01` et `F04` :** phrase d'accueil et réglage, après accord.
+  exporter et fusionner. Reports faits (DEC-050) : ces dates font partie de la première version du format.
+- **`USER-001-F01` et `F04` :** phrase d'accueil et réglage, au moment de développer ce lot.
 - **Essai avec des débutants :** la phrase encourage-t-elle, ou met-elle la pression ?
 
 ## Revue spécialisée

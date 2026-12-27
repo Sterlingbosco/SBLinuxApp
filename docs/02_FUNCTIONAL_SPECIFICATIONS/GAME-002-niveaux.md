@@ -1,7 +1,7 @@
 # GAME-002-F01 — Voir son niveau progresser
 
-**Proposition à relire, non développée · après le lancement.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier
-§6.2](../Cahier_de_charge.md) · [Barème](GAME-001-bareme.md) · [Points gagnés une seule
+**Règles acceptées (DEC-049), non développées · après le lancement.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
+[Cahier §6.2](../Cahier_de_charge.md) · [Barème](GAME-001-bareme.md) · [Points gagnés une seule
 fois](GAME-001-attribution.md) · [Badges](GAME-001-badges.md) · [Page d'accueil](USER-001-tableau-de-bord.md).
 
 **GAME-002-US01.** En tant qu'apprenant, je veux un niveau qui monte avec ce que j'ai réussi, pour voir le chemin
@@ -122,9 +122,9 @@ mainteneur (DEC-021, DEC-022) ; annonce dans le même bloc (DEC-023) ; badges ga
 **Hypothèses :** les seuils sont assez espacés pour donner un repère, pas une course ; les noms des cours restent
 provisoires.
 
-**À arbitrer :**
+**Accepté ensuite (DEC-049) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Points **et** badge à partir du niveau 4 | Le nom du niveau correspond à un cours terminé. | Points seulement. |
 | Noms anglais du cahier, avec « pas un diplôme » | Déjà choisis par le cahier, comme les badges. | Des noms français plus modestes. |
@@ -144,7 +144,7 @@ provisoires.
 | Constat | Traitement |
 | --- | --- |
 | **Bloquant :** retirer un cours faisait baisser un niveau, ou bloquait le retrait | Le niveau publié reste (TEST-03). |
-| Baisse par un seuil non couverte par DEC-022 | Règle étendue, à arbitrer (TEST-03 et 07). |
+| Baisse par un seuil non couverte par DEC-022 | Règle étendue, acceptée ensuite (DEC-049) (TEST-03 et 07). |
 | Niveau de l'élève confondu avec la difficulté d'un cours | « Votre niveau » et phrase d'explication. |
 | Condition du niveau suivant peu utile à un débutant | Une ligne par condition, avec la façon de l'obtenir. |
 | Choix et cas d'erreur absents | Ajoutés au tableau et aux tests. |
@@ -154,8 +154,8 @@ relecture.
 
 ## Passation
 
-- **`GAME-001-F01` et `F03`, `USER-001-F01` et `F03` :** partie « Niveaux », ligne d'accueil et messages, après
-  accord.
+- **`GAME-001-F01` et `F03`, `USER-001-F01` et `F03` :** partie « Niveaux », ligne d'accueil et messages, au moment
+  de développer ce lot.
 - **Cours sur les pilotes, Buildroot, Yocto et temps réel :** fixer les seuils 6 à 8 quand leurs points seront
   connus.
 - **Essai avec des débutants :** seuils, compréhension de « niveau » et de « badge ».

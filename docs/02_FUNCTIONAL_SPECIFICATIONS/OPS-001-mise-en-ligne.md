@@ -1,8 +1,9 @@
 # OPS-001-F02 — Fabriquer le site et le mettre en ligne
 
-**Proposition à relire, non développée · MVP, à compléter après DEC-003.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
-[Cahier §11.2](../Cahier_de_charge.md) · [Contrôles des PR](OPS-001-controles-pr.md) · [Contrôles avant
-publication](OPS-001-contenu-dependances.md) · [Versions et livraison](OSS-001-versions-livraison.md).
+**Règles acceptées (DEC-056), non développées · MVP, à compléter après DEC-003.**
+[WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier §11.2](../Cahier_de_charge.md) · [Contrôles des
+PR](OPS-001-controles-pr.md) · [Contrôles avant publication](OPS-001-contenu-dependances.md) · [Versions et
+livraison](OSS-001-versions-livraison.md).
 
 **OPS-001-US06.** En tant que mainteneur, je veux que le site mis en ligne soit exactement celui qui a été contrôlé
 et essayé, et pouvoir réparer vite, pour ne pas tromper un élève.
@@ -202,14 +203,14 @@ Tests liés d'OSS-001-F04 : 40 à 46.
 **Déjà fixé :** GitHub Pages (DEC-001) ; adresses (DEC-030) ; départ donné par le mainteneur, essai non public,
 étiquette après la fusion, réparation et aucun retour automatique (DEC-033, DEC-045) ; contrôles des PR (DEC-046).
 
-**S'appuie sur `F03`, encore à arbitrer :** contrôles du contenu, des bibliothèques et des failles.
+**S'appuie sur `F03` :** contrôles du contenu, des bibliothèques et des failles.
 
 **Hypothèses :** un seul site, de petite taille ; droits et limites de GitHub tels que lus le 27 décembre 2026. À
 confirmer à l'essai : fusion depuis un avis privé avec une branche protégée, réglage de confiance de l'iPhone.
 
-**À arbitrer :**
+**Accepté ensuite (DEC-056) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Fabriquer après la fusion, garder les fichiers, les envoyer après l'étiquette | L'élève reçoit les fichiers contrôlés, pas une copie refaite. | Fabriquer de nouveau après l'étiquette. |
 | Approbation en plus de l'étiquette, sous 24 heures, **ce qui complète DEC-045 et précise `OPS-001-F03`** | Un résumé à lire, et des failles vérifiées récemment. | L'étiquette seule. |
@@ -233,9 +234,8 @@ confirmer à l'essai : fusion depuis un avis privé avec une branche protégée,
 - **Réglages GitHub :** environnement, création d'étiquettes et source Pages « GitHub Actions », jamais une
   branche. Sur accord exprès, au moment du développement.
 - **Avis privé :** essayer la fusion avec les contrôles obligatoires ; ne pas retirer l'obligation.
-- **`OSS-001-F01` :** partie « Vos données » de la page « Crédits et licences ».
-- **`OSS-001-F02` :** ajouter aux fichiers sensibles la liste des exceptions de `F03`, si elle est hors de
-  `.github/` et `scripts/`.
+- **`OSS-001-F01`, report fait (DEC-056) :** partie « Vos données » de la page « Crédits et licences ».
+- **`OSS-001-F02`, report fait (DEC-047) :** la liste des failles acceptées est un fichier sensible.
 
 ## Revue spécialisée
 
@@ -249,8 +249,9 @@ confirmer à l'essai : fusion depuis un avis privé avec une branche protégée,
 
 Contre-relecture favorable des cinq profils. Dernières retouches reprises de leurs textes, sans nouvelle relecture.
 
-**Suite :** chaque fonctionnalité de la WBS a sa fiche ; celle-ci reste à compléter après DEC-003. Lecture et
-arbitrages du mainteneur, puis maquettes (phase documentaire 3) et architecture avec DEC-003 (phase 4).
+**Suite :** chaque fonctionnalité de la WBS a sa fiche ; celle-ci reste à compléter après DEC-003. Choix
+acceptés (DEC-056) ; viennent les maquettes (phase documentaire 3), puis l'architecture avec DEC-003 (phase 4). Le
+mainteneur lit ce lot avant la mise en ligne (DEC-043).
 
 ## Sources
 

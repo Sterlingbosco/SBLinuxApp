@@ -1,7 +1,7 @@
 # LAB-003-F01 — S'exercer sur le noyau, sans le compiler
 
-**Proposition à relire, non développée · après le lancement.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier
-§7.4](../Cahier_de_charge.md) · [Règles des exercices](EDU-002-exercice.md) · [Matériel et
+**Règles acceptées (DEC-052), non développées · après le lancement.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
+[Cahier §7.4](../Cahier_de_charge.md) · [Règles des exercices](EDU-002-exercice.md) · [Matériel et
 noyau](LAB-002-materiel-noyau.md).
 
 **LAB-003-US01.** En tant qu'apprenant, je veux configurer un petit noyau d'exemple, suivre un appel système et
@@ -109,9 +109,9 @@ pratique sur machine : pas de 40 points.
 **Déjà fixé :** manipulation simulée après le lancement (WBS) ; règles des exercices (DEC-011) ; barème (DEC-021) ;
 Linux 6.12 comme référence (DEC-029).
 
-**À arbitrer :**
+**Accepté ensuite (DEC-052) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Options inventées, préfixe `DEMO_` | On ne confond pas l'exercice avec une vraie option. | De vraies options, plus nombreuses et changeantes. |
 | Cinq mots de Kconfig seulement | Suffisent pour `y`, `m` et les dépendances. | Ajouter `choice`, `imply`, `if`. |

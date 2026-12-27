@@ -1,8 +1,8 @@
 # USER-002-F03 — Comprendre sa progression en détail
 
-**Proposition à relire, non développée · après le lancement.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier
-§3.5](../Cahier_de_charge.md) · [Page d'accueil](USER-001-tableau-de-bord.md) · [Réussites](EDU-002-reussite.md) ·
-[Révisions](USER-002-historique-revisions.md).
+**Règles acceptées (DEC-051), non développées · après le lancement.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
+[Cahier §3.5](../Cahier_de_charge.md) · [Page d'accueil](USER-001-tableau-de-bord.md) ·
+[Réussites](EDU-002-reussite.md) · [Révisions](USER-002-historique-revisions.md).
 
 **USER-002-US03.** En tant qu'apprenant, je veux voir ce que je sais faire et ce qui reste, par parcours, pour
 choisir la suite ou montrer mon avancée à mon formateur.
@@ -88,9 +88,9 @@ exécuté.**
 
 **Hypothèse :** les objectifs d'une leçon sont assez courts pour se lire en liste.
 
-**À arbitrer :**
+**Accepté ensuite (DEC-051) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | « Objectifs travaillés » des leçons terminées, au lieu de « compétences acquises », **ce qui précise le cahier §3.5** | Un quiz réussi peut contenir une erreur. | « Vous savez ». |
 | Page `progression/` et lien d'accueil, **ce qui complète DEC-017, DEC-030, DEC-032 et DEC-034** | Page demandée au §3.5. | Une section de l'accueil. |
@@ -101,8 +101,8 @@ exécuté.**
 ## Passation
 
 - **`EDU-002-F01` :** écrire chaque objectif pour qu'il se lise seul, avec un verbe.
-- **`USER-001-F01`, `CORE-001-F01` et `F03`, `UI-001-F01` :** lien d'accueil, adresse `progression/` et cache,
-  après accord.
+- **`USER-001-F01`, `CORE-001-F01` et `F03`, `UI-001-F01` :** lien d'accueil, adresse `progression/` et cache, au
+  moment de développer ce lot.
 
 ## Revue spécialisée
 

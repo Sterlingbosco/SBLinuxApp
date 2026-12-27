@@ -1,7 +1,7 @@
 # USER-002-F01 — Garder ses notes et retrouver ses favoris
 
-**Proposition à relire, non développée · après le lancement.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier
-§9.4](../Cahier_de_charge.md) · [Sauvegarde](USER-001-sauvegarde-locale.md) · [Export et
+**Règles acceptées (DEC-051), non développées · après le lancement.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
+[Cahier §9.4](../Cahier_de_charge.md) · [Sauvegarde](USER-001-sauvegarde-locale.md) · [Export et
 import](USER-001-export-import.md) · [Adresses](CORE-001-adresses.md).
 
 **USER-002-US01.** En tant qu'apprenant, je veux écrire une note près d'une leçon, garder des pages en favori et
@@ -116,9 +116,9 @@ recherche (DEC-027, DEC-030).
 
 **Hypothèse :** 5 000 caractères suffisent à une note de leçon.
 
-**À arbitrer :**
+**Accepté ensuite (DEC-051) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Une seule note par page, en texte simple | Facile à écrire, à exporter et à protéger. | Plusieurs notes, avec mise en forme. |
 | Notes absentes de l'export, sauf case cochée, **ce qui complète DEC-019** | Un fichier de progression se partage plus facilement qu'une note. | Toujours les inclure. |
@@ -133,7 +133,7 @@ recherche (DEC-027, DEC-030).
 
 - **Phase documentaire 5 (données) :** rangement séparé, limites et format d'export.
 - **`USER-001-F02` et `F03`, `CORE-001-F01` et `F03`, `UI-001-F01` :** effacement séparé, cases d'export et
-  d'import, adresse `mon-espace/`, cache et lien, après accord.
+  d'import, adresse `mon-espace/`, cache et lien, au moment de développer ce lot.
 - **`USER-003-F02` :** les notes sont personnelles ; leur envoi demande un accord séparé.
 
 ## Revue spécialisée

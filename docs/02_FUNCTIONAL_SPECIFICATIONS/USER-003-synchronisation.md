@@ -1,8 +1,8 @@
 # USER-003-F02 — Accepter, puis réunir ses appareils
 
-**Proposition à relire, non développée · après le lancement.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier
-§§9.5, 10.4 et 10.5](../Cahier_de_charge.md) · [Compte](USER-003-compte.md) · [Réussites](EDU-002-reussite.md) ·
-[Export et import](USER-001-export-import.md).
+**Règles acceptées (DEC-053), non développées · après le lancement.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
+[Cahier §§9.5, 10.4 et 10.5](../Cahier_de_charge.md) · [Compte](USER-003-compte.md) ·
+[Réussites](EDU-002-reussite.md) · [Export et import](USER-001-export-import.md).
 
 **USER-003-US02.** En tant qu'apprenant, je veux choisir ce que j'envoie et retrouver la même progression partout,
 sans perdre une tentative.
@@ -71,9 +71,9 @@ marques et notes ont en plus les règles ci-dessous.
 
 | Donnée | Règle |
 | --- | --- |
-| Essais de quiz | Tous gardés, un par identifiant d'essai. Un détail présent d'un seul côté n'est pas une contradiction (`USER-002-F02`). |
-| Réussites | Une par activité : la plus petite version réussie, puis la plus ancienne date. |
-| Badges | Envoyés avec les réussites. Un par identifiant, à la date la plus ancienne, gardé même si sa condition a changé (DEC-019, DEC-024). |
+| Essais de quiz | Tous gardés, un par identifiant d'essai. Un essai sans date, sans jour local ou sans liste des questions fausses est refusé, comme à l'import (`USER-001-F03`). |
+| Réussites | Une par activité : la plus petite version réussie, puis la plus ancienne date et, à date égale, le plus ancien jour local. |
+| Badges | Envoyés avec les réussites. Un par identifiant, à la date la plus ancienne avec son jour local (à date égale, le jour local le plus ancien), gardé même si sa condition a changé (DEC-019, DEC-024). |
 | Points | Recalculés, jamais envoyés (DEC-018). |
 | Favoris, marques et choix de révision | Un changement fait après avoir reçu l'autre l'emporte, quelle que soit la date. Sans cet ordre connu, la date la plus récente gagne ; une date future compte comme la date de réception. À égalité, le favori ou la marque est gardé ; pour les révisions, « Ne plus proposer », puis « Plus tard ». |
 | Note changée d'un seul côté | La nouvelle version remplace l'ancienne : l'appareil sait quel texte il avait reçu. |
@@ -147,9 +147,9 @@ conflit sans perdre une tentative. **Aucun de ces essais n'est encore exécuté.
 **Hypothèses :** une progression entière reste assez petite pour être envoyée d'un coup ; l'appareil peut retenir
 ce qu'il a envoyé, le compte lié et la dernière marque d'effacement.
 
-**À arbitrer :**
+**Accepté ensuite (DEC-053) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Accord après le compte, cases vides, notes à part ; accord valable pour tout le compte | Un choix libre et précis, fait une fois. | Tout accepter à l'inscription, ou un accord par appareil. |
 | Résumé à la première réunion d'un appareil seulement ; « Ne prendre que mon compte », **deux écarts à DEC-019** | Confirmer chaque envoi serait pénible ; une autre personne a pu utiliser l'appareil. | Résumé à chaque fois ; effacer, puis se connecter. |
@@ -166,7 +166,7 @@ ce qu'il a envoyé, le compte lié et la dernière marque d'effacement.
 - **Phase documentaire 5 (données) :** marque d'effacement numérotée, sans dépendre de l'horloge ; date des favoris
   et marques ; essai écarté marqué à part dans l'export.
 - **`USER-001-F02` et `F03`, `EDU-002-F05`, `USER-002-F01` et `F02`, `UI-001-F03` :** appareil lié à un compte,
-  réunion, messages, après accord.
+  réunion, messages, au moment de développer ce lot.
 - **`OPS-001-F04` :** contrôles refaits par le serveur, qui ne croit jamais le navigateur.
 
 ## Revue spécialisée

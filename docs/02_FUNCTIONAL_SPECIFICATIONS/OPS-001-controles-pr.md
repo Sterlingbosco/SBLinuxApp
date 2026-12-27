@@ -178,7 +178,7 @@ Dans l'autre ordre, toutes les PR attendraient un contrôle qui n'existe pas.
 | Situation | Comportement attendu |
 | --- | --- |
 | PR en conflit avec `main` | GitHub ne lance pas les contrôles. Le guide explique comment résoudre le conflit. |
-| Contrôle interrompu, GitHub en panne | Pas de résultat, donc pas de fusion. Relancer plus tard ; ne pas retirer l'obligation, même pour une correction urgente. |
+| Contrôle interrompu, GitHub en panne | Pas de résultat, donc pas de fusion. Relancer plus tard ; ne pas retirer l'obligation, même pour une correction urgente. Seule exception à « pas de fusion sans contrôle » : une correction de sécurité préparée en privé, contrôlée sur l'ordinateur puis sur `main` ([DEC-056](OPS-001-mise-en-ligne.md)). La protection de `main` reste en place même dans ce cas. |
 | `[skip ci]` dans le message d'un commit | GitHub ne lance rien et la PR attend. Envoyer un commit sans cette mention. |
 | Contrôle rouge à tort | Le signaler. Corriger le contrôle dans une PR séparée, lue par le mainteneur, avec l'exemple qui posait problème. |
 | Même commit, tantôt vert, tantôt rouge | Relancer une seule fois pour comprendre, garder les deux résultats, ouvrir une issue et réparer. Un vert obtenu ainsi ne suffit pas pour fusionner. |
@@ -233,7 +233,7 @@ par le mainteneur (DEC-045).
 | `CODEOWNERS` pour les fichiers sensibles, comme rappel | Une modification de contrôle se voit mieux. | Lecture de la liste seulement. |
 | « Identités Git » accepté seulement s'il vient de GitHub Actions | Même règle pour tous les contrôles. | Garder toute source. |
 | Prénom « Claude » ou « Devin » seul accepté, sauf avec une adresse connue d'assistant, **ce qui assouplit le contrôle de DEC-005** | Ne pas refuser une vraie personne. | Garder le refus et l'expliquer. |
-| Aucune fusion sans contrôle, même urgente ou pendant une panne de GitHub | Une exception prise dans l'urgence est la plus risquée. | Exception décidée par le mainteneur, écrite, puis réglage rétabli. |
+| Aucune fusion sans contrôle, même urgente ou pendant une panne de GitHub (seule exception : DEC-056) | Une exception prise dans l'urgence est la plus risquée. | Exception décidée par le mainteneur, écrite, puis réglage rétabli. |
 | Outils extérieurs mis à jour deux fois par an, sans compte automatique | Suit la règle « pas de compte bot ». | PR automatiques de GitHub. |
 
 ## Revue spécialisée

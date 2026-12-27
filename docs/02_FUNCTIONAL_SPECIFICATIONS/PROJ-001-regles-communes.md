@@ -28,8 +28,8 @@ projet relève de `F01` et `F02`. Aucune règle ne dépend du nombre d'étapes.
 
 | Réussite | Quand se produit-elle ? | Ce qu'elle contient |
 | --- | --- | --- |
-| **Étape réussie** | À la première vérification où tous ses critères sont atteints | Identifiant et version de l'étape, date de l'appareil |
-| **Projet terminé** | Quand toutes ses étapes publiées sont réussies, dans n'importe quel ordre | Identifiant du projet, date de l'appareil |
+| **Étape réussie** | À la première vérification où tous ses critères sont atteints | Identifiant et version de l'étape, date et jour local de l'appareil |
+| **Projet terminé** | Quand toutes ses étapes publiées sont réussies, dans n'importe quel ordre | Identifiant du projet, date et jour local de l'appareil |
 
 Ces deux réussites suivent les règles de [EDU-002-F05](EDU-002-reussite.md) : acquises une seule
 fois, jamais retirées, réunies de la même façon entre deux onglets ou deux sauvegardes. « Projet

@@ -1,7 +1,7 @@
 # USER-003-F01 — Un compte, seulement si on le veut
 
-**Proposition à relire, non développée · après le lancement.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier
-§§10.4 et 10.5](../Cahier_de_charge.md) · [Synchronisation](USER-003-synchronisation.md) ·
+**Règles acceptées (DEC-053), non développées · après le lancement.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
+[Cahier §§10.4 et 10.5](../Cahier_de_charge.md) · [Synchronisation](USER-003-synchronisation.md) ·
 [Sauvegarde](USER-001-sauvegarde-locale.md) · [Exploitation](OPS-001-exploitation.md).
 
 **USER-003-US01.** En tant qu'apprenant, je veux créer un compte si j'utilise plusieurs appareils, pour y retrouver
@@ -45,7 +45,7 @@ d'abord « Sauvegarde ». Une fois le compte ouvert, il choisira « J'ai déjà 
 
 ## Se connecter
 
-| Point | Règle proposée |
+| Point | Règle |
 | --- | --- |
 | Moyen | Un code envoyé par e-mail. Pas de mot de passe à retenir, ni à protéger. |
 | Code | Six chiffres, une seule utilisation, dix minutes, cinq essais. Il est lié au navigateur qui l'a demandé ; un nouveau code n'annule que le précédent de ce navigateur. Essais et envois sont aussi plafonnés par adresse, sur une heure et une journée, tous codes confondus. Les sessions ouvertes restent valables. |
@@ -92,8 +92,8 @@ personne compétente doit valider :
 3. les contrats et le lieu des serveurs, y compris pour l'envoi des e-mails ;
 4. la conduite à tenir en cas de fuite.
 
-**Proposition :** compte réservé aux personnes qui déclarent l'âge requis ; les autres gardent tout le site sans
-compte. Aucune date de naissance n'est enregistrée.
+**Règle (DEC-053) :** compte réservé aux personnes qui déclarent l'âge requis ; les autres gardent tout le site
+sans compte. Aucune date de naissance n'est enregistrée.
 
 | Situation | Comportement attendu |
 | --- | --- |
@@ -129,9 +129,9 @@ encore exécuté.**
 **Déjà fixé :** compte non obligatoire (cahier §10.4) ; aucun service distant au lancement (DEC-001) ; données
 d'abord sur l'appareil (DEC-018).
 
-**À arbitrer :**
+**Accepté ensuite (DEC-053) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Code par e-mail, sans mot de passe | Rien à retenir ; pas de mots de passe à garder. | Mot de passe, clé d'accès, ou compte GitHub ou Google. |
 | Adresse e-mail seule, sans nom ni photo, **écart au « profil utilisateur » du cahier §10.4** | Moins de données à protéger. | Un pseudonyme. |

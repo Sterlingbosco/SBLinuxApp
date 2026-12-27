@@ -87,11 +87,11 @@ La revue dépend du risque, pas de la taille.
 
 | Ce qui change | Avant de fusionner |
 | --- | --- |
-| Faute de frappe, lien, mise en forme sans effet sur le sens | Contrôles verts et lecture du mainteneur. Ce n'est pas un « lot » au sens des [règles communes](../../AGENTS.md) : pas de spécialiste. |
+| Faute de frappe, lien, mise en forme sans effet sur le sens | Contrôles verts et lecture du mainteneur. Ce n'est pas un « lot » au sens des [règles communes](../../AGENTS.md) : pas de spécialiste. Dans un contenu relu, noter aussi « forme seulement » (DEC-047) ; une définition se relit toujours. |
 | Règle ou spécification | Spécialistes concernés, réponses aux constats. Les choix nouveaux restent « à arbitrer » jusqu'à l'accord du mainteneur. |
-| Contenu Linux ou pédagogique | Spécialiste technique et spécialiste pédagogique. Une personne qui connaît le sujet relit **avant la publication** sur le site. D'ici là, le manque est écrit dans la PR et suivi dans le README. |
+| Contenu Linux ou pédagogique | Spécialiste technique et spécialiste pédagogique. Une personne qui connaît le sujet relit **avant que le contenu soit « à publier »** ; à défaut d'une autre personne, l'auteur qui connaît le sujet, avec la mention « relu par son auteur ». D'ici là, un nouveau contenu reste un brouillon, avec le manque écrit dans la PR et suivi dans le README ; la modification d'un contenu publié attend dans sa PR. Exceptions décidées par le mainteneur : « forme seulement » et « retrait seulement » ([DEC-047](OPS-001-contenu-dependances.md)). |
 | Élément repris d'un tiers | Fiche, licence et accord vérifiés à la source. |
-| **Fichiers sensibles :** `.github/`, `.githooks/`, `scripts/`, `.claude/`, `.devin/`, `AGENTS.md`, `CLAUDE.md`, `CONTRIBUTING.md`, `docs/AGENT_CATALOG.md`, `SECURITY.md`, `LICENSE` ; réglages du dépôt | Le mainteneur lit chaque ligne. Avis sécurité et avis sur les contrôles. |
+| **Fichiers sensibles :** `.github/`, `.githooks/`, `scripts/`, `.claude/`, `.devin/`, `AGENTS.md`, `CLAUDE.md`, `CONTRIBUTING.md`, `docs/AGENT_CATALOG.md`, `SECURITY.md`, `LICENSE` ; dès qu'ils existent, les relectures de contenu, « forme seulement », « retrait seulement » et la liste des failles acceptées (DEC-047) ; réglages du dépôt | Le mainteneur lit chaque ligne. Avis sécurité et avis sur les contrôles. Pour une ligne de relecture, « forme seulement » ou « retrait seulement », la lecture du mainteneur suffit. |
 | Code du site, plus tard | Tests prévus par la spécification, essai au clavier et sur petit écran si l'interface change. |
 
 **Une PR sur les contrôles demande plus d'attention.** Un contrôle lancé pour une PR utilise les fichiers de
@@ -130,6 +130,10 @@ Une PR peut être fusionnée quand **tout** ceci est vrai :
    aussi les commentaires généraux, que GitHub ne bloque pas ;
 5. le mainteneur a donné son accord.
 
+**Seule exception au point 2 :** une correction de sécurité préparée en privé, contrôlée sur l'ordinateur du
+mainteneur avant la fusion, puis sur `main` avant tout envoi ([DEC-056](OPS-001-mise-en-ligne.md)). La protection
+de `main` n'est pas retirée et l'accord permanent ne s'applique pas.
+
 **Un changement après la revue** se relit, au moins sur la partie modifiée. Une correction de fond est
 revérifiée par le spécialiste concerné.
 
@@ -161,8 +165,9 @@ Cet accord :
 - n'est donné, élargi ou arrêté que par le mainteneur, dans sa session ; il s'arrête dès qu'il le dit ;
 - ne vaut pas acceptation des choix « à arbitrer » ;
 - ne couvre ni une PR contenant un commit ou un texte repris d'une autre personne, ni un changement des
-  fichiers sensibles ou des réglages du dépôt, ni une mise en ligne, sa PR de livraison et son étiquette
-  de version comprises ([DEC-045](OSS-001-versions-livraison.md)).
+  fichiers sensibles ou des réglages du dépôt, ni une mise en ligne, sa PR de livraison et son étiquette de
+  version comprises ([DEC-045](OSS-001-versions-livraison.md)), ni l'ouverture ou la mise à jour d'un service
+  distant ([DEC-054](OPS-001-exploitation.md)).
 
 C'est une règle suivie, pas un verrou : GitHub ne distingue pas l'assistant du compte du mainteneur.
 
@@ -266,6 +271,7 @@ dernières précisions reprises. Ces avis ne valent pas validation humaine.
 - **`OPS-001-F01` :** contrôles qu'une PR ne peut pas affaiblir sans être vue ; accepter « Identités Git »
   seulement s'il vient de GitHub Actions, comme « Profils d'agents »,
   et noter cette origine dans le profil de protection.
+- **Si un service distant est décidé (DEC-054) :** ajouter ses fichiers aux fichiers sensibles.
 - **Mainteneur :** contact du projet pour les personnes sans compte GitHub, avant la mise en ligne.
 
 **Suite :** `OSS-001-F03`, guide de contribution.

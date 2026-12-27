@@ -1,6 +1,6 @@
 # I18N-001-F01 — Changer un texte ou une langue sans perdre sa progression
 
-**Proposition à relire, non développée.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier §9.6 et
+**Règles acceptées (DEC-048), non développées.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier §9.6 et
 NFR-11](../Cahier_de_charge.md) · [Adresses](CORE-001-adresses.md) · [Points gagnés une seule
 fois](GAME-001-attribution.md) · [Contrôles avant publication](OPS-001-contenu-dependances.md).
 
@@ -142,9 +142,9 @@ français. Un texte de cette langue dans les fichiers à publier entraîne un re
 **Hypothèses :** le navigateur sait écrire dates, nombres et formes du nombre ; seules des langues écrites de
 gauche à droite sont prévues.
 
-**À arbitrer :**
+**Accepté ensuite (DEC-048) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Aucune détection de la langue du navigateur | Une seule langue existe. | Dire que le site n'est qu'en français. |
 | Le français sert de référence pour compter leçons et badges ; aucune traduction publiée sans lui | Une traduction partielle ne donne pas un badge trop tôt. | Compter dans la langue affichée. |
@@ -180,8 +180,8 @@ relecture.
   le numéro de version.
 - **DEC-003 :** comportement d'une page traduite par le navigateur ; outil pour les textes du site, les formes du
   nombre et la langue inventée.
-- **`OPS-001-F03` :** après accord, ajouter ces refus au tableau des contrôles ; une relecture et une empreinte par
-  langue.
+- **`OPS-001-F03`, report fait (DEC-048) :** ces refus sont dans le tableau des contrôles ; une relecture et une
+  empreinte par langue.
 - **`I18N-001-F02` :** choix de la langue, contenu non traduit sans mélanger deux langues, traduction en retard,
   relecture et parité ; langue de « Reprendre » ; nombres tapés (`8,500` vaut 8 500 en anglais, 8,5 en français).
 

@@ -132,7 +132,8 @@ corrigé (DEC-041). Le terminal suit la même idée, détaillée dans
 **Réussite.** L'exercice est réussi quand tous ses critères sont atteints lors d'une
 même vérification. Une réussite n'est jamais retirée, ni par un échec ultérieur, ni
 par une nouvelle version. Un résultat réussi est transmis à la progression une seule
-fois par essai, avec l'identifiant et la version de l'exercice. Les vérifications non
+fois par essai, avec l'identifiant et la version de l'exercice, la date et le jour local (DEC-050). Les
+vérifications non
 réussies, les indices ouverts et les commandes tapées ne sont pas transmis.
 
 ## Situations particulières
@@ -173,7 +174,7 @@ réponse fausse expliquée, nouvelle tentative possible.
 | --- | --- | --- |
 | EDU-002-T10 : contrôler le contenu d'un exercice | TEST-EDU-002-17 | Exercice sans indice, ou sans critère alors qu'il est vérifié → demander la publication → refus nommant l'exercice et ce qui manque. |
 | EDU-002-T10 | TEST-EDU-002-18 | Corrigé qui n'atteint pas tous les critères, état de départ ou erreur prévue qui les atteint → demander la publication → refus nommant l'exercice et l'incohérence. |
-| EDU-002-T11 : vérifier un résultat | TEST-EDU-002-19 | Leçon 8 → suivre chacune des deux démarches de l'exemple → réussite dans les deux cas, transmise avec l'identifiant et la version, sans les commandes. |
+| EDU-002-T11 : vérifier un résultat | TEST-EDU-002-19 | Leçon 8 → suivre chacune des deux démarches de l'exemple → réussite dans les deux cas, transmise avec l'identifiant, la version, la date et le jour local, sans les commandes. |
 | EDU-002-T11 | TEST-EDU-002-20 | Leçon 8 → `touch logs`, le reste juste, vérifier → 1 critère sur 2, message sur le fichier, travail conservé, rien n'est transmis. |
 | EDU-002-T11 | TEST-EDU-002-21 | Remise en ordre dont deux étapes sont interchangeables → vérifier un ordre, puis l'autre dans un nouvel essai → réussite dans les deux cas. |
 | EDU-002-T11 | TEST-EDU-002-22 | Réponses acceptées `sshd` et `sshd.service` → saisir l'une, puis l'autre avec une espace finale dans un nouvel essai → atteint. Saisir `SSHD` → pas encore atteint. Laisser vide → champ signalé, sans vérification. Valeur attendue 72 → saisir `0x48` → atteint. |
