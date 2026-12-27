@@ -47,10 +47,9 @@ ni de déploiement Pages.
 
 **Prochaine tâche :** préciser le passage d'une issue à une PR relue (`OSS-001-F02`).
 Restent soumis à validation : le
-[catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`), le
-[format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md), les
-[règles de licence et de crédit](docs/02_FUNCTIONAL_SPECIFICATIONS/OSS-001-licence-attribution.md)
-(`OSS-001-F01`), et avant la mise en ligne le choix du domaine et l'usage de « Linux » dans le nom.
+[catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`) et le
+[format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md). Avant la mise en ligne : choisir le domaine et contacter la Linux
+Foundation au sujet de [« Linux » dans le nom](docs/02_FUNCTIONAL_SPECIFICATIONS/OSS-001-licence-attribution.md).
 Les définitions du
 [glossaire](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-003-glossaire.md) attendent une relecture par une
 personne qui connaît Linux et, pour certaines, une source. Une personne doit aussi ouvrir les adresses

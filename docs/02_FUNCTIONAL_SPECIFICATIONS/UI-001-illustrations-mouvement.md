@@ -184,7 +184,7 @@ Pour chaque figure informative, conserver dans le contenu source :
 
 Pas de registre de médias distinct imposé. Les créations originales suivent la licence
 du projet ; les œuvres de tiers gardent leurs droits. Aucun crédit de personne n'est
-retiré, sauf à sa demande (proposé dans [OSS-001-F01](OSS-001-licence-attribution.md)).
+retiré, sauf à sa demande ([OSS-001-F01](OSS-001-licence-attribution.md), DEC-042).
 Ne pas accepter de scripts ou de chargements distants incorporés à une illustration tierce,
 ni afficher un fichier importé par l'apprenant comme média actif.
 
