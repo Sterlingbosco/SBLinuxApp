@@ -161,7 +161,8 @@ Cet accord :
 - n'est donné, élargi ou arrêté que par le mainteneur, dans sa session ; il s'arrête dès qu'il le dit ;
 - ne vaut pas acceptation des choix « à arbitrer » ;
 - ne couvre ni une PR contenant un commit ou un texte repris d'une autre personne, ni un changement des
-  fichiers sensibles ou des réglages du dépôt, ni une mise en ligne.
+  fichiers sensibles ou des réglages du dépôt, ni une mise en ligne, sa PR de livraison et son étiquette
+  de version comprises ([DEC-045](OSS-001-versions-livraison.md)).
 
 C'est une règle suivie, pas un verrou : GitHub ne distingue pas l'assistant du compte du mainteneur.
 
