@@ -39,15 +39,17 @@ ni de déploiement Pages.
 | Relire les schémas et les alternatives sans mouvement | [Illustrations et mouvement réduit](docs/02_FUNCTIONAL_SPECIFICATIONS/UI-001-illustrations-mouvement.md) |
 | Distinguer les acteurs du démarrage sans lancer de carte | [Séquence de démarrage illustrée](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-002-demarrage.md) |
 | Lire la parenté et les propriétés d'un DTS sans le compiler | [Nœuds et propriétés illustrés](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-002-noeuds-proprietes.md) |
+| Suivre le lien entre un matériel, son pilote et un programme | [Du matériel au noyau](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-002-materiel-noyau.md) |
 | Retrouver la méthode et la vision d'origine | [Méthode](docs/recommandation.md) · [Recommandations complémentaires](docs/autres_recommandations.md) |
 | Travailler sur le dépôt | [Contribution](CONTRIBUTING.md) · [Règles partagées](AGENTS.md) · [Sécurité](SECURITY.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
-**Prochaine tâche :** spécifier l'illustration du lien entre matériel et noyau (`LAB-002-F03`),
-sans simulateur ni exécution réelle.
+**Prochaine tâche :** préciser les règles de licence et d'attribution (`OSS-001-F01`), à partir de
+DEC-004 et DEC-005.
 Restent soumis à validation : le
 [catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`), le
-[format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md) et le choix du domaine avant
+[format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md), le
+[lien entre matériel et noyau](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-002-materiel-noyau.md) (`LAB-002-F03`) et le choix du domaine avant
 la mise en ligne. Reste aussi à décider si « Recommencer » demande une confirmation dans un exercice
 sans terminal ([composants](docs/02_FUNCTIONAL_SPECIFICATIONS/UI-001-composants-focus.md)).
 Les définitions du
