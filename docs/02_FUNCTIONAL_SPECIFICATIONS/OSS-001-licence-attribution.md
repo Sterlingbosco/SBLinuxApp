@@ -16,7 +16,8 @@ le réutiliser correctement.
 **Données.** La licence du projet, la fiche de chaque élément repris et le texte de sa licence.
 
 **Périmètre.** Ce que le projet accepte, le crédit affiché, les citations, les messages d'outils et les
-marques. Une PR est une proposition de modification du dépôt. Sa revue relève de `OSS-001-F02`, le guide de contribution de `OSS-001-F03`.
+marques. Une PR est une proposition de modification du dépôt. Sa revue relève de `OSS-001-F02`, le guide
+de contribution de `OSS-001-F03`.
 
 > Ces règles sont celles du projet. Elles sont volontairement simples et prudentes. Ce n'est pas un
 > avis juridique : la loi change selon les pays.
@@ -139,8 +140,9 @@ Une citation est acceptée si toutes ces conditions sont réunies :
 - auteur ou organisme, titre, version ou date de consultation, et lien sont affichés à côté ;
 - si elle est en anglais, l'original est montré, suivi de « traduction du projet ».
 
-Une citation n'a besoin ni de fiche, ni de licence. Pas de citation pour une image, un schéma, un tableau entier ou du code : c'est une reprise. Plusieurs
-citations du même document qui, mises bout à bout, le remplacent sont refusées.
+Une citation n'a besoin ni de fiche, ni de licence. Pas de citation pour une image, un schéma, un
+tableau entier ou du code : c'est une reprise. Plusieurs citations du même document qui, mises bout à
+bout, le remplacent sont refusées.
 
 La limite de trois phrases est un choix du projet, pas un seuil légal. La convention de Berne parle
 d'une longueur justifiée par le but, d'usages honnêtes, de la source et du nom de l'auteur. Chaque pays
@@ -164,18 +166,19 @@ livré avec l'outil sont des textes d'auteur : les règles de reprise s'applique
 
 - **Nommer un produit pour en parler est normal.** Pas de logo, y compris Tux, sans avoir vérifié ses
   conditions. Jamais « officiel », « certifié » ou « partenaire » sans accord.
-- **Phrase de la page « Crédits et licences »,** dans l'esprit de celle des [Ressources](EDU-001-ressources.md) :
-  « Les marques citées appartiennent à leurs propriétaires. Ce site n'est ni affilié à ces organismes,
-  ni approuvé par eux. »
+- **Phrase de la page « Crédits et licences »,** dans l'esprit de celle des
+  [Ressources](EDU-001-ressources.md) : « Les marques citées appartiennent à leurs propriétaires. Ce
+  site n'est ni affilié à ces organismes, ni approuvé par eux. »
 - **Mention demandée pour Linux.** La Linux Foundation demande d'écrire « Linux® » à la première
   apparition bien visible, puis une phrase. Le ® est placé sur l'accueil, puis sur la page « Crédits et
-  licences », avec ce texte : « Linux® est une marque déposée de Linus Torvalds aux États-Unis et dans d'autres pays. »
+  licences », avec ce texte : « Linux® est une marque déposée de Linus Torvalds aux États-Unis et dans
+  d'autres pays. »
 
 ### Le nom « Embedded Linux Academy » : à régler avant la mise en ligne
 
 « Linux » est une marque. La Linux Foundation demande une sous-licence, c'est-à-dire une autorisation
-d'employer la marque, à qui la met dans le nom de son propre produit ou service. Elle est gratuite. Elle pose trois questions ; il en faut une si les trois
-réponses sont « oui ».
+d'employer la marque, à qui la met dans le nom de son propre produit ou service. Elle est gratuite. Elle
+pose trois questions ; il en faut une si les trois réponses sont « oui ».
 
 | Question | Pour ce projet |
 | --- | --- |
@@ -222,8 +225,8 @@ contrôle automatique ne prouve rien de cela.
 
 ## Traçabilité et recette future
 
-`OSS-001` → `OSS-001-F01` → `OSS-001-US01` (T01, T04, T05, T06) et `OSS-001-US02` (T02, T03). Critère de la WBS : les sources externes restent
-créditées. **Aucun de ces cas n'est encore développé ni exécuté.**
+`OSS-001` → `OSS-001-F01` → `OSS-001-US01` (T01, T04, T05, T06) et `OSS-001-US02` (T02, T03). Critère de
+la WBS : les sources externes restent créditées. **Aucun de ces cas n'est encore développé ni exécuté.**
 
 | Tâche | Test futur | État initial → action → résultat attendu |
 | --- | --- | --- |
@@ -271,8 +274,8 @@ Profils consultés en lecture seule sur le texte complet : `ela-licences`, `ela-
 - version ou date dans le crédit ; retrait d'un nom prévu ; sigles expliqués ;
 - choix du nom laissé entier au mainteneur ; règles sans test couvertes.
 
-Contre-relecture par `ela-licences`, `ela-gouvernance` et `ela-exigences` : conforme sur le fond ; les dernières
-contradictions de texte signalées sont corrigées.
+Contre-relecture par `ela-licences`, `ela-gouvernance` et `ela-exigences` : conforme sur le fond ; les
+dernières contradictions de texte signalées sont corrigées.
 
 Ces avis ne valent ni validation humaine, ni avis juridique.
 
@@ -280,15 +283,18 @@ Ces avis ne valent ni validation humaine, ni avis juridique.
 
 - **Mainteneur :** choisir entre contacter la Linux Foundation, prendre un autre nom ou accepter le
   risque, et noter la décision.
-- **`OSS-001-F02` :** ligne « création originale ou élément déclaré » dans le modèle de PR ; où noter
-  un accord ; par où signaler un élément contesté.
+- **`OSS-001-F02` :** ligne « création originale ou élément déclaré » dans le modèle de PR ; où noter un
+  accord ; par où signaler un élément contesté.
 - **`OSS-001-F03` :** résumé de ces règles et de l'exemple dans le guide de contribution ; décider si la
   mention de copyright du projet cite aussi les autres contributeurs.
-- **`OSS-001-F04` :** signaler retraits d'éléments et changements de licence dans les notes de livraison.
+- **`OSS-001-F04` :** signaler retraits d'éléments et changements de licence dans les notes de
+  livraison.
 - **`EDU-001-F03` :** une fois ces règles acceptées, y remplacer les deux renvois à ce lot.
 - **`OPS-001-F03` :** contrôles automatiques et inventaire des bibliothèques.
-- **`UI-001` / `CORE-001` :** adresse, lien de bas de page et présence hors ligne de « Crédits et licences ».
-- **`PROJ-001` :** le fichier que l'élève peut copier vient du projet ; dire simplement qu'il est sous MIT.
+- **`UI-001` / `CORE-001` :** adresse, lien de bas de page et présence hors ligne de « Crédits et
+  licences ».
+- **`PROJ-001` :** le fichier que l'élève peut copier vient du projet ; dire simplement qu'il est sous
+  MIT.
 - **Architecture (DEC-003) :** forme et emplacement des fiches et des textes de licence.
 
 **Suite :** `OSS-001-F02`, issues, PR et revue.
@@ -297,19 +303,23 @@ Ces avis ne valent ni validation humaine, ni avis juridique.
 
 Consultées le 27 décembre 2026.
 
-- [Conditions d'utilisation de GitHub](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service),
-  section D.6 : une contribution suit la licence du dépôt.
-- GitHub, [absence de licence](https://choosealicense.com/no-permission/) : pas d'autorisation de copier.
-- Creative Commons, [bonnes pratiques de crédit](https://wiki.creativecommons.org/wiki/Recommended_practices_for_attribution),
-  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.fr) et
-  [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode.fr) : crédit, modifications, partage
+- [Conditions d'utilisation de
+  GitHub](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service), section D.6 :
+  une contribution suit la licence du dépôt.
+- GitHub, [absence de licence](https://choosealicense.com/no-permission/) : pas d'autorisation de
+  copier.
+- Creative Commons, [bonnes pratiques de
+  crédit](https://wiki.creativecommons.org/wiki/Recommended_practices_for_attribution), [CC BY
+  4.0](https://creativecommons.org/licenses/by/4.0/legalcode.fr) et [CC BY-SA
+  4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode.fr) : crédit, modifications, partage
   sous la même licence.
-- [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt), section 4 : licence, modifications et `NOTICE`.
+- [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt), section 4 : licence, modifications et
+  `NOTICE`.
 - [OFL](https://openfontlicense.org/open-font-license-official-text/) : licence des polices.
 - [Convention de Berne](https://www.wipo.int/wipolex/en/text/283698), article 10 : citations.
-- [GPL version 2 fournie avec `dtc` 1.8.1](https://github.com/dgibson/dtc/blob/v1.8.1/GPL), section 0 : résultat
-  d'un programme.
-- [`gpio.h` de Linux 6.12](https://github.com/torvalds/linux/blob/v6.12/include/dt-bindings/gpio/gpio.h) :
-  deux licences au choix.
+- [GPL version 2 fournie avec `dtc` 1.8.1](https://github.com/dgibson/dtc/blob/v1.8.1/GPL), section 0 :
+  résultat d'un programme.
+- [`gpio.h` de Linux 6.12](https://github.com/torvalds/linux/blob/v6.12/include/dt-bindings/gpio/gpio.h)
+  : deux licences au choix.
 - Linux Foundation, [la marque Linux](https://www.linuxfoundation.org/legal/the-linux-mark) : mention,
   sous-licence et questions.
