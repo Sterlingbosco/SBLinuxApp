@@ -75,7 +75,7 @@ aussi arrivée en premier.
    trouve aussi les leçons qui disent « noyau ». Tous les mots du nom doivent être présents et
    entiers : « système » seul ne vaut pas « appel système ». Un autre nom est un vrai synonyme :
    DTS et DTB restent deux notions.
-8. **Nom contenu dans un autre** (proposé, `EDU-003-F02`). « Device Tree » contient
+8. **Nom contenu dans un autre**. « Device Tree » contient
    « Device », autre nom de « Périphérique ». Un contenu où l'équivalence de la règle 7
    ne tient qu'à un tel morceau passe en fin de liste, comme « À quoi sert un Device Tree ? »
    pour « périphérique ». Un mot tapé qui figure tel quel garde son rang : « noyau » trouve
@@ -86,8 +86,7 @@ aussi arrivée en premier.
 1. Le nom, ou un autre nom, est exactement ce qui est cherché, petits mots mis à part.
 2. Tous les mots sont entiers et dans le titre ou les noms.
 3. Tous les mots sont entiers, mais certains sont ailleurs.
-4. Un mot au moins n'est trouvé que par son début, ou par un nom contenu dans un autre
-   (règle 8, proposé).
+4. Un mot au moins n'est trouvé que par son début, ou par un nom contenu dans un autre (règle 8).
 
 Un autre nom compte comme un mot entier. Le type tapé ne change pas le rang. À égalité :
 définition, commande, leçon, projet, parcours, module, ressource ; puis l'ordre du catalogue.
@@ -123,6 +122,8 @@ sont celles de la [liste des notions](EDU-003-notions.md), qui a permis de compl
 | `uboot` | Définition « U-Boot » | Leçon « Pourquoi un SPL avant U-Boot sur certaines cartes ? » | — |
 | `terminal` | Définition « Terminal » | Leçon « Se repérer dans l'arborescence » | — |
 | `ligne de commande` | Définition « Ligne de commande du noyau » | Leçon « Lire la ligne de commande du noyau » | — |
+| `buildroot` (proposé) | Ressource « Manuel Buildroot » | — | — |
+| `gdb` (proposé) | Ressource « Documentation GDB » | — | — |
 | `mon système ne démarre pas` | Leçon « Le système ne démarre plus » | — | — |
 | `arborescnce` | Aucun | — | Propose « arborescence » |
 | `devise tree` | Aucun | — | Propose « device tree » |
@@ -260,9 +261,9 @@ commandes étaient provisoires.
 simulées (DEC-016) ; essai effacé quand on quitte la page (DEC-011 et DEC-016), étapes de projet
 comprises (DEC-025).
 
-**Décidé ensuite (DEC-027).** La règle 8, sa place dans l'ordre, les sept recherches
-ajoutées et les résultats revus de `kernel`, `journaux`, `i2c` et `peripheriques` sont proposés dans
-[F02](EDU-003-glossaire.md), pas encore acceptés.
+**Décidé ensuite (DEC-027).** La règle 8, sa place dans l'ordre, sept recherches de référence et les
+résultats revus de `kernel`, `journaux`, `i2c` et `peripheriques` ont suivi avec le
+[glossaire](EDU-003-glossaire.md) (DEC-028).
 
 | Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
@@ -295,7 +296,7 @@ avis ne valent pas validation humaine.
 - **`EDU-001` :** une phrase pour chaque parcours, module, leçon, projet et commande, à l'infinitif
   pour les commandes ; notions abordées ; résumé de chaque exercice, sans la réponse ; leçon
   principale et passage de chaque commande.
-- **`EDU-001-F03` :** ressources, avec des liens externes en `https` qui n'envoient pas l'adresse de
+- **[`EDU-001-F03`](EDU-001-ressources.md) :** ressources, avec des liens externes en `https` qui n'envoient pas l'adresse de
   la page d'origine.
 - **`CORE-001` :** catalogue et liste mis en cache et remplacés ensemble ; page de recherche ouvrable
   hors connexion, y compris par un lien partagé.
@@ -305,5 +306,7 @@ avis ne valent pas validation humaine.
   l'hébergeur, ni dans l'adresse d'origine transmise à un autre site, même si l'élève valide avant
   la fin du chargement.
 - **Essai sur téléphone :** nouvel onglet dans le site installé, retour aux résultats.
+
+Les lignes « proposé » du tableau viennent de `EDU-001-F03`, encore à relire.
 
 **Suite :** [EDU-003-F02](EDU-003-glossaire.md), glossaire et renvois.
