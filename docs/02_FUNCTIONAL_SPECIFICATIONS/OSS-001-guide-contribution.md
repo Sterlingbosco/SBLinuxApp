@@ -1,8 +1,8 @@
 # OSS-001-F03 — Un guide pour faire sa première contribution
 
-**Règles acceptées. Guide à réécrire dans une PR séparée, que le mainteneur lira.**
+**Règles acceptées. [Guide](../../CONTRIBUTING.md) réécrit ; aucune personne débutante ne l'a encore essayé.**
 [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier §§11 et 18](../Cahier_de_charge.md) ·
-[Guide actuel](../../CONTRIBUTING.md) · [Issues, PR et revue](OSS-001-issues-pr-revue.md) ·
+[Issues, PR et revue](OSS-001-issues-pr-revue.md) ·
 [Licence et crédits](OSS-001-licence-attribution.md).
 
 **OSS-001-US05.** En tant que débutant, je veux corriger une phrase sans rien installer, pour aider le
@@ -19,10 +19,10 @@ modifier le catalogue des agents.
 **Périmètre.** Le plan du guide, ses étapes et ses commandes. Les règles elles-mêmes sont dans
 `OSS-001-F01` et `F02` : le guide les résume et y renvoie, il ne les réécrit pas.
 
-## Ce qui ne va pas aujourd'hui
+## Pourquoi changer le premier guide
 
-Le guide actuel est juste, mais il commence par la configuration de Git et des identités. Une personne qui
-veut corriger une faute lit d'abord des consignes pour assistants et pour le mainteneur.
+Le premier guide était juste, mais il commençait par la configuration de Git et des identités. Une personne qui
+voulait corriger une faute lisait d'abord des consignes pour assistants et pour le mainteneur.
 
 **Le principe :** commencer par ce que la personne veut faire, puis montrer le chemin le plus court.
 
@@ -30,7 +30,7 @@ veut corriger une faute lit d'abord des consignes pour assistants et pour le mai
 
 | Partie | Ce qu'elle dit |
 | --- | --- |
-| 1. « Que voulez-vous faire ? » | Trois choix, avec un lien direct : « Signaler une erreur », « Corriger un texte dans le navigateur », « Travailler sur mon ordinateur ». Puis six mots à connaître. |
+| 1. « Que voulez-vous faire ? » | Trois choix, avec un lien direct : « Signaler une erreur ou proposer une idée », « Corriger un texte dans le navigateur », « Travailler sur mon ordinateur ». Puis six mots à connaître. |
 | 2. Signaler | Ouvrir une issue ; le formulaire privé pour la sécurité. |
 | 3. Corriger une phrase sans rien installer | Le parcours dans le navigateur, étape par étape. |
 | 4. Travailler sur son ordinateur | Copier le dépôt, le régler, modifier, vérifier, envoyer. |
@@ -264,9 +264,9 @@ précisions reprises. Ces avis ne valent pas validation humaine.
 
 ## Passation
 
-- **Suite de DEC-044 :** réécrire `CONTRIBUTING.md` selon ce plan, dans une PR lue par le mainteneur, car c'est un fichier sensible. `LICENSE`, sensible aussi,
-  ne change qu'à la première contribution extérieure.
-- **`OSS-001-F04` :** versions et notes de livraison ; reprendre la dernière étape du guide actuel.
+- **Suite de DEC-044 :** `CONTRIBUTING.md` suit ce plan. Tout changement du guide passe par une PR lue par le
+  mainteneur, car c'est un fichier sensible. `LICENSE`, sensible aussi, ne change qu'à la première contribution extérieure.
+- **`OSS-001-F04` :** versions et notes de livraison ; la dernière étape du premier guide y est reprise.
 - **`OPS-001-F01` :** contrôle automatique des liens et des identifiants, pour que chacun puisse le lancer ;
   contrôle d'attribution qui ne refuse pas une personne prénommée Claude ou Devin.
 - **Mainteneur :** trouver une personne débutante pour suivre le parcours 1.
