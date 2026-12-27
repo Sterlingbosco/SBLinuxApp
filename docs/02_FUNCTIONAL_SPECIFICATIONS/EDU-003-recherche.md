@@ -122,8 +122,8 @@ sont celles de la [liste des notions](EDU-003-notions.md), qui a permis de compl
 | `uboot` | Définition « U-Boot » | Leçon « Pourquoi un SPL avant U-Boot sur certaines cartes ? » | — |
 | `terminal` | Définition « Terminal » | Leçon « Se repérer dans l'arborescence » | — |
 | `ligne de commande` | Définition « Ligne de commande du noyau » | Leçon « Lire la ligne de commande du noyau » | — |
-| `buildroot` (proposé) | Ressource « Manuel Buildroot » | — | — |
-| `gdb` (proposé) | Ressource « Documentation GDB » | — | — |
+| `buildroot` | Ressource « Manuel Buildroot » | — | — |
+| `gdb` | Ressource « Documentation GDB » | — | — |
 | `mon système ne démarre pas` | Leçon « Le système ne démarre plus » | — | — |
 | `arborescnce` | Aucun | — | Propose « arborescence » |
 | `devise tree` | Aucun | — | Propose « device tree » |
@@ -263,7 +263,8 @@ comprises (DEC-025).
 
 **Décidé ensuite (DEC-027).** La règle 8, sa place dans l'ordre, sept recherches de référence et les
 résultats revus de `kernel`, `journaux`, `i2c` et `peripheriques` ont suivi avec le
-[glossaire](EDU-003-glossaire.md) (DEC-028).
+[glossaire](EDU-003-glossaire.md) (DEC-028), puis `buildroot` et `gdb` avec les
+[ressources](EDU-001-ressources.md) (DEC-029).
 
 | Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
@@ -306,7 +307,5 @@ avis ne valent pas validation humaine.
   l'hébergeur, ni dans l'adresse d'origine transmise à un autre site, même si l'élève valide avant
   la fin du chargement.
 - **Essai sur téléphone :** nouvel onglet dans le site installé, retour aux résultats.
-
-Les lignes « proposé » du tableau viennent de `EDU-001-F03`, encore à relire.
 
 **Suite :** [EDU-003-F02](EDU-003-glossaire.md), glossaire et renvois.
