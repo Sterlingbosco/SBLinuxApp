@@ -90,7 +90,8 @@ publication évitent les erreurs :
   le focus.
 - Après « Réessayer », le message complet remplace celui du refus, reçoit le focus et est lu une
   fois. Un nouvel échec suit la règle de `USER-001-F02`.
-- Une animation est facultative et suit le réglage « Animations ». À 360 px, le message passe à
+- La seule animation est la coche de
+  [EDU-002-F05](EDU-002-reussite.md) (DEC-058) ; elle suit le réglage « Animations ». À 360 px, le message passe à
   la ligne.
 
 ## Recette future

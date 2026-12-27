@@ -98,7 +98,7 @@ de l'interface.
 | DEC-004 | Acceptée | Licence [MIT](../LICENSE) choisie par le mainteneur pour le projet. Pas de seconde licence CC pour les contenus originaux ; les ressources de tiers conservent leurs propres conditions. |
 | DEC-005 | Exigence du mainteneur | Claude Code et Devin sont des outils locaux : ni auteur, ni co-auteur, ni committer, ni collaborateur GitHub. Cette règle ne retire pas les crédits légitimes de sources ou de contributeurs humains. |
 
-**Décisions des 26 et 27 décembre 2026.** Le mainteneur a accepté DEC-006 à DEC-057.
+**Décisions des 26 et 27 décembre 2026.** Le mainteneur a accepté DEC-006 à DEC-058.
 Les quatre premières répondent aux questions laissées ouvertes par la WBS ;
 DEC-010 complète les règles du quiz, DEC-011 fixe celles de l'exercice, DEC-012
 celles des corrections, DEC-013 celles de la saisie dans le terminal simulé et DEC-014
@@ -113,9 +113,14 @@ DEC-040, sur les illustrations du démarrage, du Device Tree et du noyau ; DEC-0
 DEC-042, sur la licence et les crédits ;
 DEC-043, sur les issues, les PR et la revue ; DEC-044, sur le guide de contribution ;
 DEC-045, sur les versions et la livraison ; DEC-046, sur les contrôles des PR ; DEC-047 à DEC-056, sur les 18
-dernières fiches (166 choix) ; DEC-057, sur les maquettes.
+dernières fiches (166 choix) ; DEC-057, sur les maquettes ; DEC-058, sur
+l'identité visuelle.
 
 **Report de DEC-057 :** fait dans `UI-001-F01`, `UI-001-F02`, `USER-001-F01`, `EDU-002-F01` et `EDU-002-F02`.
+
+**Report de DEC-058 :** fait dans `UI-001-F02`, `UI-001-F04`, `GAME-001-F02`, `GAME-001-F03`,
+`CORE-001-F02`, `EDU-002-F05`,
+`PROJ-001-F03`, `USER-001-F01` et `OSS-001-F01`.
 
 **Reports de DEC-047 à DEC-056 :** ceux qui touchent le lancement sont faits, surtout la sauvegarde. Les
 autres sont listés dans la « Passation » de chaque fiche et se feront au moment de développer son lot : les fiches du lancement
@@ -177,6 +182,7 @@ décider. Accepter une règle ne veut pas dire qu'elle est développée ou test�
 | DEC-055 | Acceptée | Quinze choix pour la [traduction](02_FUNCTIONAL_SPECIFICATIONS/I18N-001-traduction.md), après le lancement : unité entière ou absente ; page d'absence, **ce qui complète DEC-030** ; ouverture avec le socle et un module ; traduction en retard lisible avec un avis ; unité retirée si un quiz change de version sans elle ; point décimal en anglais, **ce qui complète DEC-010** ; traduction par un outil après relecture complète, **ce qui précise DEC-012** ; « Nouveautés » en français, **ce qui précise DEC-045** ; lien de langue, **ce qui modifie `UI-001-F01` et DEC-034** ; aucune préférence gardée. **Complète aussi DEC-017, DEC-027 et DEC-032 et précise `OPS-001-F03`.** Les alternatives figurent dans la spécification. |
 | DEC-056 | Acceptée | Treize choix pour la [mise en ligne](02_FUNCTIONAL_SPECIFICATIONS/OPS-001-mise-en-ligne.md), à compléter après DEC-003 : fabriquer après la fusion et envoyer les mêmes fichiers après l'étiquette ; approbation en plus, sous 24 heures, et création des étiquettes réservée au mainteneur, **ce qui complète DEC-045 et précise `OPS-001-F03`** ; fichiers gardés 30 jours ; ancien contenu remis sous un numéro plus grand et répétition dans un dépôt public temporaire, **ce qui précise DEC-045** ; correction de sécurité préparée en privé, **exception à DEC-046 et écart à DEC-045** ; « Vos données » dans « Crédits et licences » dès le lancement, **ce qui complète DEC-042** ; essai sur iPhone obligatoire pour le lancement ; pour les autres versions, noté « non essayé » si le certificat est impossible, **ce qui précise DEC-045**. Les alternatives figurent dans la spécification. |
 | DEC-057 | Acceptée | Douze choix pour les [maquettes du lancement](03_UX_UI/maquettes.md) : barre du bas collée à l'écran du téléphone, rangée en fin de page si la place manque ou si « Menu » est ouvert ; « Rechercher » et « Affichage » visibles en haut tant que la place suffit, **ce qui complète DEC-034 et DEC-035** ; navigation lue à la fin de la page sur téléphone, titre « Les parcours » à la première visite, titre et phrase d'accueil, **ce qui précise DEC-017** ; une seule colonne, terminal sous la consigne ; **résumé après le quiz, écart au cahier §5.3** ; sommaire de leçon fermé au départ ; quiz sur une page, avec sa règle de réussite en tête, **ce qui complète DEC-010** ; ordre du bas de page ; dessins en texte dans le dépôt. Les alternatives figurent dans le document. |
+| DEC-058 | Acceptée | Vingt-deux choix pour l'[identité visuelle du lancement](03_UX_UI/identite-visuelle.md) : fond clair et bleu pétrole ; « faux » en brun-rouge, avec croix et mot ; saisie refusée signalée par « ! », sans croix ; « Pas encore atteint » présenté comme une information, sans croix ; police de l'appareil ; code sur fond clair, terminal sur fond sombre ; **pas de mots colorés dans le code au lancement**, le cahier (§§4 et 7.3) les demandant dans l'éditeur Device Tree, prévu après ; tailles, espaces et coins fixés ; un seul bouton plein par bloc ; choix sans risque en bouton plein, « Effacer » sans couleur d'alarme ; liens visités de même couleur ; navigation sans soulignement ; ni signe d'attente qui tourne, ni barre de progression, **ce qui précise `USER-001-F01`** ; double anneau pour le focus et chevron sur les boutons qui ouvrent une partie, bouton sans effet lisible avec sa raison, **ce qui complète DEC-035** ; une couleur et un trait par zone de schéma ; badges au même dessin, obtenus ou non, **ce qui complète DEC-024** ; signe du site ; une seule coche animée à la première réussite, étapes de projet comprises, **ce qui précise DEC-015 et l'étend aux projets** ; aucun schéma animé au lancement, **ce qui précise DEC-037** ; planche en image dans le dépôt, **ce qui complète DEC-057**. « Linux® » s'affiche sur l'accueil à la première visite et sur « Crédits et licences », **ce qui précise DEC-042**. Les alternatives figurent dans le document. |
 
 Exemple pour DEC-008 et DEC-009 : un quiz de 5 questions est réussi avec
 4 bonnes réponses ; avec 3 ou 4 questions, toutes doivent être justes. Avec

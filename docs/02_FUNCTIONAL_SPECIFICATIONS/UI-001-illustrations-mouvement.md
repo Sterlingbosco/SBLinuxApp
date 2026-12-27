@@ -37,7 +37,8 @@ ces frontières et le sens du dessin. Description de référence pour sa transpo
 La version de référence reste Linux 6.12, citée dans le témoin. Ce n'est ni un relevé sur
 une carte ni une commande exécutée. Pas besoin d'animer le bus pour comprendre ces rôles.
 Une couleur par zone peut aider, mais « Matériel », « Noyau Linux » et « Espace utilisateur »
-restent nommés, et la direction des relations est expliquée.
+restent nommés, et la direction des relations est expliquée. Couleur et trait de chaque zone, style neutre
+pour « Avant Linux » et « Device Tree » : [identité visuelle](../03_UX_UI/identite-visuelle.md) (DEC-058).
 
 ## Définir ce que chaque image apporte
 
@@ -81,7 +82,8 @@ demande de l'appareil. Pas de troisième réglage pour forcer l'animation.
 | Pas de réduction demandée | Comme sur l'appareil | Mouvements autorisés, pas obligatoires ; comportement proposé ci-dessous |
 
 En version réduite : aucun mouvement automatique ou décoratif, défilement progressif ou
-transition. L'animation facultative de réussite disparaît, mais pas le message ni son résultat.
+transition. La coche de réussite est fixe (DEC-058) ;
+le message et son résultat restent.
 Une attente reste signalée par du texte, pas par un mouvement indispensable.
 
 **Dès le premier affichage.** Appliquer les préférences avant de présenter un mouvement ;
@@ -121,6 +123,9 @@ script ne fonctionne pas. Cela ne promet pas que les quiz ou le terminal fonctio
 script. Aucun carrousel générique ou lecteur multimédia complet n'est requis.
 
 ### Si une animation explicative est retenue
+
+**Au lancement du site, aucun schéma n'est animé (DEC-058).** Les règles suivantes attendent une version
+ultérieure.
 
 **Lancement volontaire**, une seule lecture, pas de boucle automatique.
 « Lire l'animation » et sa représentation fixe restent identifiables. Une animation de plus
@@ -217,6 +222,8 @@ sur carte. Noter figure, version, préférences, mode d'entrée, étape initiale
 | UI-001-T20 | TEST-UI-001-57 | Figure complexe sans description, phase sans texte, source tierce sans droits établis puis figure indispensable marquée décorative → revue de publication → défaut nommé et traité avant publication ; contrôle de présence distinct d'une validation humaine de l'équivalence, des droits et du contenu Linux. |
 | UI-001-T18 | TEST-UI-001-58 | Parcourir, relire et changer de représentation d'une illustration dans une leçon puis un projet → aucun quiz, étape de projet, XP, badge ou Reprendre modifié par ces seules actions ; pas de rang de figure ajouté à l'export de progression. |
 | UI-001-T20 | TEST-UI-001-59 | Mise à jour (CORE-001-F04) : figure de version 1 affichée, fichier de version 2 reçu tardivement → pas de mélange avec la description de version 1 ni d'ancien résultat réappliqué après une relance ; limites de l'illustration toujours visibles. Dans tous les cas, aucun flash stroboscopique ni script tiers actif admis à la revue. |
+
+La coche animée est vérifiée par TEST-UI-001-63, dans [UI-001-F02](UI-001-composants-focus.md).
 
 ## Décisions
 

@@ -43,7 +43,8 @@ points, 7 leçons à 10 points. Les noms de modules sont provisoires.
 Le site retient la **dernière leçon ouverte** : celle dont la page a été chargée en
 dernier. Revenir sur un onglet déjà ouvert ne compte pas. Ouvrir une leçon depuis un projet, depuis
 une définition, depuis une recherche ouverte dans une leçon ou une étape, ou depuis un glossaire
-ouvert dans une leçon, une étape ou la page d'un projet ne compte pas non plus (DEC-026 à DEC-028). Ouvrir une leçon n'est pas une réussite. Le site applique la première ligne qui convient :
+ouvert dans une leçon, une étape ou la page d'un projet ne compte pas non plus (DEC-026 à DEC-028). Ouvrir une
+leçon n'est pas une réussite. Le site applique la première ligne qui convient :
 
 | N° | Situation | Proposition |
 | --- | --- | --- |
@@ -106,7 +107,7 @@ Le cahier (§3.1) liste onze informations et demande une page sans surcharge.
 Une information absente du MVP n'est pas affichée : ni case vide, ni « bientôt ».
 
 **Première visite.** Une phrase d'accueil, « Apprenez le Linux® embarqué pas à pas, sans compte ni
-matériel. » (DEC-057), « Commencer la leçon », les parcours et « J'ai
+matériel. » (DEC-057), affichée seulement à cette visite (DEC-058), « Commencer la leçon », les parcours et « J'ai
 une sauvegarde à importer » (`F03`). Une étape de projet réussie suffit pour en sortir (DEC-026).
 Après une étape seule, l'accueil n'affiche ni « 0 point », ni « 0 leçon terminée ». Le total, les
 points et les badges n'apparaissent qu'après une première réussite, sauf un badge gardé (DEC-024).
@@ -163,8 +164,7 @@ et ses actions.
   sur téléphone, la navigation est lue à la fin de la page (DEC-057).
 - **Liens.** Le nom du parcours est visible dans son lien. Un bouton au texte court est lu
   avec sa cible : « Aller au quiz : Créer une arborescence ».
-- **États.** « Terminé », « En cours » et « À commencer » sont écrits. Une barre de
-  progression est facultative et ignorée par le lecteur d'écran, puisque le texte suffit.
+- **États.** « Terminé », « En cours » et « À commencer » sont écrits. Pas de barre de progression au lancement : le texte suffit (DEC-058).
 - **Arrivée.** Le focus se place, une fois le contenu affiché, sur un titre qui nomme la
   leçon : « Quiz : Créer une arborescence », « Exercice : … », ou le titre de la leçon.
   Le titre de l'onglet du navigateur la nomme aussi. La mention « Connexion nécessaire »

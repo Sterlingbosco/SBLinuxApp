@@ -101,7 +101,8 @@ La condition affichée est celle du catalogue actuel, même si elle a changé de
 
 ### Clavier, lecteur d'écran et petit écran
 
-- Le badge est lu avec la réussite, une seule fois. Son dessin est décoratif : le nom et la
+- Le badge est lu avec la réussite, une seule fois. Son dessin, le même qu'il soit obtenu ou non
+  ([identité visuelle](../03_UX_UI/identite-visuelle.md), DEC-058), est décoratif : le nom et la
   condition sont écrits. « Obtenu » est écrit, pas seulement coloré.
 - Les noms anglais sont signalés comme tels au lecteur d'écran, avec une condition en français.
 - Les badges forment une liste, sous un titre de niveau 2. À 360 px, un nom long passe à la

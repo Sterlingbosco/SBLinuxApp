@@ -173,7 +173,8 @@ livré avec l'outil sont des textes d'auteur : les règles de reprise s'applique
   [Ressources](EDU-001-ressources.md) : « Les marques citées appartiennent à leurs propriétaires. Ce
   site n'est ni affilié à ces organismes, ni approuvé par eux. »
 - **Mention demandée pour Linux.** La Linux Foundation demande d'écrire « Linux® » à la première
-  apparition bien visible, puis une phrase. Le ® est placé sur l'accueil, puis sur la page « Crédits et
+  apparition bien visible, puis une phrase. Le ® est placé sur l'accueil à la première visite (DEC-058), puis
+  sur la page « Crédits et
   licences », avec ce texte : « Linux® est une marque déposée de Linus Torvalds aux États-Unis et dans
   d'autres pays. »
 
@@ -240,7 +241,7 @@ la WBS : les sources externes restent créditées. **Aucun de ces cas n'est enco
 | OSS-001-T02 | TEST-OSS-001-04 | Même leçon gardée hors ligne, puis image refusée → crédit et description lisibles. |
 | OSS-001-T02 | TEST-OSS-001-05 | 360 px, texte agrandi, clavier et lecteur d'écran → crédit lu après la description, liens nommés, aucun défilement horizontal. |
 | OSS-001-T03 : réunir crédits et licences | TEST-OSS-001-06 | Un élément Apache 2.0 avec `NOTICE` et une bibliothèque MIT → préparer le site → page « Crédits et licences » avec mentions, `NOTICE` et textes. Retirer un texte de licence, puis la licence déclarée de la bibliothèque → deux refus. |
-| OSS-001-T03 | TEST-OSS-001-07 | Site publié → bas de l'accueil, d'une leçon et d'un projet → lien vers la page ; licence MIT du projet et phrases sur les marques présentes ; « Linux® » sur l'accueil ; aucun logo de tiers non déclaré. |
+| OSS-001-T03 | TEST-OSS-001-07 | Site publié → bas de l'accueil, d'une leçon et d'un projet → lien vers la page ; licence MIT du projet et phrases sur les marques présentes ; « Linux® » sur l'accueil à la première visite ; aucun logo de tiers non déclaré. |
 | OSS-001-T04 : relire une citation | TEST-OSS-001-08 | Deux phrases commentées, avec source → acceptées. Quatre phrases, schéma, extrait de code ou citation sans commentaire → refus à la relecture. |
 | OSS-001-T04 | TEST-OSS-001-09 | Projet 2 → relire les messages de `dtc` → outil, version et coupures indiqués, aucun chemin personnel. Aide complète d'une commande collée dans un cours → traitée comme une reprise. |
 | OSS-001-T05 : retirer un élément contesté | TEST-OSS-001-10 | Leçon déjà réussie contenant l'élément → le retirer et publier → élément et crédit absents de la nouvelle version ; ancienne copie hors ligne retirée au nettoyage de CORE-001-F04 ; réussite et points inchangés. |
@@ -281,7 +282,8 @@ Profils consultés en lecture seule sur le texte complet : `ela-licences`, `ela-
 Contre-relecture par `ela-licences`, `ela-gouvernance` et `ela-exigences` : conforme sur le fond ; les
 dernières contradictions de texte signalées sont corrigées.
 
-Le mainteneur a ensuite accepté les choix ci-dessus (DEC-042). Ces avis ne valent ni validation humaine, ni avis juridique.
+Le mainteneur a ensuite accepté les choix ci-dessus (DEC-042). Ces avis ne valent ni validation humaine, ni
+avis juridique.
 
 ## Passation
 

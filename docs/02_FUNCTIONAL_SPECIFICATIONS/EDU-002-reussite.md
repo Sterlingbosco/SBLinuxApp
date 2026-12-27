@@ -130,9 +130,13 @@ vient après la suite proposée : « Projet : Découvrir un système » (DEC-026
 **Annoncer sans interrompre.** Le message s'affiche dans la page, sans fenêtre à fermer.
 Il suit le score et les objectifs à revoir, ou le bilan. Si une même action
 produit deux réussites, un seul message les annonce. À l'ouverture d'une leçon, il se
-place sous le titre. Une animation est facultative ; elle ne porte aucune information
-et disparaît si l'appareil, ou le réglage « Animations » du site (DEC-020), demande de
-réduire les animations.
+place sous le titre. Une seule animation : une coche qui se dessine quand l'élève vient de réussir
+un quiz ou un exercice pour la première fois et que la réussite est enregistrée
+([identité visuelle](../03_UX_UI/identite-visuelle.md), DEC-058). Une seule coche par message.
+Rien ne s'anime à l'ouverture d'une page, après un import ou après un refus
+d'enregistrement, même si « Réessayer » aboutit ensuite. La coche ne porte aucune
+information ; elle reste fixe si l'appareil, ou le réglage « Animations » du site
+(DEC-020), demande de réduire les animations.
 
 ## Situations particulières
 
@@ -193,7 +197,9 @@ exercice transmise à la progression (DEC-011).
 
 ## Passation
 
-- **Revue spécialisée :** `ela-progression-locale` a relu les règles de fusion et de mise à jour du catalogue. Les cas 60 à 63 distinguent réimport, conflit, changement hors ligne et horloges divergentes. Ce sont des critères pour `USER-001` et `GAME-001`, pas des tests de l'application déjà exécutés.
+- **Revue spécialisée :** `ela-progression-locale` a relu les règles de fusion et de mise à jour du catalogue.
+  Les cas 60 à 63 distinguent réimport, conflit, changement hors ligne et horloges divergentes. Ce sont des
+  critères pour `USER-001` et `GAME-001`, pas des tests de l'application déjà exécutés.
 - **`USER-001` :** enregistrer chaque réussite et chaque résultat de quiz ; réunir deux
   sauvegardes, badges compris ; traiter les écritures venant de deux onglets ; dire
   après un import quelles leçons sont désormais terminées.

@@ -38,7 +38,7 @@ ni de déploiement Pages.
 | Comprendre comment le site se mettra à jour | [Rechargement choisi et récupération après échec](docs/02_FUNCTIONAL_SPECIFICATIONS/CORE-001-mise-a-jour.md) |
 | Relire les déplacements sur ordinateur et téléphone | [Navigation et conservation du contexte](docs/02_FUNCTIONAL_SPECIFICATIONS/UI-001-navigation.md) |
 | Voir à quoi ressemblera chaque page | [Maquettes des écrans](docs/03_UX_UI/maquettes.md) |
-| Voir les couleurs, la police et les dessins proposés | [Identité visuelle](docs/03_UX_UI/identite-visuelle.md) |
+| Voir les couleurs, la police et les dessins du site | [Identité visuelle](docs/03_UX_UI/identite-visuelle.md) |
 | Relire les commandes, panneaux et déplacements du focus | [Composants, clavier et lisibilité](docs/02_FUNCTIONAL_SPECIFICATIONS/UI-001-composants-focus.md) |
 | Comprendre les attentes, états vides et possibilités de reprise | [États, erreurs et réessais](docs/02_FUNCTIONAL_SPECIFICATIONS/UI-001-etats-erreurs.md) |
 | Relire les schémas et les alternatives sans mouvement | [Illustrations et mouvement réduit](docs/02_FUNCTIONAL_SPECIFICATIONS/UI-001-illustrations-mouvement.md) |
@@ -57,10 +57,10 @@ ni de déploiement Pages.
 | Travailler sur le dépôt | [Contribution](CONTRIBUTING.md) · [Règles partagées](AGENTS.md) · [Sécurité](SECURITY.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
-**Prochaine tâche :** chaque fonctionnalité de la WBS a sa fiche. Les choix sont acceptés (DEC-006 à DEC-057), sauf
+**Prochaine tâche :** chaque fonctionnalité de la WBS a sa fiche. Les choix sont acceptés (DEC-006 à DEC-058), sauf
 pour les deux fiches citées ci-dessous. Les
-[maquettes](docs/03_UX_UI/maquettes.md) sont acceptées (DEC-057).
-L'[identité visuelle](docs/03_UX_UI/identite-visuelle.md) est proposée, à arbitrer.
+[maquettes](docs/03_UX_UI/maquettes.md) et l'[identité visuelle](docs/03_UX_UI/identite-visuelle.md) sont
+acceptées (DEC-057 et DEC-058) : la phase documentaire 3 est finie.
 Viennent l'architecture et ses outils (phase 4, DEC-003).
 Restent soumis à validation : le
 [catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`) et le
