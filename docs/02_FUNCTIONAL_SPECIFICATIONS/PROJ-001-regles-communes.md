@@ -1,6 +1,6 @@
 # PROJ-001-F03 — Avancer dans un projet et le terminer
 
-**Proposition à relire · MVP · Must.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
+**Règles acceptées, non développées · MVP · Must.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
 [Cahier §§3.4 et 6.1](../Cahier_de_charge.md) · [Projet 1](PROJ-001-decouverte-systeme.md) ·
 [Projet 2](PROJ-001-device-tree.md) · [Réussites](EDU-002-reussite.md) ·
 [Barème](GAME-001-bareme.md).
@@ -236,9 +236,9 @@ exercices, 150 points à la fin et aucun par étape (DEC-025) ; points annoncés
 contrôles d'identifiants (DEC-023) ; projets affichés sur l'accueil, « Reprendre » pour les leçons
 (DEC-017).
 
-**À arbitrer :**
+**Décidé ensuite (DEC-026) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Enregistrer chaque étape réussie et « projet terminé » avec les règles des leçons, **ce qui étend DEC-015 et DEC-018** | L'élève avance en plusieurs fois ; mêmes règles partout. | N'enregistrer que le projet terminé. |
 | Grille sans note : chaque étape est réussie ou à faire | Même règle que les exercices ; facile à comprendre. | Des niveaux, par exemple « acquis » et « à renforcer ». |
@@ -261,19 +261,9 @@ qui complètent des décisions acceptées. Ces avis ne valent pas validation hum
 
 Leurs contre-relectures sont conformes après reprise des dernières corrections demandées.
 
-**Passation.** Les reports vers `USER-001` et `EDU-002-F05` attendent l'accord du mainteneur sur
-ces choix.
+**Passation.**
 
-- **`USER-001-F01` :** ligne des projets, message de fin, première visite, dernière leçon ouverte,
-  « Autres réussites », cas hors connexion et illisible. Si la dernière leçon n'est pas
-  enregistrée, « Il ne reste rien à faire » doit aussi tenir compte des projets.
-- **`USER-001-F02` :** deux nouvelles réussites enregistrées ; projets cités dans la confirmation
-  d'effacement.
-- **`USER-001-F03` :** projets et étapes dans le résumé d'import ; contenus inconnus « des leçons
-  ou des projets ».
-- **`GAME-001-F01` et `F02` :** projets retirés, import, nouveau catalogue et identifiants sont déjà
-  rédigés et marqués « proposé » ; retirer cette mention après l'accord.
-- **`EDU-002-F05` :** second lien vers le projet à la fin de la leçon qu'il suit.
+- **`USER-001-F01` à `F03`, `EDU-002-F05`, `GAME-001-F01` et `F02` :** reports faits.
 - **`EDU-001` :** décrire un projet dans le catalogue (étapes, grille, production, leçon qu'il
   suit), garder le titre et le parcours des projets retirés, ajouter les contrôles ci-dessus.
 - **`CORE-001` :** mettre un projet en cache en une fois.

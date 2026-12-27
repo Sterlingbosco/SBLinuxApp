@@ -1,6 +1,6 @@
 # EDU-003-F01 — Chercher un cours, une commande ou une notion
 
-**Proposition à relire · MVP · Must.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
+**Règles acceptées, non développées · MVP · Must.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
 [Cahier §9.3](../Cahier_de_charge.md) · [Catalogue](EDU-001-catalogue.md) ·
 [Leçons du lancement](EDU-001-couverture-mvp.md) · [Commandes](LAB-001-commandes.md).
 
@@ -8,7 +8,7 @@
 que je connais, même sans accent ou en anglais, pour ouvrir directement la bonne page.
 
 **Périmètre.** Ce lot fixe ce que l'on peut chercher, comment les mots sont comparés, l'ordre des
-résultats et ce qui s'affiche quand rien n'est trouvé. Les définitions viendront de `EDU-003-F02`,
+résultats et ce qui s'affiche quand rien n'est trouvé. Les définitions viennent de `EDU-003-F02`,
 les ressources de `EDU-001-F03`. Les favoris et l'historique relèvent de `USER-002`.
 
 ## Exemple
@@ -41,7 +41,8 @@ aussi arrivée en premier.
 | Ressource | Titre, organisme, sujet | Sa fiche, qui mène au site externe |
 
 - **Notions abordées.** Chaque leçon et chaque projet déclare les siennes, prises dans le
-  glossaire. C'est ainsi que « Device Tree » trouve le projet 2, dont l'objectif parle de DTS.
+  glossaire. Seul le nom de la notion est comparé ; ses autres noms jouent par équivalence (règle 7
+  ci-dessous). C'est ainsi que « Device Tree » trouve le projet 2, dont l'objectif parle de DTS.
 - **Contenus publiés seulement,** selon le catalogue utilisé. Ni brouillon, ni contenu retiré.
 - **Dix commandes au lancement,** celles du [terminal simulé](LAB-001-commandes.md). Les autres
   leçons qui emploient une commande apparaissent comme leçons.
@@ -74,13 +75,19 @@ aussi arrivée en premier.
    trouve aussi les leçons qui disent « noyau ». Tous les mots du nom doivent être présents et
    entiers : « système » seul ne vaut pas « appel système ». Un autre nom est un vrai synonyme :
    DTS et DTB restent deux notions.
+8. **Nom contenu dans un autre** (proposé, `EDU-003-F02`). « Device Tree » contient
+   « Device », autre nom de « Périphérique ». Un contenu où l'équivalence de la règle 7
+   ne tient qu'à un tel morceau passe en fin de liste, comme « À quoi sert un Device Tree ? »
+   pour « périphérique ». Un mot tapé qui figure tel quel garde son rang : « noyau » trouve
+   normalement « Lire la ligne de commande du noyau ».
 
 ## Dans quel ordre
 
 1. Le nom, ou un autre nom, est exactement ce qui est cherché, petits mots mis à part.
 2. Tous les mots sont entiers et dans le titre ou les noms.
 3. Tous les mots sont entiers, mais certains sont ailleurs.
-4. Un mot au moins n'est trouvé que par son début.
+4. Un mot au moins n'est trouvé que par son début, ou par un nom contenu dans un autre
+   (règle 8, proposé).
 
 Un autre nom compte comme un mot entier. Le type tapé ne change pas le rang. À égalité :
 définition, commande, leçon, projet, parcours, module, ressource ; puis l'ordre du catalogue.
@@ -91,12 +98,12 @@ liste.
 
 Ces recherches servent de contrôle quand le catalogue du lancement est complet. Les contenus y sont
 désignés ici par leur titre provisoire ; dans le contrôle, par leur identifiant. Les définitions
-attendent `F02`, qui relira ce tableau : d'ici là, il ne peut pas être vérifié en entier.
+sont celles de la [liste des notions](EDU-003-notions.md), qui a permis de compléter ce tableau.
 
 | Recherche | Premier résultat | Doit aussi apparaître | Contrôle particulier |
 | --- | --- | --- | --- |
 | `noyau` | Définition « Noyau » | Leçon « Intégré au noyau ou en module ? » | Sans « Créer une arborescence » |
-| `kernel` | Définition « Noyau » | Mêmes résultats que `noyau` | — |
+| `kernel` | Définition « Noyau » | Mêmes contenus que `noyau` | L'ordre peut différer |
 | `Device Tree` | Définition « Device Tree » | Leçon « À quoi sert un Device Tree ? » ; projet « Décrire le matériel d'un boîtier » | — |
 | `chmod` | Commande `chmod` | Leçon « Qui peut lire ce fichier ? » | — |
 | `commande chmod` | Commande `chmod` | — | — |
@@ -105,10 +112,17 @@ attendent `F02`, qui relira ce tableau : d'ici là, il ne peut pas être vérifi
 | `/dev` | Leçon « Ce que le noyau laisse voir » | — | Avant tous les contenus trouvés par « Device » |
 | `/sys` | Leçon « Ce que le noyau laisse voir » | — | Avant tous les contenus trouvés par « système » |
 | `interruption` | Définition « Interruption » | Leçons « Quand le matériel demande l'attention » et « Interruptions et GPIO dans un DTS » | — |
-| `i2c` | À fixer avec `F02` | Leçon « Décrire un composant I²C, activer un port série » ; projet « Décrire le matériel d'un boîtier » | — |
-| `peripheriques` | À fixer avec `F02` | Leçon « Ce que le noyau laisse voir » | — |
+| `i2c` | Définition « I²C » | Leçon « Décrire un composant I²C, activer un port série » ; projet « Décrire le matériel d'un boîtier » | — |
+| `peripheriques` | Définition « Périphérique » | Leçon « Ce que le noyau laisse voir » | Avant les leçons trouvées seulement par « Device Tree » |
 | `dossier` | Définition « Répertoire » | Leçon « Créer une arborescence » | — |
-| `journaux` | Leçon « Retrouver une panne dans un journal » | — | — |
+| `journaux` | Définition « Journal système » | Leçon « Retrouver une panne dans un journal » | — |
+| `démarrage` | Définition « Démarrage » | Leçon « Le système ne démarre plus » | Avant la leçon « Pourquoi un SPL avant U-Boot sur certaines cartes ? » |
+| `userspace` | Définition « Espace utilisateur » | Leçon « De quel côté de la frontière ? » | — |
+| `permissions` | Définition « Droits » | Commande `chmod` ; leçon « Qui peut lire ce fichier ? » | — |
+| `driver` | Définition « Pilote » | Leçon « Du nœud au pilote » | — |
+| `uboot` | Définition « U-Boot » | Leçon « Pourquoi un SPL avant U-Boot sur certaines cartes ? » | — |
+| `terminal` | Définition « Terminal » | Leçon « Se repérer dans l'arborescence » | — |
+| `ligne de commande` | Définition « Ligne de commande du noyau » | Leçon « Lire la ligne de commande du noyau » | — |
 | `mon système ne démarre pas` | Leçon « Le système ne démarre plus » | — | — |
 | `arborescnce` | Aucun | — | Propose « arborescence » |
 | `devise tree` | Aucun | — | Propose « device tree » |
@@ -222,7 +236,7 @@ continuer. Aucun de ces cas n'est encore développé ni exécuté.
 | Tâche | Test | État initial → action → résultat attendu |
 | --- | --- | --- |
 | EDU-003-T01 : comparer les mots | TEST-EDU-003-01 | Catalogue du lancement → faire chaque recherche de référence → premier résultat, présences et contrôles du tableau. |
-| EDU-003-T01 | TEST-EDU-003-02 | « PÉRIPHÉRIQUE », « peripheriques » et « périphériques » → même liste. « tree device » et « Device Tree » → mêmes contenus. « nœud » et « noeud » → même liste. « interrup » → « Interruptions ». « signal » et « signaux » → même liste. « cours noyau » → les leçons trouvées par « noyau », sans la définition. « c’est quoi un noyau » → même liste que « noyau ». « système » seul → la définition « Appel système » n'est pas traitée comme un nom exact. « le » seul → recherche faite. Même liste avec et sans progression. |
+| EDU-003-T01 | TEST-EDU-003-02 | « PÉRIPHÉRIQUE », « peripheriques » et « périphériques » → même liste. « tree device » et « Device Tree » → mêmes contenus. « nœud » et « noeud » → même liste. « interrup » → « Interruptions ». « signal » et « signaux » → même liste. « cours noyau » → les leçons trouvées par « noyau », sans la définition. « c’est quoi un noyau » → même liste que « noyau ». « noyau » et « kernel » → mêmes contenus ; « Lire la ligne de commande du noyau » n'est en fin de liste que pour « kernel ». « système » seul → la définition « Appel système » n'est pas traitée comme un nom exact. « le » seul → recherche faite. Même liste avec et sans progression. |
 | EDU-003-T01 | TEST-EDU-003-03 | Mot inventé, présent seulement dans un corrigé, un quiz ou un indice → le chercher, puis lire la liste produite → absent des deux. Leçon en brouillon → chercher son titre → absente. |
 | EDU-003-T02 : aider quand rien n'est trouvé | TEST-EDU-003-04 | « arborescnce » → « Essayez : arborescence » ; l'activer → champ rempli, résultats. « grpe » → « grep ». « noyau chmod » → deux propositions, un résultat au moins pour chacune ; « noyeau chmod » → les deux mêmes. « installer linux » → « linux ». Mot long inconnu → aucune proposition, liens vers les parcours et le glossaire. |
 | EDU-003-T03 : présenter la recherche | TEST-EDU-003-05 | Clavier, lecteur d'écran, 360 px, « Très grande » → « Rechercher » depuis l'en-tête → focus sur le titre. Chercher « noyau » → focus sur le titre des résultats, nombre lu une fois, type lu avec chaque lien. Ouvrir le deuxième, revenir → mots et résultats présents, focus sur ce résultat. Ouvrir un résultat de chaque type → bonne page. Page et en-tête jamais élargis. |
@@ -235,9 +249,9 @@ continuer. Aucun de ces cas n'est encore développé ni exécuté.
 | EDU-003-T05 : contrôler la liste | TEST-EDU-003-09 | Un défaut à la fois : phrase absente, lien vers un brouillon, « IRQ » déclaré par une notion et « irq » par une autre, commande sans leçon principale ou sans passage, corrigé présent dans la liste, recherche de référence qui échoue → demander la publication → refus nommant le contenu ou la recherche. |
 
 **Essai des règles, hors du produit.** Elles ont été appliquées par un script jetable aux 32 titres
-et activités prévus. Toutes les recherches de référence donnent le résultat du tableau. Limite : les
-noms des notions, les notions abordées et les phrases des commandes étaient provisoires. L'essai
-sera refait avec le contenu de `F02`.
+et activités prévus. Toutes les recherches de référence donnent le résultat du tableau. L'essai
+a été refait avec les [59 notions](EDU-003-notions.md) du glossaire. Limite : les phrases des
+commandes étaient provisoires.
 
 ## Décisions et hypothèses
 
@@ -246,9 +260,11 @@ sera refait avec le contenu de `F02`.
 simulées (DEC-016) ; essai effacé quand on quitte la page (DEC-011 et DEC-016), étapes de projet
 comprises (DEC-025).
 
-**À arbitrer :**
+**Décidé ensuite (DEC-027).** La règle 8, sa place dans l'ordre, les sept recherches
+ajoutées et les résultats revus de `kernel`, `journaux`, `i2c` et `peripheriques` sont proposés dans
+[F02](EDU-003-glossaire.md), pas encore acceptés.
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Comparer titres, objectifs, résumés et notions abordées, pas le texte complet | Résultats plus justes et liste légère, utilisable hors connexion. | Chercher dans tout le texte des leçons. |
 | Trouver exercices et chapitres par leur leçon, **alors que le §9.3 les cite à part** | Ils n'ont pas de page à eux. | Une ligne pour chacun. |
@@ -256,7 +272,7 @@ comprises (DEC-025).
 | Présenter seulement les dix commandes simulées | Chacune a une leçon et un exercice. | Ajouter celles que les cours citent. |
 | Une commande ouvre le passage qui l'explique | L'élève n'a pas à parcourir la leçon. | Ouvrir la leçon à son début. |
 | « Rechercher » dans l'en-tête de toutes les pages ; nouvel onglet depuis une leçon ou une étape | Chercher en plein exercice ne coûte rien. À essayer sur téléphone. | Le même onglet, avec l'avertissement actuel. |
-| Une leçon ouverte depuis cette recherche ne change pas « Reprendre », **ce qui complète DEC-017** | Même règle que celle proposée pour les projets. | La traiter comme les autres. |
+| Une leçon ouverte depuis cette recherche ne change pas « Reprendre », **ce qui complète DEC-017** | Même règle que pour les projets (DEC-026). | La traiter comme les autres. |
 | Une seule liste, sans filtre | Le catalogue du lancement est court. | Filtrer par type. |
 | Lancer avec Entrée ou un bouton | Plus calme et plus clair avec un lecteur d'écran. | Des résultats pendant la saisie. |
 | Proposer une correction, sans l'appliquer | L'élève garde la main. | Chercher aussi les mots proches d'office. |
@@ -275,10 +291,7 @@ avis ne valent pas validation humaine.
 
 **Passation.**
 
-- **`EDU-003-F02` :** pour chaque notion, un nom, ses autres noms et un endroit à ouvrir. Penser aux
-  mots de débutant : dossier et répertoire, permissions et droits, démarrage et boot, driver et pilote, « uboot »,
-  « devicetree ». Mettre le glossaire en cache avec la liste. Compléter les recherches de référence
-  et refaire l'essai.
+- **`EDU-003-F02` :** notions, autres noms et essai rédigés dans [le glossaire](EDU-003-glossaire.md).
 - **`EDU-001` :** une phrase pour chaque parcours, module, leçon, projet et commande, à l'infinitif
   pour les commandes ; notions abordées ; résumé de chaque exercice, sans la réponse ; leçon
   principale et passage de chaque commande.
@@ -293,4 +306,4 @@ avis ne valent pas validation humaine.
   la fin du chargement.
 - **Essai sur téléphone :** nouvel onglet dans le site installé, retour aux résultats.
 
-**Suite :** `EDU-003-F02`, glossaire et renvois.
+**Suite :** [EDU-003-F02](EDU-003-glossaire.md), glossaire et renvois.

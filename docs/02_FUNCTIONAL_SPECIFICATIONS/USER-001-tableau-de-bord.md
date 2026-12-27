@@ -41,13 +41,14 @@ points, 7 leçons à 10 points. Les noms de modules sont provisoires.
 ## Quelle leçon reprendre ?
 
 Le site retient la **dernière leçon ouverte** : celle dont la page a été chargée en
-dernier. Revenir sur un onglet déjà ouvert ne compte pas. Ouvrir une leçon n'est pas une
+dernier. Revenir sur un onglet déjà ouvert ne compte pas, ni ouvrir une leçon depuis un projet, ou
+depuis une recherche lancée dans une leçon ou une étape (DEC-026 et DEC-027). Ouvrir une leçon n'est pas une
 réussite. Le site applique la première ligne qui convient :
 
 | N° | Situation | Proposition |
 | --- | --- | --- |
 | 1 | Aucune leçon publiée | « Aucun parcours publié » (EDU-001) |
-| 2 | Toutes les leçons publiées sont terminées | « Toutes les leçons publiées sont terminées », avec un lien vers les parcours pour réviser |
+| 2 | Toutes les leçons publiées sont terminées | « Toutes les leçons publiées sont terminées », avec un lien vers les parcours pour réviser. S'il reste des projets, ils sont nommés, avec leur lien (DEC-026) |
 | 3 | Ni leçon ouverte, ni réussite | Première visite : première leçon publiée du premier parcours qui en contient une (Introduction à Linux au lancement) |
 | 4 | Dernière leçon ouverte publiée, non terminée | Cette leçon |
 | 5 | Dernière leçon ouverte publiée, terminée ; son parcours ne l'est pas | La première non terminée placée après elle ; sinon, la première non terminée du parcours |
@@ -59,7 +60,7 @@ Pour ce choix et pour les liens des parcours, une leçon dont toutes les étapes
 enregistrées est traitée comme terminée, même si « leçon terminée » n'a pas pu l'être. Elle
 n'entre dans les totaux qu'une fois enregistrée. S'il n'en reste aucune autre : « Il ne reste
 rien à faire. Votre dernière leçon n'est pas encore enregistrée sur cet appareil. », avec
-« Réessayer ».
+« Réessayer ». S'il reste un projet, la première phrase devient « Il reste un projet : … ».
 
 **Où mène le bouton.** L'élève n'est jamais envoyé au quiz d'une leçon qu'il n'a pas lue.
 
@@ -81,6 +82,11 @@ pas de retrouver un travail en cours.
 « Continuer », vers sa première leçon non terminée. Avoir ouvert par curiosité une leçon
 lointaine ne fait donc pas perdre le fil des autres.
 
+**Projets.** Chaque projet a une ligne sous son parcours, une fois ce parcours commencé ou une étape
+réussie : « En cours, 2 étapes sur 4 · Continuer le projet : Découvrir un système ». Il n'est pas
+compté parmi les leçons. États, liens et cas particuliers :
+[PROJ-001-F03](PROJ-001-regles-communes.md) (DEC-026).
+
 ## Ce que montre la page
 
 Le cahier (§3.1) liste onze informations et demande une page sans surcharge.
@@ -100,10 +106,11 @@ Le cahier (§3.1) liste onze informations et demande une page sans surcharge.
 Une information absente du MVP n'est pas affichée : ni case vide, ni « bientôt ».
 
 **Première visite.** Une phrase d'accueil, « Commencer la leçon », les parcours et « J'ai
-une sauvegarde à importer » (`F03`). Le total, les points et les badges n'apparaissent
-qu'après une première réussite, sauf un badge gardé (DEC-024). Si le navigateur a effacé ses
-données, le site ne peut pas le savoir : le lien « J'ai une sauvegarde à importer » sert aussi
-à cela.
+une sauvegarde à importer » (`F03`). Une étape de projet réussie suffit pour en sortir (DEC-026).
+Après une étape seule, l'accueil n'affiche ni « 0 point », ni « 0 leçon terminée ». Le total, les
+points et les badges n'apparaissent qu'après une première réussite, sauf un badge gardé (DEC-024).
+Si le navigateur a effacé ses données, le site ne peut pas le savoir : le lien « J'ai une sauvegarde
+à importer » sert aussi à cela.
 
 Le lien « Comment gagner des points ? » ([GAME-001-F01](GAME-001-bareme.md), DEC-022) est à côté
 du total. Sans total, il suit les parcours, avant « Sauvegarde ». Si la progression
@@ -121,9 +128,10 @@ et ses actions.
   publiée, il n'est pas affiché.
 - **Catalogue enrichi.** Si une leçon s'ajoute à un module terminé, il redevient « en
   cours, 6 sur 7 ». Leçons terminées, points et badges restent acquis.
-- **Leçon retirée.** Elle ne compte plus dans le nombre de leçons ; ses points et ses
+- **Leçon ou projet retiré.** La leçon ne compte plus dans le nombre de leçons ; ses points et ses
   badges restent acquis. Sa réussite est lisible, sans lien, sous « Autres réussites ». Le
-  catalogue garde donc le titre et le parcours des leçons retirées. Si le catalogue en cache
+  catalogue garde donc le titre et le parcours des leçons retirées. Un projet terminé suit la même
+  règle. Si le catalogue en cache
   ne la connaît pas encore : « Leçon absente de ce catalogue ».
 - **Sans pression.** Pas de reproche ni de décompte des jours d'absence.
 - **Sans compte.** Rien n'est demandé ni envoyé : ni nom, ni adresse. La page rappelle que
@@ -208,7 +216,7 @@ règles de EDU-002-F05, dont ce lot dépend, sont acceptées (DEC-015).
 | Mener à l'étape restante seulement si l'autre est réussie, sans retenir l'endroit de la page | Simple, et ne fait jamais sauter la lecture. | Retenir la position de lecture. |
 | Reporter niveau, défis et révisions, **pourtant listés au §3.1** | L'audit les classe en « Should ». Le lancement n'exige ni premier niveau ni défi guidé. | Les avancer dans le MVP. |
 | Ne pas mesurer le temps d'apprentissage, **pourtant listé au §3.1** | La mesure serait trompeuse et demanderait de suivre l'activité. | Afficher la durée indicative des leçons terminées. |
-| Compter en leçons ; afficher les deux projets quand `PROJ-001` sera spécifié | Leurs étapes et leur réussite ne sont pas encore définies. | Leur réserver une place dès maintenant. |
+| Compter en leçons ; afficher les projets à part, une fois `PROJ-001` spécifié (fait, DEC-026) | Leurs étapes et leur réussite n'étaient pas encore définies. | Leur réserver une place dès maintenant. |
 | Pas de page détaillée de progression (§3.5) au MVP | La page d'accueil suffit pour reprendre. Elle est rattachée à `USER-002-F03`, après le lancement. | L'ajouter à `USER-001`. |
 | Première visite sans totaux ni badges, sauf un badge gardé (DEC-024) | Rien à montrer, donc rien qui ressemble à un échec. | Afficher « 0 sur 32 ». |
 | « En cours » seulement après une réussite ; un module terminé peut le redevenir | Les états se déduisent des acquis ; rien d'autre à enregistrer. | Compter aussi les leçons ouvertes ; garder « Terminé ». |

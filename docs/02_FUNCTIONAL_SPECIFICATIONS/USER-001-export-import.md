@@ -68,11 +68,13 @@ version : c'est là qu'il est le plus utile.
 1. **Contrôler.** Le site lit le fichier sans rien enregistrer.
 2. **Montrer.** Il affiche ce qui sera ajouté, comme dans l'exemple.
 3. **Ajouter.** Après confirmation, il réunit les deux progressions en une seule opération,
-   avec les leçons et badges qui en découlent. Tout est ajouté, ou rien.
+   avec les leçons, projets et badges qui en découlent. Tout est ajouté, ou rien.
 
 **Ce que compte le résumé.** Les leçons publiées, puis les seuls quiz et exercices réussis
-des autres leçons publiées, puis les nouveaux badges, nommés. Les réussites de leçons retirées
-ou absentes du catalogue sont annoncées à part et n'entrent pas dans le total. Pour un acquis déjà présent : « 2 réussites déjà
+des autres leçons publiées, puis les projets déjà terminés dans le fichier et les nouvelles étapes des
+autres projets, puis les nouveaux badges, nommés. Un projet que la réunion termine est nommé, comme une
+leçon (DEC-026). Les réussites de leçons ou de projets retirés ou absents du catalogue sont
+annoncées à part et n'entrent pas dans le total. Pour un acquis déjà présent : « 2 réussites déjà
 présentes prendront la version ou la date de la sauvegarde. »
 
 **Si l'appareil change avant la confirmation.** À l'étape 3, le site repart de ce qui est
@@ -91,9 +93,10 @@ enregistré à cet instant et refait les contrôles qui dépendent de l'appareil
 | Résultats de quiz, réussites | Règles de EDU-002-F05 : un résultat par tentative, un seul acquis par contenu. |
 | Badges | Un seul par identifiant, avec la date la plus ancienne. |
 | Leçon terminée sans exercice réussi | Gardée : l'exercice a pu devenir vérifié ensuite (DEC-015). |
+| Projet terminé sans toutes ses étapes | Gardé : une étape a pu s'ajouter ensuite (DEC-026). |
 | Leçon terminée sans quiz réussi | Le site n'en produit pas. Gardée, comme tout fichier modifié mais bien formé. |
 | Points | Jamais lus dans le fichier : recalculés à partir des réussites. |
-| Contenu inconnu du catalogue | Gardé et signalé : « 2 éléments concernent des leçons absentes de ce catalogue. » |
+| Contenu inconnu du catalogue | Gardé et signalé : « 2 éléments concernent des leçons ou des projets absents de ce catalogue. » |
 | Dernière leçon ouverte | Celle de l'appareil est gardée. À défaut, celle du fichier est prise ; si elle est invalide, elle est ignorée. Si seule cette donnée ne peut pas être enregistrée, l'import réussit quand même. |
 
 ### Quand le fichier est refusé
