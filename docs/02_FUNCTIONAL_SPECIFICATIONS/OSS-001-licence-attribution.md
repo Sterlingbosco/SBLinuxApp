@@ -82,7 +82,8 @@ OFL, licence de polices.
   réservé, une version modifiée doit en changer ; le vérifier aussi avant de l'alléger ou de la convertir.
 - **Bibliothèques, polices et icônes :** mêmes règles et mêmes accords que pour un contenu.
 
-Au 27 décembre 2026, le dépôt ne contient ni image, ni police, ni bibliothèque de tiers. Le
+Au 27 décembre 2026, le dépôt ne contient aucune image, police ou bibliothèque de tiers. Sa seule image, la
+[planche visuelle](../03_UX_UI/planche-visuelle.svg), est une création du projet, sous MIT. Le
 projet 2 montre aussi deux messages d'outil, traités à part plus bas.
 
 ## Le crédit d'un élément repris

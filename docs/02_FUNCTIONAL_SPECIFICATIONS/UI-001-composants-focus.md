@@ -209,6 +209,19 @@ noter navigateur, appareil, taille, zoom, préférences et jeu de données.
 | UI-001-T10 | TEST-UI-001-30 | Valeur contenant des balises dans un message de recherche, une erreur et une donnée importée inconnue → affichage comme texte, aucune interprétation ni lien arbitraire. Labels et messages restent associés aux bons contrôles après agrandissement et recomposition. |
 | UI-001-T10 | TEST-UI-001-31 | Depuis un plan sur téléphone 360 px au clavier et lecteur d'écran → ouvrir une leçon, finir un quiz, lire l'explication et recommencer ; refaire avec texte agrandi, espacements utilisateur, zoom et animations réduites → tâches possibles, lecture/focus visibles et cohérents, pas de saut d'activité ni mouvement imposé. |
 
+### Tests proposés avec l'identité visuelle
+
+Ils vérifient l'[identité visuelle](../03_UX_UI/identite-visuelle.md), encore **à arbitrer**.
+
+| Tâche | Test | État initial → action → résultat attendu |
+| --- | --- | --- |
+| UI-001-T10 | TEST-UI-001-60 | Commandes placées sur chaque fond : blanc, doux, sélection, états, zones, terminal ; champ, bouton plein, lien, cadre qui défile → y passer au clavier, « Très grande » comprise → double anneau entier, non masqué ; une de ses deux couleurs a un contraste de 3 au moins avec le fond. |
+| UI-001-T10 | TEST-UI-001-61 | Appareil en mode sombre, puis en contraste élevé imposé, clair et sombre → ouvrir une leçon, choisir une réponse, provoquer un refus, corriger le quiz, au clavier → site clair dans le premier cas ; dans le second, focus, page actuelle, choix fait, contours, signes, mots et schéma toujours visibles. |
+| UI-001-T10 | TEST-UI-001-62 | Signe du site à 16, 32, 192 et 512 px, sur fond blanc et sur fond sombre → regarder → invite et broches visibles à toutes les tailles ; puce reconnaissable dès 32 px ; aucun bord perdu. |
+| UI-001-T17 | TEST-UI-001-63 | Animations permises → réussir le quiz qui termine une leçon, le refaire, rouvrir la leçon, puis importer une sauvegarde → une seule coche animée, au premier envoi, message lisible dès le début. Autre essai : écriture refusée → aucune animation. « Toujours réduites » → coche fixe. Réussir une étape de projet, puis la refaire → une coche animée la première fois seulement. |
+| UI-001-T10 | TEST-UI-001-64 | Écran en noir et blanc → saisir `abc` dans une réponse numérique, puis une réponse fausse, puis vérifier un exercice incomplet → refus, « faux » et « Pas encore atteint » reconnus sans se confondre. |
+| UI-001-T10 | TEST-UI-001-65 | Écran en noir et blanc → regarder les quatre badges, le schéma du démarrage avec sa zone « Avant Linux », un code et le terminal → badges distincts, zones nommées, trait double distinct du trait continu, code à lire et terminal reconnus. |
+
 ## Décisions
 
 **Déjà fixé :** objectifs UI du MVP et WCAG 2.2 AA comme référence ; formes de questions,

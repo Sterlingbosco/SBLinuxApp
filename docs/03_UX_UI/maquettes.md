@@ -7,7 +7,7 @@ indispensable (MVP, Must). [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier �
 **But.** Voir chaque page avant de la construire : ce qu'elle montre, dans quel ordre, et ce que fait l'élève.
 
 **Ce que ces dessins disent :** l'ordre des blocs, les titres, les boutons et leurs textes. **Ce qu'ils ne disent
-pas :** les couleurs, la police et les espaces. Ce sera le lot suivant, l'identité visuelle.
+pas :** les couleurs, la police et les espaces. Voir l'[identité visuelle](identite-visuelle.md).
 
 **Règle de lecture.** Une fiche est le document qui décrit les règles d'une partie du site. Les fiches de la
 [phase 2](../02_FUNCTIONAL_SPECIFICATIONS/UI-001-navigation.md) font foi : si un dessin contredit une fiche, le
@@ -877,10 +877,9 @@ relecture. Le mainteneur a accepté les choix (DEC-057). Aucun essai n'a été f
 
 ## Passation
 
-- **Identité visuelle, lot suivant de la phase 3 :** couleurs avec leurs contrastes, police, espaces, aspect des
-  boutons, états et cadres de code.
+- **[Identité visuelle](identite-visuelle.md) :** proposée, à arbitrer.
 - **DEC-003 :** ces écrans ne choisissent aucun outil. La barre du bas et le clavier virtuel sont à essayer sur de
   vrais téléphones.
 - **Après le lancement :** notes, révisions, défis, niveaux et anglais auront leurs écrans avec leur lot.
 
-**Suite :** identité visuelle, puis architecture (phase 4, DEC-003).
+**Suite :** arbitrage de l'identité visuelle, puis architecture (phase 4, DEC-003).
