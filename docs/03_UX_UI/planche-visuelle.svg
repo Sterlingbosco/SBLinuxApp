@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1490" width="1000" height="1490" role="img" aria-labelledby="t">
+<title id="t">Planche visuelle : couleurs, boutons, états, schéma, deux extraits d'écran, terminal, badges, signe du site et code à lire</title>
+<desc>Description complète dans identite-visuelle.md, sous l'image.</desc>
+<!-- Embedded Linux Academy. Copyright (c) 2026 Sterlingbosco. Licence MIT : voir le fichier LICENSE du dépôt. -->
+<style>text{font-family:system-ui,"Segoe UI",Roboto,sans-serif}.m{font-family:ui-monospace,Consolas,Menlo,monospace}</style>
+<rect x="0" y="0" width="1000" height="1490" rx="0" fill="#FFFFFF"/>
+<text x="40" y="50" fill="#1B2733" font-size="24" text-anchor="start" font-weight="600">Embedded Linux Academy : planche visuelle</text>
+<text x="40" y="74" fill="#4A5B6A" font-size="14" text-anchor="start">Illustration du projet. Aucun écran réel, aucun logiciel exécuté.</text>
+<text x="40" y="112" fill="#1B2733" font-size="18" text-anchor="start" font-weight="600">Couleurs</text>
+<rect x="40" y="126" width="146" height="60" rx="6" fill="#1B2733" stroke="#6B7C8A" stroke-width="1"/>
+<text x="50" y="151" fill="#FFFFFF" font-size="13" text-anchor="start" font-weight="600">Texte</text>
+<text x="50" y="171" fill="#FFFFFF" font-size="12" text-anchor="start" class="m">#1B2733</text>
+<rect x="194" y="126" width="146" height="60" rx="6" fill="#4A5B6A" stroke="#6B7C8A" stroke-width="1"/>
+<text x="204" y="151" fill="#FFFFFF" font-size="13" text-anchor="start" font-weight="600">Texte second</text>
+<text x="204" y="171" fill="#FFFFFF" font-size="12" text-anchor="start" class="m">#4A5B6A</text>
+<rect x="348" y="126" width="146" height="60" rx="6" fill="#0B5C7A" stroke="#6B7C8A" stroke-width="1"/>
+<text x="358" y="151" fill="#FFFFFF" font-size="13" text-anchor="start" font-weight="600">Action</text>
+<text x="358" y="171" fill="#FFFFFF" font-size="12" text-anchor="start" class="m">#0B5C7A</text>
+<rect x="502" y="126" width="146" height="60" rx="6" fill="#FFFFFF" stroke="#6B7C8A" stroke-width="1"/>
+<text x="512" y="151" fill="#1B2733" font-size="13" text-anchor="start" font-weight="600">Fond</text>
+<text x="512" y="171" fill="#1B2733" font-size="12" text-anchor="start" class="m">#FFFFFF</text>
+<rect x="656" y="126" width="146" height="60" rx="6" fill="#F3F6F8" stroke="#6B7C8A" stroke-width="1"/>
+<text x="666" y="151" fill="#1B2733" font-size="13" text-anchor="start" font-weight="600">Fond doux</text>
+<text x="666" y="171" fill="#1B2733" font-size="12" text-anchor="start" class="m">#F3F6F8</text>
+<rect x="810" y="126" width="146" height="60" rx="6" fill="#E3F0F5" stroke="#6B7C8A" stroke-width="1"/>
+<text x="820" y="151" fill="#1B2733" font-size="13" text-anchor="start" font-weight="600">Sélection</text>
+<text x="820" y="171" fill="#1B2733" font-size="12" text-anchor="start" class="m">#E3F0F5</text>
+<rect x="40" y="196" width="146" height="60" rx="6" fill="#1F6B3A" stroke="#6B7C8A" stroke-width="1"/>
+<text x="50" y="221" fill="#FFFFFF" font-size="13" text-anchor="start" font-weight="600">Juste</text>
+<text x="50" y="241" fill="#FFFFFF" font-size="12" text-anchor="start" class="m">#1F6B3A</text>
+<rect x="194" y="196" width="146" height="60" rx="6" fill="#9A3B12" stroke="#6B7C8A" stroke-width="1"/>
+<text x="204" y="221" fill="#FFFFFF" font-size="13" text-anchor="start" font-weight="600">À revoir</text>
+<text x="204" y="241" fill="#FFFFFF" font-size="12" text-anchor="start" class="m">#9A3B12</text>
+<rect x="348" y="196" width="146" height="60" rx="6" fill="#FFF6DB" stroke="#6B7C8A" stroke-width="1"/>
+<text x="358" y="221" fill="#5B4300" font-size="13" text-anchor="start" font-weight="600">Fond d&#x27;info</text>
+<text x="358" y="241" fill="#5B4300" font-size="12" text-anchor="start" class="m">#FFF6DB</text>
+<rect x="502" y="196" width="146" height="60" rx="6" fill="#14202B" stroke="#6B7C8A" stroke-width="1"/>
+<text x="512" y="221" fill="#FFFFFF" font-size="13" text-anchor="start" font-weight="600">Terminal</text>
+<text x="512" y="241" fill="#FFFFFF" font-size="12" text-anchor="start" class="m">#14202B</text>
+<rect x="656" y="196" width="146" height="60" rx="6" fill="#6B7C8A" stroke="#6B7C8A" stroke-width="1"/>
+<text x="666" y="221" fill="#FFFFFF" font-size="13" text-anchor="start" font-weight="600">Contour</text>
+<text x="666" y="241" fill="#FFFFFF" font-size="12" text-anchor="start" class="m">#6B7C8A</text>
+<rect x="810" y="196" width="146" height="60" rx="6" fill="#B3420A" stroke="#6B7C8A" stroke-width="1"/>
+<text x="820" y="221" fill="#FFFFFF" font-size="13" text-anchor="start" font-weight="600">Focus</text>
+<text x="820" y="241" fill="#FFFFFF" font-size="12" text-anchor="start" class="m">#B3420A</text>
+<text x="40" y="304" fill="#1B2733" font-size="18" text-anchor="start" font-weight="600">Boutons et liens</text>
+<rect x="40" y="320" width="180" height="44" rx="6" fill="#0B5C7A" stroke="#0B5C7A" stroke-width="1.5"/>
+<text x="130.0" y="347" fill="#FFFFFF" font-size="14" text-anchor="middle" font-weight="600">Aller au quiz</text>
+<rect x="232" y="320" width="180" height="44" rx="6" fill="#FFFFFF" stroke="#0B5C7A" stroke-width="1.5"/>
+<text x="322.0" y="347" fill="#0B5C7A" font-size="14" text-anchor="middle" font-weight="600">Demander un indice</text>
+<rect x="436" y="320" width="150" height="44" rx="6" fill="#FFFFFF" stroke="#0B5C7A" stroke-width="1.5"/>
+<text x="511.0" y="347" fill="#0B5C7A" font-size="14" text-anchor="middle" font-weight="600">Recommencer</text>
+<rect x="431" y="315" width="160" height="54" rx="10" fill="none" stroke="#B3420A" stroke-width="3"/>
+<text x="431" y="392" fill="#4A5B6A" font-size="12" text-anchor="start">Focus : double anneau, blanc puis orange</text>
+<text x="620" y="347" fill="#0B5C7A" font-size="14" text-anchor="start" text-decoration="underline">Leçon suivante : Lire et rechercher</text>
+<text x="680" y="390" fill="#1B2733" font-size="14" text-anchor="start">Un </text>
+<text x="702" y="390" fill="#0B5C7A" font-size="14" text-anchor="start">noyau</text>
+<line x1="702" y1="394" x2="741" y2="394" stroke="#0B5C7A" stroke-width="1.5" stroke-dasharray="2 3"/>
+<text x="746" y="390" fill="#1B2733" font-size="14" text-anchor="start">: mot du glossaire</text>
+<text x="40" y="430" fill="#1B2733" font-size="18" text-anchor="start" font-weight="600">États : un signe, un mot, une couleur</text>
+<rect x="40" y="446" width="216" height="58" rx="6" fill="#E8F4EC" stroke="#1F6B3A" stroke-width="1.5"/>
+<path d="M54 475 l6 7 l11 -14" fill="none" stroke="#1F6B3A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="82" y="471" fill="#1F6B3A" font-size="14" text-anchor="start" font-weight="600">Question 2 : juste</text>
+<text x="82" y="491" fill="#1B2733" font-size="12" text-anchor="start">Le pilote parle au composant.</text>
+<rect x="268" y="446" width="226" height="58" rx="6" fill="#FCEFE8" stroke="#9A3B12" stroke-width="1.5"/>
+<path d="M283 468 l14 14 M297 468 l-14 14" fill="none" stroke="#9A3B12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="310" y="471" fill="#9A3B12" font-size="14" text-anchor="start" font-weight="600">Question 1 : faux</text>
+<text x="310" y="491" fill="#1B2733" font-size="12" text-anchor="start">85 vient d&#x27;une division par 100.</text>
+<rect x="506" y="446" width="216" height="58" rx="6" fill="#FFF6DB" stroke="#5B4300" stroke-width="1.5"/>
+<circle cx="528" cy="475" r="10" fill="none" stroke="#5B4300" stroke-width="2"/>
+<text x="528" y="480" fill="#5B4300" font-size="14" text-anchor="middle" font-weight="600">i</text>
+<text x="548" y="471" fill="#5B4300" font-size="14" text-anchor="start" font-weight="600">À retenir</text>
+<text x="548" y="491" fill="#1B2733" font-size="12" text-anchor="start">L&#x27;unité fait partie du sens.</text>
+<rect x="734" y="446" width="226" height="58" rx="6" fill="#E3F0F5" stroke="#0B5C7A" stroke-width="2.5"/>
+<circle cx="756" cy="475" r="8" fill="#FFFFFF" stroke="#0B5C7A" stroke-width="2"/><circle cx="756" cy="475" r="4" fill="#0B5C7A"/>
+<text x="776" y="480" fill="#1B2733" font-size="14" text-anchor="start">l&#x27;application (choisie)</text>
+<text x="40" y="544" fill="#1B2733" font-size="18" text-anchor="start" font-weight="600">Schéma : trois zones, toujours nommées</text>
+<rect x="40" y="560" width="280" height="66" rx="6" fill="#FBF1DF" stroke="#7A4A00" stroke-width="2"/>
+<text x="56" y="586" fill="#7A4A00" font-size="14" text-anchor="start" font-weight="600">Matériel</text>
+<text x="56" y="609" fill="#1B2733" font-size="13" text-anchor="start">capteur LM75</text>
+<rect x="350" y="560" width="280" height="66" rx="6" fill="#E3F0F5" stroke="#0B5C7A" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="366" y="586" fill="#0B5C7A" font-size="14" text-anchor="start" font-weight="600">Noyau Linux</text>
+<text x="366" y="609" fill="#1B2733" font-size="13" text-anchor="start">pilote lm75, hwmon</text>
+<rect x="660" y="560" width="280" height="66" rx="6" fill="#F0EBF8" stroke="#5A3E8E" stroke-width="2" stroke-dasharray="2 4"/>
+<text x="676" y="586" fill="#5A3E8E" font-size="14" text-anchor="start" font-weight="600">Espace utilisateur</text>
+<text x="676" y="609" fill="#1B2733" font-size="13" text-anchor="start">application : 23,5 °C</text>
+<path d="M322 593 h24 m-7 -6 l7 6 l-7 6" fill="none" stroke="#1B2733" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M632 593 h24 m-7 -6 l7 6 l-7 6" fill="none" stroke="#1B2733" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40" y="668" fill="#1B2733" font-size="18" text-anchor="start" font-weight="600">Deux extraits d&#x27;écran</text>
+<rect x="40" y="684" width="300" height="600" rx="18" fill="#FFFFFF" stroke="#6B7C8A" stroke-width="2"/>
+<text x="54" y="711" fill="#0B5C7A" font-size="13" text-anchor="start" text-decoration="underline">Rechercher</text>
+<rect x="226" y="687" width="104" height="37" rx="5" fill="#FFFFFF" stroke="#0B5C7A" stroke-width="1.5"/>
+<text x="269" y="711" fill="#0B5C7A" font-size="13" text-anchor="middle" font-weight="600">Affichage</text>
+<path d="M309 704 l4 4 l4 -4" fill="none" stroke="#0B5C7A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="40" y1="726" x2="340" y2="726" stroke="#D3DBE1"/>
+<line x1="40" y1="1236" x2="340" y2="1236" stroke="#D3DBE1"/>
+<rect x="246" y="1241" width="86" height="37" rx="5" fill="#FFFFFF" stroke="#0B5C7A" stroke-width="1.5"/>
+<path d="M314 1258 l4 4 l4 -4" fill="none" stroke="#0B5C7A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="90" y="1264" fill="#0B5C7A" font-size="13" text-anchor="middle" font-weight="600">Accueil</text>
+<text x="190" y="1264" fill="#0B5C7A" font-size="13" text-anchor="middle">Parcours</text>
+<text x="282" y="1264" fill="#0B5C7A" font-size="13" text-anchor="middle" font-weight="600">Menu</text>
+<rect x="64" y="1238" width="52" height="4" rx="2" fill="#0B5C7A"/>
+<text x="56" y="760" fill="#1B2733" font-size="22" text-anchor="start" font-weight="600">Votre apprentissage</text>
+<rect x="52" y="778" width="276" height="166" rx="8" fill="#F3F6F8" stroke="#D3DBE1" stroke-width="1"/>
+<text x="66" y="804" fill="#1B2733" font-size="17" text-anchor="start" font-weight="600">Reprendre</text>
+<text x="66" y="828" fill="#1B2733" font-size="14" text-anchor="start" font-weight="600">Créer une arborescence</text>
+<text x="66" y="850" fill="#1B2733" font-size="13" text-anchor="start">Exercice réussi. Pour terminer</text>
+<text x="66" y="868" fill="#1B2733" font-size="13" text-anchor="start">la leçon, il reste le quiz.</text>
+<rect x="66" y="884" width="248" height="44" rx="6" fill="#0B5C7A" stroke="#0B5C7A" stroke-width="1.5"/>
+<text x="190.0" y="911" fill="#FFFFFF" font-size="14" text-anchor="middle" font-weight="600">Aller au quiz</text>
+<text x="56" y="976" fill="#1B2733" font-size="17" text-anchor="start" font-weight="600">Votre progression</text>
+<text x="56" y="1000" fill="#1B2733" font-size="14" text-anchor="start">7 leçons terminées sur 32</text>
+<text x="56" y="1030" fill="#1B2733" font-size="14" text-anchor="start" font-weight="600">Introduction à Linux</text>
+<text x="56" y="1048" fill="#1F6B3A" font-size="13" text-anchor="start">Terminé, 6 sur 6</text>
+<text x="56" y="1076" fill="#1B2733" font-size="14" text-anchor="start" font-weight="600">Commandes Linux</text>
+<text x="56" y="1094" fill="#1B2733" font-size="13" text-anchor="start">En cours, 1 sur 8</text>
+<text x="56" y="1122" fill="#1B2733" font-size="14" text-anchor="start" font-weight="600">Architecture Kernel</text>
+<text x="56" y="1140" fill="#4A5B6A" font-size="13" text-anchor="start">À commencer, 0 sur 7</text>
+<text x="56" y="1176" fill="#1B2733" font-size="17" text-anchor="start" font-weight="600">Points et badges</text>
+<text x="56" y="1200" fill="#1B2733" font-size="14" text-anchor="start">310 points (XP)</text>
+<text x="56" y="1222" fill="#0B5C7A" font-size="13" text-anchor="start" text-decoration="underline">Comment gagner des points ?</text>
+<rect x="360" y="684" width="300" height="600" rx="18" fill="#FFFFFF" stroke="#6B7C8A" stroke-width="2"/>
+<text x="374" y="711" fill="#0B5C7A" font-size="13" text-anchor="start" text-decoration="underline">Rechercher (nouvel onglet)</text>
+<rect x="546" y="687" width="104" height="37" rx="5" fill="#FFFFFF" stroke="#0B5C7A" stroke-width="1.5"/>
+<text x="589" y="711" fill="#0B5C7A" font-size="13" text-anchor="middle" font-weight="600">Affichage</text>
+<path d="M629 704 l4 4 l4 -4" fill="none" stroke="#0B5C7A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="360" y1="726" x2="660" y2="726" stroke="#D3DBE1"/>
+<line x1="360" y1="1236" x2="660" y2="1236" stroke="#D3DBE1"/>
+<rect x="566" y="1241" width="86" height="37" rx="5" fill="#FFFFFF" stroke="#0B5C7A" stroke-width="1.5"/>
+<path d="M634 1258 l4 4 l4 -4" fill="none" stroke="#0B5C7A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="410" y="1264" fill="#0B5C7A" font-size="13" text-anchor="middle">Accueil</text>
+<text x="510" y="1264" fill="#0B5C7A" font-size="13" text-anchor="middle">Parcours</text>
+<text x="602" y="1264" fill="#0B5C7A" font-size="13" text-anchor="middle" font-weight="600">Menu</text>
+<text x="376" y="758" fill="#1B2733" font-size="18" text-anchor="start" font-weight="600">Quiz : Du capteur à l&#x27;écran</text>
+<text x="376" y="790" fill="#1B2733" font-size="24" text-anchor="start" font-weight="600">2 sur 3</text>
+<text x="376" y="814" fill="#1B2733" font-size="13" text-anchor="start">À revoir : convertir la valeur lue</text>
+<rect x="372" y="830" width="276" height="196" rx="8" fill="#FFFFFF" stroke="#D3DBE1" stroke-width="1"/>
+<rect x="372" y="830" width="6" height="196" rx="3" fill="#9A3B12"/>
+<path d="M390 848 l12 12 m0 -12 l-12 12" fill="none" stroke="#9A3B12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="412" y="860" fill="#9A3B12" font-size="15" text-anchor="start" font-weight="600">Question 1 : faux</text>
+<text x="388" y="886" fill="#1B2733" font-size="13" text-anchor="start">Votre réponse : 85 °C</text>
+<text x="388" y="907" fill="#1B2733" font-size="13" text-anchor="start">Bonne réponse : 8,5 °C</text>
+<text x="388" y="928" fill="#1B2733" font-size="13" text-anchor="start">85 correspond à une division par</text>
+<text x="388" y="949" fill="#1B2733" font-size="13" text-anchor="start">100. L&#x27;unité est le millième de</text>
+<text x="388" y="970" fill="#1B2733" font-size="13" text-anchor="start">degré : 8 500 ÷ 1 000 = 8,5 °C.</text>
+<text x="388" y="1002" fill="#0B5C7A" font-size="13" text-anchor="start" text-decoration="underline">À relire : interpréter une lecture</text>
+<rect x="372" y="1038" width="276" height="84" rx="8" fill="#FFFFFF" stroke="#D3DBE1" stroke-width="1"/>
+<rect x="372" y="1038" width="6" height="84" rx="3" fill="#1F6B3A"/>
+<path d="M390 1062 l5 6 l10 -13" fill="none" stroke="#1F6B3A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="412" y="1068" fill="#1F6B3A" font-size="15" text-anchor="start" font-weight="600">Question 2 : juste</text>
+<text x="388" y="1098" fill="#1B2733" font-size="13" text-anchor="start">Le pilote est dans le noyau.</text>
+<rect x="372" y="1140" width="276" height="44" rx="6" fill="#FFFFFF" stroke="#0B5C7A" stroke-width="1.5"/>
+<text x="510.0" y="1167" fill="#0B5C7A" font-size="14" text-anchor="middle" font-weight="600">Recommencer</text>
+<text x="690" y="700" fill="#1B2733" font-size="15" text-anchor="start" font-weight="600">Terminal simulé</text>
+<rect x="690" y="712" width="270" height="108" rx="8" fill="#14202B"/>
+<text x="704" y="738" fill="#8FD3C1" font-size="13" text-anchor="start" class="m">/projet $ </text>
+<text x="784" y="738" fill="#E6EDF2" font-size="13" text-anchor="start" class="m">mkdir logs config</text>
+<text x="704" y="762" fill="#8FD3C1" font-size="13" text-anchor="start" class="m">/projet $ </text>
+<text x="784" y="762" fill="#E6EDF2" font-size="13" text-anchor="start" class="m">ls</text>
+<text x="704" y="786" fill="#E6EDF2" font-size="13" text-anchor="start" class="m">config  logs</text>
+<text x="704" y="810" fill="#A9B8C4" font-size="13" text-anchor="start">Commande réussie.</text>
+<text x="690" y="840" fill="#1B2733" font-size="13" text-anchor="start" font-weight="600">Commande, dans /projet</text>
+<rect x="690" y="848" width="270" height="37" rx="4" fill="#FFFFFF" stroke="#6B7C8A" stroke-width="1"/>
+<text x="700" y="871" fill="#1B2733" font-size="13" text-anchor="start" class="m">touch config/reseau.conf</text>
+<text x="690" y="914" fill="#1B2733" font-size="15" text-anchor="start" font-weight="600">Badges, avec leur nom</text>
+<circle cx="745" cy="958" r="30" fill="#E3F0F5" stroke="#0B5C7A" stroke-width="2.5"/>
+<path d="M736 951 a12 12 0 1 0 18 0 M745 943 v13" fill="none" stroke="#0B5C7A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="745" y="1006" fill="#1B2733" font-size="12" text-anchor="middle" font-weight="600">First Boot</text>
+<circle cx="895" cy="958" r="30" fill="#E3F0F5" stroke="#0B5C7A" stroke-width="2.5"/>
+<path d="M882 950 l9 8 l-9 8 M896 967 h12" fill="none" stroke="#0B5C7A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="895" y="1006" fill="#1B2733" font-size="12" text-anchor="middle" font-weight="600">Terminal Master</text>
+<circle cx="745" cy="1054" r="30" fill="#E3F0F5" stroke="#0B5C7A" stroke-width="2.5"/>
+<circle cx="745" cy="1054" r="17" fill="none" stroke="#0B5C7A" stroke-width="2.5"/><circle cx="745" cy="1054" r="10" fill="none" stroke="#0B5C7A" stroke-width="2.5"/><circle cx="745" cy="1054" r="4" fill="#0B5C7A"/>
+<text x="745" y="1102" fill="#1B2733" font-size="12" text-anchor="middle" font-weight="600">Kernel Explorer</text>
+<circle cx="895" cy="1054" r="30" fill="#E3F0F5" stroke="#0B5C7A" stroke-width="2.5"/>
+<path d="M895 1044 v8 M883 1062 v-10 h24 v10" fill="none" stroke="#0B5C7A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="895" cy="1041" r="4.5" fill="#0B5C7A"/>
+<circle cx="883" cy="1065" r="4.5" fill="#0B5C7A"/>
+<circle cx="907" cy="1065" r="4.5" fill="#0B5C7A"/>
+<text x="895" y="1102" fill="#1B2733" font-size="12" text-anchor="middle" font-weight="600">Device Tree Master</text>
+<text x="690" y="1132" fill="#1B2733" font-size="15" text-anchor="start" font-weight="600">Signe du site</text>
+<rect x="690" y="1146" width="130" height="100" rx="8" fill="#FFFFFF" stroke="#D3DBE1" stroke-width="1"/>
+<line x1="741.0" y1="1166.0" x2="741.0" y2="1173.0" stroke="#6B7C8A" stroke-width="4.0"/>
+<line x1="741.0" y1="1219.0" x2="741.0" y2="1226.0" stroke="#6B7C8A" stroke-width="4.0"/>
+<line x1="725.0" y1="1182.0" x2="732.0" y2="1182.0" stroke="#6B7C8A" stroke-width="4.0"/>
+<line x1="778.0" y1="1182.0" x2="785.0" y2="1182.0" stroke="#6B7C8A" stroke-width="4.0"/>
+<line x1="755.0" y1="1166.0" x2="755.0" y2="1173.0" stroke="#6B7C8A" stroke-width="4.0"/>
+<line x1="755.0" y1="1219.0" x2="755.0" y2="1226.0" stroke="#6B7C8A" stroke-width="4.0"/>
+<line x1="725.0" y1="1196.0" x2="732.0" y2="1196.0" stroke="#6B7C8A" stroke-width="4.0"/>
+<line x1="778.0" y1="1196.0" x2="785.0" y2="1196.0" stroke="#6B7C8A" stroke-width="4.0"/>
+<line x1="769.0" y1="1166.0" x2="769.0" y2="1173.0" stroke="#6B7C8A" stroke-width="4.0"/>
+<line x1="769.0" y1="1219.0" x2="769.0" y2="1226.0" stroke="#6B7C8A" stroke-width="4.0"/>
+<line x1="725.0" y1="1210.0" x2="732.0" y2="1210.0" stroke="#6B7C8A" stroke-width="4.0"/>
+<line x1="778.0" y1="1210.0" x2="785.0" y2="1210.0" stroke="#6B7C8A" stroke-width="4.0"/>
+<rect x="732.0" y="1173.0" width="46.0" height="46.0" rx="7.0" fill="#0B5C7A" stroke="#FFFFFF" stroke-width="2.0"/>
+<path d="M743.0 1187.0 l10.0 9.0 l-10.0 9.0 M757.0 1207.0 h11.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="830" y="1146" width="130" height="100" rx="8" fill="#14202B"/>
+<line x1="881.0" y1="1166.0" x2="881.0" y2="1173.0" stroke="#6B7C8A" stroke-width="4.0"/>
+<line x1="881.0" y1="1219.0" x2="881.0" y2="1226.0" stroke="#6B7C8A" stroke-width="4.0"/>
+<line x1="865.0" y1="1182.0" x2="872.0" y2="1182.0" stroke="#6B7C8A" stroke-width="4.0"/>
+<line x1="918.0" y1="1182.0" x2="925.0" y2="1182.0" stroke="#6B7C8A" stroke-width="4.0"/>
+<line x1="895.0" y1="1166.0" x2="895.0" y2="1173.0" stroke="#6B7C8A" stroke-width="4.0"/>
+<line x1="895.0" y1="1219.0" x2="895.0" y2="1226.0" stroke="#6B7C8A" stroke-width="4.0"/>
+<line x1="865.0" y1="1196.0" x2="872.0" y2="1196.0" stroke="#6B7C8A" stroke-width="4.0"/>
+<line x1="918.0" y1="1196.0" x2="925.0" y2="1196.0" stroke="#6B7C8A" stroke-width="4.0"/>
+<line x1="909.0" y1="1166.0" x2="909.0" y2="1173.0" stroke="#6B7C8A" stroke-width="4.0"/>
+<line x1="909.0" y1="1219.0" x2="909.0" y2="1226.0" stroke="#6B7C8A" stroke-width="4.0"/>
+<line x1="865.0" y1="1210.0" x2="872.0" y2="1210.0" stroke="#6B7C8A" stroke-width="4.0"/>
+<line x1="918.0" y1="1210.0" x2="925.0" y2="1210.0" stroke="#6B7C8A" stroke-width="4.0"/>
+<rect x="872.0" y="1173.0" width="46.0" height="46.0" rx="7.0" fill="#0B5C7A" stroke="#FFFFFF" stroke-width="2.0"/>
+<path d="M883.0 1187.0 l10.0 9.0 l-10.0 9.0 M897.0 1207.0 h11.0" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="690" y="1270" fill="#4A5B6A" font-size="12" text-anchor="start">Une puce et une invite de commande.</text>
+<text x="40" y="1322" fill="#1B2733" font-size="18" text-anchor="start" font-weight="600">Code à lire</text>
+<rect x="40" y="1336" width="920" height="104" rx="6" fill="#F3F6F8" stroke="#D3DBE1" stroke-width="1"/>
+<text x="56" y="1358" fill="#1B2733" font-size="13" text-anchor="start" font-weight="600">Device Tree, extrait abrégé</text>
+<text x="56" y="1384" fill="#1B2733" font-size="13" text-anchor="start" class="m">compatible = &quot;snps,designware-i2c&quot;;</text>
+<rect x="41" y="1394" width="918" height="26" rx="0" fill="#FFFFFF"/>
+<rect x="41" y="1394" width="6" height="26" rx="0" fill="#1B2733"/>
+<text x="56" y="1412" fill="#1B2733" font-size="13" text-anchor="start" class="m">reg = &lt;0x10020000 0x1000&gt;;</text>
+<text x="40" y="1472" fill="#4A5B6A" font-size="13" text-anchor="start">Les textes, couleurs et règles sont décrits dans identite-visuelle.md.</text>
+</svg>
