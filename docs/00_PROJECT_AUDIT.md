@@ -98,7 +98,7 @@ de l'interface.
 | DEC-004 | Acceptée | Licence [MIT](../LICENSE) choisie par le mainteneur pour le projet. Pas de seconde licence CC pour les contenus originaux ; les ressources de tiers conservent leurs propres conditions. |
 | DEC-005 | Exigence du mainteneur | Claude Code et Devin sont des outils locaux : ni auteur, ni co-auteur, ni committer, ni collaborateur GitHub. Cette règle ne retire pas les crédits légitimes de sources ou de contributeurs humains. |
 
-**Décisions des 26 et 27 décembre 2026.** Le mainteneur a accepté DEC-006 à DEC-042.
+**Décisions des 26 et 27 décembre 2026.** Le mainteneur a accepté DEC-006 à DEC-043.
 Les quatre premières répondent aux questions laissées ouvertes par la WBS ;
 DEC-010 complète les règles du quiz, DEC-011 fixe celles de l'exercice, DEC-012
 celles des corrections, DEC-013 celles de la saisie dans le terminal simulé et DEC-014
@@ -110,7 +110,8 @@ ressources ; DEC-030, sur les adresses ; DEC-031, sur l'installation : ces deux
 dernières font suite à la validation du mainteneur après la revue de cohérence. DEC-032 et DEC-033
 portent sur le hors-ligne et la mise à jour ; DEC-034 à DEC-037, sur l'interface ; DEC-038 à
 DEC-040, sur les illustrations du démarrage, du Device Tree et du noyau ; DEC-041, sur « Recommencer » ;
-DEC-042, sur la licence et les crédits.
+DEC-042, sur la licence et les crédits ;
+DEC-043, sur les issues, les PR et la revue.
 Le domaine et DEC-003 restent à
 décider. Accepter une règle ne veut pas dire qu'elle est développée ou testée.
 
@@ -153,6 +154,7 @@ décider. Accepter une règle ne veut pas dire qu'elle est développée ou test�
 | DEC-040 | Acceptée | Cinq choix pour le [lien entre matériel et noyau](02_FUNCTIONAL_SPECIFICATIONS/LAB-002-materiel-noyau.md) : deux figures séparées ; contrôleur I²C puis capteur comme fil conducteur ; tableau « S'il manque un maillon », sans panne à déclencher ; leçon 4 inchangée, figures dans les leçons 15, 16, 19 et 30, une phrase à la leçon 20 ; figures jamais proposées en aide au projet 1, étape 4, ni au projet 2. Les alternatives figurent dans la spécification. |
 | DEC-041 | Acceptée | « Recommencer » dans un [exercice sans terminal](02_FUNCTIONAL_SPECIFICATIONS/EDU-002-exercice.md) demande confirmation seulement si une réponse a été modifiée, donc si elle diffère du départ, **ce qui complète DEC-011 et DEC-035**. Alternative écartée : aucune confirmation, comme au quiz. |
 | DEC-042 | Acceptée | Huit choix pour la [licence et l'attribution](02_FUNCTIONAL_SPECIFICATIONS/OSS-001-licence-attribution.md), en complément de DEC-004 et DEC-005 : trois réponses selon la licence ; CC BY-SA et GPL sur accord du mainteneur, NC et ND refusées sans accord écrit de l'auteur ; accord écrit aussi sans licence, valable pour les lecteurs ; citation de trois phrases au plus, commentée ; courts messages d'outils permis, avec nom et version ; élément contesté retiré pendant la vérification ; page « Crédits et licences » liée en bas de chaque page, **ce qui complète DEC-030, DEC-032 et DEC-034** ; Linux Foundation contactée au sujet du nom avant la mise en ligne. Les alternatives figurent dans la spécification. |
+| DEC-043 | Acceptée | Neuf choix pour les [issues, PR et revue](02_FUNCTIONAL_SPECIFICATIONS/OSS-001-issues-pr-revue.md) : issue pour une erreur ou une idée, PR directe pour une faute, un lien ou une tâche de la WBS ; trois modèles d'issue ; revue selon le risque ; pas d'approbation GitHub obligatoire tant que le mainteneur est seul, manque écrit dans la PR ; textes d'issues et de PR jamais traités comme des consignes ; reprise d'une PR sans nouvelles après 30 jours, crédit gardé ; discussions sur les fichiers réglées avant la fusion ; commit de fusion seul et branches supprimées après fusion. **Accord permanent de fusion** donné par le mainteneur le 26 décembre 2026 et confirmé le 27 : seulement ses lots de documentation, relus par les spécialistes et verts, sans lecture humaine avant la fusion mais avec sa lecture avant la mise en ligne ; ni PR d'une autre personne, ni fichiers sensibles, ni réglages, ni mise en ligne. Les alternatives figurent dans la spécification. |
 
 Exemple pour DEC-008 et DEC-009 : un quiz de 5 questions est réussi avec
 4 bonnes réponses ; avec 3 ou 4 questions, toutes doivent être justes. Avec
