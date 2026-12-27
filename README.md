@@ -38,13 +38,14 @@ ni de déploiement Pages.
 | Comprendre les attentes, états vides et possibilités de reprise | [États, erreurs et réessais](docs/02_FUNCTIONAL_SPECIFICATIONS/UI-001-etats-erreurs.md) |
 | Relire les schémas et les alternatives sans mouvement | [Illustrations et mouvement réduit](docs/02_FUNCTIONAL_SPECIFICATIONS/UI-001-illustrations-mouvement.md) |
 | Distinguer les acteurs du démarrage sans lancer de carte | [Séquence de démarrage illustrée](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-002-demarrage.md) |
+| Lire la parenté et les propriétés d'un DTS sans le compiler | [Nœuds et propriétés illustrés](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-002-noeuds-proprietes.md) |
 | Retrouver la méthode et la vision d'origine | [Méthode](docs/recommandation.md) · [Recommandations complémentaires](docs/autres_recommandations.md) |
 | Travailler sur le dépôt | [Contribution](CONTRIBUTING.md) · [Règles partagées](AGENTS.md) · [Sécurité](SECURITY.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
 **Prochaine tâche :** relire les choix ouverts de cache, de mise à jour et d'interface
-(`CORE-001-F03/F04`, `UI-001-F01 à F04`) et le scénario de démarrage (`LAB-002-F01`),
-puis décliner les nœuds et propriétés d'un DTS (`LAB-002-F02`), sans éditeur enrichi ni compilation.
+(`CORE-001-F03/F04`, `UI-001-F01 à F04`) et les illustrations (`LAB-002-F01/F02`),
+puis décliner le lien matériel/noyau (`LAB-002-F03`), sans simulateur ni exécution réelle.
 Les adresses et l'installation sont acceptées sous DEC-030 et DEC-031, sans être développées.
 Restent soumis à validation : le
 [catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`), le
@@ -55,7 +56,8 @@ Restent soumis à validation : le
 [composants et focus](docs/02_FUNCTIONAL_SPECIFICATIONS/UI-001-composants-focus.md) (`UI-001-F02`), les
 [états et erreurs](docs/02_FUNCTIONAL_SPECIFICATIONS/UI-001-etats-erreurs.md) (`UI-001-F03`) et les
 [illustrations et mouvement réduit](docs/02_FUNCTIONAL_SPECIFICATIONS/UI-001-illustrations-mouvement.md) (`UI-001-F04`), la
-[séquence de démarrage illustrée](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-002-demarrage.md) (`LAB-002-F01`), ainsi que le
+[séquence de démarrage illustrée](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-002-demarrage.md) (`LAB-002-F01`) et les
+[nœuds et propriétés illustrés](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-002-noeuds-proprietes.md) (`LAB-002-F02`), ainsi que le
 choix du domaine avant la mise en ligne. Les définitions du
 [glossaire](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-003-glossaire.md) attendent une relecture par une
 personne qui connaît Linux et, pour certaines, une source. Une personne doit aussi ouvrir les adresses
