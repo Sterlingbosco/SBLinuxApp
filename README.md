@@ -37,6 +37,7 @@ ni de déploiement Pages.
 | Savoir quels cours seront utilisables sans réseau | [Préparation et disponibilité hors ligne](docs/02_FUNCTIONAL_SPECIFICATIONS/CORE-001-cache.md) |
 | Comprendre comment le site se mettra à jour | [Rechargement choisi et récupération après échec](docs/02_FUNCTIONAL_SPECIFICATIONS/CORE-001-mise-a-jour.md) |
 | Relire les déplacements sur ordinateur et téléphone | [Navigation et conservation du contexte](docs/02_FUNCTIONAL_SPECIFICATIONS/UI-001-navigation.md) |
+| Voir à quoi ressemblera chaque page | [Maquettes des écrans](docs/03_UX_UI/maquettes.md) |
 | Relire les commandes, panneaux et déplacements du focus | [Composants, clavier et lisibilité](docs/02_FUNCTIONAL_SPECIFICATIONS/UI-001-composants-focus.md) |
 | Comprendre les attentes, états vides et possibilités de reprise | [États, erreurs et réessais](docs/02_FUNCTIONAL_SPECIFICATIONS/UI-001-etats-erreurs.md) |
 | Relire les schémas et les alternatives sans mouvement | [Illustrations et mouvement réduit](docs/02_FUNCTIONAL_SPECIFICATIONS/UI-001-illustrations-mouvement.md) |
@@ -56,8 +57,9 @@ ni de déploiement Pages.
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
 **Prochaine tâche :** chaque fonctionnalité de la WBS a sa fiche. Les choix sont acceptés (DEC-006 à DEC-056), sauf
-pour les deux fiches citées ci-dessous. Viennent
-les maquettes (phase documentaire 3), puis l'architecture et ses outils (phase 4, DEC-003).
+pour les deux fiches citées ci-dessous. Les
+[maquettes](docs/03_UX_UI/maquettes.md) ouvrent la phase documentaire 3 et attendent l'accord du mainteneur. Viennent
+l'identité visuelle, puis l'architecture et ses outils (phase 4, DEC-003).
 Restent soumis à validation : le
 [catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`) et le
 [format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md).
