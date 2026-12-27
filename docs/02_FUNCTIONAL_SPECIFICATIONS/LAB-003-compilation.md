@@ -1,7 +1,8 @@
 # LAB-003-F05 — Compiler pour de vrai, d'abord chez soi
 
-**Proposition à relire, non développée · après le lancement.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier
-§§7.7 et 10.6](../Cahier_de_charge.md) · [Où pratiquer ?](LAB-003-comparaison.md) · [Barème](GAME-001-bareme.md).
+**Règles acceptées (DEC-052), non développées · après le lancement.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
+[Cahier §§7.7 et 10.6](../Cahier_de_charge.md) · [Où pratiquer ?](LAB-003-comparaison.md) ·
+[Barème](GAME-001-bareme.md).
 
 **LAB-003-US05.** En tant qu'apprenant, je veux compiler un Device Tree, une application ARM ou un module et
 constater le résultat, pour passer de la simulation à la vraie pratique.
@@ -146,9 +147,9 @@ validée (WBS) ; 40 points pour un TP (DEC-021).
 **Hypothèse :** une machine QEMU `virt` ARM 32 bits et une petite image suffisent aux TP 2 et 3 : noyau avec
 `CONFIG_MODULES=y`, `insmod` présent, copie de fichier possible. À confirmer par l'essai.
 
-**À arbitrer :**
+**Accepté ensuite (DEC-052) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Règle de la WBS sur l'isolation appliquée au service distant ; guides locaux permis, **ce qui précise la WBS** | Le projet n'exécute rien : l'élève lance des fichiers relus, sur sa machine. | Attendre la revue de sécurité pour l'étape A aussi. |
 | « TP réussi », nouvelle réussite enregistrée et exportée, **ce qui complète DEC-015, DEC-018 et DEC-019** | Ne donner les points qu'une fois. | Aucun enregistrement ni point. |

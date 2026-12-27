@@ -34,6 +34,9 @@ nombre de résultats.
 | **Exercice réussi** | À la première vérification où tous les critères sont atteints | Identifiant et version de l'exercice, date de l'appareil |
 | **Leçon terminée** | Quand son quiz est réussi, ainsi que son exercice s'il est vérifié (DEC-009) | Identifiant de la leçon, date de l'appareil |
 
+**Chaque date garde aussi son jour local** (DEC-050) : le jour affiché par l'appareil à cet instant. Un voyage
+ne change donc pas les jours passés.
+
 L'ordre et les jours n'ont pas d'importance. Une réussite ne contient ni les réponses,
 ni les commandes, ni le nombre d'essais.
 
@@ -64,15 +67,15 @@ change pas l'acquis enregistré sur cet appareil et ne donne pas de nouveaux XP.
 
 - Historique du quiz : garder une entrée par identifiant de **tentative**. Deux
   entrées identiques avec le même identifiant n'en font qu'une ; deux identifiants
-  différents restent deux essais. Si le même identifiant porte deux résultats
-  différents, refuser l'import entier, expliquer le conflit et garder les données
+  différents restent deux essais. Si le même identifiant porte deux résultats différents, date, jour local et
+  questions fausses compris, refuser l'import entier, expliquer le conflit et garder les données
   locales intactes.
 - Acquis enregistrés indépendamment pour la même clé : garder l'enregistrement
   de la **plus petite version de contenu réussie** (versions entières croissantes).
   À version égale, ou pour une leçon qui n'a pas de version dans l'acquis, garder
-  la plus ancienne date déclarée (instant enregistré en UTC, affiché dans
-  l'heure locale de l'apprenant). À égalité, les métadonnées
-  conservées sont identiques. La date accompagne l'enregistrement retenu ; on
+  la plus ancienne date déclarée (instant enregistré en UTC ; le jour affiché est le jour local enregistré). À
+  date égale, garder le jour local le plus ancien. Date et jour local
+  accompagnent l'enregistrement retenu ; on
   ne prend pas la date d'une version et le numéro d'une autre.
 
 Le même départage s'applique à deux écritures concurrentes. Il donne le même
@@ -136,7 +139,7 @@ réduire les animations.
 | Situation | Comportement attendu |
 | --- | --- |
 | Hors connexion | Les réussites se produisent et s'enregistrent de la même façon. |
-| Même quiz réussi dans deux onglets | Deux résultats de tentative, un seul acquis. Si deux acquis ont été enregistrés indépendamment, appliquer le départage version puis date. |
+| Même quiz réussi dans deux onglets | Deux résultats de tentative, un seul acquis. Si deux acquis ont été enregistrés indépendamment, appliquer le départage version, puis date, puis jour local. |
 | Date de l'appareil fausse | La réussite reste valable : l'horloge ne fixe ni la version retenue ni le droit à la récompense. |
 | Ancienne sauvegarde importée | Réunir les historiques et les acquis selon leurs clés respectives (`USER-001-F03`). Réimporter la même sauvegarde ne crée ni tentative, ni réussite, ni récompense supplémentaire. |
 | L'apprenant efface sa progression | Il repart de zéro, et une réussite peut de nouveau se produire. Un autre onglet resté ouvert ne rétablit pas les anciens acquis (`USER-001-F02`). |
@@ -167,9 +170,9 @@ distinguer consultation, tentative et validation.
 | EDU-002-T23 | TEST-EDU-002-53 | Quiz réussi, exercice vérifié non réussi → l'exercice devient une lecture, ouvrir la leçon deux fois → leçon terminée une seule fois. |
 | EDU-002-T23 | TEST-EDU-002-57 | Leçon terminée → la retirer du catalogue, puis ouvrir la progression → réussite conservée, sans lien. |
 | EDU-002-T22 | TEST-EDU-002-60 | Deux essais distincts à 2/3, dont un déjà présent localement → importer deux fois la même sauvegarde contenant les deux → exactement deux essais, aucun nouvel acquis ni XP. |
-| EDU-002-T22 | TEST-EDU-002-63 | Une sauvegarde contient d'abord un nouvel essai valide, puis un essai dont l'ID existe localement avec un autre score → importer → message de conflit et import refusé en entier : le nouvel essai est absent ; historique, acquis, leçons terminées, XP et badges restent inchangés. |
+| EDU-002-T22 | TEST-EDU-002-63 | Une sauvegarde contient d'abord un nouvel essai valide, puis un essai dont l'ID existe localement avec un autre score, puis, dans un second essai, avec le même score mais une autre question fausse → importer → message de conflit et import refusé en entier : le nouvel essai est absent ; historique, acquis, leçons terminées, XP et badges restent inchangés. |
 | EDU-002-T23 | TEST-EDU-002-61 | Dernière leçon manquante du premier module : quiz acquis, exercice vérifié non réussi → hors connexion, activer le catalogue déjà en cache qui transforme cet exercice en lecture ; consulter uniquement le tableau de bord → leçon terminée, 10 XP de leçon et First Boot, pas de nouveaux XP de quiz. Recharger → aucun gain supplémentaire. |
-| EDU-002-T22 | TEST-EDU-002-62 | Même quiz acquis sur A en v1 le 10 juin et sur B en v2 datée du 1er juin → fusionner A avec B et B avec A, depuis les mêmes états initiaux → dans les deux sens, un acquis v1 daté du 10, sans cumul de récompenses. Refaire avec des dates identiques → toujours v1 ; à version identique et dates différentes → date la plus ancienne. |
+| EDU-002-T22 | TEST-EDU-002-62 | Même quiz acquis sur A en v1 le 10 juin et sur B en v2 datée du 1er juin → fusionner A avec B et B avec A, depuis les mêmes états initiaux → dans les deux sens, un acquis v1 daté du 10, sans cumul de récompenses. Refaire avec des dates identiques → toujours v1 ; même version et même date, jours locaux différents → le jour le plus ancien, dans les deux sens ; à version identique et dates différentes → date la plus ancienne. |
 | EDU-002-T24 : annoncer une réussite | TEST-EDU-002-54 | Clavier, lecteur d'écran, 360 px, animations réduites → terminer une leçon par le quiz, puis une autre par l'exercice → score ou bilan et message lus une seule fois, aucune animation, « Leçon suivante » accessible ensuite. Ouvrir une leçon qui se termine à l'ouverture → focus inchangé, message lisible sous le titre. |
 
 ## Ce qui est décidé, ce qui peut changer

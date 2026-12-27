@@ -47,8 +47,8 @@ site ne les affiche pas avant.
   n'est affiché et le site réessaie à la prochaine ouverture. Là aussi, lire les réussites,
   vérifier la condition et enregistrer le badge forment une seule opération. Si la progression
   a été effacée entre-temps, aucun badge n'est enregistré.
-- **Obtenu une fois, gardé ensuite.** Le site enregistre l'identifiant du badge et la date de
-  l'appareil au moment où la condition est constatée. Aucun changement du catalogue ou du
+- **Obtenu une fois, gardé ensuite.** Le site enregistre l'identifiant du badge, la date et le jour local de
+  l'appareil (DEC-050) au moment où la condition est constatée. Aucun changement du catalogue ou du
   barème ne le retire. Seul un effacement demandé par l'élève (`USER-001-F02`) le supprime.
 - **Exercice devenu lecture.** Il ne compte plus dans Terminal Master. La condition porte sur les
   exercices de type Terminal publiés à cet instant.
@@ -94,7 +94,7 @@ La condition affichée est celle du catalogue actuel, même si elle a changé de
 | --- | --- |
 | Badge importé que le catalogue ne connaît pas | Gardé et exporté. Le résumé d'import et la liste de l'accueil indiquent « 1 badge est absent de ce catalogue. », sans nom inventé. Il s'affiche normalement dès que le catalogue le connaît. |
 | Badge importé dont la condition n'est pas remplie | Gardé (DEC-019) : la progression ne certifie rien. |
-| Même badge obtenu dans deux onglets ou deux sauvegardes | Un seul, avec la date la plus ancienne. |
+| Même badge obtenu dans deux onglets ou deux sauvegardes | Un seul, avec la date la plus ancienne et son jour local (DEC-050) ; à date égale, le jour local le plus ancien. |
 | Page du barème, progression illisible, inaccessible ou d'une version plus récente | « Vos badges ne peuvent pas être affichés pour le moment. », puis les conditions, sans « obtenu » ni « non obtenu ». La raison est donnée par le message de la page (`GAME-001-F01`). |
 | Page du barème, progression en cours de lecture | « Chargement de votre progression… », puis les conditions, sans « obtenu ». |
 | Hors connexion | Badges obtenus et annoncés de la même façon. |

@@ -26,11 +26,13 @@ La version 1.2.0 est en ligne. Depuis, `main` a reçu une nouvelle leçon et la 
 
 1. **Le mainteneur décide de publier.** Une nouvelle leçon ajoute quelque chose : la version sera 1.3.0.
 2. **Il prépare une PR de livraison,** c'est-à-dire une proposition de modification. Elle ne contient que le
-   numéro et les notes.
+   numéro et les notes. Seule exception : une correction de sécurité préparée en privé
+   ([DEC-056](OPS-001-mise-en-ligne.md)).
 3. **Il fait les essais et remplit la liste** dans cette PR, à jour avec `main`, puis la fusionne.
 4. **Les contrôles repartent sur le résultat de la fusion** et fabriquent le site une seule fois. Tout est
    vert : le mainteneur pose l'étiquette `v1.3.0`, un nom fixe donné à cet état exact du projet.
-5. **Il donne son accord.** Les fichiers déjà contrôlés sont mis en ligne, sans être refabriqués.
+5. **Il donne son accord,** 24 heures au plus après la vérification des failles. Les fichiers déjà contrôlés
+   sont mis en ligne, sans être refabriqués.
 6. **Il vérifie le site en ligne,** puis publie les notes sur GitHub.
 7. **Un élève lit « Nouveautés » :** « Nouvelle leçon. Une question du quiz 8 était ambiguë. Vos acquis
    sont conservés. »
@@ -135,7 +137,8 @@ GitHub. Il est écrit pour l'élève, avec des mots simples.
 
 ### Vérifier avant
 
-La PR de livraison contient cette liste. Le mainteneur la contrôle avant son accord : GitHub ne bloque pas
+La PR de livraison contient cette liste ; pour une correction de sécurité préparée en privé, elle est dans
+l'avis de sécurité (DEC-056). Le mainteneur la contrôle avant son accord : GitHub ne bloque pas
 une case vide.
 
 **Toujours, même pour une faute corrigée :**
@@ -153,10 +156,12 @@ une case vide.
 
 Une ligne sans objet, comme la mise à jour pour la toute première version, est marquée ainsi avec sa raison.
 
-**Selon le changement :** cours ajouté ou modifié sur le fond, relu par une personne qui connaît le sujet ;
-partie modifiée essayée sur téléphone, au clavier et hors ligne. Le mainteneur peut accepter un manque
+**Selon le changement :** cours ajouté ou modifié, relu par une personne qui connaît le sujet, sauf « forme
+seulement » ou
+« retrait seulement » accepté par le mainteneur ([DEC-047](OPS-001-contenu-dependances.md)) ; partie modifiée
+essayée sur téléphone, au clavier et hors ligne. Le mainteneur peut accepter un manque
 **sur les essais de cette partie seulement**, avec sa raison écrite dans la PR et, si l'élève peut en être
-gêné, dans « Limites connues ». **Jamais sur la relecture d'un cours** (DEC-043).
+gêné, dans « Limites connues ». **Jamais sur une relecture exigée** (DEC-043, DEC-047).
 
 **Avant toute version accessible au public, essai compris :** décision sur le nom notée après contact avec
 la Linux Foundation (réponse, sous-licence, nouveau nom ou risque accepté, DEC-042) ; adresse choisie et, pour
@@ -171,6 +176,8 @@ un domaine propre, [réglages de sécurité](CORE-001-adresses.md) faits ; conta
   ouvertes par une personne, le fichier du projet 2 contrôlé avec `dt-validate` ;
 - parcours complet sur téléphone, au clavier, avec un lecteur d'écran et hors ligne ;
   contrastes et niveau AA des règles d'accessibilité WCAG 2.2 vérifiés ;
+- essai hors ligne réussi sur un iPhone, et répétition complète de la mise en ligne dans un dépôt d'essai
+  public et neutre (DEC-056) ;
 - une leçon essayée par une personne débutante ; notes comprises par une personne qui n'a pas suivi le travail.
 
 ### Décider et mettre en ligne
@@ -179,7 +186,8 @@ un domaine propre, [réglages de sécurité](CORE-001-adresses.md) faits ; conta
   cahier §11.2,** qui demande un déploiement automatique : la fabrication et l'envoi le sont, mais **le
   mainteneur donne le départ**.
 - **Accord à chaque version.** L'accord permanent ne couvre ni la PR de livraison, ni l'étiquette, ni la mise
-  en ligne. Un assistant ne donne jamais cet accord. GitHub ne le distingue pas du compte du mainteneur :
+  en ligne. Après l'étiquette, le mainteneur approuve l'envoi sous 24 heures (DEC-056). Un assistant ne donne
+  jamais cet accord. GitHub ne le distingue pas du compte du mainteneur :
   c'est une règle à suivre, pas un blocage technique.
 - **Ce qui est essayé est ce qui est publié.** Rien d'autre n'est fusionné entre les essais et la fusion de la
   PR de livraison. Après la fusion, on vérifie que le contenu du projet est identique à celui de la PR
@@ -196,7 +204,7 @@ un domaine propre, [réglages de sécurité](CORE-001-adresses.md) faits ; conta
 
 **Par défaut, on publie une réparation.** Des navigateurs peuvent déjà avoir converti leurs acquis : l'ancien
 site pourrait ne plus les lire. Y revenir n'est possible que si le mainteneur a vérifié qu'il lit tous les
-formats déjà écrits, comme le prévoit CORE-001-F04.
+formats déjà écrits, comme le prévoit CORE-001-F04, et sous un **nouveau numéro plus grand** (DEC-056).
 
 - **Numéro :** correctif si l'on répare, 1.3.1 ; mineur si l'on retire un ajout, 1.4.0.
 - **Acquis :** la réparation lit ceux écrits par 1.3.0 et ceux restés dans un format plus ancien. Le numéro
@@ -214,7 +222,7 @@ formats déjà écrits, comme le prévoit CORE-001-F04.
 | Situation | Comportement attendu |
 | --- | --- |
 | Contrôle ou essai en échec avant la mise en ligne | Pas de publication. Corriger par une PR, puis refaire les vérifications. Si l'étiquette est déjà posée, prendre le numéro suivant. |
-| Mise en ligne interrompue | Regarder d'abord quelle version est en ligne. Si c'est l'ancienne, renvoyer les mêmes fichiers contrôlés. S'ils ne sont plus gardés, les refabriquer depuis l'étiquette, refaire les contrôles, puis redonner l'accord. Notes GitHub toujours en brouillon. |
+| Mise en ligne interrompue | Regarder d'abord quelle version est en ligne. Si c'est l'ancienne, renvoyer les mêmes fichiers contrôlés. S'ils ne sont plus gardés, les refabriquer depuis l'étiquette, refaire les contrôles et les essais, puis redonner l'accord. Notes GitHub toujours en brouillon. |
 | Étiquette posée, mais version jamais mise en ligne | Ne pas la déplacer. Passer au numéro suivant ; les notes disent que l'autre n'a pas été publiée. |
 | Erreur dans une note déjà publiée | Corriger sur GitHub et le signaler. Dans le site, la correction arrive avec la version suivante. Numéro et étiquette inchangés. |
 | Leçon retirée | « Retiré », avec la raison et le remplacement s'il existe. « Vos acquis » dit que la réussite est gardée. |
@@ -235,7 +243,7 @@ formats déjà écrits, comme le prévoit CORE-001-F04.
 | OSS-001-T15 | TEST-OSS-001-37 | Accueil gardé en 1.2.0, version 1.3.0 publiée → sans réseau : « version 1.2.0 », notes lisibles. Avec réseau, leçon non gardée : « version 1.3.0 » et notes de 1.3.0 ; accueil inchangé. 1.3.0 activée dans un second onglet : le premier garde 1.2.0, sans rechargement. |
 | OSS-001-T15 | TEST-OSS-001-38 | 360 px, clavier et lecteur d'écran → parcourir trois versions → titres dans l'ordre, rien d'annoncé sans demande. Même lien depuis un exercice commencé → nouvel onglet annoncé, exercice et « Reprendre » inchangés. |
 | OSS-001-T15 | TEST-OSS-001-39 | Version avec faille corrigée, élément retiré et contributeurs → comparer notes et PR → rubriques justes ; aucun détail de la faille avant la mise en ligne ; aucun assistant, aucune personne citée contre son gré, aucune réponse de quiz. Note corrigée ensuite → GitHub à jour, étiquette inchangée. |
-| OSS-001-T16 : vérifier et mettre en ligne | TEST-OSS-001-40 | Ligne « Toujours » vide, essai en échec, puis tout rempli sans accord du mainteneur → aucune mise en ligne. Avec son accord → une seule. Seul l'accord permanent existe → PR de livraison non fusionnée. Cours modifié sur le fond, non relu → aucune mise en ligne. |
+| OSS-001-T16 : vérifier et mettre en ligne | TEST-OSS-001-40 | Ligne « Toujours » vide, essai en échec, puis tout rempli sans accord du mainteneur → aucune mise en ligne. Avec son accord → une seule. Seul l'accord permanent existe → PR de livraison non fusionnée. Cours modifié, ni relu ni couvert par une exception de DEC-047 → aucune mise en ligne. |
 | OSS-001-T16 | TEST-OSS-001-41 | Version mise en ligne → comparer contenu du projet essayé, commit de fusion, étiquette, commit indiqué par le site et notes → même contenu, même commit, même numéro. PR fusionnée ensuite → site inchangé. |
 | OSS-001-T16 | TEST-OSS-001-42 | Réglage accepté et appliqué, étiquette publiée → essayer de la déplacer, de la supprimer ou de réutiliser son numéro → refus. Étiquette jamais mise en ligne → numéro suivant, notes explicites. |
 | OSS-001-T17 : réparer une version | TEST-OSS-001-43 | Acquis convertis par 1.3.0 fautive, puis acquis restés au format de 1.2.0 → ouvrir 1.3.1 → lus dans les deux cas, réussites identiques, points identiques à barème égal. 1.3.0 qui ne démarre plus mais dont l'écran d'échec répond → « Réessayer l'ouverture » avec réseau → 1.3.1, sans effacement. |
@@ -304,7 +312,9 @@ l'élève (DEC-033) ; nom réglé avant la mise en ligne (DEC-042) ; retraits et
 - **Mainteneur :** domaine, Linux Foundation, contact du projet, relectures humaines, à faire au fil de l'eau
   pour ne pas tout bloquer à la fin.
 
-**Suite :** `OPS-001-F01`, contrôles des PR. `OPS-001-F02` attend le choix des outils (DEC-003).
+**Suite :** `OPS-001-F01`, contrôles des PR. La [mise en ligne](OPS-001-mise-en-ligne.md) (`OPS-001-F02`,
+DEC-056) complète cette fiche : accord sous 24 heures, création des étiquettes réservée au mainteneur, essais
+sans site public. Ses commandes attendent DEC-003.
 
 ## Sources
 

@@ -16,7 +16,7 @@ Une leçon publiée doit satisfaire les quatre groupes suivants :
 
 | Partie | Contenu exigé | Comment la relire |
 | --- | --- | --- |
-| Se repérer | ID stable, langue, rattachement au catalogue, titre, niveau, durée indicative, objectifs observables et prérequis (ou « aucun »). | Renommer le titre ne change ni l'identité de la leçon ni sa place dans le parcours. Un débutant sait ce qu'il devra être capable de faire. |
+| Se repérer | ID stable, langue, rattachement au catalogue, titre, niveau, durée indicative, objectifs observables, chacun compréhensible seul et avec un verbe ([USER-002-F03](USER-002-progression-detaillee.md)), et prérequis (ou « aucun »). | Renommer le titre ne change ni l'identité de la leçon ni sa place dans le parcours. Un débutant sait ce qu'il devra être capable de faire. |
 | Comprendre | Situation embarquée, explication progressive, exemple concret, illustration avec équivalent textuel et point important. | La version textuelle suffit pour expliquer le mécanisme. Cible et version sont précisées lorsqu'elles influent sur le résultat. |
 | Essayer | État initial, consigne, nature de la manipulation (documentaire, simulée ou réelle), production attendue, indice, exercice et quiz avec corrections explicatives. | L'apprenant peut tenter une réponse avant de lire le corrigé. Une sortie illustrative n'est jamais présentée comme une mesure. |
 | Conclure | Résumé, sources primaires [identifiées avec leur version](EDU-001-ressources.md) et accès à la suite. | Proposer la prochaine leçon publiée du parcours ; si c'est la dernière, proposer le retour au plan. Aucun lien vers un brouillon. |

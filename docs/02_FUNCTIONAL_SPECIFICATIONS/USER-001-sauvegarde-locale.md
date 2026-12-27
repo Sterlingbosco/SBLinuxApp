@@ -24,13 +24,16 @@ d'affichage de `F04`. La technique de stockage sera choisie en architecture (DEC
 
 | Donnée | Contenu | Sert à |
 | --- | --- | --- |
-| Réussites | Nature (quiz, exercice, leçon, étape de projet, projet), identifiant du contenu, date et, sauf pour une leçon ou un projet, version | Progression, points |
-| Résultats de quiz | Ceux que définit [EDU-002-F02](EDU-002-quiz.md), avec leur identifiant de tentative | Historique des essais, préparé pour `USER-002-F02` |
-| Badges | Identifiant et date | Garder un badge acquis (`GAME-001`) |
+| Réussites | Nature (quiz, exercice, leçon, étape de projet, projet), identifiant du contenu, date, jour local (DEC-050) et, sauf pour une leçon ou un projet, version | Progression, points |
+| Résultats de quiz | Ceux que définit [EDU-002-F02](EDU-002-quiz.md), avec leur identifiant de tentative, leur date, leur jour local (DEC-050) et les identifiants des questions fausses (DEC-051) | Historique, révisions et régularité, après le lancement |
+| Badges | Identifiant, date et jour local (DEC-050) | Garder un badge acquis (`GAME-001`) |
 | Version du format | Un nombre entier croissant | Convertir ou refuser |
 | Dernière leçon ouverte, **à part** | Identifiant de la leçon et de son parcours | Reprise |
 
-**Jamais enregistrés :** détail des réponses, commandes, indices ouverts, temps passé, nom ou
+**Pourquoi dès le lancement ?** Ces dates et ces questions ne se retrouvent pas après coup. L'élève qui
+commence le premier jour aura donc un historique complet quand ces pages existeront.
+
+**Jamais enregistrés :** réponses données, commandes, indices ouverts, temps passé, nom ou
 adresse. Le score de chaque quiz envoyé est enregistré, même non réussi. Le total des points
 ne l'est pas : il se recalcule à partir des réussites, ce qui évite deux chiffres différents.
 
@@ -49,7 +52,8 @@ Tout reste dans le navigateur. Rien n'est envoyé.
   réessaie à la prochaine ouverture (EDU-002-F05).
 - **Confirmé avant d'être annoncé.** Le site n'annonce une réussite comme acquise qu'après
   confirmation de l'écriture. En cas de refus : « Non enregistré sur cet appareil », avec
-  « Réessayer » tant que la page reste ouverte.
+  « Réessayer » tant que la page reste ouverte. La date et le jour local restent ceux de l'envoi ou de la
+  réussite, pas ceux du nouvel essai d'enregistrement.
 - **La dernière leçon ouverte est secondaire.** Si elle est illisible ou refusée, les acquis
   restent lisibles et aucun message d'erreur n'apparaît.
 
@@ -102,7 +106,8 @@ tel quel, sans lien.
 sienne, il s'arrête là et suit le tableau ci-dessus. Sinon, il contrôle la structure, les
 types, les longueurs et les valeurs possibles, selon les règles de ce format. Si un contrôle
 des acquis échoue, ou si la version est absente ou invalide, les données sont « illisibles ».
-La dernière leçon ouverte est contrôlée à part : invalide, elle est seulement considérée
+Les champs obligatoires sont les mêmes que pour un fichier importé ([F03](USER-001-export-import.md)). La
+dernière leçon ouverte est contrôlée à part : invalide, elle est seulement considérée
 comme inconnue.
 
 Une valeur enregistrée est toujours affichée comme du texte, jamais interprétée comme du
@@ -114,8 +119,8 @@ Le site n'efface rien et n'écrit rien à leur place. À la place de « Reprendr
 message de `F01`, « Réessayer » et un lien « Autres solutions » vers la section
 « Sauvegarde », qui propose :
 
-1. « Télécharger les données telles quelles », précédé de : « Ce fichier contient votre
-   progression : leçons, dates et résultats. Ne le publiez pas ; envoyez-le seulement à une
+1. « Télécharger les données telles quelles », précédé de : « Ce fichier contient votre progression : leçons,
+   dates, résultats et questions manquées. Ne le publiez pas ; envoyez-le seulement à une
    personne de confiance. » Le site n'envoie pas ce fichier et n'en affiche pas le contenu ;
 2. « Repartir de zéro ». Confirmation : « Repartir de zéro ? Les données illisibles de cet
    appareil seront supprimées. Cette action est définitive. Le fichier téléchargé contient
@@ -192,13 +197,13 @@ la progression. Aucun de ces cas n'est encore développé ni exécuté.
 | --- | --- | --- |
 | USER-001-T05 : enregistrer une réussite | TEST-USER-001-17 | Leçon à exercice de lecture → réussir le quiz, fermer le navigateur dès que « Quiz réussi » est affiché, rouvrir → résultat, quiz réussi, leçon terminée et points présents. |
 | USER-001-T05 | TEST-USER-001-18 | Coupure simulée au milieu de l'enregistrement → rouvrir → tout y est, ou rien ; jamais une leçon terminée sans son quiz. |
-| USER-001-T05 | TEST-USER-001-19 | Écriture refusée → réussir un quiz → « Non enregistré sur cet appareil ». Écriture rétablie, « Réessayer » → enregistré une fois, avec le même identifiant de tentative ; focus sur « Enregistré sur cet appareil », lu une fois. Encore refusée → focus sur le bouton, « Toujours non enregistré » annoncé une fois. |
-| USER-001-T05 | TEST-USER-001-20 | Répondre à un quiz, taper des commandes, ouvrir un indice, puis lire les données enregistrées → score de la tentative présent, mais ni détail des réponses, ni commande, ni indice, ni total de points ; aucune requête réseau ne contient la progression. |
+| USER-001-T05 | TEST-USER-001-19 | Écriture refusée → réussir un quiz → « Non enregistré sur cet appareil ». Écriture rétablie, « Réessayer » → enregistré une fois, avec le même identifiant de tentative, la même date et le même jour local, même si minuit est passé ; focus sur « Enregistré sur cet appareil », lu une fois. Encore refusée → focus sur le bouton, « Toujours non enregistré » annoncé une fois. |
+| USER-001-T05 | TEST-USER-001-20 | Répondre à un quiz, taper des commandes, ouvrir un indice, puis lire les données enregistrées → score, date, jour local et identifiants des questions fausses présents, mais ni réponse donnée, ni commande, ni indice, ni total de points ; aucune requête réseau ne contient la progression. |
 | USER-001-T05 | TEST-USER-001-21 | Dernière leçon ouverte illisible, acquis valides → ouvrir le site → acquis affichés, sans message d'erreur, reprise selon F01 (dernière leçon inconnue). Même résultat si seule son écriture est refusée. |
 | USER-001-T06 : écrire depuis plusieurs onglets | TEST-USER-001-22 | Deux onglets ouverts sur deux leçons → réussir le quiz de l'une, puis de l'autre, sans recharger → les deux réussites sont conservées. Refaire avec deux écritures déclenchées au même moment → même résultat. Même essai avec l'exercice et le quiz d'une même leçon → leçon terminée une seule fois. |
 | USER-001-T06 | TEST-USER-001-23 | Deux onglets, 7 leçons terminées → effacer dans l'un, réussir un quiz dans l'autre → seuls existent le résultat, le quiz réussi et, si rien d'autre n'est demandé, la leçon terminée. Autre cas : réussite non enregistrée dans un onglet, effacement dans l'autre, stockage rétabli → « Réessayer » a disparu, message d'effacement, rien n'est écrit. Si le focus était sur « Réessayer », il va au message, lu une fois ; sinon, il est inchangé et le message est annoncé une fois. |
 | USER-001-T06 | TEST-USER-001-24 | Page déjà chargée avec le format 1, puis données converties au format 2 par une autre version du site → réussir un quiz dans cette ancienne page → rien n'est écrit, mention « Non enregistré », sans « Réessayer ». Focus sur le score ; score, « Non enregistré » et message de mise à jour, qui annonce la perte au rechargement, lus ensemble une fois. Données converties intactes. |
-| USER-001-T07 : changer de format | TEST-USER-001-25 | Données de chaque ancien format publié (un format d'essai tant qu'il n'en existe qu'un), dont une réussite de leçon inconnue du catalogue → ouvrir le site → mêmes réussites, dates, versions, résultats et badges qu'avant. |
+| USER-001-T07 : changer de format | TEST-USER-001-25 | Données de chaque ancien format publié (un format d'essai tant qu'il n'en existe qu'un), dont une réussite de leçon inconnue du catalogue → ouvrir le site → mêmes réussites, dates, jours locaux, versions, résultats, questions fausses et badges qu'avant. |
 | USER-001-T07 | TEST-USER-001-26 | Interrompre la conversion à chaque étape, puis rouvrir → acquis complets, conversion terminée une seule fois. Interrompre juste avant le retrait de l'ancienne version, rouvrir, réussir un quiz, rouvrir → réussite conservée. Effacer, rouvrir → toujours vide. |
 | USER-001-T07 | TEST-USER-001-27 | Format plus récent que le site en cache et de structure inconnue de lui, réseau coupé → message de reconnexion, données identiques octet pour octet, ni « Repartir de zéro », ni « Effacer ». Réseau rétabli, recharger → acquis affichés. |
 | USER-001-T07 | TEST-USER-001-31 | Place insuffisante pour convertir → ouvrir le site, réussir un quiz → anciens acquis affichés et intacts, « Non enregistré » pour le nouveau. Place rétablie, « Réessayer » → conversion faite, tout est enregistré une fois. Autre essai : A et B connaissent tous deux le format 2, conversion depuis le format 1 refusée dans A, quiz en attente dans A ; B convertit puis enregistre une réussite → « Réessayer » dans A → les acquis de B et la tentative de A sont conservés, cette dernière une seule fois avec son identifiant initial ; aucune seconde conversion ni demande de rechargement. |
@@ -209,8 +214,9 @@ la progression. Aucun de ces cas n'est encore développé ni exécuté.
 
 ## Décisions et hypothèses
 
-**Déjà fixé :** mode invité, sans compte ni envoi (DEC-001) ; détail des réponses non
-transmis (DEC-010) ; réussite acquise seulement une fois enregistrée, fusion et réévaluation
+**Déjà fixé :** mode invité, sans compte ni envoi (DEC-001) ; réponses données non transmises (DEC-010,
+modifiée par DEC-051 pour les seuls identifiants des questions fausses) ; réussite acquise seulement une fois
+enregistrée, fusion et réévaluation
 (DEC-015) ; protection des données illisibles (règle de `USER-001-F01`).
 
 **Décidé ensuite (DEC-018) :**

@@ -1,8 +1,8 @@
 # USER-002-F02 — Revoir ce qui en a besoin
 
-**Proposition à relire, non développée · après le lancement.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier
-§§6.6 et 9.4](../Cahier_de_charge.md) · [Quiz](EDU-002-quiz.md) · [Correction](EDU-002-correction.md) · [Notes et
-favoris](USER-002-notes-favoris.md).
+**Règles acceptées (DEC-051), non développées · après le lancement.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
+[Cahier §§6.6 et 9.4](../Cahier_de_charge.md) · [Quiz](EDU-002-quiz.md) · [Correction](EDU-002-correction.md) ·
+[Notes et favoris](USER-002-notes-favoris.md).
 
 **USER-002-US02.** En tant qu'apprenant, je veux savoir quoi revoir et pourquoi, pour ne pas oublier ce que j'ai
 appris.
@@ -68,14 +68,18 @@ tard ». Après un effacement dans un autre onglet, un choix en attente n'est pa
 revu » est rangé avec les marques et suit la même règle : une marque plus ancienne ne revient pas. Écriture
 refusée : « Choix non enregistré sur cet appareil ».
 
-DEC-010 ne garde aujourd'hui que le nombre de bonnes réponses, « à réexaminer avec la révision ciblée ». C'est ce
-réexamen. **Les anciens résultats restent valables :** sans questions fausses connues, la page propose toute la
-leçon.
+DEC-010 ne gardait que le nombre de bonnes réponses. DEC-051 la modifie : les questions fausses sont
+enregistrées dès la première version du format.
+
+**Ces champs sont obligatoires dès cette première version.** Les cas « sans date » et « sans détail » de cette
+fiche ne servent que si un format futur les rend facultatifs ; la page propose alors toute la leçon. Sinon, un tel
+fichier est incomplet et refusé (`USER-001-F03`).
 
 ## L'historique
 
 « Historique » liste les quiz envoyés, les exercices, leçons, projets, défis et badges, du plus récent au plus
-ancien, par jour. Un essai sans date va à la fin, sous « Date inconnue ». Pour un quiz : le score et « réussi » ou
+ancien, par jour local enregistré. Un essai sans date va à la fin, sous « Date inconnue ». Pour un quiz : le
+score et « réussi » ou
 « non réussi ». Une page ouverte n'y figure pas. Il n'y a ni moyenne, ni courbe, ni comparaison. L'élève efface
 tout avec « Effacer ma progression » ; il n'efface pas une seule ligne, car ses réussites en dépendent.
 
@@ -86,7 +90,7 @@ tout avec « Effacer ma progression » ; il n'efface pas une seule ligne, car se
 | Leçon retirée | Plus proposée ; elle reste dans l'historique, sans lien. |
 | Longue absence | Trois propositions au plus par jour. Jamais « 25 révisions en retard ». |
 | Date future ou horloge fausse | Résultat ignoré dans le calcul jusqu'à cette date, comme pour la [régularité](GAME-003-regularite.md) ; il reste dans l'historique, inchangé. |
-| Même essai importé, détail présent d'un seul côté | Si tout le reste est identique, la version avec le détail est gardée. Score, version, date ou questions fausses différents : contradiction, import refusé en entier. |
+| Même essai importé avec un contenu différent | Score, version, date, jour local ou questions fausses différents : contradiction, import refusé en entier. Détail absent : fichier incomplet, refusé (`USER-001-F03`). |
 | Import | Les résultats s'ajoutent, les propositions sont recalculées. |
 | Réussite ou résultat non enregistré | N'entre ni dans l'historique, ni dans le calcul. |
 | Hors connexion | Même calcul. « Connexion nécessaire » si la leçon n'est pas gardée. |
@@ -105,9 +109,9 @@ exécuté.**
 | USER-002-T04 : choisir les révisions | TEST-USER-002-08 | Les trois cas de l'exemple → ouvrir → même ordre, raisons justes. Réussir le premier quiz → il disparaît ; avancer d'une semaine → il revient. Leçon ratée et marquée → une seule ligne. « C'est revu » → marque retirée. Ouvrir par « Relire ce passage » → « Reprendre » inchangé. |
 | USER-002-T04 | TEST-USER-002-09 | Quiz réussi → avancer de 6, puis 7 jours → rien, puis proposé. Reprises réussies à l'échéance → 30, puis 90 jours. Trois réussites le même jour → toujours 7 jours. Réussi avec une question fausse → raison 3 après 7 jours. Reprise ratée → priorité 1, réussite et points gardés. |
 | USER-002-T04 | TEST-USER-002-10 | 40 leçons à revoir après six mois → trois propositions, puis « C'est tout pour aujourd'hui. » ; aucun nombre de retard. Trois reprises ratées le même jour → même message ; le lendemain, proposées de nouveau. « Plus tard » → une semaine. « Ne plus proposer » → absente, même après rechargement ; « Proposer de nouveau » → elle revient. Exporter, importer → mêmes choix ; marque revue, puis ancienne sauvegarde → elle ne revient pas. |
-| USER-002-T05 : garder de quoi réviser | TEST-USER-002-11 | Deux questions fausses → envoyer → leurs identifiants enregistrés, ni réponse ni texte dans l'export. Ancien résultat sans ce détail → leçon entière proposée. Question retirée → pas d'erreur. |
-| USER-002-T05 | TEST-USER-002-12 | Export puis import, deux appareils ayant refait le même quiz → un résultat par envoi, propositions recalculées. Échec daté de demain, puis réussite aujourd'hui → pas en priorité 1 aujourd'hui. Ancienne sauvegarde sans détail → import accepté, détail gardé. Même essai, scores différents → import refusé en entier. |
-| USER-002-T06 : montrer l'historique | TEST-USER-002-13 | Quiz raté, puis réussi, leçon terminée, page seulement lue → trois lignes, du plus récent au plus ancien, aucune pour la lecture. Essai sans date → à la fin, sous « Date inconnue ». Leçon retirée → ligne sans lien. |
+| USER-002-T05 : garder de quoi réviser | TEST-USER-002-11 | Deux questions fausses → envoyer → leurs identifiants enregistrés, ni réponse ni texte dans l'export. Seulement si un format futur rend ce détail facultatif : résultat sans détail → leçon entière proposée. Question retirée → pas d'erreur. |
+| USER-002-T05 | TEST-USER-002-12 | Export puis import, deux appareils ayant refait le même quiz → un résultat par envoi, propositions recalculées. Échec daté de demain, puis réussite aujourd'hui → pas en priorité 1 aujourd'hui. Sauvegarde sans date ou sans détail, avec un format qui les exige → import refusé en entier. Même essai, scores différents → import refusé en entier. |
+| USER-002-T06 : montrer l'historique | TEST-USER-002-13 | Quiz raté, puis réussi, leçon terminée, page seulement lue → trois lignes, du plus récent au plus ancien, aucune pour la lecture. Seulement si un format futur rend la date facultative : essai sans date → à la fin, sous « Date inconnue ». Leçon retirée → ligne sans lien. |
 | USER-002-T06 | TEST-USER-002-14 | Clavier, lecteur d'écran, 360 px → réviser, repousser, lire l'historique → raisons lues, focus prévu, page non élargie. Rien à revoir → message simple, aucune ligne sur l'accueil. Réseau coupé → mêmes propositions. |
 
 ## Décisions et hypothèses
@@ -118,9 +122,9 @@ exécuté.**
 **Hypothèses :** les délais de 7, 30 et 90 jours sont un point de départ simple, pas une méthode prouvée ; ils se
 règlent après usage.
 
-**À arbitrer :**
+**Accepté ensuite (DEC-051) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Enregistrer les questions fausses, sans les réponses, **ce qui modifie DEC-010, précise DEC-015 et complète DEC-018 et DEC-019** | Dire quel objectif reprendre. | Proposer toujours toute la leçon. |
 | Règles simples et expliquées | L'élève comprend chaque proposition. | Un calcul automatique plus fin, mais opaque. |
@@ -134,11 +138,11 @@ règlent après usage.
 
 ## Passation
 
-- **Phase documentaire 5 (données) :** prévoir dès le lancement la date du quiz et la place des questions fausses ;
-  sinon, les premiers mois manqueront à l'historique.
+- **Phase documentaire 5 (données) :** la date des quiz et les questions fausses sont enregistrées dès le lancement
+  (DEC-050, DEC-051) ; reports faits dans `EDU-002-F02` et `F05`, `USER-001-F02` et `F03`.
 - **`CORE-001-F01` et `F03`, `UI-001-F01` :** adresses, cache et liens de « Réviser » et « Historique ».
-- **`EDU-002-F02` et `F05`, `USER-001-F01` à `F03` :** données, réunion, ligne d'accueil et export, après accord.
-- **`USER-001-F03` :** l'avertissement d'export cite aussi les questions manquées.
+- **`USER-001-F01` à `F03`, `EDU-002-F05` :** ligne d'accueil et choix de révision (enregistrement, réunion,
+  export), au moment de développer ce lot.
 - **Essai avec des débutants :** les raisons sont-elles comprises ?
 
 ## Revue spécialisée

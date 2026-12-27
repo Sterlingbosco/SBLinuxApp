@@ -1,6 +1,6 @@
 # OPS-001-F03 — Contrôler le contenu et les bibliothèques avant de publier
 
-**Proposition à relire, non développée.**
+**Règles acceptées (DEC-047), non développées.**
 [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier §§11, 12 et 16](../Cahier_de_charge.md) ·
 [Contrôles d'une PR](OPS-001-controles-pr.md) · [Versions et livraison](OSS-001-versions-livraison.md) ·
 [Issues, PR et revue](OSS-001-issues-pr-revue.md).
@@ -47,6 +47,8 @@ Sam écrit la leçon « Lire les messages du noyau ».
 - **Un contenu déjà mis en ligne, puis repassé en brouillon ou retiré,** garde la page qui l'explique,
   et son titre là où DEC-030 le permet. Dans la liste des identifiants, il est « retiré » jusqu'à son retour. Il peut revenir avec le même identifiant s'il s'agit du même contenu.
 - **« À publier » n'est pas « en ligne ».** Le contenu attend la prochaine version (DEC-045).
+- **Par langue (DEC-048) :** l'état « brouillon » ou « à publier », la relecture et son empreinte valent pour une
+  langue. L'identifiant et la version restent communs. Au lancement, seul le français existe.
 
 ## Ce qui refuse une publication
 
@@ -64,6 +66,7 @@ Les règles sont dans leur fiche. Ce tableau dit seulement où les trouver ; en 
 | Sources | Leçon sans source ; adresse sans `https` | [EDU-001-F03](EDU-001-ressources.md) |
 | Recherche et glossaire | Définition trop longue ; résultat vers un brouillon | [EDU-003-F01](EDU-003-recherche.md), [F02](EDU-003-glossaire.md) |
 | Points, réussites et badges | Nombre négatif ; identifiant réutilisé ; badge lié à un module inconnu | [GAME-001-F01](GAME-001-bareme.md), [F02](GAME-001-attribution.md), [F03](GAME-001-badges.md) |
+| Langue et identifiants | Texte sans langue, même en brouillon ; question, réponse, critère ou passage sans identifiant ; texte du site absent ; traduction publiée sans le français | [I18N-001-F01](I18N-001-langue-identite.md) |
 | Projets | Étape sans critère ou sans corrigé | [PROJ-001-F03](PROJ-001-regles-communes.md) |
 | Images | Description absente ; figure utile marquée décorative | [UI-001-F04](UI-001-illustrations-mouvement.md) |
 | Droits | Élément repris sans licence ou sans accord | [OSS-001-F01](OSS-001-licence-attribution.md) |
@@ -157,7 +160,7 @@ personne qui corrige une faute.
 | Moment | Ce qui est vérifié | Effet |
 | --- | --- | --- |
 | PR, puis sa fusion dans `main` | Les bibliothèques qui changent | Faille grave : refus. Aucun changement : le contrôle l'écrit et réussit. |
-| Livraison : sa PR, sa fusion, puis juste avant l'envoi | Toutes | Faille grave : pas de mise en ligne sans réponse écrite |
+| Livraison : sa PR, sa fusion, puis après l'étiquette, 24 heures au plus avant l'envoi (DEC-056) | Toutes | Faille grave : pas de mise en ligne sans réponse écrite |
 | Chaque mois | Toutes | Signalée au mainteneur ; ne bloque pas les PR |
 
 **Grave** veut dire « élevé » ou « critique » dans la source choisie avec DEC-003. Un niveau inconnu compte comme
@@ -240,9 +243,9 @@ relecture par une personne qui connaît le sujet (DEC-043) ; livraison (DEC-045)
 
 **Hypothèses :** les contenus sont des fichiers du dépôt ; les nombres du cahier sont des minima.
 
-**À arbitrer :**
+**Accepté ensuite (DEC-047) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Brouillon accepté dans `main` avec une liste « À compléter » | Écrire en plusieurs fois, sans bloquer. | N'accepter que des contenus finis. |
 | Modification non relue gardée dans sa PR, jamais dans `main`, **ce qui précise DEC-043** | Un seul contenu ne bloque pas tout le site. | L'accepter dans `main` et bloquer la livraison. |
@@ -280,8 +283,10 @@ nouvelle relecture.
 - **Phase documentaire 5 (données) :** format des contenus, états, liste des identifiants, relectures.
 - **DEC-003 :** outil de contrôle, gestion des versions de bibliothèques, source des failles connues ;
   alertes de GitHub entre deux contrôles ; blocage des chargements extérieurs par le navigateur.
-- **`OPS-001-F02` :** les mêmes contrôles sur le commit publié ; étiquette et failles vérifiées juste avant l'envoi ; un refus empêche de produire le site.
-- **`OSS-001-F02`, après accord :** ajouter aux fichiers sensibles les relectures, « forme seulement », « retrait
+- **`OPS-001-F02` :** les mêmes contrôles sur le commit publié ; étiquette et failles vérifiées après
+  l'étiquette, 24 heures au plus avant l'envoi (DEC-056) ; un refus empêche de produire ou d'envoyer le site.
+- **`OSS-001-F02`, report fait (DEC-047) :** fichiers sensibles complétés avec les relectures, « forme
+  seulement », « retrait
   seulement » et la liste des failles acceptées ; aussi dans `CODEOWNERS` quand leur emplacement est fixé.
 - **Phase documentaire 7 :** trouver les personnes qui relisent les cours.
 

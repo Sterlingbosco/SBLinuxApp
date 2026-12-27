@@ -1,7 +1,7 @@
 # GAME-002-F02 — Résoudre un défi avec de l'aide
 
-**Proposition à relire, non développée · après le lancement.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier
-§6.4](../Cahier_de_charge.md) · [Exercices](EDU-002-exercice.md) · [Correction](EDU-002-correction.md) ·
+**Règles acceptées (DEC-049), non développées · après le lancement.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
+[Cahier §6.4](../Cahier_de_charge.md) · [Exercices](EDU-002-exercice.md) · [Correction](EDU-002-correction.md) ·
 [Barème](GAME-001-bareme.md) · [Niveaux](GAME-002-niveaux.md).
 
 **GAME-002-US02.** En tant qu'apprenant, je veux chercher moi-même la cause d'une panne, avec de l'aide si je
@@ -11,10 +11,10 @@ bloque, pour vérifier que je sais relier plusieurs leçons.
 bloquer (DEC-007).
 **Déclencheur.** L'élève ouvre un défi depuis un parcours ou la fin d'une leçon.
 **Données.** Énoncé, documents fournis, questions vérifiées, indices, corrigé et leçons utiles. Seule la réussite
-est enregistrée : identifiant, version et date.
+est enregistrée : identifiant, version, date et jour local.
 
-**Périmètre.** Des défis courts, sans date limite, à faire seul. Ce lot propose de ne prévoir ni défi du jour, ni
-défi de la semaine (voir « À arbitrer »). Les classements et les défis entre élèves restent hors du lot. Tout se
+**Périmètre.** Des défis courts, sans date limite, à faire seul. Il n'y a ni défi du jour, ni défi de la
+semaine (DEC-049). Les classements et les défis entre élèves restent hors du lot. Tout se
 passe dans la page : **aucun système réel ne démarre**.
 
 ## Un défi, un exercice ou un projet ?
@@ -165,9 +165,9 @@ seule attribution (DEC-023) ; relecture par une personne (DEC-043).
 **Hypothèses :** les leçons 13, 20, 21, 25 à 27 et 30 à 32 gardent leur sujet ; le contenu des défis 2 et 3 sera
 écrit après elles.
 
-**À arbitrer :**
+**Accepté ensuite (DEC-049) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Aucun défi du jour ni de la semaine, **écart au cahier §6.4 et à l'audit §2 (GAME-003)** | Revenir par envie, pas par peur de manquer. Moins de contenu à produire. | Un défi mis en avant chaque semaine. |
 | Tous les défis rapportent 100 points | Une seule règle ; un défi trop simple reste un exercice. | Plusieurs niveaux de difficulté. |

@@ -1,7 +1,7 @@
 # LAB-003-F03 — Suivre un message sur un réseau simulé
 
-**Proposition à relire, non développée · après le lancement.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier
-§7.6](../Cahier_de_charge.md) · [Règles des exercices](EDU-002-exercice.md) · [Exercices sur le
+**Règles acceptées (DEC-052), non développées · après le lancement.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
+[Cahier §7.6](../Cahier_de_charge.md) · [Règles des exercices](EDU-002-exercice.md) · [Exercices sur le
 noyau](LAB-003-noyau.md).
 
 **LAB-003-US03.** En tant qu'apprenant, je veux régler les adresses d'une carte fictive et suivre un message
@@ -104,9 +104,9 @@ Suivre les étapes ne rapporte rien.
 **Déjà fixé :** règles des exercices (DEC-011) ; dix commandes au terminal (DEC-016) ; mouvement volontaire
 (DEC-037).
 
-**À arbitrer :**
+**Accepté ensuite (DEC-052) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Des champs, avec la commande `ip` montrée | Le réseau d'abord, la syntaxe ensuite. | Ajouter `ip` au terminal. |
 | IPv4 seulement au début | Moins de notions à la fois. | IPv4 et IPv6 ensemble. |

@@ -39,11 +39,12 @@ acquis du téléphone, il faut exporter dans l'autre sens.
 
 - **Contenu.** Ce que liste « Ce qui est enregistré » dans
   [F02](USER-001-sauvegarde-locale.md), la date de l'export et une marque qui identifie une
-  sauvegarde de ce site. Ni préférences, ni nom, ni réponses détaillées.
+  sauvegarde de ce site. Dates, jours locaux et identifiants des questions fausses compris (DEC-050, DEC-051).
+  Ni préférences, ni nom, ni réponses données.
 - **Seulement ce qui est enregistré.** Une réussite marquée « Non enregistré sur cet
   appareil » n'est pas dans le fichier. Si la page en connaît une, elle le dit avant
   l'export. Une réussite en attente dans un autre onglet n'est pas connue de cette page.
-- **Avant le bouton :** « Ce fichier contient vos leçons, dates et résultats. Toute personne
+- **Avant le bouton :** « Ce fichier contient vos leçons, dates, résultats et questions manquées. Toute personne
   qui l'obtient peut le lire : ne le publiez pas, et supprimez-le d'un appareil partagé après
   le transfert. »
 - **Nom du fichier :** il contient le nom du projet et la date, sans rien de personnel.
@@ -91,7 +92,7 @@ enregistré à cet instant et refait les contrôles qui dépendent de l'appareil
 | Donnée | Règle |
 | --- | --- |
 | Résultats de quiz, réussites | Règles de EDU-002-F05 : un résultat par tentative, un seul acquis par contenu. |
-| Badges | Un seul par identifiant, avec la date la plus ancienne. |
+| Badges | Un seul par identifiant, avec la date la plus ancienne et son jour local ; à date égale, le jour local le plus ancien. |
 | Leçon terminée sans exercice réussi | Gardée : l'exercice a pu devenir vérifié ensuite (DEC-015). |
 | Projet terminé sans toutes ses étapes | Gardé : une étape a pu s'ajouter ensuite (DEC-026). |
 | Leçon terminée sans quiz réussi | Le site n'en produit pas. Gardée, comme tout fichier modifié mais bien formé. |
@@ -120,6 +121,11 @@ et valeurs possibles. Une date future ou une version de contenu inconnue du cata
 pas une erreur : l'horloge peut être fausse, ou le catalogue en retard. Les textes du fichier
 ne sont jamais interprétés comme du code ni comme une adresse ; les titres affichés viennent
 du catalogue, pas du fichier.
+
+Un résultat de quiz sans date, sans jour local ou sans liste des questions fausses est incomplet. Cette liste
+peut être vide ; elle compte autant d'identifiants, tous différents, que de réponses fausses. Une réussite ou un
+badge sans date ou sans jour local est incomplet aussi. Le jour local ne peut pas s'écarter de plus d'un jour
+de la date UTC.
 
 **Limites.** La taille est vérifiée avant la lecture, le nombre d'éléments avant leur
 traitement. L'export applique les mêmes limites : si elles sont dépassées, il le dit au lieu
@@ -187,10 +193,10 @@ ni exécuté. La réunion elle-même est vérifiée par TEST-EDU-002-59, 60, 62 
 
 | Tâche | Test | État initial → action → résultat attendu |
 | --- | --- | --- |
-| USER-001-T10 : exporter | TEST-USER-001-33 | Progression de l'ordinateur, réseau coupé → exporter, importer dans un navigateur sans progression où le site est en cache → mêmes réussites, dates, versions, essais, badges, points et dernière leçon ouverte. Badge présent des deux côtés → un seul, date la plus ancienne. |
+| USER-001-T10 : exporter | TEST-USER-001-33 | Progression de l'ordinateur, réseau coupé → exporter, importer dans un navigateur sans progression où le site est en cache → mêmes réussites, dates, jours locaux, versions, essais, questions fausses, badges, points et dernière leçon ouverte. Badge présent des deux côtés → un seul, date la plus ancienne. |
 | USER-001-T10 | TEST-USER-001-34 | Un nouveau catalogue termine une leçon, écriture refusée → page d'accueil → exporter → les deux avertissements sont lus avant l'export, leçon absente du fichier. Nom du fichier : projet et date seulement. Fichier relu → ni réponse, ni préférence, ni total de points ; aucune requête réseau ne le contient. |
 | USER-001-T10 | TEST-USER-001-35 | Aucune donnée, puis données illisibles, puis format plus récent → ouvrir « Sauvegarde » → export absent dans les trois cas. Conversion refusée faute de place → export possible et importable ailleurs ; import impossible ici : message avant tout choix de fichier, focus dessus. |
-| USER-001-T11 : contrôler un fichier | TEST-USER-001-36 | 7 leçons terminées → importer tour à tour : une image ; une sauvegarde coupée au milieu ; un fichier trop volumineux ; un petit fichier avec trop d'éléments ; un format plus récent, avec puis sans réseau ; une version absente ; un champ du mauvais type ; un score de 4 sur 3 ; deux fois la même tentative avec des scores différents ; un fichier valable sauf son dernier élément → message prévu par le tableau, page utilisable, aucun ajout même partiel, aucune requête réseau contenant le fichier. Fichier exporté juste sous la limite → accepté. Deux progressions sous la limite dont la réunion la dépasse → import refusé, appareil inchangé. Progression au-dessus de la limite → export refusé avec son message, données intactes. |
+| USER-001-T11 : contrôler un fichier | TEST-USER-001-36 | 7 leçons terminées → importer tour à tour : une image ; une sauvegarde coupée au milieu ; un fichier trop volumineux ; un petit fichier avec trop d'éléments ; un format plus récent, avec puis sans réseau ; une version absente ; un champ du mauvais type ; un score de 4 sur 3 ; un résultat sans date ; un résultat sans jour local, puis sans liste des questions fausses ; une réussite sans jour local ; un badge sans date, puis sans jour local ; deux fois la même question fausse ; un score de 2 sur 3 avec deux questions fausses ; un jour local éloigné d'une semaine de sa date ; deux fois la même tentative avec des scores différents ; un fichier valable sauf son dernier élément → message prévu par le tableau, page utilisable, aucun ajout même partiel, aucune requête réseau contenant le fichier. Fichier exporté juste sous la limite → accepté. Deux progressions sous la limite dont la réunion la dépasse → import refusé, appareil inchangé. Progression au-dessus de la limite → export refusé avec son message, données intactes. |
 | USER-001-T11 | TEST-USER-001-37 | Sauvegarde de chaque ancien format publié (un format d'essai tant qu'il n'en existe qu'un) → importer → mêmes acquis qu'avec le format actuel. Même fichier avec un champ du mauvais type → refusé, appareil inchangé. |
 | USER-001-T11 | TEST-USER-001-38 | Identifiant inconnu contenant des balises, bien formé par ailleurs → importer → gardé, compté parmi les leçons absentes du catalogue. Recharger, ouvrir le tableau de bord, exporter, réimporter → toujours du texte, sans lien ni effet. Identifiant trop long → fichier entier refusé. Date future, version de quiz plus récente que le catalogue → acceptées. |
 | USER-001-T12 : montrer puis ajouter | TEST-USER-001-39 | État de l'exemple → importer → résumé de l'exemple. Annuler → 3 leçons, focus sur le bouton d'import. Recommencer, confirmer → 9 leçons, « Créer une arborescence » terminée une fois. Importer de nouveau → « n'ajoute rien », sans bouton « Ajouter », focus sur ce message. Fichier avec seulement 4 nouveaux essais → le résumé annonce 4 essais et aucune réussite. |
@@ -214,7 +220,7 @@ les choix de `F02`, dont ce lot dépend (DEC-018).
 | Ajouter seulement, sans option « Remplacer » | Aucun import ne peut faire perdre un acquis. Pour remplacer : effacer, puis importer. | Proposer les deux. |
 | Pas d'import tant que les données de l'appareil sont illisibles | Aucune donnée n'est écrasée sans demande claire. | Importer à leur place après confirmation. |
 | Garder la dernière leçon ouverte de l'appareil | L'élève reprend ce qu'il faisait ici. | Prendre celle du fichier. |
-| Fichier sans mot de passe | Ni nom, ni réponse détaillée ; un mot de passe oublié rendrait la sauvegarde inutilisable. | Fichier chiffré. |
+| Fichier sans mot de passe | Ni nom, ni réponse donnée ; un mot de passe oublié rendrait la sauvegarde inutilisable. | Fichier chiffré. |
 | Préférences hors du fichier, **alors que le §10.5 du cahier les range parmi les données à exporter** | Elles dépendent de l'appareil, comme la taille du texte. | Les inclure dans le fichier. |
 | Accepter un fichier modifié à la main s'il est bien formé | La progression ne certifie rien (DEC-014). | Signer le fichier, ce qu'un site statique ne peut pas garantir. |
 | Refuser un import dont le résultat dépasserait la limite de taille | L'élève garde toujours la possibilité d'exporter. | Accepter l'import et perdre l'export. |

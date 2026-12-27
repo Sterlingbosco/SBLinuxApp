@@ -1,7 +1,7 @@
 # LAB-003-F04 — Où pratiquer : site, ordinateur, serveur ou carte ?
 
-**Proposition à relire, non développée · après le lancement.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier
-§§3.3 et 7.7](../Cahier_de_charge.md) · [Compilation réelle](LAB-003-compilation.md) ·
+**Règles acceptées (DEC-052), non développées · après le lancement.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
+[Cahier §§3.3 et 7.7](../Cahier_de_charge.md) · [Compilation réelle](LAB-003-compilation.md) ·
 [Sécurité](../../SECURITY.md).
 
 **LAB-003-US04.** En tant qu'apprenant, je veux savoir ce que chaque environnement permet vraiment, pour choisir le
@@ -96,9 +96,9 @@ exécuté.**
 **Déjà fixé :** trois mentions distinctes (cahier §3.3) ; site statique au lancement (DEC-001) ; exécution réelle
 refusée sans isolation validée (WBS).
 
-**À arbitrer :**
+**Accepté ensuite (DEC-052) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Quatrième mention, « Sur votre ordinateur », **ce qui complète le cahier §3.3** | Un TP local n'est pas isolé par le site. | Le ranger sous « Exécution isolée ». |
 | Page « Où pratiquer ? » et son lien, **ce qui complète DEC-030, DEC-032 et DEC-034** | Lisible partout, même hors connexion. | Une section des ressources. |
@@ -110,7 +110,7 @@ refusée sans isolation validée (WBS).
 ## Passation
 
 - **Phase documentaire 4 (architecture) :** reprendre cet avis si un service distant est envisagé.
-- **`CORE-001-F01` et `F03`, `UI-001-F01` :** adresse, cache et lien de la page, après accord.
+- **`CORE-001-F01` et `F03`, `UI-001-F01` :** adresse, cache et lien de la page, au moment de développer ce lot.
 - **`EDU-001-F03` :** relecture de cette page deux fois par an.
 
 ## Revue spécialisée

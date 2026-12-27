@@ -1,7 +1,7 @@
 # LAB-003-F02 — Comprendre un pilote, étape par étape
 
-**Proposition à relire, non développée · après le lancement.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier
-§7.5](../Cahier_de_charge.md) · [Exercices sur le noyau](LAB-003-noyau.md) · [Règles des
+**Règles acceptées (DEC-052), non développées · après le lancement.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
+[Cahier §7.5](../Cahier_de_charge.md) · [Exercices sur le noyau](LAB-003-noyau.md) · [Règles des
 exercices](EDU-002-exercice.md).
 
 **LAB-003-US02.** En tant qu'apprenant, je veux compléter un petit pilote et voir ce que reçoit le programme qui le
@@ -112,9 +112,9 @@ lectures, le programme ne s'arrête pas. » À 360 px, le code et le tableau dé
 **Déjà fixé :** simulation distincte de l'exécution (cahier §3.3) ; règles des exercices (DEC-011) ; barème
 (DEC-021).
 
-**À arbitrer :**
+**Accepté ensuite (DEC-052) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Lignes à choisir, sans éditeur libre, **écart au cahier §7.5** | Retours toujours justes. | Éditeur avec compilateur, dans `F05`. |
 | Résultats préparés dans la fiche | Aucun code reçu n'est exécuté. | Un interpréteur C dans le navigateur. |

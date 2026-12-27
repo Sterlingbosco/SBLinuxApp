@@ -1,7 +1,8 @@
 # EDU-002-F02 — Répondre à un quiz, comprendre, recommencer
 
 Phase documentaire 2 · **Règles acceptées, non développées** · Priorité Must · MVP.
-[WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Décisions DEC-008 à DEC-012](../00_PROJECT_AUDIT.md) ·
+[WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Décisions DEC-008 à DEC-012, DEC-050 et
+DEC-051](../00_PROJECT_AUDIT.md) ·
 [Format d'une leçon](EDU-002-lecon.md) · [Quiz de la leçon témoin](exemples/lecture-temperature.md).
 
 **EDU-002-US02.** En tant que débutant qui vient de lire une leçon, je veux
@@ -42,7 +43,10 @@ Ce quiz a trois questions. Il en faut donc trois justes pour atteindre 80 %.
 
 ## Règles
 
-**Contenu.** Un quiz a un identifiant stable et une version. Il compte au moins
+**Contenu.** Un quiz a un identifiant stable et une version. Chaque question et chaque réponse proposée ont
+aussi un
+identifiant écrit par l'auteur, qui ne dépend ni de leur place, ni de leur texte, et ne resert jamais pour une
+autre (DEC-048). Un quiz compte au moins
 trois questions. Chaque question indique l'objectif qu'elle évalue, et chaque
 objectif de la leçon est évalué au moins une fois. Au MVP, trois formes suffisent : choix unique, valeur numérique et
 association. Une réponse libre n'est jamais notée ; elle peut seulement être
@@ -82,8 +86,9 @@ modification du quiz ou du seuil.
 
 **Résultat transmis.** Chaque envoi accepté produit un résultat : identifiant de
 tentative, identifiant et version du quiz, nombre de réponses justes, nombre de
-questions, seuil appliqué, réussite ou non. Les réponses détaillées ne sont pas
-transmises. Le résultat n'est jamais recalculé, même si le quiz ou le seuil change.
+questions, seuil appliqué, réussite ou non, **date et jour local de l'envoi** (DEC-050), **identifiants des
+questions fausses** (DEC-051). Ni la réponse donnée, ni le texte des questions ne sont transmis. Le résultat
+n'est jamais recalculé, même si le quiz ou le seuil change.
 
 L'identifiant de tentative est créé localement, utilisable hors ligne et unique
 entre onglets et appareils (par exemple un UUID). Rejouer le même envoi ou
@@ -117,7 +122,7 @@ réponse fausse expliquée, nouvelle tentative possible.
 
 | Tâche | Test | État initial → action → résultat attendu |
 | --- | --- | --- |
-| EDU-002-T05 : contrôler le contenu d'un quiz | TEST-EDU-002-06 | Quiz de deux questions, objectif sans question, identifiant ou version absents → demander la publication → refus nommant le quiz et ce qui manque. |
+| EDU-002-T05 : contrôler le contenu d'un quiz | TEST-EDU-002-06 | Quiz de deux questions, objectif sans question, identifiant du quiz, d'une question ou d'une réponse absent, version absente → demander la publication → refus nommant le quiz et ce qui manque. |
 | EDU-002-T06 : noter un envoi | TEST-EDU-002-07 | Quiz de 5 questions → envoyer 4 réponses justes, puis 3 dans une autre tentative → réussi, avec l'objectif de la question fausse nommé, puis non réussi. Quiz de 3 questions, 2 justes → non réussi. |
 | EDU-002-T06 | TEST-EDU-002-08 | Valeur attendue 8,5 → envoyer `8,5`, `8.5` ou `8,50` → juste. Envoyer `8 500` → faux, avec explication. Saisir `abc` → envoi refusé, question nommée, rien n'est compté. Valeur attendue 72 → envoyer `72` ou `0x48` → juste. Envoyer `48` → faux, avec explication. Valeur attendue 26 → envoyer `0x1A` ou `0x1a` → juste. |
 | EDU-002-T07 : gérer les tentatives | TEST-EDU-002-09 | Aucune réponse donnée, puis même essai avec deux réponses → révéler le corrigé → réponses verrouillées, aucune réussite. Recommencer → quiz vide, corrigé masqué. |
@@ -125,7 +130,7 @@ réponse fausse expliquée, nouvelle tentative possible.
 | EDU-002-T07 | TEST-EDU-002-11 | Deux réponses données, non envoyées → recharger la page → quiz vide, aucun échec enregistré. |
 | EDU-002-T08 : rendre le quiz accessible | TEST-EDU-002-12 | Clavier et lecteur d'écran à 360 px, une association incomplète → envoyer → focus sur la liste vide, lue avec son message ; compléter, envoyer → score annoncé ; recommencer → focus sur la première question ; révéler le corrigé → focus sur son titre. |
 | EDU-002-T09 : préserver le quiz en mode dégradé | TEST-EDU-002-13 | Leçon en cache, réseau coupé, sauvegarde indisponible → envoyer → explications lisibles et mention « Non enregistré sur cet appareil ». |
-| EDU-002-T06 | TEST-EDU-002-14 | Quiz de la leçon témoin → envoyer 85, une paire fausse, C → 1 sur 3 ; bonne réponse, explication de l'erreur et lien affichés ; réponses figées ; résultat transmis sans le détail des réponses. |
+| EDU-002-T06 | TEST-EDU-002-14 | Quiz de la leçon témoin → envoyer 85, une paire fausse, C → 1 sur 3 ; bonne réponse, explication de l'erreur et lien affichés ; réponses figées ; résultat transmis avec sa date, son jour local et les identifiants des deux questions fausses, sans les réponses. |
 | EDU-002-T07 | TEST-EDU-002-15 | Quiz réussi en version 1, nouvelle tentative commencée → publier la version 2, puis envoyer → noté avec la version 1, réussite conservée, version 2 au prochain chargement. |
 | EDU-002-T07 | TEST-EDU-002-16 | Quiz ouvert dans deux onglets → réussir dans l'un, puis échouer dans l'autre → deux résultats transmis, réussite conservée. |
 
@@ -146,7 +151,7 @@ débutants ou un lot suivant montre un besoin.
 | Pas de demi-point | Le résultat se comprend d'un coup d'œil. | Compter chaque paire d'une association. |
 | Un seul seuil pour tout le site | Une règle unique à expliquer et à ajuster après l'essai. | Un seuil par parcours ou par quiz. |
 | Trois formes de question au MVP | Elles couvrent la leçon témoin et restent utilisables au clavier. | Ajouter le choix multiple ou la remise en ordre. |
-| Réponses détaillées non transmises | Moins de données à conserver sur l'appareil. | Les garder pour la révision ciblée ; à réexaminer avec `USER-002-F02`. |
+| Réponses détaillées non transmises. **Modifié par DEC-051 :** les identifiants des questions fausses le sont, dès le lancement | Moins de données à conserver sur l'appareil, mais de quoi dire quel objectif revoir ([USER-002-F02](USER-002-historique-revisions.md)). | Garder les réponses données. |
 
 **Ajouté avec l'exercice (DEC-011) :** une valeur peut s'écrire en hexadécimal, pour
 qu'une même réponse soit traitée de la même façon dans le quiz et dans l'exercice.
