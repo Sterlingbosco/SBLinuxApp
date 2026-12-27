@@ -35,7 +35,7 @@ servent aussi à la recherche : un élève qui tape « dossier » trouve « Rép
 | GPIO | General Purpose Input/Output, Entrée-sortie à usage général | Broche que le logiciel peut lire ou commander, par exemple pour allumer un voyant. | — | **31** · projet 2 |
 | I²C | Inter-Integrated Circuit | Bus à deux fils qui relie un contrôleur à plusieurs composants. Chacun répond à son adresse. | — | **32**, 4 · projet 2 |
 | Init | Processus init | Premier programme lancé par le noyau en espace utilisateur. Il porte le PID 1 et démarre les autres. | — | **14**, 26 · projet 1 |
-| Initramfs | — | Archive de fichiers fournie au noyau, qui l'extrait en mémoire au démarrage. Ses programmes peuvent préparer l'accès au stockage qui contient le reste du système. | Elle contient le pilote du stockage où se trouve le système racine. | **26**, 24 |
+| Initramfs | — | Archive de fichiers intégrée à l'image du noyau ou fournie au démarrage, puis extraite en mémoire. Ses programmes peuvent préparer l'accès au stockage qui contient le reste du système. | Elle peut contenir un pilote nécessaire à l'accès au système racine. | **26**, 24 |
 | Initrd | Initial RAM disk | Ancêtre de l'initramfs : image de disque chargée en mémoire et montée comme premier système racine. Des outils appellent encore « initrd » un initramfs. | — | **26** |
 | Interruption | IRQ, Interrupt, Demande d'interruption | Demande d'attention envoyée au processeur par un matériel. Le processeur n'a donc pas à l'interroger sans cesse. | Un port série signale qu'un octet est arrivé. | **19**, 31 |
 | Journal système | Logs système | Messages que le noyau et les services enregistrent, souvent avec la date ou l'heure. On les lit pour comprendre une panne. | — | **14**, 27 · projet 1 |

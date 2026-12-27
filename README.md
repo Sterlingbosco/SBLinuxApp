@@ -31,16 +31,26 @@ ni de déploiement Pages.
 | Trouver la documentation officielle, dans la bonne version | [Ressources et versions](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-ressources.md) |
 | Savoir quelle adresse aura chaque page du site | [Adresses des pages](docs/02_FUNCTIONAL_SPECIFICATIONS/CORE-001-adresses.md) |
 | Relire l'ajout du site sur un téléphone ou un ordinateur | [Installation et limites de la reprise](docs/02_FUNCTIONAL_SPECIFICATIONS/CORE-001-installation.md) |
+| Savoir quels cours seront utilisables sans réseau | [Préparation et disponibilité hors ligne](docs/02_FUNCTIONAL_SPECIFICATIONS/CORE-001-cache.md) |
+| Comprendre comment le site se mettra à jour | [Rechargement choisi et récupération après échec](docs/02_FUNCTIONAL_SPECIFICATIONS/CORE-001-mise-a-jour.md) |
+| Relire les déplacements sur ordinateur et téléphone | [Navigation et conservation du contexte](docs/02_FUNCTIONAL_SPECIFICATIONS/UI-001-navigation.md) |
+| Relire les commandes, panneaux et déplacements du focus | [Composants, clavier et lisibilité](docs/02_FUNCTIONAL_SPECIFICATIONS/UI-001-composants-focus.md) |
+| Comprendre les attentes, états vides et possibilités de reprise | [États, erreurs et réessais](docs/02_FUNCTIONAL_SPECIFICATIONS/UI-001-etats-erreurs.md) |
+| Relire les schémas et les alternatives sans mouvement | [Illustrations et mouvement réduit](docs/02_FUNCTIONAL_SPECIFICATIONS/UI-001-illustrations-mouvement.md) |
+| Distinguer les acteurs du démarrage sans lancer de carte | [Séquence de démarrage illustrée](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-002-demarrage.md) |
+| Lire la parenté et les propriétés d'un DTS sans le compiler | [Nœuds et propriétés illustrés](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-002-noeuds-proprietes.md) |
 | Retrouver la méthode et la vision d'origine | [Méthode](docs/recommandation.md) · [Recommandations complémentaires](docs/autres_recommandations.md) |
 | Travailler sur le dépôt | [Contribution](CONTRIBUTING.md) · [Règles partagées](AGENTS.md) · [Sécurité](SECURITY.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
-**Prochaine tâche :** spécifier le cycle de cache (`CORE-001-F03`).
-Les adresses et l'installation sont acceptées sous DEC-030 et DEC-031, sans être développées.
+**Prochaine tâche :** spécifier l'illustration du lien entre matériel et noyau (`LAB-002-F03`),
+sans simulateur ni exécution réelle.
 Restent soumis à validation : le
 [catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`), le
-[format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md), ainsi que le
-choix du domaine avant la mise en ligne. Les définitions du
+[format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md) et le choix du domaine avant
+la mise en ligne. Reste aussi à décider si « Recommencer » demande une confirmation dans un exercice
+sans terminal ([composants](docs/02_FUNCTIONAL_SPECIFICATIONS/UI-001-composants-focus.md)).
+Les définitions du
 [glossaire](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-003-glossaire.md) attendent une relecture par une
 personne qui connaît Linux et, pour certaines, une source. Une personne doit aussi ouvrir les adresses
 des [ressources](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-ressources.md).
