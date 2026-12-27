@@ -122,10 +122,11 @@ et le travail reste visible ; « Recommencer » ouvre un nouvel essai.
 
 **Recommencer.** Cette action est toujours disponible. Elle remet l'exercice, et lui
 seul, dans son état de départ, corrigé masqué. Les indices déjà ouverts restent
-lisibles. Si une réponse a été modifiée pendant l'essai en cours, le site demande
-d'abord confirmation : « Garder mon travail » ou « Recommencer l'exercice ». Rien à
-perdre, donc rien à confirmer, si aucune réponse n'a changé, après une réussite ou
-après le corrigé (DEC-041). Le terminal suit la même idée, détaillée dans
+lisibles. Si une réponse diffère du départ, le site demande d'abord : « Recommencer cet
+exercice ? Vos réponses seront effacées. Vos réussites enregistrées et les indices
+ouverts sont conservés. » Deux choix : « Garder mon travail » et « Recommencer
+l'exercice ». Pas de confirmation si rien n'a changé, après une réussite ou après le
+corrigé (DEC-041). Le terminal suit la même idée, détaillée dans
 [LAB-001-F05](LAB-001-reinitialisation.md).
 
 **Réussite.** L'exercice est réussi quand tous ses critères sont atteints lors d'une
@@ -208,6 +209,9 @@ un lot suivant montre un besoin.
 | Seules les réussites sont transmises | Une vérification non réussie fait partie du travail. | Compter les vérifications pour la révision ciblée (`USER-002-F02`). |
 | Une valeur peut s'écrire en hexadécimal, dans l'exercice comme dans le quiz | Les adresses d'un Device Tree s'écrivent ainsi, et une même réponse est traitée de la même façon partout. | N'accepter que le format décimal. |
 | Pas de code écrit librement | Une réponse juste mais écrite autrement serait refusée. | Analyser le code saisi, dans une version ultérieure. |
+
+**Complété ensuite (DEC-041) :** confirmation avant de recommencer, seulement si une réponse diffère
+du départ.
 
 ## Passation
 

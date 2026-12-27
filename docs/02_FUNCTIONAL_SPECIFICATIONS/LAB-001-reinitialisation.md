@@ -92,7 +92,7 @@ l'autre et leur texte est entier.
 | Hors connexion, exercice en cache | « Recommencer » fonctionne sans réseau. |
 | Stockage refusé | Pareil. |
 | Double appui sur « Recommencer l'exercice » | Un seul nouvel essai. |
-| Exercice sans terminal | [EDU-002-F03](EDU-002-exercice.md) s'applique : même confirmation, si une réponse a été modifiée (DEC-041). |
+| Exercice sans terminal | [EDU-002-F03](EDU-002-exercice.md) s'applique : même confirmation, si une réponse diffère du départ (DEC-041). |
 
 ## Recette future
 
