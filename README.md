@@ -35,13 +35,11 @@ ni de déploiement Pages.
 | Travailler sur le dépôt | [Contribution](CONTRIBUTING.md) · [Règles partagées](AGENTS.md) · [Sécurité](SECURITY.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
-**Prochaine tâche :** relire les choix d'installation (`CORE-001-F02`) et d'adresses, puis
-spécifier le cycle de cache (`CORE-001-F03`).
+**Prochaine tâche :** spécifier le cycle de cache (`CORE-001-F03`).
+Les adresses et l'installation sont acceptées sous DEC-030 et DEC-031, sans être développées.
 Restent soumis à validation : le
 [catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`), le
-[format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md), les
-[adresses des pages](docs/02_FUNCTIONAL_SPECIFICATIONS/CORE-001-adresses.md) (`CORE-001-F01`) et
-[l'installation](docs/02_FUNCTIONAL_SPECIFICATIONS/CORE-001-installation.md) (`CORE-001-F02`), avec le
+[format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md), ainsi que le
 choix du domaine avant la mise en ligne. Les définitions du
 [glossaire](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-003-glossaire.md) attendent une relecture par une
 personne qui connaît Linux et, pour certaines, une source. Une personne doit aussi ouvrir les adresses

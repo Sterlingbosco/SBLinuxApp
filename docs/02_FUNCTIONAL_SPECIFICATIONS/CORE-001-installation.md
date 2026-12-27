@@ -1,6 +1,6 @@
 # CORE-001-F02 — Retrouver le site depuis son appareil
 
-**Proposition à relire, non développée · MVP · Must.**
+**Règles acceptées, non développées · MVP · Must.**
 [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier §9.5](../Cahier_de_charge.md) ·
 [Décisions](../00_PROJECT_AUDIT.md) · [Adresses](CORE-001-adresses.md).
 
@@ -21,9 +21,9 @@ préalable. Pour un ajout neuf, le réseau et un navigateur qui propose cette fo
 être nécessaires. L'aide reste lisible quand sa page est déjà disponible hors connexion.
 Le stockage indisponible n'interdit pas la lecture ni l'accès à cette aide.
 
-Les propositions ci-dessous utilisent le chemin configuré de `F01`, sans en valider les onze
-choix ni choisir un domaine. DEC-030 n'est pas enregistrée. Les arbitrages sont regroupés en fin
-de document ; aucune règle nouvelle n'est présentée comme déjà acceptée.
+Le mainteneur a validé les adresses sous DEC-030 et les choix de ce lot sous DEC-031.
+Le domaine et l'architecture restent à décider. Les alternatives écartées sont conservées
+en fin de document ; cette validation n'est pas une recette sur le produit.
 
 ## Ce que l'élève lit avant l'ajout
 
@@ -53,7 +53,7 @@ habituelles du site restent disponibles après lecture de l'avertissement.
 
 ## Ajouter sans interrompre la leçon
 
-**Accès proposé.** En bas de chaque page, un volet repliable « Installer le site », sans page
+**Accès retenu.** En bas de chaque page, un volet repliable « Installer le site », sans page
 ni adresse supplémentaires. Il s'ouvre dans la page, sans changer l'adresse ou l'historique,
 ni effacer les réponses, commandes ou champs de recherche. Il reste fermé tant que l'élève
 ne l'ouvre pas : pas de bannière répétée, de fenêtre automatique ou d'invitation après un score.
@@ -97,7 +97,7 @@ Ces informations décrivent le site, pas l'élève. Toutes les pages publiées r
 même manifeste et aux mêmes icônes du projet. Les adresses sont construites à partir du
 chemin de publication unique, sans recopier le chemin de la leçon qui lance l'ajout.
 
-| Information | Proposition et résultat attendu |
+| Information | Choix retenu et résultat attendu |
 | --- | --- |
 | Nom et nom court | « Embedded Linux Academy » et « Linux Academy », en français pour la langue déclarée de l'interface. Le nom court reste reconnaissable si le système le tronque. |
 | Identité (`id`) | Une identité explicite, distincte des identifiants de cours, dont l'URL résolue est la racine configurée du site, avec barre finale : par exemple `https://sterlingbosco.github.io/SBLinuxApp/`. Elle ne dépend ni d'une leçon ni d'un numéro de version. Ne pas utiliser une valeur relative qui se résoudrait à la racine du compte par erreur. |
@@ -144,7 +144,7 @@ l'accès à l'ancien, puis une nouvelle installation et un import. Un changement
 la même origine peut casser l'ouverture et le cache sans supprimer les acquis du stockage
 partagé : ne pas affirmer qu'ils ont disparu. Une migration d'installation doit être décrite
 et essayée avant le déplacement ; aucune bascule automatique n'est promise ici.
-Avec l'identité proposée, changer le chemin change aussi l'identité résolue : le navigateur
+Avec l'identité retenue, changer le chemin change aussi l'identité résolue : le navigateur
 peut donc proposer une autre application, et non la mise à jour de celle déjà présente.
 
 ## Clavier, lecteur d'écran et petit écran
@@ -168,11 +168,11 @@ La partie hors ligne se termine avec F03 ; une icône seule ne satisfait pas ce 
 **Aucun cas ci-dessous n'est développé ni exécuté sur le produit.**
 
 Pour chaque essai réel, noter appareil, système, navigateur et versions, date, adresse,
-contexte d'ouverture, état du stockage et du cache. Matrice proposée avant publication :
+contexte d'ouverture, état du stockage et du cache. Matrice retenue avant publication :
 Chrome sur Android ; Safari sur iPhone et iPad ; Edge sur Windows ; Safari sur macOS ;
 un navigateur sans action d'installation disponible pour vérifier le repli, par exemple
 Firefox selon la version essayée. Les émulations servent à préparer, pas à valider l'ajout
-au système. Cette liste est un minimum de recette proposé, pas une compatibilité déjà prouvée.
+au système. Cette liste est un minimum de recette retenu, pas une compatibilité déjà prouvée.
 
 | Tâche | Test | État initial → action → résultat attendu |
 | --- | --- | --- |
@@ -186,17 +186,18 @@ au système. Cette liste est un minimum de recette proposé, pas une compatibili
 | CORE-001-T07 | TEST-CORE-001-16 | Réussite enregistrée, puis lecture ou écriture refusée ; autre essai, format plus récent → ouvrir par l'icône → protections USER-001-F02, aucun écrasement et aucune demande de réinstallation pour réparer. |
 | CORE-001-T08 : distinguer installation et hors-ligne | TEST-CORE-001-17 | À exécuter avec F03. Icône présente, aucune leçon gardée dans ce contexte, réseau coupé → pas de promesse de cours disponible. Garder ensuite l'accueil nécessaire au démarrage et une leçon dans ce contexte, fermer et couper le réseau → ouverture par l'icône, accueil, leçon et acquis accessibles. Stockage distinct : un cache présent dans l'onglet seul ne suffit pas. |
 | CORE-001-T07 | TEST-CORE-001-18 | Application avec acquis → exporter avant de la retirer, la réinstaller avec puis sans données locales conservées → pas de promesse de restauration automatique ; si nécessaire, import du fichier et aucun acquis ajouté deux fois. Corriger seulement nom ou icône → identité inchangée, aucune réinstallation imposée par le site ; noter le délai d'affichage propre au navigateur. |
-| CORE-001-T07 | TEST-CORE-001-19 | Deux origines d'essai : exporter sur l'ancienne, ajouter la nouvelle et importer → acquis réunis sans transfert automatique ni copie du cache. Déplacement de chemin à origine inchangée → nouvelle identité résolue avec la règle proposée ; constater l'ancienne ouverture cassée ou redirigée selon migration documentée, sans conclure que les acquis du stockage partagé ont disparu. |
+| CORE-001-T07 | TEST-CORE-001-19 | Deux origines d'essai : exporter sur l'ancienne, ajouter la nouvelle et importer → acquis réunis sans transfert automatique ni copie du cache. Déplacement de chemin à origine inchangée → nouvelle identité résolue avec la règle retenue ; constater l'ancienne ouverture cassée ou redirigée selon migration documentée, sans conclure que les acquis du stockage partagé ont disparu. |
 | CORE-001-T06 | TEST-CORE-001-20 | Clavier et lecteur d'écran, 360 px, taille « Très grande » → ouvrir/fermer le volet, parcourir chaque guide, lancer puis annuler le dialogue natif → commandes nommées, sortie possible, focus restauré, annonce unique et page non élargie. Depuis un exercice dans l'application, ouvrir recherche ou glossaire en nouvel onglet → essai intact au retour et « Reprendre » inchangé selon ces lots. |
 
 ## Décisions et arbitrages
 
 **Déjà fixé :** MVP invité et statique (DEC-001), progression locale et export/import sans
 synchronisation automatique (DEC-018 et DEC-019), conditions des réussites et des récompenses.
-L'installation et le hors-ligne sont demandés par le cahier ; leur détail reste à valider.
+L'installation et le hors-ligne sont demandés par le cahier ; les choix d'installation
+ci-dessous sont acceptés sous DEC-031. Le cycle de cache relève de F03.
 DEC-003 reste ouverte : aucun framework, stockage ou outil PWA n'est choisi ici.
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu (DEC-031) | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Ajout facultatif, volet discret en bas de page | Ne pas interrompre une leçon et ne pas créer une page de plus. | Page dédiée ou invitation dès l'accueil. |
 | Demande native seulement sur appui et si disponible ; guide manuel sinon | Ne pas annoncer une capacité absente. | Guide manuel seul, sans bouton d'installation du site. |
@@ -204,7 +205,7 @@ DEC-003 reste ouverte : aucun framework, stockage ou outil PWA n'est choisi ici.
 | Identité explicite stable, périmètre limité au chemin du site | Ne pas créer une application par leçon ou couvrir d'autres projets. | Laisser le navigateur déduire ces valeurs. |
 | Fenêtre autonome, avec repli du navigateur | Garder une navigation utilisable sans imposer le plein écran. | Ouvrir toujours dans un onglet ordinaire. |
 | Avertissement avant ajout et transfert manuel si stockages distincts | Ne pas faire croire à une perte ou à une synchronisation. | N'expliquer le transfert qu'au premier écran vide. |
-| Noms et matrice de recette proposés ci-dessus | Rendre le livrable vérifiable avant publication. | Autres noms et périmètre de compatibilité, à déclarer. |
+| Noms et matrice de recette ci-dessus | Rendre le livrable vérifiable avant publication. | Autres noms et périmètre de compatibilité, à déclarer. |
 
 ## Revue et passation
 
@@ -212,7 +213,8 @@ Profils consultés en lecture seule : `ela-pwa`, `ela-progression-locale`,
 `ela-accessibilite`, `ela-ci-pages`, `ela-securite-plateforme` et `ela-exigences`.
 La revue a fait préciser l'avertissement avant de quitter un essai, l'identité propre à
 chaque déploiement, sa valeur de référence et l'accueil nécessaire au démarrage hors ligne.
-Ces avis ne remplacent ni la validation des choix par le mainteneur ni les essais sur appareils.
+Ces avis ne valent pas recette. La validation du mainteneur sous DEC-031 ne remplace pas
+les essais sur appareils.
 
 - **`CORE-001-F03` :** décrire ce qui est disponible après la première visite dans chaque
   contexte ; rendre aussi l'accueil de démarrage accessible hors ligne, pas seulement la
@@ -226,7 +228,7 @@ Ces avis ne remplacent ni la validation des choix par le mainteneur ni les essai
   puis l'installation sous l'adresse réelle. Prouver aussi les ouvertures en nouvel onglet
   sans perdre l'origine de consultation prévue par recherche, glossaire et projets.
 
-**Suite :** validation de cette proposition et des adresses, puis `CORE-001-F03`, cycle de cache.
+**Suite :** `CORE-001-F03`, cycle de cache.
 
 ## Références de conception
 
