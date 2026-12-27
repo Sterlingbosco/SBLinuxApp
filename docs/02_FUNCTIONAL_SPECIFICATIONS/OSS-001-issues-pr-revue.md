@@ -259,7 +259,7 @@ dernières précisions reprises. Ces avis ne valent pas validation humaine.
 - **Dans la même PR :** ajouter les deux modèles d'issue, l'avertissement public dans les trois,
   `tache.md` compris, le lien vers le formulaire de sécurité et les deux lignes du modèle de PR ; noter le
   réglage des discussions dans [le profil de protection](../../.github/main-protection.json).
-- **`OSS-001-F03` :** réécrire le guide de contribution avec ce chemin.
+- **`OSS-001-F03` :** [guide de contribution](../../CONTRIBUTING.md) réécrit avec ce chemin.
 - **`OSS-001-F04` :** versions, notes de livraison et mise en ligne, après vérification des
   relectures humaines manquantes.
 - **`OPS-001-F01` :** contrôles qu'une PR ne peut pas affaiblir sans être vue ; accepter « Identités Git »
