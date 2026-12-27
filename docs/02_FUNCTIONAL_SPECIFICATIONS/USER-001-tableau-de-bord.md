@@ -105,7 +105,8 @@ Le cahier (§3.1) liste onze informations et demande une page sans surcharge.
 
 Une information absente du MVP n'est pas affichée : ni case vide, ni « bientôt ».
 
-**Première visite.** Une phrase d'accueil, « Commencer la leçon », les parcours et « J'ai
+**Première visite.** Une phrase d'accueil, « Apprenez le Linux® embarqué pas à pas, sans compte ni
+matériel. » (DEC-057), « Commencer la leçon », les parcours et « J'ai
 une sauvegarde à importer » (`F03`). Une étape de projet réussie suffit pour en sortir (DEC-026).
 Après une étape seule, l'accueil n'affiche ni « 0 point », ni « 0 leçon terminée ». Le total, les
 points et les badges n'apparaissent qu'après une première réussite, sauf un badge gardé (DEC-024).
@@ -155,10 +156,11 @@ et ses actions.
 
 ### Clavier, lecteur d'écran et petit écran
 
-- **Titres.** Niveau 1 : « Votre apprentissage » (texte à valider). Niveau 2, dans l'ordre
-  de lecture : « Commencer » à la première visite, « Reprendre » ensuite, même si la leçon
-  proposée est nouvelle ; « Votre progression » ; « Points et badges » ; « Sauvegarde ». L'ordre est le même à 360 px. Le bouton de reprise est la première action
-  après la navigation.
+- **Titres.** Niveau 1 : « Votre apprentissage » (DEC-057). Niveau 2, dans l'ordre
+  de lecture : « Commencer » puis « Les parcours » à la première visite, « Reprendre » ensuite, même si la leçon
+  proposée est nouvelle ; « Votre progression » ; « Points et badges » ; « Sauvegarde ». L'ordre est le même à
+  360 px. Le bouton de reprise est la première action du contenu ;
+  sur téléphone, la navigation est lue à la fin de la page (DEC-057).
 - **Liens.** Le nom du parcours est visible dans son lien. Un bouton au texte court est lu
   avec sa cible : « Aller au quiz : Créer une arborescence ».
 - **États.** « Terminé », « En cours » et « À commencer » sont écrits. Une barre de
@@ -186,7 +188,7 @@ la position dans le parcours.
 | Tâche | Test | État initial → action → résultat attendu |
 | --- | --- | --- |
 | USER-001-T01 : choisir la leçon à reprendre | TEST-USER-001-01 | État de l'exemple, navigateur fermé puis rouvert → ouvrir le site → contenu de l'exemple ; « Aller au quiz » ouvre le quiz de « Créer une arborescence », réponses vides. |
-| USER-001-T01 | TEST-USER-001-02 | Aucune donnée → ouvrir le site → « Commencer la leçon », sans formulaire, total, point ni badge. L'ouvrir, revenir → « Reprendre la leçon », parcours toujours « à commencer ». |
+| USER-001-T01 | TEST-USER-001-02 | Aucune donnée → ouvrir le site → « Commencer la leçon », titre « Les parcours » et phrase d'accueil avec « Linux® », sans formulaire, total, point ni badge. L'ouvrir, revenir → « Reprendre la leçon », parcours toujours « à commencer ». |
 | USER-001-T01 | TEST-USER-001-03 | Parcours Introduction, leçons 1, 2 et 4 terminées, dernière ouverte : la 4 → leçon 5 proposée. Ouvrir et terminer 5, puis 6 → leçon 3. La terminer → première leçon de Commandes Linux. Autre état : dernier parcours terminé, une leçon du premier non terminée → celle-ci. |
 | USER-001-T01 | TEST-USER-001-04 | Leçon de Device Tree ouverte par un lien partagé, « Commandes Linux » en cours → tableau de bord → reprise sur la leçon partagée ; « Continuer Commandes Linux » mène à la première non terminée de ce parcours. |
 | USER-001-T01 | TEST-USER-001-05 | Toutes les leçons terminées → message de fin, pas de bouton de reprise. Dernière leçon ouverte, non terminée, puis retirée du catalogue → première non terminée du même parcours, sans lien mort. Même cas, reste du parcours terminé → parcours suivant. |
@@ -200,7 +202,7 @@ la position dans le parcours.
 | USER-001-T03 | TEST-USER-001-14 | Quiz enregistré, exercice vérifié non réussi ; un nouveau catalogue en fait une lecture, écriture de « leçon terminée » refusée → tableau de bord → « Non enregistré sur cet appareil », leçon ni comptée ni proposée ; la suivante non terminée l'est. Écriture rétablie, recharger → leçon comptée une fois. |
 | USER-001-T03 | TEST-USER-001-15 | Données illisibles → ouvrir le tableau de bord, puis une leçon, réussir un quiz → « Non enregistré sur cet appareil » ; données d'origine identiques. |
 | USER-001-T03 | TEST-USER-001-16 | Deux onglets → effacer la progression dans l'un, revenir dans l'autre, focus sur un lien de parcours → première visite, « Progression mise à jour » annoncé une fois, focus sur un titre présent ; recharger → toujours vide. |
-| USER-001-T04 : utiliser la page sans la vue ni la souris | TEST-USER-001-11 | Clavier et lecteur d'écran à 360 px, chargement ralenti → « Chargement », puis « Progression chargée », une fois chacun ; titres dans l'ordre ; première action : « Aller au quiz : Créer une arborescence » ; totaux lus une seule fois, page non élargie. L'activer → focus sur le titre du quiz, qui nomme la leçon. Focus sur ce même bouton, terminer la leçon dans un autre onglet, revenir → mise à jour annoncée une fois, focus sur « Reprendre ». Refaire avec le focus sur un lien inchangé → il y reste. |
+| USER-001-T04 : utiliser la page sans la vue ni la souris | TEST-USER-001-11 | Clavier et lecteur d'écran à 360 px, chargement ralenti → « Chargement », puis « Progression chargée », une fois chacun ; titres dans l'ordre ; première action du contenu : « Aller au quiz : Créer une arborescence » ; navigation lue à la fin de la page ; totaux lus une seule fois, page non élargie. L'activer → focus sur le titre du quiz, qui nomme la leçon. Focus sur ce même bouton, terminer la leçon dans un autre onglet, revenir → mise à jour annoncée une fois, focus sur « Reprendre ». Refaire avec le focus sur un lien inchangé → il y reste. |
 
 ## Décisions et hypothèses
 

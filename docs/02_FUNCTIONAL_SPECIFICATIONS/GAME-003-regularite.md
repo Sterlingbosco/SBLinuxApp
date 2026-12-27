@@ -119,6 +119,10 @@ donc enregistré avec elle.
 | Phrase affichée par défaut, avec un troisième réglage pour la masquer, **ce qui modifie DEC-020** | Utile à certains, gênante pour d'autres. | Masquée par défaut. |
 | Semaine du lundi au dimanche | Usage en France. | Sept derniers jours. |
 
+**Précisé ensuite (DEC-050) :** jour local enregistré aussi avec les badges ; à date égale, jour local le plus
+ancien gardé ; fichier refusé si un jour local s'écarte de plus d'un jour de la date UTC. Règles dans
+`GAME-001-F03`, `EDU-002-F05` et `USER-001-F03`.
+
 ## Passation
 
 - **Phase documentaire 5 (données) :** garder la date et le jour local dans la première version du format.

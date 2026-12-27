@@ -250,7 +250,8 @@ confirmer à l'essai : fusion depuis un avis privé avec une branche protégée,
 Contre-relecture favorable des cinq profils. Dernières retouches reprises de leurs textes, sans nouvelle relecture.
 
 **Suite :** chaque fonctionnalité de la WBS a sa fiche ; celle-ci reste à compléter après DEC-003. Choix
-acceptés (DEC-056) ; viennent les maquettes (phase documentaire 3), puis l'architecture avec DEC-003 (phase 4). Le
+acceptés (DEC-056) ; les maquettes le sont aussi (DEC-057). Viennent l'identité visuelle (phase documentaire 3),
+puis l'architecture avec DEC-003 (phase 4). Le
 mainteneur lit ce lot avant la mise en ligne (DEC-043).
 
 ## Sources

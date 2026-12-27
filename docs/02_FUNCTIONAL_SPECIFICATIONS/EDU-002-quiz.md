@@ -1,8 +1,8 @@
 # EDU-002-F02 — Répondre à un quiz, comprendre, recommencer
 
 Phase documentaire 2 · **Règles acceptées, non développées** · Priorité Must · MVP.
-[WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Décisions DEC-008 à DEC-012, DEC-050 et
-DEC-051](../00_PROJECT_AUDIT.md) ·
+[WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Décisions DEC-008 à DEC-012, DEC-050,
+DEC-051 et DEC-057](../00_PROJECT_AUDIT.md) ·
 [Format d'une leçon](EDU-002-lecon.md) · [Quiz de la leçon témoin](exemples/lecture-temperature.md).
 
 **EDU-002-US02.** En tant que débutant qui vient de lire une leçon, je veux
@@ -30,6 +30,9 @@ corrigé est demandé. Elle se termine d'une seule de ces façons :
 
 Relire un passage de la même page pendant le quiz ne termine pas la tentative
 et n'efface aucune réponse. Il n'y a pas de limite de temps.
+
+**Affichage (DEC-057).** Toutes les questions sont sur la même page. En tête, le site écrit le nombre de
+questions, le nombre de réponses justes nécessaires et : « Vous pouvez recommencer autant que voulu. »
 
 ## Exemple : le quiz de la leçon témoin
 
@@ -128,7 +131,7 @@ réponse fausse expliquée, nouvelle tentative possible.
 | EDU-002-T07 : gérer les tentatives | TEST-EDU-002-09 | Aucune réponse donnée, puis même essai avec deux réponses → révéler le corrigé → réponses verrouillées, aucune réussite. Recommencer → quiz vide, corrigé masqué. |
 | EDU-002-T07 | TEST-EDU-002-10 | Quiz déjà réussi → envoyer 2 réponses justes sur 3 → score affiché, réussite conservée. |
 | EDU-002-T07 | TEST-EDU-002-11 | Deux réponses données, non envoyées → recharger la page → quiz vide, aucun échec enregistré. |
-| EDU-002-T08 : rendre le quiz accessible | TEST-EDU-002-12 | Clavier et lecteur d'écran à 360 px, une association incomplète → envoyer → focus sur la liste vide, lue avec son message ; compléter, envoyer → score annoncé ; recommencer → focus sur la première question ; révéler le corrigé → focus sur son titre. |
+| EDU-002-T08 : rendre le quiz accessible | TEST-EDU-002-12 | Ouvrir un quiz de 5 questions → toutes sur la même page ; en tête, 5 questions, 4 réponses justes nécessaires et « Vous pouvez recommencer autant que voulu. » Clavier et lecteur d'écran à 360 px, une association incomplète → envoyer → focus sur la liste vide, lue avec son message ; compléter, envoyer → score annoncé ; recommencer → focus sur la première question ; révéler le corrigé → focus sur son titre. |
 | EDU-002-T09 : préserver le quiz en mode dégradé | TEST-EDU-002-13 | Leçon en cache, réseau coupé, sauvegarde indisponible → envoyer → explications lisibles et mention « Non enregistré sur cet appareil ». |
 | EDU-002-T06 | TEST-EDU-002-14 | Quiz de la leçon témoin → envoyer 85, une paire fausse, C → 1 sur 3 ; bonne réponse, explication de l'erreur et lien affichés ; réponses figées ; résultat transmis avec sa date, son jour local et les identifiants des deux questions fausses, sans les réponses. |
 | EDU-002-T07 | TEST-EDU-002-15 | Quiz réussi en version 1, nouvelle tentative commencée → publier la version 2, puis envoyer → noté avec la version 1, réussite conservée, version 2 au prochain chargement. |

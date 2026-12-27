@@ -1,6 +1,6 @@
 # UI-001 — Maquettes des écrans du lancement
 
-Phase documentaire 3 · **Proposition à relire, rien n'est développé** · Prévu pour la première version,
+Phase documentaire 3 · **Choix acceptés (DEC-057), rien n'est développé** · Prévu pour la première version,
 indispensable (MVP, Must). [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier §5](../Cahier_de_charge.md) ·
 [Méthode, §7](../recommandation.md) · [Décisions](../00_PROJECT_AUDIT.md).
 
@@ -98,17 +98,17 @@ page. Puis le bas de page commun. En bas de l'écran : « Accueil », « Parcour
 - **Nouvel onglet.** Depuis une leçon ou une étape, le texte devient « Rechercher (nouvel onglet) ». Il passe à la
   ligne si besoin. Même mention pour Glossaire, Ressources, Crédits et licences et Nouveautés. Depuis la page d'un
   projet, seul Glossaire s'ouvre ainsi.
-- **La barre du bas ne cache jamais un champ ni un bouton.** Proposition : elle reste collée en bas de l'écran
-  tant que ses trois accès tiennent sur une ligne et que « Menu » est fermé. Clavier du téléphone ouvert, texte
-  sur plusieurs lignes, fenêtre peu haute (téléphone couché) ou « Menu » ouvert : elle se range à la fin de la
-  page. Le focus, c'est-à-dire l'endroit où agit le clavier, et la saisie ne changent jamais. Le passage lu reste
-  aussi à l'écran, sauf quand l'élève ouvre « Menu » : l'écran montre alors le bouton et ses liens. Fermer
-  « Menu » ramène au passage lu.
-- **L'en-tête.** Proposition : la ligne « Rechercher » et « Affichage » reste visible en haut de l'écran ; le nom
-  du site défile avec la page. Si la fenêtre est peu haute, si cette ligne en prend plusieurs ou si « Affichage »
-  est ouvert, tout défile : l'écran montre alors le panneau, et l'élève revient au passage lu en le fermant. La
-  ligne reste alors affichée avec ce passage jusqu'au prochain défilement. À essayer sur téléphone : si la place
-  manque encore, revoir la règle du retour au passage lu avant de développer.
+- **La barre du bas ne cache jamais un champ ni un bouton.** Elle reste collée en bas de l'écran tant que ses
+  trois accès tiennent sur une ligne et que « Menu » est fermé. Clavier du téléphone ouvert, texte sur plusieurs
+  lignes, fenêtre peu haute (téléphone couché) ou « Menu » ouvert : elle se range à la fin de la page. Le focus,
+  c'est-à-dire l'endroit où agit le clavier, et la saisie ne changent jamais. Le passage lu reste aussi à l'écran,
+  sauf quand l'élève ouvre « Menu » : l'écran montre alors le bouton et ses liens. Fermer « Menu » ramène au
+  passage lu.
+- **L'en-tête.** La ligne « Rechercher » et « Affichage » reste visible en haut de l'écran ; le nom du site défile
+  avec la page. Si la fenêtre est peu haute, si cette ligne en prend plusieurs ou si « Affichage » est ouvert,
+  tout défile : l'écran montre alors le panneau, et l'élève revient au passage lu en le fermant. La ligne reste
+  alors affichée avec ce passage jusqu'au prochain défilement. À essayer sur téléphone : si la place manque
+  encore, revoir la règle du retour au passage lu avant de développer.
 - **Ni l'en-tête ni la barre du bas ne cachent un titre, un lien, un champ ou un bouton qui reçoit le focus,** ni
   le titre du passage demandé.
 
@@ -438,8 +438,8 @@ juste après le paragraphe ; le focus va au nom de la notion, et « Fermer » ou
   acquis. », puis la suite.
 - Un tableau, un schéma ou du code trop large défile dans son cadre. La page, elle, ne défile pas de côté.
 
-**Écart proposé au cahier §5.3.** Le cahier place le résumé avant le quiz. Ici, il vient après, comme dans le
-[format de leçon](../02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md) et la
+**Écart accepté au cahier §5.3 (DEC-057).** Le cahier place le résumé avant le quiz. Ici, il vient après, comme
+dans le [format de leçon](../02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md) et la
 [leçon témoin](../02_FUNCTIONAL_SPECIFICATIONS/exemples/lecture-temperature.md) : les réponses ne sont pas
 rappelées juste avant les questions. L'élève peut toujours relire le cours. **Limite :** après un quiz réussi, il
 peut passer à la suite sans lire le résumé. Le résumé ne contient donc aucune notion nouvelle, et « À retenir »
@@ -846,9 +846,9 @@ puis son texte « En mots ». Lui demander les mêmes tâches.
 
 Les tests du site fini restent ceux des fiches, surtout TEST-UI-001-01 à TEST-UI-001-45.
 
-## À arbitrer
+## Choix acceptés (DEC-057)
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Barre du bas collée à l'écran, rangée en fin de page quand la place manque ou que « Menu » est ouvert | Toujours sous le pouce, sans cacher un champ. | Barre toujours en fin de page. |
 | « Rechercher » et « Affichage » toujours visibles en haut, sauf si la place manque | L'aide reste à portée ; on voit à la fois le bouton et le passage lu. | Tout l'en-tête défile ; il faut alors changer la règle du retour au passage lu (UI-001-F02). |
@@ -858,7 +858,7 @@ Les tests du site fini restent ceux des fiches, surtout TEST-UI-001-01 à TEST-U
 | « Dans cette leçon » fermé au départ | Le cours commence plus haut sur téléphone. | Liste toujours ouverte. |
 | Toutes les questions du quiz sur une page | On peut revenir sur une réponse avant l'envoi. Il n'y a qu'un envoi par tentative, mais autant de tentatives que voulu. | Une question par écran. |
 | Titre de l'accueil « Votre apprentissage » et phrase « Apprenez le Linux® embarqué pas à pas, sans compte ni matériel. » | Dit ce que fait le site et ce qu'il ne demande pas. | Nom du site en titre. |
-| Titre « Les parcours » sur l'accueil, à la première visite, **ce qui complète `USER-001-F01`** | Sépare la première leçon de la liste des cours. | Liste sans titre, comme dans la fiche. |
+| Titre « Les parcours » sur l'accueil, à la première visite, **ce qui complète `USER-001-F01`** | Sépare la première leçon de la liste des cours. | Liste sans titre. |
 | Phrase en tête du quiz : « 3 questions. Il faut 3 réponses justes pour réussir. Vous pouvez recommencer autant que voulu. » | Règle connue avant de répondre. | Règle affichée seulement avec le score. |
 | Bas de page : « Installer le site », « Crédits et licences », « Nouveautés » | Réunit trois accès déjà acceptés, dans un ordre fixe. | Les mettre dans « Menu ». |
 | Dessins en texte dans le dépôt | Se lisent, se comparent et se corrigent dans une proposition de modification, sans logiciel. | Fichiers d'un outil de dessin. |
@@ -873,7 +873,7 @@ Les tests du site fini restent ceux des fiches, surtout TEST-UI-001-01 à TEST-U
 | `ela-pedagogie` | Limite du résumé après le quiz non dite ; essai trop loin de l'apprentissage. | Limite écrite, tâches ajoutées. |
 
 Contre-relecture favorable des quatre profils. Dernières retouches reprises de leurs textes, sans nouvelle
-relecture. Aucune relecture humaine, aucun essai.
+relecture. Le mainteneur a accepté les choix (DEC-057). Aucun essai n'a été fait.
 
 ## Passation
 

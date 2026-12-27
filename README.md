@@ -56,10 +56,10 @@ ni de déploiement Pages.
 | Travailler sur le dépôt | [Contribution](CONTRIBUTING.md) · [Règles partagées](AGENTS.md) · [Sécurité](SECURITY.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
-**Prochaine tâche :** chaque fonctionnalité de la WBS a sa fiche. Les choix sont acceptés (DEC-006 à DEC-056), sauf
+**Prochaine tâche :** chaque fonctionnalité de la WBS a sa fiche. Les choix sont acceptés (DEC-006 à DEC-057), sauf
 pour les deux fiches citées ci-dessous. Les
-[maquettes](docs/03_UX_UI/maquettes.md) ouvrent la phase documentaire 3 et attendent l'accord du mainteneur. Viennent
-l'identité visuelle, puis l'architecture et ses outils (phase 4, DEC-003).
+[maquettes](docs/03_UX_UI/maquettes.md) sont acceptées (DEC-057). Viennent
+l'identité visuelle, fin de la phase documentaire 3, puis l'architecture et ses outils (phase 4, DEC-003).
 Restent soumis à validation : le
 [catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`) et le
 [format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md).
