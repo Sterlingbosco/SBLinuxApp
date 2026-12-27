@@ -50,11 +50,11 @@ ni de déploiement Pages.
 | Savoir comment une version sera publiée | [Versions et notes de livraison](docs/02_FUNCTIONAL_SPECIFICATIONS/OSS-001-versions-livraison.md) |
 | Savoir ce que chaque PR doit réussir | [Contrôles d'une PR](docs/02_FUNCTIONAL_SPECIFICATIONS/OPS-001-controles-pr.md) |
 | Relire les contrôles proposés avant publication | [Contenu et bibliothèques](docs/02_FUNCTIONAL_SPECIFICATIONS/OPS-001-contenu-dependances.md) |
-| Comprendre ce qui préparera une autre langue | [Langue et identifiants](docs/02_FUNCTIONAL_SPECIFICATIONS/I18N-001-langue-identite.md) |
+| Comprendre ce qui préparera une autre langue | [Langue et identifiants](docs/02_FUNCTIONAL_SPECIFICATIONS/I18N-001-langue-identite.md) · [Traduction](docs/02_FUNCTIONAL_SPECIFICATIONS/I18N-001-traduction.md) |
 | Travailler sur le dépôt | [Contribution](CONTRIBUTING.md) · [Règles partagées](AGENTS.md) · [Sécurité](SECURITY.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
-**Prochaine tâche :** définir la traduction (`I18N-001-F02`).
+**Prochaine tâche :** définir la fabrication et la mise en ligne (`OPS-001-F02`), sans choisir les outils (DEC-003).
 Restent soumis à validation : le
 [catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`), le
 [format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md), les
