@@ -1,0 +1,6 @@
+# Les issues libres restent possibles : SECURITY.md en a besoin si le formulaire privé est indisponible.
+blank_issues_enabled: true
+contact_links:
+  - name: Problème de sécurité
+    url: https://github.com/Sterlingbosco/SBLinuxApp/security/advisories/new
+    about: Formulaire privé. Ne pas décrire le problème dans une issue publique.

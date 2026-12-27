@@ -16,4 +16,10 @@ privé », sans composant, détail ni adresse : le mainteneur pourra créer un
 avis privé et y ajouter le compte GitHub du déclarant.
 
 Un secret exposé doit être révoqué auprès du service concerné : le retirer
-d'un fichier ne suffit pas.
+d'un fichier ne suffit pas. Il reste dans l'historique Git et dans les copies du dépôt.
+
+Si un secret ou une donnée personnelle a été publié dans une issue ou une PR,
+ne pas le recopier ailleurs. Modifier le texte ne suffit pas : l'ancienne
+version reste dans son historique. Supprimer aussi cette ancienne version, ou
+demander au mainteneur de supprimer l'issue. Une PR ne peut pas être supprimée ainsi : le
+mainteneur s'adresse alors au support de GitHub.
