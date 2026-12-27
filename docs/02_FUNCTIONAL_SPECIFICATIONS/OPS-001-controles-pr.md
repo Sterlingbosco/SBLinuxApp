@@ -1,6 +1,6 @@
 # OPS-001-F01 — Contrôler une PR avant de la fusionner
 
-**Proposition à relire. Deux contrôles existent déjà ; le reste n'est pas développé.**
+**Règles acceptées. Deux contrôles existent déjà ; le reste n'est pas développé.**
 [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier §§11 et 12](../Cahier_de_charge.md) ·
 [Issues, PR et revue](OSS-001-issues-pr-revue.md) · [Guide de contribution](../../CONTRIBUTING.md) ·
 [Versions et livraison](OSS-001-versions-livraison.md).
@@ -38,7 +38,7 @@ Lina ajoute une définition. Son lien vers une leçon contient une faute.
 | --- | --- | --- |
 | « Identités Git » | Aucun assistant auteur, *committer* ou co-auteur, dans chaque commit de la PR | En place, obligatoire |
 | « Profils d'agents » | Les profils correspondent au catalogue | En place, obligatoire |
-| « Documents » | Liens internes, identifiants, espaces et marques de conflit | **Proposé** |
+| « Documents » | Liens internes, identifiants, espaces et marques de conflit | **Accepté, à développer** |
 
 **« Documents » vérifie :**
 
@@ -104,7 +104,7 @@ le contrôle. Ne pas lancer cette commande dans la PR d'une autre personne avant
   et rien n'est mis en ligne. C'est une règle à suivre, accord permanent compris :
   GitHub ne bloque pas les autres PR pour cela.
 - **Pas de double travail.** Aujourd'hui, une branche du dépôt lance chaque contrôle deux fois : à l'envoi et
-  dans la PR. **Proposition :** dans la PR, puis sur `main` seulement. Une branche sans PR n'est
+  dans la PR. **Règle (DEC-046) :** dans la PR, puis sur `main` seulement. Une branche sans PR n'est
   alors plus contrôlée : lancer la commande chez soi ou ouvrir une PR en brouillon.
 - **Une durée limitée,** cinq minutes pendant la conception. Un nouvel envoi arrête le contrôle devenu inutile
   de la même PR. Sur `main`, aucun contrôle n'est arrêté par le suivant. « Identités Git » n'a pas encore de
@@ -151,14 +151,14 @@ pas être pris pour une commande par GitHub Actions.
 
 ### Une personne qui s'appelle Claude ou Devin
 
-Le contrôle refuse aujourd'hui le prénom seul, même avec l'adresse d'une personne. **Proposition :** accepter
+Le contrôle refuse aujourd'hui le prénom seul, même avec l'adresse d'une personne. **Règle (DEC-046) :** accepter
 exactement « Claude » ou « Devin », avec une adresse complète qui n'est pas une adresse connue d'assistant. Tous
 les autres noms refusés aujourd'hui le restent : « Claude Code », « Claude Opus », « Devin AI », `claude[bot]`…
 Le contrôle affiche chaque commit accepté ainsi.
 
 **Ce que l'on perd :** un assistant qui signerait « Claude » avec une adresse inconnue, ou celle d'une
 personne, passerait. Le mainteneur le voit en relisant les commits. Sous accord permanent, l'assistant vérifie
-auteur, *committer* et co-auteurs avant l'envoi (AGENTS.md) ; le mainteneur accepterait le risque restant.
+auteur, *committer* et co-auteurs avant l'envoi (AGENTS.md) ; le mainteneur a accepté le risque restant.
 
 ## Ajouter un contrôle obligatoire
 
@@ -212,7 +212,7 @@ se font dans un dépôt d'essai avec les mêmes réglages.
 | OPS-001-T01 | TEST-OPS-001-16 | Lien vers `../../`, lien symbolique qui sort du dépôt, fichier de plus de 1 Mo, nom contenant `::error::` → erreur claire ; rien lu hors du dépôt, rien exécuté. |
 | OPS-001-T03 | TEST-OPS-001-17 | Lot de documentation sous accord permanent auquel s'ajoute un fichier sensible → l'assistant ne fusionne pas et demande la lecture du mainteneur. |
 
-## Décisions et hypothèses
+## Décisions
 
 **Déjà fixé :** PR et vérifications automatiques (cahier §11), fiabilité et absence de
 secrets (§12, NFR-05 et NFR-06 ; les autres exigences viendront avec le code) ; assistants jamais auteurs
@@ -222,9 +222,9 @@ par le mainteneur (DEC-045).
 
 **Hypothèse :** peu de PR extérieures ; un seul mainteneur.
 
-**À arbitrer :**
+**Accepté ensuite (DEC-046) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Nouveau contrôle « Documents », obligatoire : liens, identifiants, espaces | Ces erreurs sont fréquentes et faciles à trouver. | Continuer à la main. |
 | Un script Python sans installation, le même partout | Python sert déjà pour les profils. | Outil spécialisé à installer. |
@@ -252,14 +252,14 @@ Aucun point bloquant ; contre-relecture favorable des cinq, dernières précisio
 
 ## Passation
 
-- **Après accord,** une PR lue par le mainteneur, car ce sont des fichiers sensibles : commande de contrôle des
+- **Suite de DEC-046 :** une PR lue par le mainteneur, car ce sont des fichiers sensibles : commande de contrôle des
   documents, contrôles GitHub (durée, liste vide, toutes les erreurs affichées), `CODEOWNERS`, contrôle
   d'attribution, profil de protection avec la source GitHub Actions. Relancer aussi quand la
   branche d'arrivée, le titre ou la description change, sans jamais sauter. Avis sécurité et contrôles demandés. Les
   réglages GitHub changent ensuite.
 - **Dans cette PR aussi, `CONTRIBUTING.md` :** commande de contrôle ; prénom accepté ; autorisation ; règles de
   version acceptées ; PR de livraison et étiquette hors de l'accord permanent (DEC-045).
-- **Reports dans les fiches :** autorisation et règle de relance dans `OSS-001-F02` ; prénom dans `OSS-001-F03` et son
+- **Reports faits dans les fiches (DEC-046) :** autorisation et règle de relance dans `OSS-001-F02` ; prénom dans `OSS-001-F03` et son
   TEST-OSS-001-29.
 - **`OPS-001-F02` :** fabrication et mise en ligne, seulement pour un commit de `main` dont les contrôles sont
   verts ; attend DEC-003.

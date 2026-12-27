@@ -99,8 +99,8 @@ cette PR : elle peut donc affaiblir la vérification et paraître verte. Pour un
 dépôt :
 
 - lire les changements sur GitHub avant d'autoriser les contrôles, puis à nouveau après chaque envoi.
-  GitHub ne demande cette autorisation que pour une première contribution ; ensuite, lire les
-  changements avant de croire un contrôle vert ;
+  Elle sera demandée pour toute personne extérieure (DEC-046) ; tant que le réglage n'est pas changé, GitHub
+  ne la demande qu'à la première contribution. Dans tous les cas, lire avant de croire un contrôle vert ;
 - ne lui donner ni secret, ni droit d'écriture, et ne pas utiliser `pull_request_target` pour exécuter
   ses fichiers ;
 - ne pas la récupérer dans son dossier habituel, ni y ouvrir un assistant : ses scripts Git et ses règles
@@ -180,7 +180,7 @@ C'est une règle suivie, pas un verrou : GitHub ne distingue pas l'assistant du 
 | PR ouverte sans issue pour un gros changement | Discuter du besoin dans la PR avant de relire le détail. Ne pas la fermer pour ce seul motif. |
 | Deux personnes sur le même sujet | La première PR ouverte sert de base ; les deux se parlent avant de continuer. |
 | PR sans nouvelles | Le mainteneur demande des nouvelles. Après 30 jours sans réponse, quelqu'un peut reprendre dans une autre branche, en gardant les commits et le crédit de la première personne. |
-| Contrôle en échec sans rapport avec la PR | Le relancer une fois. S'il échoue encore, ouvrir une issue ; ne pas le contourner. |
+| Contrôle en échec sans rapport avec la PR | Le relancer une seule fois pour comprendre, puis ouvrir une issue et réparer. Un vert obtenu ainsi, sur le même commit, ne suffit pas pour fusionner ([DEC-046](OPS-001-controles-pr.md)). Une panne de GitHub, sans résultat, se relance. |
 | Désaccord sur un fait technique | Une source officielle ou un essai reproductible tranche. |
 | Désaccord sur un choix du projet | Le mainteneur décide et note la raison dans l'[audit](../00_PROJECT_AUDIT.md). |
 | Secret ou donnée personnelle publié par erreur | Suivre [Sécurité](../../SECURITY.md) : révoquer d'abord, puis retirer. Ne pas recopier la donnée. Dans une issue, modifier le texte ne suffit pas : l'ancienne version reste visible dans son historique. La supprimer aussi, ou supprimer l'issue. |
