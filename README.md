@@ -26,7 +26,7 @@ ni de déploiement Pages.
 | Comprendre le terminal simulé des huit leçons concernées | [Fichiers de l'exercice](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-001-systeme-fichiers.md) · [Commandes proposées et leurs limites](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-001-commandes.md) · [Invite, historique et aide](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-001-aide-historique.md) · [Vérification du résultat](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-001-verification.md) · [Recommencer](docs/02_FUNCTIONAL_SPECIFICATIONS/LAB-001-reinitialisation.md) |
 | Comprendre la page d'accueil et la reprise d'une leçon | [Tableau de bord](docs/02_FUNCTIONAL_SPECIFICATIONS/USER-001-tableau-de-bord.md) · [Sauvegarde sur l'appareil](docs/02_FUNCTIONAL_SPECIFICATIONS/USER-001-sauvegarde-locale.md) · [Export et import](docs/02_FUNCTIONAL_SPECIFICATIONS/USER-001-export-import.md) · [Réglages d'affichage](docs/02_FUNCTIONAL_SPECIFICATIONS/USER-001-preferences.md) |
 | Savoir ce qui rapporte des points | [Barème](docs/02_FUNCTIONAL_SPECIFICATIONS/GAME-001-bareme.md) · [Gagner ses points une seule fois](docs/02_FUNCTIONAL_SPECIFICATIONS/GAME-001-attribution.md) · [Badges](docs/02_FUNCTIONAL_SPECIFICATIONS/GAME-001-badges.md) |
-| Voir ce qui est prévu après le lancement | [Niveaux](docs/02_FUNCTIONAL_SPECIFICATIONS/GAME-002-niveaux.md) · [Défis](docs/02_FUNCTIONAL_SPECIFICATIONS/GAME-002-defis.md) · [Régularité](docs/02_FUNCTIONAL_SPECIFICATIONS/GAME-003-regularite.md) |
+| Voir ce qui est prévu après le lancement | [Niveaux](docs/02_FUNCTIONAL_SPECIFICATIONS/GAME-002-niveaux.md) · [Défis](docs/02_FUNCTIONAL_SPECIFICATIONS/GAME-002-defis.md) · [Régularité](docs/02_FUNCTIONAL_SPECIFICATIONS/GAME-003-regularite.md) · [Notes et favoris](docs/02_FUNCTIONAL_SPECIFICATIONS/USER-002-notes-favoris.md) · [Révisions](docs/02_FUNCTIONAL_SPECIFICATIONS/USER-002-historique-revisions.md) · [Progression détaillée](docs/02_FUNCTIONAL_SPECIFICATIONS/USER-002-progression-detaillee.md) |
 | Découvrir les projets guidés | [Projet 1 : découvrir un système Linux embarqué](docs/02_FUNCTIONAL_SPECIFICATIONS/PROJ-001-decouverte-systeme.md) · [Projet 2 : décrire le matériel d'un boîtier](docs/02_FUNCTIONAL_SPECIFICATIONS/PROJ-001-device-tree.md) · [Règles communes](docs/02_FUNCTIONAL_SPECIFICATIONS/PROJ-001-regles-communes.md) |
 | Chercher un cours ou comprendre un mot | [Règles de la recherche](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-003-recherche.md) · [Règles du glossaire](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-003-glossaire.md) · [Les 59 notions](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-003-notions.md) |
 | Trouver la documentation officielle, dans la bonne version | [Ressources et versions](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-ressources.md) |
@@ -52,7 +52,7 @@ ni de déploiement Pages.
 | Travailler sur le dépôt | [Contribution](CONTRIBUTING.md) · [Règles partagées](AGENTS.md) · [Sécurité](SECURITY.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
-**Prochaine tâche :** définir les notes, les révisions et la page de progression (`USER-002`).
+**Prochaine tâche :** définir les laboratoires avancés (`LAB-003`).
 Restent soumis à validation : le
 [catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`), le
 [format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md), les
