@@ -157,8 +157,9 @@ usage normal.
   un nouvel appui ne fait rien. À la fin, le focus va au résumé ou au message s'il est encore
   sur ce bouton ; sinon il ne bouge pas, et « Sauvegarde lue : résumé disponible » ou le refus
   est annoncé une fois.
-- **Résumé.** Affiché dans la page, sous le bouton, sans fenêtre, avec un titre de niveau 3
-  qui reçoit le focus. « Ajouter à ma progression » est lu avec « Deux progressions réunies ne
+- **Résumé.** Affiché dans la page, sous le bouton, sans fenêtre, avec un titre de niveau 3.
+  Le focus y va selon la règle de lecture longue ci-dessus. « Ajouter à ma progression »
+  est lu avec « Deux progressions réunies ne
   peuvent plus être séparées ». « Annuler » rend le focus au bouton d'import.
 - **Nouveau résumé** après un effacement ailleurs. Il remplace l'ancien. Le message
   d'effacement est placé juste avant son titre ; le focus va à ce titre et les deux sont lus

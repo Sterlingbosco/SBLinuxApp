@@ -34,19 +34,21 @@ ni de déploiement Pages.
 | Savoir quels cours seront utilisables sans réseau | [Préparation et disponibilité hors ligne](docs/02_FUNCTIONAL_SPECIFICATIONS/CORE-001-cache.md) |
 | Comprendre comment le site se mettra à jour | [Rechargement choisi et récupération après échec](docs/02_FUNCTIONAL_SPECIFICATIONS/CORE-001-mise-a-jour.md) |
 | Relire les déplacements sur ordinateur et téléphone | [Navigation et conservation du contexte](docs/02_FUNCTIONAL_SPECIFICATIONS/UI-001-navigation.md) |
+| Relire les commandes, panneaux et déplacements du focus | [Composants, clavier et lisibilité](docs/02_FUNCTIONAL_SPECIFICATIONS/UI-001-composants-focus.md) |
 | Retrouver la méthode et la vision d'origine | [Méthode](docs/recommandation.md) · [Recommandations complémentaires](docs/autres_recommandations.md) |
 | Travailler sur le dépôt | [Contribution](CONTRIBUTING.md) · [Règles partagées](AGENTS.md) · [Sécurité](SECURITY.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
-**Prochaine tâche :** relire les choix ouverts de cache, de mise à jour et de navigation
-(`CORE-001-F03/F04`, `UI-001-F01`), puis spécifier les composants et le focus (`UI-001-F02`).
+**Prochaine tâche :** relire les choix ouverts de cache, de mise à jour et d'interface
+(`CORE-001-F03/F04`, `UI-001-F01/F02`), puis spécifier les états vides et erreurs (`UI-001-F03`).
 Les adresses et l'installation sont acceptées sous DEC-030 et DEC-031, sans être développées.
 Restent soumis à validation : le
 [catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`), le
 [format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md), le
 [cycle de cache](docs/02_FUNCTIONAL_SPECIFICATIONS/CORE-001-cache.md) (`CORE-001-F03`) et la
 [mise à jour](docs/02_FUNCTIONAL_SPECIFICATIONS/CORE-001-mise-a-jour.md) (`CORE-001-F04`), la
-[navigation](docs/02_FUNCTIONAL_SPECIFICATIONS/UI-001-navigation.md) (`UI-001-F01`), ainsi que le
+[navigation](docs/02_FUNCTIONAL_SPECIFICATIONS/UI-001-navigation.md) (`UI-001-F01`) et les
+[composants et focus](docs/02_FUNCTIONAL_SPECIFICATIONS/UI-001-composants-focus.md) (`UI-001-F02`), ainsi que le
 choix du domaine avant la mise en ligne. Les définitions du
 [glossaire](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-003-glossaire.md) attendent une relecture par une
 personne qui connaît Linux et, pour certaines, une source. Une personne doit aussi ouvrir les adresses

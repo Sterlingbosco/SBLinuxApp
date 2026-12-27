@@ -109,7 +109,7 @@ ne ferme pas un exercice et ne modifie pas « Reprendre ».
 - Lors d'un changement de largeur, conserver le focus si son élément reste visible.
   Si un lien focalisé passe dans le menu, le garder visible en ouvrant celui-ci. Si le
   bouton « Menu » disparaît, placer le focus sur « Accueil » de la navigation encore visible.
-- Pendant une confirmation existante, les accès de fond ne sont pas utilisables ;
+- Pendant une confirmation modale existante, les accès de fond ne sont pas utilisables ;
   leurs règles ne remplacent pas celles de cette confirmation.
 
 ## Se repérer dans un parcours
@@ -139,7 +139,8 @@ vers un quiz jamais lu à tous les boutons « Commencer ».
 « Quitter cette page remet le quiz ou l'exercice au début. Les réussites déjà enregistrées
 restent. » Même règle pour une étape. Le fichier d'export ne sauvegarde pas le travail en cours.
 Pas de confirmation supplémentaire à chaque lien ordinaire : les confirmations de correction,
-réinitialisation, import ou mise à jour gardent leurs périmètres propres.
+réinitialisation ou mise à jour gardent leurs périmètres propres. L'accord d'import reste
+dans la page, sans fenêtre modale (USER-001-F03).
 
 ## Onglets et « Reprendre » : garder les différences utiles
 
