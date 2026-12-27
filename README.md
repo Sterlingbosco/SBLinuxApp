@@ -48,9 +48,8 @@ ni de déploiement Pages.
 
 **Prochaine tâche :** préciser le guide de contribution (`OSS-001-F03`).
 Restent soumis à validation : le
-[catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`), le
-[format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md) et le
-[chemin d'une modification](docs/02_FUNCTIONAL_SPECIFICATIONS/OSS-001-issues-pr-revue.md) (`OSS-001-F02`).
+[catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`) et le
+[format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md).
 Avant la mise en ligne : choisir le domaine et contacter la Linux Foundation au sujet de [« Linux » dans le nom](docs/02_FUNCTIONAL_SPECIFICATIONS/OSS-001-licence-attribution.md).
 Les définitions du
 [glossaire](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-003-glossaire.md) attendent une relecture par une
