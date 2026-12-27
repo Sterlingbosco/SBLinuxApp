@@ -1,34 +1,36 @@
 #!/bin/sh
 set -eu
+LC_ALL=C
+export LC_ALL
 
 # CI checks the stored identities; the local hook checks the pending commit.
 if [ "${1:-}" = "--commit" ]; then
     where="commit $2"
     identities=$(git show -s --no-show-signature --format='%an <%ae>%n%cn <%ce>' "$2")
     message=$(git show -s --no-show-signature --format=%B "$2")
-    trailers=$(printf '%s\n' "$message" | git interpret-trailers --parse)
+    trailers=$(printf '%s\n' "$message" | git interpret-trailers --no-divider --parse)
 else
     where="ce commit"
     author=$(git var GIT_AUTHOR_IDENT)
     committer=$(git var GIT_COMMITTER_IDENT)
     identities=$(printf '%s\n%s\n' "$author" "$committer" | sed 's/>[^>]*$/>/')
-    trailers=$(git interpret-trailers --parse "$1")
+    trailers=$(git interpret-trailers --no-divider --parse "$1")
 fi
 
 coauthors=$(printf '%s\n' "$trailers" | awk 'tolower($0) ~ /^co-authored-by:/ {sub(/^[^:]+:[[:space:]]*/, ""); print}')
 people=$(printf '%s\n%s\n' "$identities" "$coauthors")
 agent='(devin(-ai(-integration)?)?|claude(-code)?)(\[bot\])?'
-name="($agent|devin ai|claude code|claude (opus|sonnet|haiku|fable)( [^<]*)?)"
+name="($agent|devin ai|claude ai|claude code|claude (opus|sonnet|haiku|fable)( [^<]*)?)"
 email="(noreply@anthropic\\.com|(devin|noreply)@(devin\\.ai|cognition\\.ai)|([0-9]+\\+)?$agent@users\\.noreply\\.github\\.com)"
 
 # A person may be called just Claude or Devin (DEC-046): full address, not an assistant vendor's.
 vendor='@([^<>@]+\.)?(anthropic\.com|devin\.ai|cognition\.ai)>'
 first=$(printf '%s\n' "$people" | grep -E '^(Claude|Devin) <[^<>@[:space:]]+@[^<>@[:space:]]+\.[^<>@[:space:]]+>[[:space:]]*$' \
     | grep -Eiv "$vendor" || true)
-others=$(printf '%s\n' "$people" | awk -v first="$first" 'BEGIN {n = split(first, a, "\n"); for (i = 1; i <= n; i++) ok[a[i]] = 1} !($0 in ok)')
+others=$(printf '%s\n' "$people" | grep -vxF -e "$first" || true)
 
 if printf '%s\n' "$people" | grep -Eiq "<$email>" ||
-    printf '%s\n' "$others" | grep -Eiq "^$name[[:space:]]*(<|\$)"; then
+    printf '%s\n' "$others" | grep -Eiq "^[\"']?$name[\"']?[[:space:]]*(<|\$)"; then
     echo "Attribution refusee : utiliser une identite Git humaine, sans co-auteur assistant." >&2
     exit 1
 fi

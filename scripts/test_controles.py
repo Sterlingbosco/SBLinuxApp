@@ -1,4 +1,4 @@
-"""Exemples justes et faux des contrôles de PR (TEST-OPS-001-01, 02, 04, 12, 14 et 16)."""
+"""Exemples justes et faux des contrôles de PR (TEST-OPS-001-01, 02, 04 et 12 ; 03 et 16 en partie)."""
 
 import os
 import shutil
@@ -71,6 +71,14 @@ class Documents(Repository):
         }, ("README.md, ligne 1", "n'existe pas"), ("ligne 2", "docs/b.md"), ("ligne 3", "#absente"),
             ("ligne 4", "sort du dépôt"), ("ligne 5", "git add"), untracked=["neuf.md"])
 
+    def test_links_never_reach_the_disk(self):
+        links = ("/\\\\serveur\\x", "%5C%5Cserveur%5Cx", "/C:/x", "..\\..\\x", "a%00b")
+        self.refused({"a.md": "".join(f"[x]({link})\n" for link in links)}, *[("sort du dépôt",)] * len(links))
+
+    def test_refuses_unreadable_documents(self):
+        self.refused({"a.md": "# A\n", "b.md": "](" * documents.MAX_LINE + "\n", "c.md": b"# C\0\n"},
+                     ("b.md", "caractères"), ("c.md", "illisible"))
+
     def test_refuses_wrong_identifiers(self):
         self.refused({
             FICHE: "| T01 | TEST-AAA-001-01 | x |\n| T02 | TEST-AAA-001-01 | x |\n\nVoir DEC-999.\n",
@@ -125,6 +133,7 @@ class Attribution(Repository):
     def test_people(self):
         cases = [(name, "personne@exemple.fr") for name in ("Lina Martin", "Claude Martin", "Devin Durand", "Claude", "Devin")]
         cases.append(("Lina", "lina@exemple.fr", "docs: x\n\nCo-authored-by: Claude <c@exemple.fr>\n"))
+        cases.append(("Claude", "c@exemple.fr", "docs: x\n", ("Claude", "c@exemple.fr")))
         for case, (local, stored, shown) in self.results(cases):
             with self.subTest(case=case):
                 self.assertEqual((local, stored), (0, 0), shown)
@@ -134,12 +143,13 @@ class Attribution(Repository):
     def test_assistants(self):
         cases = [(name, "x@exemple.fr") for name in
                  ("Claude Code", "Claude Opus", "Claude Opus 5", "Devin AI", "claude[bot]",
-                  "devin-ai-integration[bot]", "claude-code", "claude")]
+                  "devin-ai-integration[bot]", "claude-code", "claude", "Claude AI", '"Claude Code"')]
         cases += [("Lina", "noreply@anthropic.com"), ("Claude", "noreply@anthropic.com"),
                   ("Claude", "claude@anthropic.com"), ("Devin", "bot@cognition.ai"), ("Claude", "sans-adresse"),
                   ("Lina", "12+claude[bot]@users.noreply.github.com")]
         cases += [("Lina", "lina@exemple.fr", f"docs: x\n\nCo-Authored-By: {author}\n") for author in
                   ("Claude <noreply@anthropic.com>", "Claude Code <x@exemple.fr>", "Claude <>", "Claude")]
+        cases.append(("Lina", "lina@exemple.fr", "docs: x\n\n---\n\nCo-authored-by: Claude Code <x@exemple.fr>\n"))
         cases.append(("Lina", "lina@exemple.fr", "docs: x\n", ("Claude Code", "x@exemple.fr")))
         for case, (local, stored, shown) in self.results(cases):
             with self.subTest(case=case):

@@ -102,7 +102,7 @@ le contrôle. Ne pas lancer cette commande dans la PR d'une autre personne avant
 - **Après la fusion, les contrôles repassent sur `main`.** S'ils échouent, on répare avant toute autre fusion
   et rien n'est mis en ligne. C'est une règle à suivre, accord permanent compris :
   GitHub ne bloque pas les autres PR pour cela.
-- **Pas de double travail.** Aujourd'hui, une branche du dépôt lance chaque contrôle deux fois : à l'envoi et
+- **Pas de double travail.** Avant DEC-046, une branche du dépôt lançait chaque contrôle deux fois : à l'envoi et
   dans la PR. **Règle (DEC-046) :** dans la PR, puis sur `main` seulement. Une branche sans PR n'est
   alors plus contrôlée : lancer la commande chez soi ou ouvrir une PR en brouillon.
 - **Une durée limitée,** cinq minutes pendant la conception. Un nouvel envoi arrête le contrôle devenu inutile
@@ -187,7 +187,8 @@ Dans l'autre ordre, toutes les PR attendraient un contrôle qui n'existe pas.
 ## Traçabilité et recette future
 
 `OPS-001` → `OPS-001-F01` → `OPS-001-US01` (T01) et `OPS-001-US02` (T02, T03). Critère de la WBS : gouvernance
-dès le démarrage. **Aucun de ces essais n'est encore exécuté.** Les tests 06 à 11 et 13
+dès le démarrage. **Exemples automatiques :** tests 01, 02, 04 et 12, et une
+partie des 03 et 16, dans `scripts/test_controles.py`. **Les autres ne sont pas exécutés.** Les tests 06 à 11 et 13
 se font dans un dépôt d'essai avec les mêmes réglages.
 
 | Tâche | Test futur | État initial → action → résultat attendu |
@@ -259,6 +260,7 @@ Aucun point bloquant ; contre-relecture favorable des cinq, dernières précisio
   version acceptées ; PR de livraison et étiquette hors de l'accord permanent (DEC-045).
 - **Reports faits dans les fiches (DEC-046) :** autorisation et règle de relance dans `OSS-001-F02` ; prénom dans `OSS-001-F03` et son
   TEST-OSS-001-29.
+- **`scripts/agents.py` :** il s'arrête à la première ligne fausse du catalogue ; montrer toutes les erreurs.
 - **`OPS-001-F02` :** fabrication et mise en ligne, seulement pour un commit de `main` dont les contrôles sont
   verts ; attend DEC-003.
 - **`OPS-001-F03` :** règles de publication des leçons, glossaire, projets, adresses, licences, secrets et

@@ -4,7 +4,6 @@ Les fichiers lus sont des données : rien n'est exécuté ni modifié, aucune ad
 n'est ouverte. Python 3 et Git suffisent.
 """
 
-import os
 import posixpath
 import re
 import subprocess
@@ -20,6 +19,7 @@ SPECS = "docs/02_FUNCTIONAL_SPECIFICATIONS/"
 AUDIT = "docs/00_PROJECT_AUDIT.md"
 SOURCES = {"docs/Cahier_de_charge.md", "docs/recommandation.md", "docs/autres_recommandations.md"}
 MAX_BYTES = 1_000_000
+MAX_LINE = 5_000  # au-delà, un texte piégé rendrait les recherches très lentes
 
 TEST_ID = r"TEST-[A-Z0-9]+-\d{3}-\d{2,}"
 DECISION_ID = r"DEC-\d{3}"
@@ -57,21 +57,23 @@ def without_code_blocks(text):
     return lines
 
 
+def listed(root, *options):
+    """Lister des fichiers avec Git."""
+    output = subprocess.run(["git", "ls-files", "-z", *options], cwd=root, check=True, capture_output=True).stdout
+    return [entry for entry in output.decode("utf-8", "surrogateescape").split("\0") if entry]
+
+
 def tracked(root):
     """Lister les fichiers suivis par Git, avec leur type."""
-    output = subprocess.run(["git", "ls-files", "-s", "-z"], cwd=root, check=True, capture_output=True).stdout
-    files = {}
-    for entry in output.decode("utf-8", "surrogateescape").split("\0"):
-        if entry:
-            meta, path = entry.split("\t", 1)
-            files[path] = meta.split()[0]
-    return files
+    entries = (entry.split("\t", 1) for entry in listed(root, "-s"))
+    return {path: meta.split()[0] for meta, path in entries}
 
 
 def check(root):
     """Renvoyer la liste des erreurs et le nombre d'éléments lus."""
     root, errors = Path(root).resolve(), []
     files = tracked(root)
+    untracked = set(listed(root, "--others", "--exclude-standard"))
     known, folders = set(files), {""}
     for path in files:
         while path := posixpath.dirname(path):
@@ -94,6 +96,8 @@ def check(root):
         with full.open("rb") as stream:
             data = stream.read(MAX_BYTES + 1)
         if b"\0" in data[:8192]:
+            if path.lower().endswith(".md"):
+                error(path, 0, "document illisible. Enregistrez-le en UTF-8.")
             continue
         if len(data) > MAX_BYTES:
             error(path, 0, "texte de plus de 1 Mo, non lu. Découpez-le.")
@@ -103,12 +107,16 @@ def check(root):
         except UnicodeDecodeError:
             error(path, 0, "texte illisible. Enregistrez-le en UTF-8.")
             continue
+        markdown = path.lower().endswith(".md")
+        if markdown and any(len(line) > MAX_LINE for line in text.splitlines()):
+            error(path, 0, f"une ligne dépasse {MAX_LINE} caractères, document non vérifié. Coupez-la.")
+            continue
         for number, line in enumerate(text.splitlines(), 1):
             if line != line.rstrip() and path not in SOURCES:
                 error(path, number, "espace en trop en fin de ligne. Supprimez-le.")
             if re.match(r"(<{7}|>{7})( |$)", line):
                 error(path, number, "marque de conflit Git. Gardez la bonne version et supprimez les marques.")
-        if path.lower().endswith(".md"):
+        if markdown:
             documents[path] = without_code_blocks(text)
 
     anchors, defined, cited, links = {}, defaultdict(list), defaultdict(list), []
@@ -145,12 +153,13 @@ def check(root):
         base = "" if target.startswith("/") else posixpath.dirname(path)
         goal = posixpath.normpath(posixpath.join(base, target.lstrip("/"))) if target else path
         goal = "" if goal == "." else goal
-        if goal == ".." or goal.startswith("../"):
+        # Un lien n'est jamais cherché sur le disque : sous Windows, « \\serveur » ouvrirait une adresse réseau.
+        if goal == ".." or goal.startswith("../") or re.search(r"[\\:\0]", goal):
             error(path, number, f"le lien « {safe(link)} » sort du dépôt. Visez un fichier du projet.")
         elif goal not in known and goal not in folders:
             if goal.lower() in lowered:
                 error(path, number, f"« {safe(link)} » : majuscules différentes. Écrivez « {safe(lowered[goal.lower()])} ».")
-            elif os.path.lexists(root / goal):
+            elif goal in untracked or any(name.startswith(goal + "/") for name in untracked):
                 error(path, number, f"« {safe(link)} » n'est pas encore suivi par Git. Lancez « git add » sur ce fichier.")
             else:
                 error(path, number, f"« {safe(link)} » n'existe pas. Vérifiez le nom ou le dossier.")
