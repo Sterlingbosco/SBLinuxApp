@@ -72,11 +72,13 @@ l'auteur a lue, et non la dernière parue.
   organisme, titre, version, lien, licence et modifications. L'élément garde sa licence et ne passe
   pas sous MIT (DEC-004).
 - **Licence absente, inconnue ou incompatible : ne pas reprendre.** Mettre un lien, ou demander
-  l'accord écrit de l'ayant droit. Le cas de la courte citation est renvoyé à `OSS-001-F01`.
+  l'accord écrit de l'ayant droit. Une courte citation suit les
+  règles de [OSS-001-F01](OSS-001-licence-attribution.md) (DEC-042).
 - **Leçons 21 et 31.** Elles montrent une option Kconfig, une ligne Kbuild et un *binding*. Comme dans le
   [projet 2](PROJ-001-device-tree.md), ces textes sont écrits pour le cours, pas copiés du noyau.
 - **Messages d'un outil.** Le projet 2 montre deux messages de `dtc`, obtenus par l'auteur, avec le
-  nom et la version de l'outil. Leur statut est à confirmer dans `OSS-001-F01`.
+  nom et la version de l'outil. C'est accepté, aux conditions de
+  [OSS-001-F01](OSS-001-licence-attribution.md) (DEC-042).
 
 ## Choisir et changer de version
 
@@ -304,7 +306,7 @@ humaine.
   prévient qu'une personne, celle qui a créé, modifié en dernier ou réactivé la
   [planification](https://docs.github.com/en/actions/concepts/workflows-and-actions/notifications-for-workflow-runs) :
   ce doit être le mainteneur désigné.
-- **`OSS-001-F01` :** modèle de crédit d'un élément repris, licences acceptées, courte citation,
+- **`OSS-001-F01`,** traité (DEC-042) : modèle de crédit d'un élément repris, licences acceptées, courte citation,
   messages affichés par un outil, mentions de marques, dont l'usage de « Linux » dans le nom du projet.
 - **`UI-001` :** aspect d'un lien externe ; accès à « Ressources ».
 - **Architecture (DEC-003) :** aucun contenu externe chargé ; adresse d'origine non transmise.

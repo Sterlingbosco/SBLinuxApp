@@ -1,6 +1,6 @@
 # OSS-001-F01 — Savoir ce que l'on peut publier, et le créditer
 
-**Proposition à relire, non développée.**
+**Règles acceptées, non développées.**
 [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier §§17 et 18](../Cahier_de_charge.md) ·
 [Licence du projet](../../LICENSE) · [Ressources et versions](EDU-001-ressources.md) ·
 [Illustrations](UI-001-illustrations-mouvement.md).
@@ -187,9 +187,10 @@ pose trois questions ; il en faut une si les trois réponses sont « oui ».
 | Désigne-t-il un produit ou un service lié au logiciel ? | Probablement oui : la définition comprend les services qui documentent des systèmes informatiques ou en facilitent l'usage. |
 
 **Conclusion provisoire :** une sous-licence semble nécessaire. Seule la Linux Foundation peut le
-confirmer, et seul le mainteneur peut faire la demande, car il s'engage en son nom. Trois possibilités :
+confirmer, et seul le mainteneur peut faire la demande, car il s'engage en son nom. Trois possibilités,
+dont la première est retenue (DEC-042) :
 
-1. poser la question ou demander la sous-licence avant la mise en ligne (**recommandé**) ;
+1. poser la question ou demander la sous-licence avant la mise en ligne ;
 2. choisir un nom sans « Linux » ;
 3. accepter le risque, par une décision notée, de devoir changer de nom et d'adresse après le lancement.
 
@@ -242,7 +243,7 @@ la WBS : les sources externes restent créditées. **Aucun de ces cas n'est enco
 | OSS-001-T05 : retirer un élément contesté | TEST-OSS-001-10 | Leçon déjà réussie contenant l'élément → le retirer et publier → élément et crédit absents de la nouvelle version ; ancienne copie hors ligne retirée au nettoyage de CORE-001-F04 ; réussite et points inchangés. |
 | OSS-001-T06 : régler le nom et les marques | TEST-OSS-001-11 | Avant la mise en ligne → réponse de la Linux Foundation, sous-licence, nouveau nom ou risque accepté, noté par le mainteneur. Sans décision notée → pas de mise en ligne. |
 
-## Décisions et hypothèses
+## Décisions
 
 **Déjà fixé :** licence MIT, sans seconde licence pour les contenus originaux (DEC-004) ; outils jamais
 auteurs (DEC-005) ; renvoyer plutôt que reprendre et crédit à côté de l'élément (EDU-001-F03,
@@ -250,9 +251,9 @@ accepté par DEC-029).
 
 **Hypothèse :** très peu d'éléments repris au lancement ; les cours et schémas sont originaux.
 
-**À arbitrer :**
+**Accepté ensuite (DEC-042) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Trois réponses selon la licence : oui, demander, non | Un contributeur décide vite, sans être juriste. | Examiner chaque élément au cas par cas. |
 | CC BY-SA et GPL sur accord du mainteneur ; NC et ND refusées sans accord écrit de l'auteur | Le lecteur peut réutiliser le site sans piège caché. | Tout accepter si le crédit est affiché. |
@@ -277,19 +278,18 @@ Profils consultés en lecture seule sur le texte complet : `ela-licences`, `ela-
 Contre-relecture par `ela-licences`, `ela-gouvernance` et `ela-exigences` : conforme sur le fond ; les
 dernières contradictions de texte signalées sont corrigées.
 
-Ces avis ne valent ni validation humaine, ni avis juridique.
+Le mainteneur a ensuite accepté les choix ci-dessus (DEC-042). Ces avis ne valent ni validation humaine, ni avis juridique.
 
 ## Passation
 
-- **Mainteneur :** choisir entre contacter la Linux Foundation, prendre un autre nom ou accepter le
-  risque, et noter la décision.
+- **Mainteneur :** contacter la Linux Foundation avant la mise en ligne, puis noter sa réponse. Un autre
+  nom ou un risque accepté reste possible selon cette réponse.
 - **`OSS-001-F02` :** ligne « création originale ou élément déclaré » dans le modèle de PR ; où noter un
   accord ; par où signaler un élément contesté.
 - **`OSS-001-F03` :** résumé de ces règles et de l'exemple dans le guide de contribution ; décider si la
   mention de copyright du projet cite aussi les autres contributeurs.
 - **`OSS-001-F04` :** signaler retraits d'éléments et changements de licence dans les notes de
   livraison.
-- **`EDU-001-F03` :** une fois ces règles acceptées, y remplacer les deux renvois à ce lot.
 - **`OPS-001-F03` :** contrôles automatiques et inventaire des bibliothèques.
 - **`UI-001` / `CORE-001` :** adresse, lien de bas de page et présence hors ligne de « Crédits et
   licences ».
