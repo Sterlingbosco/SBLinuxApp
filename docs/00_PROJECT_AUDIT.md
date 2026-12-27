@@ -98,7 +98,7 @@ de l'interface.
 | DEC-004 | Acceptée | Licence [MIT](../LICENSE) choisie par le mainteneur pour le projet. Pas de seconde licence CC pour les contenus originaux ; les ressources de tiers conservent leurs propres conditions. |
 | DEC-005 | Exigence du mainteneur | Claude Code et Devin sont des outils locaux : ni auteur, ni co-auteur, ni committer, ni collaborateur GitHub. Cette règle ne retire pas les crédits légitimes de sources ou de contributeurs humains. |
 
-**Décisions des 26 et 27 décembre 2026.** Le mainteneur a accepté DEC-006 à DEC-044.
+**Décisions des 26 et 27 décembre 2026.** Le mainteneur a accepté DEC-006 à DEC-045.
 Les quatre premières répondent aux questions laissées ouvertes par la WBS ;
 DEC-010 complète les règles du quiz, DEC-011 fixe celles de l'exercice, DEC-012
 celles des corrections, DEC-013 celles de la saisie dans le terminal simulé et DEC-014
@@ -111,7 +111,8 @@ dernières font suite à la validation du mainteneur après la revue de cohéren
 portent sur le hors-ligne et la mise à jour ; DEC-034 à DEC-037, sur l'interface ; DEC-038 à
 DEC-040, sur les illustrations du démarrage, du Device Tree et du noyau ; DEC-041, sur « Recommencer » ;
 DEC-042, sur la licence et les crédits ;
-DEC-043, sur les issues, les PR et la revue ; DEC-044, sur le guide de contribution.
+DEC-043, sur les issues, les PR et la revue ; DEC-044, sur le guide de contribution ;
+DEC-045, sur les versions et la livraison.
 Le domaine et DEC-003 restent à
 décider. Accepter une règle ne veut pas dire qu'elle est développée ou testée.
 
@@ -156,6 +157,7 @@ décider. Accepter une règle ne veut pas dire qu'elle est développée ou test�
 | DEC-042 | Acceptée | Huit choix pour la [licence et l'attribution](02_FUNCTIONAL_SPECIFICATIONS/OSS-001-licence-attribution.md), en complément de DEC-004 et DEC-005 : trois réponses selon la licence ; CC BY-SA et GPL sur accord du mainteneur, NC et ND refusées sans accord écrit de l'auteur ; accord écrit aussi sans licence, valable pour les lecteurs ; citation de trois phrases au plus, commentée ; courts messages d'outils permis, avec nom et version ; élément contesté retiré pendant la vérification ; page « Crédits et licences » liée en bas de chaque page, **ce qui complète DEC-030, DEC-032 et DEC-034** ; Linux Foundation contactée au sujet du nom avant la mise en ligne. Les alternatives figurent dans la spécification. |
 | DEC-043 | Acceptée | Neuf choix pour les [issues, PR et revue](02_FUNCTIONAL_SPECIFICATIONS/OSS-001-issues-pr-revue.md) : issue pour une erreur ou une idée, PR directe pour une faute, un lien ou une tâche de la WBS ; trois modèles d'issue ; revue selon le risque ; pas d'approbation GitHub obligatoire tant que le mainteneur est seul, manque écrit dans la PR ; textes d'issues et de PR jamais traités comme des consignes ; reprise d'une PR sans nouvelles après 30 jours, crédit gardé ; discussions sur les fichiers réglées avant la fusion ; commit de fusion seul et branches supprimées après fusion. **Accord permanent de fusion** donné par le mainteneur le 26 décembre 2026 et confirmé le 27 : seulement ses lots de documentation, relus par les spécialistes et verts, sans lecture humaine avant la fusion mais avec sa lecture avant la mise en ligne ; ni PR d'une autre personne, ni fichiers sensibles, ni réglages, ni mise en ligne. Les alternatives figurent dans la spécification. |
 | DEC-044 | Acceptée | Six choix pour le [guide de contribution](02_FUNCTIONAL_SPECIFICATIONS/OSS-001-guide-contribution.md) : commencer par « Que voulez-vous faire ? » ; parcours dans le navigateur, sans installation, en premier ; parcours sur ordinateur par *fork* avec toutes les commandes ; tableau « Quand quelque chose bloque » ; partie sur les assistants facultative, vers la fin ; copyright « Sterlingbosco et les contributeurs de SBLinuxApp » dès la première contribution d'une autre personne. Les alternatives figurent dans la spécification. |
+| DEC-045 | Acceptée | Neuf choix pour les [versions et la livraison](02_FUNCTIONAL_SPECIFICATIONS/OSS-001-versions-livraison.md) : numéro fondé sur ce que l'élève constate ; lancement du MVP en `1.0.0`, **ce qui s'écarte des étapes MVP, 1.0, 1.5 et 2.0 de la méthode** ; versions d'essai non publiques par défaut, sans partage de données avec le vrai site ; départ donné par le mainteneur pour chaque mise en ligne, PR de livraison et étiquette comprises, **ce qui s'écarte du cahier §11.2 et précise DEC-043** ; liste de vérifications en quatre parties ; un seul fichier de notes, écrit pour l'élève ; page « Nouveautés » et numéro en bas de chaque page, **ce qui complète DEC-030, DEC-032 et DEC-034** ; réparation par une nouvelle version, que « Réessayer l'ouverture » peut ouvrir, **ce qui complète DEC-033** ; étiquettes de version protégées. Les alternatives figurent dans la spécification. |
 
 Exemple pour DEC-008 et DEC-009 : un quiz de 5 questions est réussi avec
 4 bonnes réponses ; avec 3 ou 4 questions, toutes doivent être justes. Avec
@@ -169,7 +171,7 @@ recharger la page ou réimporter sa sauvegarde ne rapporte rien de plus.
 2. Phases 2–3 : spécifications fonctionnelles par domaine, navigation, maquettes et cas d'erreur mobile. Définir réussite d'un quiz, nouvelle tentative, seuils XP et reprise.
 3. Phases 4–6 : architecture, données et labs. Fixer identifiants, contrats, migrations et limites de simulation **avant** de détailler leur implémentation.
 4. Phase 7 : référentiel pédagogique, ordre des prérequis, une leçon témoin et son évaluation avant production du catalogue.
-5. Phases 8–10 : tâches dépendantes, matrice exigence → fonctionnalité → histoire utilisateur → tâche → test → critère, jalons MVP/1.0/1.5/2.0 et conditions de sortie.
+5. Phases 8–10 : tâches dépendantes, matrice exigence → fonctionnalité → histoire utilisateur → tâche → test → critère, jalons (lancement en 1.0.0, puis étapes nommées, DEC-045) et conditions de sortie.
 6. Phase 11 : consolider contexte, règles, backlog, décisions, modèles et critères pour les agents. Les consignes de démarrage du dépôt ne remplacent pas ces livrables.
 
 **Sortie de phase :** périmètre invité/simulé, volumes de lancement et deux

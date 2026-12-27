@@ -1,6 +1,6 @@
 # OSS-001-F04 — Publier une version et dire ce qui change
 
-**Proposition à relire, non développée.**
+**Règles acceptées, non développées.**
 [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier §§11 et 13 à 18](../Cahier_de_charge.md) ·
 [Issues, PR et revue](OSS-001-issues-pr-revue.md) · [Mise à jour du site](CORE-001-mise-a-jour.md) ·
 [Licence et crédits](OSS-001-licence-attribution.md).
@@ -83,7 +83,7 @@ des pages, ses acquis, la possibilité de relire ses fichiers d'export et les na
 - **Passage à `1.0.0` :** liste du lancement remplie et aucun défaut bloquant sur le dernier essai.
 
 La [méthode du projet](../recommandation.md) nomme quatre étapes, MVP, 1.0, 1.5 et 2.0, sans dire ce
-qu'elles contiennent. **Écart proposé :** réunir MVP et 1.0. Dès le lancement, des élèves comptent sur leurs
+qu'elles contiennent. **Écart accepté (DEC-045) :** réunir MVP et 1.0. Dès le lancement, des élèves comptent sur leurs
 acquis ; un numéro en `0.` leur dirait que tout peut changer. On y perd une période publique de mise au
 point : les essais doivent la remplacer. 1.5 et 2.0 ne sont plus des numéros réservés : ces étapes gardent un
 nom, par exemple « laboratoires », et reçoivent le numéro que leurs changements demandent.
@@ -243,7 +243,7 @@ formats déjà écrits, comme le prévoit CORE-001-F04.
 | OSS-001-T16 | TEST-OSS-001-45 | Une condition publique manquante, par exemple aucune décision sur le nom → ni essai public ni 1.0.0. Une condition de lancement manquante → pas de 1.0.0. |
 | OSS-001-T16 | TEST-OSS-001-46 | Navigateur resté en 1.0.0, version 1.4.0 en ligne → ouvrir 1.4.0 et importer un export de chaque format publié → acquis conservés sans passer par les versions intermédiaires. |
 
-## Décisions et hypothèses
+## Décisions
 
 **Déjà fixé :** versionnement sémantique et livraisons documentées (cahier §11.1) ; acquis gardés (DEC-015,
 DEC-018) et anciens exports lisibles (USER-001-F03) ; adresses durables (DEC-030) ; mise à jour choisie par
@@ -252,9 +252,9 @@ l'élève (DEC-033) ; nom réglé avant la mise en ligne (DEC-042) ; retraits et
 
 **Hypothèses :** un seul site en ligne ; publications peu fréquentes, décidées par une seule personne.
 
-**À arbitrer :**
+**Accepté ensuite (DEC-045) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Numéro fondé sur ce que l'élève constate : adresses, acquis, exports | Le site n'a pas d'interface pour programmeurs ; c'est la vraie promesse. | Numéro par date, comme 2027.03. |
 | Lancement du MVP en `1.0.0` ; 1.5 et 2.0 ne sont plus des numéros réservés, **écart avec les étapes de la méthode, reprises par l'audit** | Dès le lancement, des acquis doivent durer. | MVP en `0.x`, puis 1.0 plus tard. |
@@ -297,7 +297,7 @@ l'élève (DEC-033) ; nom réglé avant la mise en ligne (DEC-042) ; retraits et
   version ; « Réessayer l'ouverture » et réparation publiée.
 - **`UI-001` :** bas de page commun avec « Crédits et licences » et « Installer le site » ; nouvel onglet
   depuis une leçon ou une étape, aussi pour « Crédits et licences ».
-- **Après accord :** reporter les limites de l'accord permanent dans `OSS-001-F02` et la réparation dans
+- **Reports faits (DEC-045) :** limites de l'accord permanent dans `OSS-001-F02`, réparation dans
   `CORE-001-F04`.
 - **`USER-001` :** jeu d'acquis et d'exports de chaque format publié, gardé pour les essais.
 - **Phase documentaire 10 :** contenu et noms des étapes après le lancement.

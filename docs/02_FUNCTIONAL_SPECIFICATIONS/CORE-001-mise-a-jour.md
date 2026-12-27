@@ -168,6 +168,11 @@ Un réessai porte sur cette ouverture, pas sur la suppression du cache ou de la 
 Un échec de conversion n'est pas présenté comme un échec d'installation à résoudre en
 désinstallant l'application.
 
+**Réparation publiée (DEC-045).** Avec du réseau, « Réessayer l'ouverture » ouvre la version réparée si elle
+est en ligne, sans attendre une préparation ni effacer les acquis ou les cours gardés. Ces cours sont préparés
+ensuite dans la version réparée. Essai : `TEST-OSS-001-43`, dans la fiche
+[versions et livraison](OSS-001-versions-livraison.md).
+
 **Pas de retour automatique à une ancienne version après activation.** Un autre onglet
 a peut-être déjà converti les données ; remettre l'ancien code ou une ancienne copie des
 acquis pourrait les rendre illisibles ou perdre des réussites. Le repli avant activation
