@@ -21,6 +21,10 @@ Une leçon publiée doit satisfaire les quatre groupes suivants :
 | Essayer | État initial, consigne, nature de la manipulation (documentaire, simulée ou réelle), production attendue, indice, exercice et quiz avec corrections explicatives. | L'apprenant peut tenter une réponse avant de lire le corrigé. Une sortie illustrative n'est jamais présentée comme une mesure. |
 | Conclure | Résumé, sources primaires [identifiées avec leur version](EDU-001-ressources.md) et accès à la suite. | Proposer la prochaine leçon publiée du parcours ; si c'est la dernière, proposer le retour au plan. Aucun lien vers un brouillon. |
 
+**Ordre affiché (DEC-057) :** cours, exercice, quiz, puis résumé, sources et suite. C'est un écart au cahier
+§5.3, qui place le résumé avant le quiz. Le résumé ne contient donc aucune notion nouvelle. L'accord sur cet
+ordre ne vaut pas accord sur le reste de cette fiche.
+
 ## Scénario et limites
 
 1. Depuis un parcours ou un lien direct, le lecteur ouvre une **leçon publiée**. Le titre, les objectifs et les prérequis précèdent la manipulation. Aucun compte ni matériel implicite n'est demandé.

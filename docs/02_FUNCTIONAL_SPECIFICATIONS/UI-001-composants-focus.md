@@ -178,6 +178,10 @@ y compris avec le clavier virtuel. Le texte réduit les colonnes avant de rédui
 Focus et retour au passage respectent les animations réduites de USER-001, sans défilement
 progressif imposé.
 
+**Place des barres (DEC-057).** La barre du bas se range en fin de page si la place manque, si le
+clavier virtuel est ouvert ou si « Menu » est ouvert. Ni elle ni l'en-tête ne cachent l'élément qui
+reçoit le focus ou le titre du passage demandé. Détails : [maquettes](../03_UX_UI/maquettes.md).
+
 ## Recette future
 
 `UI-001` → `UI-001-F02` → `UI-001-US02`. Critère WBS : finir un quiz à 360 px et au clavier,

@@ -55,7 +55,8 @@ Un lien vers une page est un lien ordinaire, utilisable par les commandes du nav
 « Affichage » et « Menu » sont des commandes d'ouverture, pas de fausses adresses.
 
 L'accès commun au barème ne remplace pas le lien près du total ou du message de progression
-sur l'accueil (DEC-022). L'installation reste un volet en bas de page (DEC-031).
+sur l'accueil (DEC-022). L'installation reste un volet en bas de page (DEC-031),
+suivi de « Crédits et licences » et « Nouveautés » (DEC-057).
 Il n'y a ni profil, connexion, sélecteur de langue, ni rubrique vide « bientôt disponible ».
 
 ### Rattachement au cahier des charges
@@ -84,7 +85,12 @@ arborescence à côté de chaque leçon n'est pas exigé.
 « Comment gagner des points ? ». « Rechercher » et « Affichage » restent dans l'en-tête.
 Les liens gardent leur texte, leur cible et leurs éventuelles mentions « nouvel onglet ».
 La navigation ne masque ni le dernier bouton de l'exercice ni le champ utilisant le clavier
-virtuel. Fixation et dimensions relèvent de UI-001-F02 ; le masquage d'un contrôle n'est pas acceptable.
+virtuel. Le masquage d'un contrôle n'est pas acceptable.
+
+**Place de la barre et de l'en-tête (DEC-057).** La barre reste collée en bas de l'écran ; elle se range en fin de
+page si la place manque, si le clavier virtuel est ouvert ou si « Menu » est ouvert. « Rechercher » et
+« Affichage » restent visibles en haut tant que la place suffit. La navigation compacte est lue à la fin de la page. Détails :
+[maquettes](../03_UX_UI/maquettes.md).
 
 Le passage au mode compact dépend de la place nécessaire aux libellés et au texte agrandi,
 pas du type d'appareil. À 360 px, lecture verticale et libellés sur plusieurs lignes ;
@@ -131,6 +137,7 @@ Les noms de destination accompagnent les liens ; ni lien mort ni bouton grisé e
 Le lien du projet reste proposé au moment fixé par PROJ-001, sans remplacer cette suite.
 
 Un court sommaire de leçon peut viser ses passages connus, dont exercice et quiz.
+Il est fermé au départ (DEC-057).
 Ce sont des déplacements dans la page : ils conservent l'essai. Un lien « Aller au quiz »
 issu de « Reprendre » garde les conditions USER-001 ; ce lot ne généralise pas un raccourci
 vers un quiz jamais lu à tous les boutons « Commencer ».
@@ -221,7 +228,7 @@ enregistrée dans le contexte testé, pas supposée transférée d'un autre navi
 | Tâche | Test | État initial → action → résultat attendu |
 | --- | --- | --- |
 | UI-001-T01 : organiser les accès communs | TEST-UI-001-01 | 1024 puis 1440 px → parcourir la navigation latérale et l'en-tête → six destinations existantes, recherche et affichage accessibles ; Sauvegarde dans l'accueil, barème sans page de progression inventée. Aucun lien vers console hôte, compte ou rubrique vide. |
-| UI-001-T01 | TEST-UI-001-02 | 360 px, puis 768 px selon la place → Accueil, Parcours, Menu en navigation inférieure ; ouvrir Menu → quatre liens complémentaires dans l'ordre ; Rechercher et Affichage restent utilisables dans l'en-tête. Clavier virtuel ouvert : dernier bouton d'exercice et contrôle focalisé non masqués. |
+| UI-001-T01 | TEST-UI-001-02 | 360 px, puis 768 px selon la place → Accueil, Parcours, Menu en navigation inférieure ; ouvrir Menu → quatre liens complémentaires dans l'ordre ; Rechercher et Affichage restent utilisables dans l'en-tête. Barre collée en bas ; clavier virtuel ouvert, texte sur plusieurs lignes, fenêtre peu haute ou Menu ouvert : elle passe en fin de page, dernier bouton d'exercice et contrôle focalisé non masqués. Rechercher et Affichage restent visibles en haut tant que la place suffit. Lecteur d'écran : navigation lue après le contenu. |
 | UI-001-T02 : ouvrir sans interrompre | TEST-UI-001-03 | Deux commandes et réponses de quiz en cours, 360 px → ouvrir/fermer Menu puis Affichage → adresse, historique, commandes et réponses intacts. Depuis Menu ouvert, Tab atteint le premier lien puis les suivants ; Maj+Tab revient en ordre inverse au bouton. Après le dernier lien, Tab sort ; Échap depuis un lien revient au bouton, aucun piège ni rôle de menu applicatif imposant les flèches. |
 | UI-001-T02 | TEST-UI-001-04 | Focus sur Ressources en mode large → réduire l'espace, agrandir le texte jusqu'à « Très grande » et zoomer à 200 % → lien focalisé rendu visible dans le menu, aucune variante cachée parcourue par Tab. Focus sur Menu, agrandir l'espace → focus sur Accueil si le bouton disparaît, pas de remise au départ. |
 | UI-001-T03 : relier le plan et les leçons | TEST-UI-001-05 | Adresse directe de leçon sous `/SBLinuxApp/`, puis à la racine d'un domaine d'essai → titre, rattachement et lien module issus du catalogue ; Retour au plan ouvre le bon plan, lien de module au bon passage. Renommer le titre ne change pas les destinations. |
