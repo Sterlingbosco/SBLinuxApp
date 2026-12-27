@@ -1,6 +1,6 @@
 # OSS-001-F03 — Un guide pour faire sa première contribution
 
-**Proposition à relire, non développée.**
+**Règles acceptées. Guide réécrit dans sa propre PR, lue par le mainteneur.**
 [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier §§11 et 18](../Cahier_de_charge.md) ·
 [Guide actuel](../../CONTRIBUTING.md) · [Issues, PR et revue](OSS-001-issues-pr-revue.md) ·
 [Licence et crédits](OSS-001-licence-attribution.md).
@@ -192,7 +192,7 @@ Les cours suivent aussi le [format de leçon](EDU-002-lecon.md), encore à valid
 ## Le copyright du projet
 
 La licence cite aujourd'hui « Copyright (c) 2026 Sterlingbosco ». Chaque contributeur garde ses droits sur
-ce qu'il écrit. **Proposition :** à la première contribution d'une autre personne, écrire « Copyright (c) 2026
+ce qu'il écrit. **Règle (DEC-044) :** à la première contribution d'une autre personne, écrire « Copyright (c) 2026
 Sterlingbosco et les contributeurs de SBLinuxApp ». Les noms restent visibles dans l'historique Git : pas de
 liste à tenir à la main. Le texte de la licence MIT ne change pas.
 
@@ -231,16 +231,16 @@ envoi refusé puis repris et prénom « Claude » : essayés avec une copie loca
 | OSS-001-T13 | TEST-OSS-001-33 | Première contribution d'une autre personne → PR sur la ligne de copyright, lue par le mainteneur → seule cette ligne change dans `LICENSE`. |
 | OSS-001-T11 | TEST-OSS-001-31 | Guide, README, `AGENTS.md` et modèles GitHub → comparer → aucune règle contradictoire, chaque renvoi ouvre la bonne partie. |
 
-## Décisions et hypothèses
+## Décisions
 
 **Déjà fixé :** outils jamais auteurs (DEC-005) ; licence et crédits (DEC-042) ; chemin d'une modification et
 fichiers sensibles (DEC-043).
 
 **Hypothèse :** beaucoup de premières contributions seront des corrections de texte.
 
-**À arbitrer :**
+**Accepté ensuite (DEC-044) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Commencer par « Que voulez-vous faire ? » | Chacun ne lit que ce qui lui sert. | Garder l'ordre actuel, par outil. |
 | Parcours sans installation présenté en premier | Une faute se corrige en quelques minutes. | Exiger Git pour toute contribution. |
@@ -264,8 +264,7 @@ précisions reprises. Ces avis ne valent pas validation humaine.
 
 ## Passation
 
-- **Après accord et après la fusion de la PR #33,** qui modifie le même fichier : réécrire `CONTRIBUTING.md`
-  selon ce plan, dans une PR lue par le mainteneur, car c'est un fichier sensible. `LICENSE`, sensible aussi,
+- **Suite de DEC-044 :** réécrire `CONTRIBUTING.md` selon ce plan, dans une PR lue par le mainteneur, car c'est un fichier sensible. `LICENSE`, sensible aussi,
   ne change qu'à la première contribution extérieure.
 - **`OSS-001-F04` :** versions et notes de livraison ; reprendre la dernière étape du guide actuel.
 - **`OPS-001-F01` :** contrôle automatique des liens et des identifiants, pour que chacun puisse le lancer ;

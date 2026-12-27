@@ -1,6 +1,6 @@
 # OSS-001-F02 — De l'idée à la modification fusionnée
 
-**Règles acceptées. Réglages GitHub appliqués ; modèles et règles en attente de lecture dans la PR #33.**
+**Règles acceptées. Réglages GitHub, modèles et règles du dépôt en place ; essais non exécutés.**
 [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier §§10–12 et 18](../Cahier_de_charge.md) ·
 [Contribuer](../../CONTRIBUTING.md) · [Licence et crédits](OSS-001-licence-attribution.md) ·
 [Sécurité](../../SECURITY.md).
@@ -253,15 +253,12 @@ dernières précisions reprises. Ces avis ne valent pas validation humaine.
 
 ## Passation
 
-- **PR #33, à lire par le mainteneur** car elle touche des fichiers sensibles : ajouter la règle sur
+- **Fait dans la PR #33,** lue et acceptée par le mainteneur : ajouter la règle sur
   les consignes cachées à `AGENTS.md` ; aligner `CONTRIBUTING.md` (départ, étape 1 sur l'issue, étape 5
   sur la relecture) ; compléter `SECURITY.md` pour les données personnelles et les issues.
 - **Dans la même PR :** ajouter les deux modèles d'issue, l'avertissement public dans les trois,
   `tache.md` compris, le lien vers le formulaire de sécurité et les deux lignes du modèle de PR ; noter le
   réglage des discussions dans [le profil de protection](../../.github/main-protection.json).
-- **Jusqu'à sa fusion,** ne pas réappliquer le profil de protection : il lui manque ce réglage.
-  [CONTRIBUTING](../../CONTRIBUTING.md) garde l'ancien texte de l'étape 5 ; l'accord
-  permanent (DEC-043) y déroge et chaque PR concernée l'écrit.
 - **`OSS-001-F03` :** réécrire le guide de contribution avec ce chemin.
 - **`OSS-001-F04` :** versions, notes de livraison et mise en ligne, après vérification des
   relectures humaines manquantes.
