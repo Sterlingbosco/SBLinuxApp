@@ -181,6 +181,12 @@ La page explique en une phrase ce qui peut surprendre, dans les deux fichiers :
 
 ### `boitier-07.dts` au départ
 
+À l'étape 1, ce fichier et `carte.dtsi` sont toujours les versions initiales du projet
+affiché, y compris si les étapes 2 à 4 sont déjà réussies ou si l'élève refait l'étape 1.
+Le titre visible le précise : « Fichiers de départ, avant vos modifications ». Les réponses
+sont évaluées sur ces fichiers, pas sur la production actuelle. « Voir le fichier » mène
+à cette production, dans une partie distincte qui garde son titre « Votre production ».
+
 ```dts
 /dts-v1/;
 #include <dt-bindings/gpio/gpio.h>
@@ -233,7 +239,7 @@ Chaque ligne du tableau est un critère.
 | --- | --- | --- | --- |
 | 1 | Adresse où commencent les registres de `uart0` | `0x10000000` | `0x1000` : « C'est la taille de la zone. Dans ce `reg`, quel nombre vient en premier ? » `10000000` : « Sans `0x`, ce nombre est lu en décimal. » |
 | 1 | Étiquette du nœud `clock-24000000`, à écrire après `&` | `horloge` ou `&horloge` | `clock-24000000` : « C'est le nom du nœud. L'étiquette est écrite avant les deux-points. » |
-| 1 | Contrôleurs désactivés, une fois les deux fichiers réunis. Cases proposées : `uart0`, `uart1`, `gpio0`, `i2c0` | `uart1` et `i2c0`, rien d'autre | `uart0` coché : « `carte.dtsi` le désactive, mais `boitier-07.dts` le complète ensuite. Quelle valeur l'emporte ? » `gpio0` coché : « Ce nœud n'a pas de `status`. Que signifie cette absence ? » |
+| 1 | Contrôleurs désactivés, une fois les deux fichiers de départ réunis, avant vos modifications. Cases proposées : `uart0`, `uart1`, `gpio0`, `i2c0` | `uart1` et `i2c0`, rien d'autre | `uart0` coché : « `carte.dtsi` le désactive, mais `boitier-07.dts` le complète ensuite. Quelle valeur l'emporte ? » `gpio0` coché : « Ce nœud n'a pas de `status`. Que signifie cette absence ? » |
 | 2 | Contrôleur du voyant : `&gpio0`, `&uart1` ou `&i2c0` | `&gpio0` | `&uart1` : « Ce contrôleur gère un port série. Lequel se trouve à l'adresse de la fiche ? » `&i2c0` : « Ce contrôleur gère un bus. Lequel se trouve à l'adresse de la fiche ? » |
 | 2 | Numéro de ligne | 5 | 12 : « C'est la borne du boîtier. Le Device Tree attend la ligne du contrôleur. » |
 | 2 | Polarité : `GPIO_ACTIVE_HIGH` ou `GPIO_ACTIVE_LOW` | `GPIO_ACTIVE_LOW` | `GPIO_ACTIVE_HIGH` : « Avec ce choix, Linux mettrait la ligne à l'état haut pour allumer. Que dit la fiche ? » |
@@ -438,7 +444,7 @@ corrigé. Aucun de ces cas n'est encore développé ni exécuté.
 | --- | --- | --- |
 | PROJ-001-T04 : fournir et contrôler les fichiers | TEST-PROJ-001-09 | Fichiers de départ, terminé et boîtier 08 corrigé → préprocesseur puis `dtc` → aucun message. Boîtier 08 fautif → deux messages, sur `temperature-sensor@49` et `led-0` ; aucun ne signale que `uart1` est désactivé. `dt-validate`, avec les schémas de Linux 6.12 et une version notée de l'outil → aucune erreur. |
 | PROJ-001-T05 : vérifier les étapes | TEST-PROJ-001-10 | Chaque étape → réponses du corrigé → réussie. Pour chaque erreur prévue, dans un nouvel essai : autres champs justes, saisir l'erreur → seul ce critère n'est pas atteint, avec son message. Erreur non prévue → question rappelée et leçon proposée, sans la solution. Corrigé de l'étape 2 demandé avant la réussite → essai terminé, voyant toujours « À compléter », réponses des autres étapes absentes. |
-| PROJ-001-T05 | TEST-PROJ-001-11 | Étape 1 → cocher `uart0`, `uart1` et `i2c0` → message sur la valeur qui l'emporte. Remplacer `uart0` par `gpio0` → message sur l'absence de `status`. Décocher `gpio0` → critère atteint. |
+| PROJ-001-T05 | TEST-PROJ-001-11 | Étape 1 → cocher `uart0`, `uart1` et `i2c0` → message sur la valeur qui l'emporte. Remplacer `uart0` par `gpio0` → message sur l'absence de `status`. Décocher `gpio0` → critère atteint. Autre progression : réussir d'abord les étapes 3 et 4, puis ouvrir l'étape 1 pour la première fois et la recommencer ensuite → dans les deux essais, titre « Fichiers de départ, avant vos modifications », `uart1` et `i2c0` désactivés dans les fichiers affichés, mêmes réponses acceptées. « Voir le fichier » montre au contraire la production actuelle, avec les deux contrôleurs activés. |
 | PROJ-001-T05 | TEST-PROJ-001-12 | Étape 4 → `reg` : `0x48`, puis 72 dans un nouvel essai → atteint dans les deux cas. 48, puis `0x90` → deux messages différents. Fin du nom : `48` → atteint ; `72` → pas encore atteint. |
 | PROJ-001-T05 | TEST-PROJ-001-13 | Étape 5 ouverte en premier → accessible, avec l'avertissement. Cocher 6 et 21 → message sur une erreur que `dtc` ne signale pas, sans la nommer. Ajouter 13 → atteint. Cocher toutes les lignes → pas encore atteint. |
 | PROJ-001-T06 : compléter le fichier | TEST-PROJ-001-14 | Étapes 2 et 4 réussies → voir le fichier → voyant et capteur présents, port de service « À compléter ». Réussir l'étape 3 → fichier identique au corrigé ; le copier → texte identique, sans mention ajoutée. |
@@ -471,6 +477,11 @@ inexactes et signaler l'absence de `pinctrl` ; `ela-pedagogie` a proposé le sec
 l'explication des notions nouvelles ; `ela-projets-guides`, `ela-exigences` et `ela-accessibilite`
 ont fait compléter le corrigé, retirer des réponses données trop tôt et préciser la lecture du
 code. Ces avis ne valent pas validation humaine.
+
+**Contre-revue transversale.** L'étape 1 montre et évalue explicitement les fichiers
+de départ, indépendamment des étapes déjà réussies. Le cas 11 vérifie l'ordre 3, 4,
+puis 1 et distingue ces fichiers de la production actuelle.
+Profils consultés : `ela-device-tree` et `ela-exigences`.
 
 **Passation.**
 
