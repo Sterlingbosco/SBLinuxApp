@@ -45,13 +45,15 @@ ni de déploiement Pages.
 | Signaler une erreur ou proposer une modification | [Issues, PR et revue](docs/02_FUNCTIONAL_SPECIFICATIONS/OSS-001-issues-pr-revue.md) |
 | Comprendre comment le guide de contribution est construit | [Première contribution, sans ou avec installation](docs/02_FUNCTIONAL_SPECIFICATIONS/OSS-001-guide-contribution.md) |
 | Savoir comment une version sera publiée | [Versions et notes de livraison](docs/02_FUNCTIONAL_SPECIFICATIONS/OSS-001-versions-livraison.md) |
+| Relire les contrôles proposés pour chaque PR | [Contrôles d'une PR](docs/02_FUNCTIONAL_SPECIFICATIONS/OPS-001-controles-pr.md) |
 | Travailler sur le dépôt | [Contribution](CONTRIBUTING.md) · [Règles partagées](AGENTS.md) · [Sécurité](SECURITY.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
-**Prochaine tâche :** préciser les contrôles des PR (`OPS-001-F01`).
+**Prochaine tâche :** préciser les contrôles de contenu avant publication (`OPS-001-F03`).
 Restent soumis à validation : le
-[catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`) et le
-[format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md).
+[catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`), le
+[format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md) et les
+[contrôles d'une PR](docs/02_FUNCTIONAL_SPECIFICATIONS/OPS-001-controles-pr.md) (`OPS-001-F01`).
 Avant la mise en ligne, le mainteneur doit lire les lots fusionnés sans relecture humaine (DEC-043),
 choisir le domaine, ouvrir un contact du projet et contacter la Linux Foundation au sujet de
 [« Linux » dans le nom](docs/02_FUNCTIONAL_SPECIFICATIONS/OSS-001-licence-attribution.md).
