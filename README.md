@@ -43,15 +43,19 @@ ni de déploiement Pages.
 | Retrouver la méthode et la vision d'origine | [Méthode](docs/recommandation.md) · [Recommandations complémentaires](docs/autres_recommandations.md) |
 | Savoir ce que l'on peut reprendre et comment le créditer | [Licence, crédits, citations et marques](docs/02_FUNCTIONAL_SPECIFICATIONS/OSS-001-licence-attribution.md) |
 | Signaler une erreur ou proposer une modification | [Issues, PR et revue](docs/02_FUNCTIONAL_SPECIFICATIONS/OSS-001-issues-pr-revue.md) |
+| Relire le futur guide de contribution | [Première contribution, sans ou avec installation](docs/02_FUNCTIONAL_SPECIFICATIONS/OSS-001-guide-contribution.md) |
 | Travailler sur le dépôt | [Contribution](CONTRIBUTING.md) · [Règles partagées](AGENTS.md) · [Sécurité](SECURITY.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
-**Prochaine tâche :** préciser le guide de contribution (`OSS-001-F03`).
+**Prochaine tâche :** préciser les versions et les notes de livraison (`OSS-001-F04`).
 Restent soumis à validation : le
 [catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`), le
 [format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md) et le
-[chemin d'une modification](docs/02_FUNCTIONAL_SPECIFICATIONS/OSS-001-issues-pr-revue.md) (`OSS-001-F02`).
-Avant la mise en ligne : choisir le domaine et contacter la Linux Foundation au sujet de [« Linux » dans le nom](docs/02_FUNCTIONAL_SPECIFICATIONS/OSS-001-licence-attribution.md).
+[plan du guide de contribution](docs/02_FUNCTIONAL_SPECIFICATIONS/OSS-001-guide-contribution.md) (`OSS-001-F03`).
+La PR #33, qui change des règles du dépôt, attend la lecture du mainteneur.
+Avant la mise en ligne, le mainteneur doit lire les lots fusionnés sans relecture humaine (DEC-043),
+choisir le domaine et contacter la Linux Foundation au sujet de
+[« Linux » dans le nom](docs/02_FUNCTIONAL_SPECIFICATIONS/OSS-001-licence-attribution.md).
 Les définitions du
 [glossaire](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-003-glossaire.md) attendent une relecture par une
 personne qui connaît Linux et, pour certaines, une source. Une personne doit aussi ouvrir les adresses
