@@ -64,12 +64,20 @@ Tout reste dans le navigateur. Rien n'est envoyé.
   disparaît et le site affiche « Votre progression a été effacée dans un autre onglet. »
   Chaque écriture vérifie donc qu'aucun effacement n'a eu lieu depuis la réussite. Une
   réussite obtenue ensuite est nouvelle : elle s'enregistre normalement.
-- **Ancienne page, nouveau format.** Un onglet ouvert avant une conversion n'écrit plus.
-  Dès la première version du site, le format est donc contrôlé avant chaque écriture.
-  Message : « Le site a été mis à jour. Pour enregistrer vos prochaines réussites, rechargez
+- **Ancienne page, nouveau format.** Une page dont le format est plus ancien que celui
+  des données enregistrées n'écrit plus. Ce n'est pas le moment d'ouverture de l'onglet
+  qui décide : dès la première version du site, le format est contrôlé avant chaque écriture.
+  Si la page découvre ce format plus récent à l'ouverture, le tableau ci-dessous s'applique.
+  Si elle était déjà chargée et le rencontre lors d'une écriture, message :
+  « Le site a été mis à jour. Pour enregistrer vos prochaines réussites, rechargez
   la page. Le travail en cours et les réussites non enregistrées de cette page seront
   perdus. » Bouton : « Recharger la page ». Jamais de rechargement automatique, ni de
   « Réessayer », qui échouerait toujours.
+- **Conversion faite par un autre onglet compatible.** Avant de convertir ou de réessayer,
+  relire le format qui fait foi dans l'opération indivisible. S'il est déjà celui de la
+  page, ajouter la réussite en attente aux données actuelles, avec le même identifiant de
+  tentative, sans reconvertir l'ancienne copie ni demander de rechargement. Les règles
+  d'effacement et de départage ci-dessus continuent de s'appliquer.
 
 ### Quand le format change
 
@@ -189,11 +197,11 @@ la progression. Aucun de ces cas n'est encore développé ni exécuté.
 | USER-001-T05 | TEST-USER-001-21 | Dernière leçon ouverte illisible, acquis valides → ouvrir le site → acquis affichés, sans message d'erreur, reprise selon F01 (dernière leçon inconnue). Même résultat si seule son écriture est refusée. |
 | USER-001-T06 : écrire depuis plusieurs onglets | TEST-USER-001-22 | Deux onglets ouverts sur deux leçons → réussir le quiz de l'une, puis de l'autre, sans recharger → les deux réussites sont conservées. Refaire avec deux écritures déclenchées au même moment → même résultat. Même essai avec l'exercice et le quiz d'une même leçon → leçon terminée une seule fois. |
 | USER-001-T06 | TEST-USER-001-23 | Deux onglets, 7 leçons terminées → effacer dans l'un, réussir un quiz dans l'autre → seuls existent le résultat, le quiz réussi et, si rien d'autre n'est demandé, la leçon terminée. Autre cas : réussite non enregistrée dans un onglet, effacement dans l'autre, stockage rétabli → « Réessayer » a disparu, message d'effacement, rien n'est écrit. Si le focus était sur « Réessayer », il va au message, lu une fois ; sinon, il est inchangé et le message est annoncé une fois. |
-| USER-001-T06 | TEST-USER-001-24 | Onglet ouvert avant une conversion → réussir un quiz → rien n'est écrit, mention « Non enregistré », sans « Réessayer ». Focus sur le score ; score, « Non enregistré » et message de mise à jour, qui annonce la perte au rechargement, lus ensemble une fois. Données converties intactes. |
+| USER-001-T06 | TEST-USER-001-24 | Page déjà chargée avec le format 1, puis données converties au format 2 par une autre version du site → réussir un quiz dans cette ancienne page → rien n'est écrit, mention « Non enregistré », sans « Réessayer ». Focus sur le score ; score, « Non enregistré » et message de mise à jour, qui annonce la perte au rechargement, lus ensemble une fois. Données converties intactes. |
 | USER-001-T07 : changer de format | TEST-USER-001-25 | Données de chaque ancien format publié (un format d'essai tant qu'il n'en existe qu'un), dont une réussite de leçon inconnue du catalogue → ouvrir le site → mêmes réussites, dates, versions, résultats et badges qu'avant. |
 | USER-001-T07 | TEST-USER-001-26 | Interrompre la conversion à chaque étape, puis rouvrir → acquis complets, conversion terminée une seule fois. Interrompre juste avant le retrait de l'ancienne version, rouvrir, réussir un quiz, rouvrir → réussite conservée. Effacer, rouvrir → toujours vide. |
 | USER-001-T07 | TEST-USER-001-27 | Format plus récent que le site en cache et de structure inconnue de lui, réseau coupé → message de reconnexion, données identiques octet pour octet, ni « Repartir de zéro », ni « Effacer ». Réseau rétabli, recharger → acquis affichés. |
-| USER-001-T07 | TEST-USER-001-31 | Place insuffisante pour convertir → ouvrir le site, réussir un quiz → anciens acquis affichés et intacts, « Non enregistré » pour le nouveau. Place rétablie, « Réessayer » → conversion faite, tout est enregistré une fois. |
+| USER-001-T07 | TEST-USER-001-31 | Place insuffisante pour convertir → ouvrir le site, réussir un quiz → anciens acquis affichés et intacts, « Non enregistré » pour le nouveau. Place rétablie, « Réessayer » → conversion faite, tout est enregistré une fois. Autre essai : A et B connaissent tous deux le format 2, conversion depuis le format 1 refusée dans A, quiz en attente dans A ; B convertit puis enregistre une réussite → « Réessayer » dans A → les acquis de B et la tentative de A sont conservés, cette dernière une seule fois avec son identifiant initial ; aucune seconde conversion ni demande de rechargement. |
 | USER-001-T08 : sortir d'un état illisible | TEST-USER-001-28 | Données illisibles → « Télécharger les données telles quelles » → avertissement lu avant, fichier au contenu identique, données en place, annonce unique, focus sur le bouton, aucune requête réseau. « Repartir de zéro » → aucun nombre de leçons dans la confirmation ; garder → inchangé ; confirmer → première visite, enregistrement de nouveau possible. |
 | USER-001-T08 | TEST-USER-001-32 | Champ du mauvais type → données illisibles, inchangées. Identifiant inconnu contenant des balises, bien formé par ailleurs → affiché comme du texte, sans lien ni effet. |
 | USER-001-T09 : effacer | TEST-USER-001-29 | 7 leçons terminées, donnée témoin d'un autre projet à la même adresse → effacer, « Garder ma progression » → inchangé. Réussite non enregistrée connue de la page → avertissement lu dans la confirmation. « Exporter d'abord » → confirmation ouverte, rien d'effacé. Confirmer → première visite ; leçons en cache, préférences et donnée témoin conservées. Effacement refusé → confirmation fermée, rien n'est supprimé, focus sur le message. |
@@ -215,7 +223,7 @@ transmis (DEC-010) ; réussite acquise seulement une fois enregistrée, fusion e
 | Prévenir par une phrase que le navigateur peut effacer | Vrai et utile, sans inquiéter à chaque visite. | Un rappel périodique d'exporter. |
 | Effacement complet seulement, en gardant leçons en cache et préférences | Une règle claire. Ces données ne sont pas des acquis. | Effacer un parcours ou une leçon ; tout supprimer. |
 | Message propre au format plus récent, **qui remplace le message commun de `F01`** | Il dit quoi faire : recharger. | Garder « Votre progression ne peut pas être lue ». |
-| Un onglet ouvert avant une conversion n'écrit plus | Il ne connaît pas le nouveau format. | Recharger automatiquement, au risque de perdre le travail en cours. |
+| Une page dont le format est plus ancien que celui des données n'écrit plus | Elle ne connaît pas le nouveau format ; un autre onglet qui le connaît peut continuer. | Recharger automatiquement, au risque de perdre le travail en cours. |
 | Une réussite en attente disparaît si la progression est effacée ailleurs | L'effacement demandé est respecté. | La laisser s'enregistrer. |
 | Garder le score de tous les quiz envoyés, même ratés | Déjà prévu par EDU-002-F02 et F05 ; prépare l'historique. | Garder seulement les acquis, ce qui rouvrirait ces règles. |
 
@@ -226,6 +234,11 @@ ajouter le contrôle des données lues, l'avertissement avant téléchargement e
 d'adresse partagée ; `ela-accessibilite`, les confirmations, le focus et l'avertissement de
 perte au rechargement ; `ela-exigences`, l'écart avec `F01`, les tests et les choix à
 signaler. Ces avis ne valent pas validation humaine.
+
+**Contre-revue transversale.** La règle de blocage porte sur le format compris par la
+page, et non sur son ouverture avant une conversion. Les cas 24 et 31 distinguent une
+ancienne page d'un onglet compatible, pour ne pas perdre une réussite en attente.
+Profils consultés : `ela-progression-locale` et `ela-exigences`.
 
 **Passation.**
 

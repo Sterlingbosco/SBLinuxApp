@@ -183,13 +183,17 @@ sont celles de la [liste des notions](EDU-003-notions.md), qui a permis de compl
 | Liste impossible à lire malgré le réseau | « La recherche n'a pas pu être préparée. », avec « Réessayer » et, si le catalogue est disponible, le lien vers les parcours. Jamais d'attente sans fin. |
 | Progression illisible | Aucun effet : la recherche n'utilise pas la progression. |
 | Catalogue vide | « Aucun parcours publié » (`EDU-001`). Pas de champ. |
-| Contenu retiré depuis la mise en cache | Avec du réseau : indisponibilité expliquée, retour aux parcours. Sans réseau : la leçon s'ouvre si elle est en cache ; sinon, « Connexion nécessaire ». |
+| Contenu retiré depuis la mise en cache | Avec du réseau : indisponibilité expliquée, retour aux parcours. Sans réseau, si le catalogue actif connaît le retrait : même explication, sans ouvrir l'ancien contenu, même encore en cache. Si le retrait est inconnu de ce catalogue : la leçon s'ouvre si elle est en cache ; sinon, « Connexion nécessaire ». Les liens de sortie ne sont proposés que si leur page est disponible. |
 
 **Une seule version à la fois.** La liste de recherche est produite avec le catalogue : les deux sont
 mis en cache et remplacés ensemble, ou pas du tout. Si la mise à jour s'interrompt, l'ancienne
 version continue de servir. Une page ouverte garde sa liste : ses résultats ne changent pas sous
 les yeux de l'élève. Au rechargement ou au retour en arrière, la recherche est refaite avec la
 version active.
+
+La liste figée ne fige pas le droit d'ouvrir un contenu : au clic, le catalogue actif fait
+foi pour les retraits, comme pour une ouverture directe par l'adresse. L'explication d'un
+retrait connu reste disponible hors connexion avec ce catalogue, sans requérir l'ancien texte.
 
 ### Contrôler avant publication
 
@@ -246,7 +250,7 @@ continuer. Aucun de ces cas n'est encore développé ni exécuté.
 | EDU-003-T03 | TEST-EDU-003-10 | Leçon 10 ouverte, deux commandes tapées → « Rechercher (nouvel onglet) », chercher « chmod », ouvrir le premier résultat → focus sur le passage qui l'explique ; revenir à l'exercice → deux commandes toujours là, « Reprendre » vise la leçon 10. Recherche lancée depuis l'accueil, leçon 9 ouverte → « Reprendre » vise la leçon 9. |
 | EDU-003-T04 : chercher hors connexion | TEST-EDU-003-08 | Catalogue et liste en cache, leçon « Qui peut lire ce fichier ? » absente, réseau coupé → chercher « chmod » → deux résultats, chacun avec « Connexion nécessaire » lu avec le lien. Leçon en cache → pas de mention, elle s'ouvre. |
 | EDU-003-T04 | TEST-EDU-003-11 | Ni catalogue ni liste, réseau coupé → chercher « chmod » → message et « Réessayer », sans lien vers les parcours. Réessayer, toujours coupé → focus sur le bouton, erreur annoncée une fois. Réseau rétabli, réessayer → résultats, focus sur leur titre. Réseau présent, liste en erreur → « n'a pas pu être préparée ». Préparation ralentie → attente annoncée une fois. Catalogue vide → « Aucun parcours publié ». |
-| EDU-003-T04 | TEST-EDU-003-12 | Résultats affichés, version 1 → publier une version 2 qui retire une leçon trouvée, interrompre sa mise en cache → version 1 toujours utilisable. La terminer → résultats inchangés ; ouvrir la leçon retirée → indisponibilité expliquée ; revenir → elle a disparu, focus sur le titre des résultats. |
+| EDU-003-T04 | TEST-EDU-003-12 | Résultats affichés, version 1, leçon L en cache → publier une version 2 qui retire L, interrompre sa mise en cache, couper le réseau → version 1 toujours active, L s'ouvre. Revenir aux résultats v1, rétablir le réseau et terminer l'activation de v2 → résultats affichés inchangés. Garder l'ancien texte de L en cache pour cet essai, couper le réseau et ouvrir L depuis ces résultats → retrait expliqué, texte non affiché ; même résultat par son adresse directe. Revenir → L a disparu, focus sur le titre des résultats. |
 | EDU-003-T05 : contrôler la liste | TEST-EDU-003-09 | Un défaut à la fois : phrase absente, lien vers un brouillon, « IRQ » déclaré par une notion et « irq » par une autre, commande sans leçon principale ou sans passage, corrigé présent dans la liste, recherche de référence qui échoue → demander la publication → refus nommant le contenu ou la recherche. |
 
 **Essai des règles, hors du produit.** Elles ont été appliquées par un script jetable aux 32 titres
@@ -290,6 +294,11 @@ bloquant. Ils ont fait protéger l'exercice en cours, corriger la promesse sur l
 prévoir l'échec de lecture et le changement de version, et préciser focus et messages. La
 contre-relecture a relevé une règle du pluriel mal écrite ; elle est corrigée et l'essai refait. Ces
 avis ne valent pas validation humaine.
+
+**Contre-revue transversale.** Le catalogue actif, et non la seule présence d'un fichier
+en cache, décide si une leçon retirée s'ouvre. Le cas 12 couvre les résultats anciens
+restés affichés après l'activation d'un retrait, réseau coupé.
+Profils consultés : `ela-pwa` et `ela-exigences`.
 
 **Passation.**
 

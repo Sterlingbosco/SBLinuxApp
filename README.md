@@ -30,15 +30,16 @@ ni de déploiement Pages.
 | Chercher un cours ou comprendre un mot | [Règles de la recherche](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-003-recherche.md) · [Règles du glossaire](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-003-glossaire.md) · [Les 59 notions](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-003-notions.md) |
 | Trouver la documentation officielle, dans la bonne version | [Ressources et versions](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-ressources.md) |
 | Savoir quelle adresse aura chaque page du site | [Adresses des pages](docs/02_FUNCTIONAL_SPECIFICATIONS/CORE-001-adresses.md) |
+| Relire l'ajout du site sur un téléphone ou un ordinateur | [Installation et limites de la reprise](docs/02_FUNCTIONAL_SPECIFICATIONS/CORE-001-installation.md) |
 | Retrouver la méthode et la vision d'origine | [Méthode](docs/recommandation.md) · [Recommandations complémentaires](docs/autres_recommandations.md) |
 | Travailler sur le dépôt | [Contribution](CONTRIBUTING.md) · [Règles partagées](AGENTS.md) · [Sécurité](SECURITY.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
-**Prochaine tâche :** spécifier l'installation du site sur un appareil (`CORE-001-F02`).
+**Prochaine tâche :** spécifier le cycle de cache (`CORE-001-F03`).
+Les adresses et l'installation sont acceptées sous DEC-030 et DEC-031, sans être développées.
 Restent soumis à validation : le
 [catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`), le
-[format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md) et les
-[adresses des pages](docs/02_FUNCTIONAL_SPECIFICATIONS/CORE-001-adresses.md) (`CORE-001-F01`), avec le
+[format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md), ainsi que le
 choix du domaine avant la mise en ligne. Les définitions du
 [glossaire](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-003-glossaire.md) attendent une relecture par une
 personne qui connaît Linux et, pour certaines, une source. Une personne doit aussi ouvrir les adresses

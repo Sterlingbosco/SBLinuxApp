@@ -1,6 +1,6 @@
 # CORE-001-F01 — Ouvrir chaque page par son adresse
 
-**Proposition à relire · MVP · Must.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
+**Règles acceptées, non développées · MVP · Must.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
 [Cahier §10](../Cahier_de_charge.md) · [Catalogue](EDU-001-catalogue.md) ·
 [Recherche](EDU-003-recherche.md) · [Sauvegarde](USER-001-sauvegarde-locale.md).
 
@@ -236,9 +236,9 @@ leçons (`EDU-001`) ; essai remis au départ quand on quitte ou recharge la page
 DEC-016) ; changement d'identifiant confirmé (DEC-023) ; « Reprendre » (DEC-026 à DEC-028) ; mots
 cherchés non envoyés (DEC-027). React et Vite restent à évaluer (DEC-003).
 
-**À arbitrer :**
+**Accepté ensuite (DEC-030) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Adresses en français, tirées de l'identifiant | Lisibles et stables. | Un numéro, ou le titre du moment. |
 | Identifiants de 60 caractères au plus : minuscules sans accent, chiffres, tirets | Se copient et se dictent sans erreur. | Longueur libre. |
