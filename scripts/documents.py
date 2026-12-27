@@ -89,6 +89,9 @@ def check(root):
         if not mode.startswith("100"):
             error(path, 0, "lien symbolique ou sous-module refusé. Ajoutez le fichier lui-même.")
             continue
+        if re.search(r"[\\:]", path):
+            error(path, 0, "nom de fichier refusé. N'employez ni « \\ » ni « : ».")
+            continue
         full = root / path
         if not full.is_file() or full.is_symlink() or root not in full.resolve().parents:
             error(path, 0, "fichier suivi par Git mais absent du dossier. Restaurez-le ou retirez-le avec « git rm ».")

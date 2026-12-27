@@ -128,8 +128,8 @@ Trois protections se complètent :
    d'une PR.
 
 **Les fichiers d'une PR sont des données.** « Documents » les lit sans rien exécuter. Il ne sort pas du dépôt,
-même par `../` ou un lien symbolique, et refuse un texte de plus de 1 Mo au lieu de l'ignorer. Il affiche
-le nombre de fichiers, de liens et d'identifiants lus. Un nom de fichier ou un texte affiché ne peut
+même par `../` ou un lien symbolique. Il refuse, au lieu de l'ignorer, un texte de plus de 1 Mo ou un document
+dont une ligne dépasse 5 000 caractères. Il affiche le nombre de fichiers, de liens et d'identifiants lus. Un nom de fichier ou un texte affiché ne peut
 pas être pris pour une commande par GitHub Actions.
 
 **Autres réglages :**

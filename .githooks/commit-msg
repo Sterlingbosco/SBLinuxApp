@@ -27,7 +27,10 @@ email="(noreply@anthropic\\.com|(devin|noreply)@(devin\\.ai|cognition\\.ai)|([0-
 vendor='@([^<>@]+\.)?(anthropic\.com|devin\.ai|cognition\.ai)>'
 first=$(printf '%s\n' "$people" | grep -E '^(Claude|Devin) <[^<>@[:space:]]+@[^<>@[:space:]]+\.[^<>@[:space:]]+>[[:space:]]*$' \
     | grep -Eiv "$vendor" || true)
-others=$(printf '%s\n' "$people" | grep -vxF -e "$first" || true)
+others=$people
+if [ -n "$first" ]; then
+    others=$(printf '%s\n' "$people" | grep -vxF -e "$first") || [ $? -eq 1 ]
+fi
 
 if printf '%s\n' "$people" | grep -Eiq "<$email>" ||
     printf '%s\n' "$others" | grep -Eiq "^[\"']?$name[\"']?[[:space:]]*(<|\$)"; then
