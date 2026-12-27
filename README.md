@@ -29,18 +29,20 @@ ni de déploiement Pages.
 | Découvrir les projets guidés | [Projet 1 : découvrir un système Linux embarqué](docs/02_FUNCTIONAL_SPECIFICATIONS/PROJ-001-decouverte-systeme.md) · [Projet 2 : décrire le matériel d'un boîtier](docs/02_FUNCTIONAL_SPECIFICATIONS/PROJ-001-device-tree.md) · [Règles communes](docs/02_FUNCTIONAL_SPECIFICATIONS/PROJ-001-regles-communes.md) |
 | Chercher un cours ou comprendre un mot | [Règles de la recherche](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-003-recherche.md) · [Règles du glossaire](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-003-glossaire.md) · [Les 59 notions](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-003-notions.md) |
 | Trouver la documentation officielle, dans la bonne version | [Ressources et versions](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-ressources.md) |
+| Savoir quelle adresse aura chaque page du site | [Adresses des pages](docs/02_FUNCTIONAL_SPECIFICATIONS/CORE-001-adresses.md) |
 | Retrouver la méthode et la vision d'origine | [Méthode](docs/recommandation.md) · [Recommandations complémentaires](docs/autres_recommandations.md) |
 | Travailler sur le dépôt | [Contribution](CONTRIBUTING.md) · [Règles partagées](AGENTS.md) · [Sécurité](SECURITY.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
-**Prochaine tâche :** spécifier l'ouverture et l'actualisation de chaque page sur GitHub
-Pages (`CORE-001-F01`).
+**Prochaine tâche :** spécifier l'installation du site sur un appareil (`CORE-001-F02`).
 Restent soumis à validation : le
 [catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`), le
 [format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md) et les
-[ressources](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-ressources.md) (`EDU-001-F03`). Les
-définitions du [glossaire](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-003-glossaire.md) attendent une
-relecture par une personne qui connaît Linux et, pour certaines, une source.
+[adresses des pages](docs/02_FUNCTIONAL_SPECIFICATIONS/CORE-001-adresses.md) (`CORE-001-F01`), avec le
+choix du domaine avant la mise en ligne. Les définitions du
+[glossaire](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-003-glossaire.md) attendent une relecture par une
+personne qui connaît Linux et, pour certaines, une source. Une personne doit aussi ouvrir les adresses
+des [ressources](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-ressources.md).
 En parallèle, faire essayer la leçon témoin par un débutant et la faire relire par un
 référent Linux avant d'en rédiger d'autres.
 

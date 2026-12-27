@@ -1,6 +1,6 @@
 # EDU-001-F03 — Aller à la source, dans la bonne version
 
-**Proposition à relire · MVP · Must.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
+**Règles acceptées, non développées · MVP · Must.** [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) ·
 [Cahier §§9.1 et 17](../Cahier_de_charge.md) · [Catalogue](EDU-001-catalogue.md) ·
 [Format de leçon](EDU-002-lecon.md) · [Recherche](EDU-003-recherche.md).
 
@@ -234,7 +234,7 @@ l'adresse réseau de l'élève.
 
 Une ressource est trouvée par son titre, son organisme et son sujet (DEC-027). L'essai des
 [recherches de référence](EDU-003-recherche.md) a été refait avec ces treize fiches, par le même
-script jetable : aucun résultat du tableau ne change. Deux recherches peuvent s'y ajouter, car aucune
+script jetable : aucun résultat du tableau ne change. Deux recherches s'y ajoutent, car aucune
 définition n'y répond : `buildroot` et `gdb`, dont le premier résultat est la fiche.
 
 ## Recette future
@@ -259,9 +259,9 @@ DEC-004) ; ressources trouvées par la recherche (DEC-027) ; liens vers les ress
 chaque leçon (cahier §5.3), documentation officielle en priorité (cahier §17) ; pas de serveur au
 lancement (DEC-001).
 
-**À arbitrer :**
+**Décidé ensuite (DEC-029) :**
 
-| Choix proposé | Pourquoi | Autre possibilité |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Treize ressources, même celles qu'aucune leçon ne cite encore | Couvre les §§9.1 et 17 du cahier. | Seulement celles des cours. |
 | Deux groupes, sans filtre | Distingue ce que les cours utilisent. | Un classement par famille. |
@@ -309,4 +309,4 @@ humaine.
 - **`UI-001` :** aspect d'un lien externe ; accès à « Ressources ».
 - **Architecture (DEC-003) :** aucun contenu externe chargé ; adresse d'origine non transmise.
 
-**Suite :** `CORE-001-F01`, ouvrir chaque page par son adresse et l'actualiser.
+**Suite :** [`CORE-001-F01`](CORE-001-adresses.md), ouvrir chaque page par son adresse et l'actualiser.
