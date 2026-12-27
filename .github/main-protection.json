@@ -7,6 +7,7 @@
   "required_pull_request_reviews": {
     "required_approving_review_count": 0
   },
+  "required_conversation_resolution": true,
   "restrictions": null,
   "allow_force_pushes": false,
   "allow_deletions": false
