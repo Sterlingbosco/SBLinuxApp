@@ -127,6 +127,9 @@ personnelle. Ouvrez chaque lien ajouté. Si vous citez un identifiant ou une dé
 `python3 scripts/agents.py` (Windows : `py -3 scripts/agents.py`), puis
 `git add .claude/agents .devin/agents`.
 
+**Facultatif, avec Python 3 :** `python3 scripts/documents.py` (Windows : `py -3 scripts/documents.py`) trouve les
+liens internes cassés, les identifiants en double et les espaces en trop. GitHub fait aussi ce contrôle dans la PR.
+
 ### 5. Enregistrer et envoyer
 
 ```sh
@@ -189,9 +192,10 @@ Pour en créer une, choisissez « Create draft pull request » dans le menu du b
 | Ce que vous voyez | Quoi faire |
 | --- | --- |
 | « Attribution refusee » au moment du commit | Un assistant est auteur, *committer* ou co-auteur. Mettez votre identité, retirez sa ligne `Co-authored-by`, recommencez. |
-| Le même refus alors que vous vous appelez Claude ou Devin | Le contrôle reconnaît le prénom seul. Mettez prénom et nom, ou un pseudo. |
+| Le même refus alors que vous vous appelez Claude ou Devin | Le prénom seul est accepté, écrit avec une majuscule et une adresse complète. Vérifiez les deux. |
 | « Identités Git » en rouge | Même cause, dans un commit déjà envoyé. Le détail du contrôle donne son numéro. Demandez de l'aide dans la PR. |
 | « Profils d'agents » en rouge | Un profil ne correspond plus au catalogue. Modifiez le catalogue, jamais les fichiers produits, puis suivez la consigne Python de l'étape 4. « Profil sans entree catalogue » : supprimez le fichier nommé. Si vous n'avez touché à rien de cela, dites-le dans la PR. |
+| « Documents » en rouge | Le message donne le fichier, la ligne et quoi faire. Corrigez, puis envoyez de nouveau. |
 | « LF will be replaced by CRLF » | Rien : Windows adapte les fins de ligne. |
 | « This branch is out-of-date » | `main` a avancé. Suivez l'étape 6 ou choisissez « Update branch » dans la PR. |
 | « rejected » ou « fetch first » à l'envoi | La branche a changé sur GitHub. Lancez `git pull --no-rebase --no-edit`, puis `git push`. |
@@ -200,7 +204,7 @@ Pour en créer une, choisissez « Create draft pull request » dans le menu du b
 | « GH007 » ou « private email address » à l'envoi | Votre commit contient votre adresse personnelle et GitHub l'a bloqué. Réglez l'adresse privée (étape 2), puis demandez de l'aide avant de renvoyer. |
 | Erreur de certificat pendant la copie | Souvent un antivirus ou un réseau d'entreprise. Ne désactivez jamais la vérification ; corrigez plutôt dans le navigateur. |
 | Un secret ou une donnée personnelle est parti | Il est public, même effacé. Révoquez le secret tout de suite, ne le recopiez pas, puis suivez [Sécurité](SECURITY.md). |
-| Aucun contrôle ne démarre | Si la PR signale un conflit, suivez l'étape 6 ou demandez de l'aide. Sinon, attendez l'autorisation du mainteneur, demandée surtout pour une première contribution. |
+| Aucun contrôle ne démarre | Si la PR signale un conflit, suivez l'étape 6 ou demandez de l'aide. Sinon, attendez l'autorisation du mainteneur, demandée pour toute personne extérieure. Si un message de commit contient `[skip ci]`, envoyez un commit sans cette mention. |
 
 ## Utiliser un assistant
 
@@ -228,15 +232,15 @@ C'est facultatif. Le dépôt est réglé pour Claude Code et Devin ; leurs règl
 ## Pour le mainteneur
 
 - **Protection de `main` :** le [profil](.github/main-protection.json) demande une PR, une branche à jour et les contrôles
-  « Identités Git » et « Profils d'agents », y compris pour les administrateurs. Changer ce fichier ne change
+  « Identités Git », « Profils d'agents » et « Documents », y compris pour les administrateurs. Changer ce fichier ne change
   pas GitHub : l'appliquer après la fusion d'un nouveau contrôle, jamais avant. Les discussions doivent aussi
   être réglées.
 - **Vos propres PR :** relisez-les avant la fusion. Seul, écrivez « pas de relecture par une autre personne ».
 - **Accord permanent (DEC-043) :** il couvre seulement vos lots de documentation, relus par les spécialistes et
   verts. La PR cite cet accord, écrit « aucune relecture humaine avant fusion », et vous lisez le lot avant la
   mise en ligne. Il ne couvre ni les fichiers sensibles, ni les réglages du dépôt, ni le travail d'une autre
-  personne, ni une mise en ligne. Il ne vaut pas acceptation des choix « à arbitrer ».
+  personne, ni une mise en ligne, sa PR de livraison et son étiquette comprises. Il ne vaut pas acceptation des choix « à arbitrer ».
 - **Versions :** sémantiques, avec leurs changements décrits. Ne pas présenter un brouillon comme un site
-  terminé. Le détail est dans les [règles proposées](docs/02_FUNCTIONAL_SPECIFICATIONS/OSS-001-versions-livraison.md).
+  terminé. Le détail est dans les [règles de livraison](docs/02_FUNCTIONAL_SPECIFICATIONS/OSS-001-versions-livraison.md).
 - **Première contribution d'une autre personne :** compléter le copyright dans `LICENSE`, comme prévu par le
   [plan de ce guide](docs/02_FUNCTIONAL_SPECIFICATIONS/OSS-001-guide-contribution.md) (DEC-044).

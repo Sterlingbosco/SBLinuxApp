@@ -1,6 +1,6 @@
 # OPS-001-F01 — Contrôler une PR avant de la fusionner
 
-**Règles acceptées. Deux contrôles existent déjà ; le reste n'est pas développé.**
+**Règles acceptées. Contrôles écrits ; réglages GitHub et essais dans un dépôt d'essai à faire.**
 [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier §§11 et 12](../Cahier_de_charge.md) ·
 [Issues, PR et revue](OSS-001-issues-pr-revue.md) · [Guide de contribution](../../CONTRIBUTING.md) ·
 [Versions et livraison](OSS-001-versions-livraison.md).
@@ -38,7 +38,7 @@ Lina ajoute une définition. Son lien vers une leçon contient une faute.
 | --- | --- | --- |
 | « Identités Git » | Aucun assistant auteur, *committer* ou co-auteur, dans chaque commit de la PR | En place, obligatoire |
 | « Profils d'agents » | Les profils correspondent au catalogue | En place, obligatoire |
-| « Documents » | Liens internes, identifiants, espaces et marques de conflit | **Accepté, à développer** |
+| « Documents » | Liens internes, identifiants, espaces et marques de conflit | Écrit ; obligatoire après un essai sur une autre PR |
 
 **« Documents » vérifie :**
 
@@ -97,7 +97,6 @@ le contrôle. Ne pas lancer cette commande dans la PR d'une autre personne avant
 - **Un contrôle obligatoire se lance pour chaque PR.** Pas de filtre selon les fichiers : GitHub garderait la
   PR en attente. Pas de condition qui le saute : GitHub compterait « sauté » comme une réussite.
 - **Vert veut dire « vérifié ».** Si le contrôle ne trouve aucun fichier ou aucun commit à lire, il échoue.
-  À corriger : « Identités Git » réussit encore si la liste des commits est vide.
 - **Le résultat porte sur la PR à jour avec `main`.** Si `main` avance, on met la PR à jour et tout repart. Les
   contrôles repartent aussi si la PR change de branche d'arrivée.
 - **Après la fusion, les contrôles repassent sur `main`.** S'ils échouent, on répare avant toute autre fusion
@@ -107,8 +106,7 @@ le contrôle. Ne pas lancer cette commande dans la PR d'une autre personne avant
   dans la PR. **Règle (DEC-046) :** dans la PR, puis sur `main` seulement. Une branche sans PR n'est
   alors plus contrôlée : lancer la commande chez soi ou ouvrir une PR en brouillon.
 - **Une durée limitée,** cinq minutes pendant la conception. Un nouvel envoi arrête le contrôle devenu inutile
-  de la même PR. Sur `main`, aucun contrôle n'est arrêté par le suivant. « Identités Git » n'a pas encore de
-  durée limitée.
+  de la même PR. Sur `main`, aucun contrôle n'est arrêté par le suivant.
 
 ## Protéger les contrôles
 
@@ -151,7 +149,7 @@ pas être pris pour une commande par GitHub Actions.
 
 ### Une personne qui s'appelle Claude ou Devin
 
-Le contrôle refuse aujourd'hui le prénom seul, même avec l'adresse d'une personne. **Règle (DEC-046) :** accepter
+Le contrôle refusait le prénom seul, même avec l'adresse d'une personne. **Règle (DEC-046) :** accepter
 exactement « Claude » ou « Devin », avec une adresse complète qui n'est pas une adresse connue d'assistant. Tous
 les autres noms refusés aujourd'hui le restent : « Claude Code », « Claude Opus », « Devin AI », `claude[bot]`…
 Le contrôle affiche chaque commit accepté ainsi.

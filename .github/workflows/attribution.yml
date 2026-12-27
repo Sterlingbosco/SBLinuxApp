@@ -1,12 +1,20 @@
 name: Attribution
-on: [push, pull_request]
+on:
+  push:
+    branches: [main]
+  pull_request:
+    types: [opened, synchronize, reopened, edited]
 permissions:
   contents: read
+concurrency:
+  group: attribution-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: true
 
 jobs:
   identities:
     name: Identités Git
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
@@ -23,6 +31,14 @@ jobs:
           else
             range="$HEAD"
           fi
-          git rev-list "$range" | while read -r sha; do
-            .githooks/commit-msg --commit "$sha" || { echo "::error::Attribution incorrecte : $sha"; exit 1; }
+          commits=$(git rev-list "$range")
+          if [ -z "$commits" ]; then
+            echo "::error::Aucun commit à vérifier : rien n'a été contrôlé."
+            exit 1
+          fi
+          status=0
+          for sha in $commits; do
+            .githooks/commit-msg --commit "$sha" || { echo "::error::Attribution incorrecte : $sha"; status=1; }
           done
+          echo "$(wc -w <<< "$commits") commit(s) vérifié(s)."
+          exit "$status"

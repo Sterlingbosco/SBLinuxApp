@@ -160,7 +160,7 @@ git push
 | Ce que l'on voit | Ce que cela veut dire | Quoi faire |
 | --- | --- | --- |
 | « Attribution refusee » au moment du commit | L'auteur, le *committer* ou un co-auteur est un assistant. | Mettre sa propre identité, retirer la ligne `Co-authored-by` de l'assistant, recommencer. |
-| Le même refus alors que l'on s'appelle vraiment Claude ou Devin | Le contrôle reconnaît le prénom seul. | Mettre prénom et nom, ou un pseudo. Ce refus disparaîtra avec le contrôle prévu par [DEC-046](OPS-001-controles-pr.md). |
+| Le même refus alors que l'on s'appelle vraiment Claude ou Devin | Le contrôle reconnaît le prénom seul. | Depuis [DEC-046](OPS-001-controles-pr.md), le prénom seul est accepté avec une majuscule et une adresse complète. Vérifier les deux. |
 | « Identités Git » en rouge dans la PR | Même cause, dans un commit déjà envoyé. | Demander de l'aide dans la PR : corriger un ancien commit est délicat. |
 | « Profils d'agents » en rouge | Le catalogue et les profils ne correspondent plus. | Lancer la consigne Python du guide. Si vous n'avez pas touché au catalogue, le dire dans la PR. |
 | « LF will be replaced by CRLF » sous Windows | Git adapte les fins de ligne. | Rien : ce n'est pas une erreur. |
@@ -225,7 +225,7 @@ envoi refusé puis repris et prénom « Claude » : essayés avec une copie loca
 | OSS-001-T11 | TEST-OSS-001-26 | 360 px, puis clavier et lecteur d'écran → trouver comment signaler une erreur → ordre des titres logique, liens compris hors contexte, rien d'indispensable dans une image. |
 | OSS-001-T12 : corriger sans installer | TEST-OSS-001-27 | Personne qui n'a jamais contribué, compte neuf, fichier avec une faute → suivre le parcours 1 sans aide orale, puis répondre à une demande de correction → une seule PR, mise à jour, adresse e-mail privée. Noter chaque hésitation et corriger le guide. |
 | OSS-001-T13 : travailler sur son ordinateur | TEST-OSS-001-28 | Linux, macOS et Windows, dossier vide, *fork* neuf, première connexion → modifier un fichier et en créer un autre en suivant le parcours 2 → les deux visibles avant l'envoi, PR ouverte, contrôles verts, rien d'autre changé. |
-| OSS-001-T13 | TEST-OSS-001-29 | Clone réglé → commit avec un co-auteur assistant → refus ; suivre le tableau → commit accepté. Nom « Claude » seul avec l'adresse d'une personne → accepté une fois DEC-046 appliquée (TEST-OPS-001-12), refusé avant ; prénom et nom → accepté. |
+| OSS-001-T13 | TEST-OSS-001-29 | Clone réglé → commit avec un co-auteur assistant → refus ; suivre le tableau → commit accepté. Nom « Claude » seul avec l'adresse d'une personne → accepté (TEST-OPS-001-12) ; prénom et nom → accepté. |
 | OSS-001-T13 | TEST-OSS-001-30 | PR ouverte, `main` a avancé sur les mêmes lignes → mise à jour → conflit ; `git merge --abort` → branche comme avant, travail intact. « Update branch » sur GitHub, puis envoi local → refus ; suivre le tableau → envoi réussi. |
 | OSS-001-T13 | TEST-OSS-001-32 | PR avec « Identités Git », puis « Profils d'agents » en rouge → suivre le tableau → cause comprise, aide demandée ou contrôle vert. |
 | OSS-001-T13 | TEST-OSS-001-33 | Première contribution d'une autre personne → PR sur la ligne de copyright, lue par le mainteneur → seule cette ligne change dans `LICENSE`. |
