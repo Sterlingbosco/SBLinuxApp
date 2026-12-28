@@ -1,7 +1,11 @@
 {
   "required_status_checks": {
     "strict": true,
-    "contexts": ["Identités Git", "Profils d'agents"]
+    "checks": [
+      { "context": "Identités Git", "app_id": 15368 },
+      { "context": "Profils d'agents", "app_id": 15368 },
+      { "context": "Documents", "app_id": 15368 }
+    ]
   },
   "enforce_admins": true,
   "required_pull_request_reviews": {

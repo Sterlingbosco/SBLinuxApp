@@ -55,14 +55,14 @@ def main():
         if path.is_file() and path.read_text(encoding="utf-8") == content:
             continue
         if args.check:
-            errors.append(f"Absent ou different : {path.relative_to(ROOT)}")
+            errors.append(f"Absent ou different : {ascii(str(path.relative_to(ROOT)))}")
         else:
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(content.encode("utf-8"))
     for folder in FORMATS:
         for path in sorted((ROOT / folder).glob("ela-*.md")):
             if path not in expected:
-                errors.append(f"Profil sans entree catalogue : {path.relative_to(ROOT)}")
+                errors.append(f"Profil sans entree catalogue : {ascii(str(path.relative_to(ROOT)))}")
     if errors:
         raise SystemExit("\n".join(errors))
     print(f"{len(expected) // len(FORMATS)} profils, {len(expected)} definitions natives conformes.")

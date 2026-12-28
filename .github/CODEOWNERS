@@ -1,0 +1,13 @@
+# Fichiers sensibles (OSS-001-F02) : GitHub demande une relecture au mainteneur.
+# C'est un rappel, pas un blocage.
+/.github/ @Sterlingbosco
+/.githooks/ @Sterlingbosco
+/scripts/ @Sterlingbosco
+/.claude/ @Sterlingbosco
+/.devin/ @Sterlingbosco
+/AGENTS.md @Sterlingbosco
+/CLAUDE.md @Sterlingbosco
+/CONTRIBUTING.md @Sterlingbosco
+/docs/AGENT_CATALOG.md @Sterlingbosco
+/SECURITY.md @Sterlingbosco
+/LICENSE @Sterlingbosco
