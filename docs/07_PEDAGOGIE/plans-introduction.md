@@ -323,5 +323,6 @@ précises et les observations humaines. Aucun résultat sur carte, navigateur, c
 
 Ces avis n'approuvent ni les durées, ni le format du catalogue, ni les cours non encore écrits.
 **Base :** `bf1190b`, référentiel local non publié ; conserver le découpage des lots antérieurs dans une future PR.
-**Suite documentaire :** plans du module Commandes Linux, huit leçons, même ID principal ; ce travail de
-préparation ne dispense pas de l'essai débutant et de la relecture humaine du témoin avant les cours en série.
+**Suite documentaire :** [plans du module Commandes Linux](plans-commandes.md), huit leçons, même ID principal ;
+ce travail de préparation ne dispense pas de l'essai débutant et de la relecture humaine du témoin avant les
+cours en série.

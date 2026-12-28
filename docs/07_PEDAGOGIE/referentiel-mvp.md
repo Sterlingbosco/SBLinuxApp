@@ -231,7 +231,8 @@ plans, puis ajustés à l'essai. Les quatre conseils transverses ne ferment pas 
 La présence et le contenu des cas `TEST-EDU-002-10` et `TEST-EDU-002-14` ont été vérifiés dans la SFD quiz,
 pas présentés comme de nouveaux arbitrages. Les avis ne valent ni accord humain ni validation des durées.
 **Base :** `a925b55`, lots de phase 6 conservés dans leurs branches, non publiés ; garder ce découpage lors d'une PR.
-**Prolongement :** [plans détaillés Introduction](plans-introduction.md), proposés sous le même lot fonctionnel.
-Viennent ensuite ceux de Commandes Linux ; ne pas rédiger les autres cours en série avant essai débutant
+**Prolongement :** [plans détaillés Introduction](plans-introduction.md) et
+[Commandes Linux](plans-commandes.md), proposés sous le même lot fonctionnel.
+Viennent ensuite les autres modules ; ne pas rédiger les cours en série avant essai débutant
 et relecture humaine du témoin.
 La phase 7 est engagée, pas déclarée complète. Aucun code, rendu navigateur ou résultat d'essai humain n'est livré ici.

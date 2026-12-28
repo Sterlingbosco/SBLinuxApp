@@ -34,7 +34,8 @@ Le [référentiel pédagogique proposé](07_PEDAGOGIE/referentiel-mvp.md), phase
 32 leçons à `EDU-002-F01`, en s'appuyant sur `EDU-001-F02/F04`. Il prépare les plans détaillés et l'essai humain
 du témoin sans compter ces plans comme des contenus publiés.
 Les [plans Introduction](07_PEDAGOGIE/plans-introduction.md) détaillent les six premiers repères sous le même
-`EDU-002-F01` ; ils ne remplacent ni les cours ni l'essai humain du témoin.
+`EDU-002-F01` ; ils ne remplacent ni les cours ni l'essai humain du témoin. Les
+[plans Commandes Linux](07_PEDAGOGIE/plans-commandes.md) poursuivent ce travail pour les repères 7 à 14.
 
 ## Ordre de spécification
 
