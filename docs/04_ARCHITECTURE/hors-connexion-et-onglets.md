@@ -160,6 +160,9 @@ reconstruit la base.
   changent pas : la version active est notée à part.
 - **Il reste simple :** une adresse fixe, un seul fichier, court, sans bibliothèque.
 - **Il lit les caches et les notes des versions précédentes.**
+- **Il comprend aussi leurs messages.** Remplacer le service worker ne retire pas un contrat employé par une page
+  encore ouverte ou qu'il peut encore servir depuis ses caches. Le numéro de contrat permet de distinguer les
+  demandes, pas d'abandonner celles de ces pages. Une demande réellement inconnue reste ignorée.
 - **La réparation est essayée avant le lancement,** avec un second onglet ouvert : d'abord un programme en erreur,
   puis un programme qui ne répond pas.
 
@@ -196,7 +199,8 @@ toutes les pages : celles déjà gardées sont téléchargées de nouveau. Les f
    partie 1 (TEST-UI-001-09, 10, 11 et 14). Aucune note ne reste après « Effacer » ni après un nouvel onglet
    bloqué, une fois le site rouvert.
 2. Nouveau service worker installé alors que la version active reste l'ancienne (TEST-CORE-001-34, 38). Accord
-   donné dans deux onglets, leçon gardée entre-temps (TEST-CORE-001-45).
+   donné dans deux onglets, leçon gardée entre-temps (TEST-CORE-001-45). Une ancienne page peut encore préparer
+   une leçon, interroger sa disponibilité et demander une activation avec son contrat, sans rechargement imposé.
 3. Cache ou base en erreur ou trop lents : le site s'ouvre avec le réseau. Service worker qui ne répond plus : sa
    réparation prend la place (TEST-CORE-001-53).
 4. Version défectueuse : trois liens suivis, second onglet, place refusée (TEST-CORE-001-47, TEST-OSS-001-43).
@@ -212,7 +216,7 @@ toutes les pages : celles déjà gardées sont téléchargées de nouveau. Les f
 
 | Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
-| Une note courte par ouverture, au lieu de liens reliés à l'onglet de départ (`rel="opener"`) ; **modifie DEC-059** | Marche aussi avec Ctrl + clic et le clic du milieu. Limite : la note sert dix secondes au plus, mais peut rester dans le navigateur jusqu'à la prochaine visite. Elle montre une page ouverte et l'heure, jamais les mots cherchés. | Garder les liens reliés, sans Ctrl + clic. |
+| Une  note courte par ouverture, au lieu de liens reliés à l'onglet de départ (`rel="opener"`) ; **modifie DEC-059** | Marche aussi avec Ctrl + clic et le clic du milieu. Limite : la note sert dix secondes au plus, mais peut rester dans le navigateur jusqu'à la prochaine visite. Elle montre une page ouverte et l'heure, jamais les mots cherchés. | Garder les liens reliés, sans Ctrl + clic. |
 | Menu du navigateur ou stockage refusé : ouverture ordinaire quand la page précédente ne suffit pas ; **limite à DEC-026, DEC-027 et DEC-028, modifie TEST-UI-001-14** | Le site ne peut pas connaître ce choix. | Changer la règle de « Reprendre ». |
 | Retour ou Suivant du navigateur ne change pas « Reprendre » ; **précise `USER-001-F01`** | Même résultat dans tous les navigateurs. | La leçon retrouvée devient la dernière ouverte. |
 | Version active séparée du service worker, qui se remplace sans attendre | Une réparation arrive vite et aucune page ouverte ne change. Limite : plus de tests. | Laisser le navigateur remplacer la version. |

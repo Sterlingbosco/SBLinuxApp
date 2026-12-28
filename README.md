@@ -57,16 +57,18 @@ ni de déploiement Pages.
 | Travailler sur le dépôt | [Contribution](CONTRIBUTING.md) · [Règles partagées](AGENTS.md) · [Sécurité](SECURITY.md) |
 | Comprendre le choix des outils du site | [Comparaison et essai](docs/04_ARCHITECTURE/choix-des-outils.md) |
 | Savoir où ranger chaque partie du code | [Architecture du code](docs/04_ARCHITECTURE/architecture-du-code.md) · [Hors connexion et onglets](docs/04_ARCHITECTURE/hors-connexion-et-onglets.md) |
+| Savoir quelles données existent et comment les écrire | [Modèle de données](docs/05_DATA_MODEL/modele-de-donnees.md) · [Écrire les contenus](docs/05_DATA_MODEL/contenus.md) · [Progression](docs/05_DATA_MODEL/progression.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
-**Prochaine tâche :** chaque fonctionnalité de la WBS a sa fiche. Les choix sont acceptés (DEC-006 à DEC-060), sauf
+**Prochaine tâche :** chaque fonctionnalité de la WBS a sa fiche. Les choix des fiches sont acceptés (DEC-006 à DEC-060), sauf
 pour les deux fiches citées ci-dessous. Les
 [maquettes](docs/03_UX_UI/maquettes.md) et l'[identité visuelle](docs/03_UX_UI/identite-visuelle.md) sont
 acceptées (DEC-057 et DEC-058) : la phase documentaire 3 est finie.
 Les [outils du site](docs/04_ARCHITECTURE/choix-des-outils.md) sont choisis : Astro, sans React (DEC-059).
 L'[architecture du code](docs/04_ARCHITECTURE/architecture-du-code.md) est acceptée (DEC-060) : la phase documentaire 4
-est finie. Vient le modèle de données (phase 5), puis les laboratoires (6), la pédagogie (7), le plan de développement
-(8), les tests (9), la feuille de route (10) et la préparation au code (11).
+est finie. Le [modèle de données](docs/05_DATA_MODEL/modele-de-donnees.md) (phase 5) est proposé : ses choix attendent
+l'accord du mainteneur. Viennent ensuite les laboratoires (6), la pédagogie (7), le plan de développement (8), les
+tests (9), la feuille de route (10) et la préparation au code (11).
 Restent soumis à validation : le
 [catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`) et le
 [format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md).
