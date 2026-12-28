@@ -168,10 +168,15 @@ Un réessai porte sur cette ouverture, pas sur la suppression du cache ou de la 
 Un échec de conversion n'est pas présenté comme un échec d'installation à résoudre en
 désinstallant l'application.
 
-**Réparation publiée (DEC-045).** Avec du réseau, « Réessayer l'ouverture » ouvre la version réparée si elle
-est en ligne, sans attendre une préparation ni effacer les acquis ou les cours gardés. Ces cours sont préparés
-ensuite dans la version réparée. Essai : `TEST-OSS-001-43`, dans la fiche
-[versions et livraison](OSS-001-versions-livraison.md).
+**Réparation publiée (DEC-045).** Avec du réseau, « Réessayer l'ouverture » ouvre la version réparée si elle est
+en ligne, sans attendre une préparation ni effacer les acquis ou les cours gardés. Ces cours sont préparés ensuite
+dans la version réparée. La version en panne est notée **à éviter** (DEC-060) : dans tous les onglets, chaque
+ouverture va d'abord sur le réseau, jusqu'à ce qu'une version plus récente soit active. Rien n'est effacé. La même règle vaut pour « Recharger la page » après
+un format plus récent : c'est la seule exception à « Une nouvelle page suit la version active ». Essais :
+`TEST-CORE-001-47` et `TEST-OSS-001-43`, dans la fiche [versions et livraison](OSS-001-versions-livraison.md).
+
+**Service worker réparé (DEC-060).** Il prend la place de l'ancien sans attendre la fermeture des onglets. Il ne
+change pas la version active : aucune page ouverte ne change sans accord.
 
 **Pas de retour automatique à une ancienne version après activation.** Un autre onglet
 a peut-être déjà converti les données ; remettre l'ancien code ou une ancienne copie des
@@ -190,6 +195,9 @@ des versions précédentes. Si cet usage ne
 peut pas être établi, conserver la ressource : ni délai arbitraire ni simple absence d'un
 message de l'onglet ne prouvent sa fermeture. Manquer de place peut donc retarder la mise à
 jour ; ce n'est pas une raison pour fermer l'onglet ou supprimer ses données.
+
+**La version précédente (DEC-060),** c'est-à-dire la dernière qui a été active, est gardée tant que la place suffit.
+Elle est retirée seulement si la place manque et qu'aucune page ne l'utilise.
 
 Le nettoyage porte seulement sur les fichiers et versions propres à ce déploiement, selon
 F01 et F03. Il ne touche ni les autres projets de même origine, ni préférences, acquis,
@@ -234,13 +242,15 @@ Reprendre la matrice F02 et les cas F03 concernés.
 | CORE-001-T16 | TEST-CORE-001-43 | Page A ancienne, page B convertit les données → A découvre le nouveau format à l'ouverture puis, autre essai, lors d'une écriture → messages USER-001 distincts, aucune écriture, faux zéro ou effacement proposé ; aucun rechargement automatique. Version 1 active en cache, acquis déjà convertis → recharger avec réseau → version publiée, acquis affichés ; sans réseau → message de reconnexion, données identiques. |
 | CORE-001-T16 | TEST-CORE-001-44 | Page A compatible avec réussite non enregistrée, conversion d'abord refusée puis faite par B → réessayer dans A → même tentative ajoutée une seule fois, pas de seconde conversion. Refaire avec effacement dans B avant le réessai : A ne réintroduit pas l'ancienne réussite. |
 | CORE-001-T15 | TEST-CORE-001-45 | A garde une confirmation pour 2 ; B active 3 → confirmer dans A : pas de retour en 2. Autre essai : un onglet finit de garder une unité 1 pendant la préparation 2 → la dernière vérification exige aussi sa version attendue avant bascule, pas de perte de disponibilité. |
-| CORE-001-T18 : nettoyer sans interruption | TEST-CORE-001-46 | Page ancienne encore ouverte ou suspendue, caches témoins d'un autre projet, acquis et préférences → demander le nettoyage → ressources encore nécessaires ou d'usage incertain gardées, aucun délai ne force leur retrait. Navigateur entièrement fermé puis rouvert, aucune ancienne page restaurée : seuls nos fichiers obsolètes retirés, témoins et acquis inchangés. |
-| CORE-001-T17 : récupérer après échec | TEST-CORE-001-47 | Nouvelle version activée, anciens fichiers nettoyés selon les règles ; données déjà converties par un autre onglet → provoquer un échec du composant principal au démarrage → fichiers de secours actifs toujours gardés, écran d'échec actionnable, réessai borné à l'ouverture ; aucun retour automatique à l'ancien code ni restauration d'acquis anciens. Autre essai, fichiers de secours supprimés par le navigateur et réseau coupé : erreur du navigateur. |
+| CORE-001-T18 : nettoyer sans interruption | TEST-CORE-001-46 | Page ancienne encore ouverte ou suspendue, caches témoins d'un autre projet, acquis et préférences → demander le nettoyage → ressources encore nécessaires ou d'usage incertain gardées, aucun délai ne force leur retrait. Navigateur entièrement fermé puis rouvert, aucune ancienne page restaurée : version active et précédente gardées, plus anciennes retirées, témoins et acquis inchangés. Place insuffisante, toutes les pages en version active → version précédente retirée ; une page ne répond pas → la version précédente est gardée (DEC-060). |
+| CORE-001-T17 : récupérer après échec | TEST-CORE-001-47 | Nouvelle version activée, anciens fichiers nettoyés selon les règles ; données déjà converties par un autre onglet → provoquer un échec du composant principal au démarrage → fichiers de secours actifs toujours gardés, écran d'échec actionnable, réessai borné à l'ouverture ; aucun retour automatique à l'ancien code ni restauration d'acquis anciens. Autre essai, fichiers de secours supprimés par le navigateur et réseau coupé : erreur du navigateur. Autre essai, version réparée publiée mais préparation refusée faute de place → « Réessayer l'ouverture », suivre trois liens, puis ouvrir une page dans un second onglet → version réparée à chaque fois avec le réseau. Sans réseau → pages gardées proposées, rien d'effacé (DEC-060). |
 | CORE-001-T17 | TEST-CORE-001-48 | Candidate annoncée prête, confirmation ouverte → retirer un de ses fichiers nécessaires avant de confirmer → pas d'activation ni de rechargement, préparation expliquée et réessayable, essai initial intact. Activation refusée malgré fichiers présents : même conservation du travail. |
 | CORE-001-T17 | TEST-CORE-001-49 | Onglet et application à stockages distincts, chacun avec une réussite créée dans son contexte → mettre l'application à jour, fermer et rouvrir sans réseau → sa version et son seul acquis présents ; aucune mise à jour ou progression supposée transférée depuis l'onglet. |
 | CORE-001-T15 | TEST-CORE-001-50 | Clavier, lecteur d'écran, 360 px, « Très grande » → notification, confirmation, annulation, échec puis réessai et rechargement → ordre et focus ci-dessus, aucune interruption imposée à la lecture, aucun contrôle masqué ni annonce répétée. |
 | CORE-001-T18 | TEST-CORE-001-51 | Candidate avec socle de versions mélangées ou fichier de secours absent, ressource d'un ancien exercice écrasée ou manquante, démarrage hors chemin du projet → contrôle de publication et scénario d'ancienne page → défaut bloquant identifié avant mise en ligne. Refaire sous `/SBLinuxApp/` et à la racine d'un domaine d'essai, puis sur l'adresse réelle. |
 | CORE-001-T15 | TEST-CORE-001-52 | Version 1 active, A et L gardées, B non gardée ; la version 2 en ligne modifie B, ajoute C et retire L ; sa préparation est refusée faute de place → avec réseau : B et C s'ouvrent en version 2, L est expliquée, A reste utilisable. Réseau coupé → A et L s'ouvrent en version 1, B et C demandent une connexion. Acquis inchangés. |
+| CORE-001-T17 | TEST-CORE-001-53 | Second onglet ouvert. Cache ou base du hors connexion en erreur, puis trop lents → ouvrir une page avec le réseau → page publiée après une courte attente. Autre essai : service worker qui ne répond plus du tout → noter ce que montre chaque navigateur, sans promettre l'ouverture. Dans tous les cas, publier un service worker réparé, puis rouvrir le site → il prend la place sans fermer les onglets ; aucune page ouverte ne change de version, acquis et leçons gardées inchangés. |
+| CORE-001-T17 | TEST-CORE-001-54 | Leçon gardée, base du hors connexion effacée, fichiers encore présents → ouvrir avec le réseau → page publiée, base reconstruite, aucune version devinée ; « Disponible » seulement après vérification. Réseau coupé avant reconstruction → pas de faux « Disponible » ni de versions mélangées ; acquis inchangés. |
 
 ## Décisions
 
@@ -260,6 +270,9 @@ avec le catalogue (DEC-029), adresses et retraits (DEC-030), installation et con
 | Conserver les anciens fichiers tant que leur usage demeure possible ou incertain | Éviter de casser un ancien exercice lors d'un chargement tardif. | Nettoyage immédiat ou délai fixe, plus économes mais risqués. |
 | Réessais ciblés et écran d'échec à l'adresse demandée si le site peut répondre | Récupérer sans effacer ni désinstaller. | Page de maintenance séparée ou consigne de vider les données. |
 | Aucun retour automatique à l'ancien code après activation | Protéger les données déjà converties dans un autre onglet. | Repli automatique, exigeant une compatibilité supplémentaire à définir et prouver. |
+
+**Précisé ensuite (DEC-060) :** version en panne évitée sans être effacée ; version précédente gardée tant que la
+place suffit ; service worker remplacé sans attendre ; fichier de secours séparé.
 
 ## Revue et passation
 

@@ -40,11 +40,12 @@ points, 7 leçons à 10 points. Les noms de modules sont provisoires.
 
 ## Quelle leçon reprendre ?
 
-Le site retient la **dernière leçon ouverte** : celle dont la page a été chargée en
-dernier. Revenir sur un onglet déjà ouvert ne compte pas. Ouvrir une leçon depuis un projet, depuis
-une définition, depuis une recherche ouverte dans une leçon ou une étape, ou depuis un glossaire
-ouvert dans une leçon, une étape ou la page d'un projet ne compte pas non plus (DEC-026 à DEC-028). Ouvrir une
-leçon n'est pas une réussite. Le site applique la première ligne qui convient :
+Le site retient la **dernière leçon ouverte** : celle dont la page a été chargée en dernier. Revenir sur un onglet
+déjà ouvert ne compte pas, ni revenir à une leçon par Retour ou Suivant du navigateur ; la recharger compte
+(DEC-060). Ouvrir une leçon depuis un projet, depuis une définition, depuis une recherche ouverte dans une leçon
+ou une étape, ou depuis un glossaire ouvert dans une leçon, une étape ou la page d'un projet ne compte pas non
+plus (DEC-026 à DEC-028). Ouvrir une leçon n'est pas une réussite. Le site applique la première ligne qui
+convient :
 
 | N° | Situation | Proposition |
 | --- | --- | --- |
@@ -194,6 +195,7 @@ la position dans le parcours.
 | USER-001-T01 | TEST-USER-001-05 | Toutes les leçons terminées → message de fin, pas de bouton de reprise. Dernière leçon ouverte, non terminée, puis retirée du catalogue → première non terminée du même parcours, sans lien mort. Même cas, reste du parcours terminé → parcours suivant. |
 | USER-001-T01 | TEST-USER-001-12 | Navigateur neuf, sauvegarde importée : trois premières leçons de Commandes Linux terminées, dernière leçon ouverte inconnue → tableau de bord → quatrième leçon proposée, « Commencer la leçon », pas de première visite. Même import avec seulement Introduction à Linux terminé → première leçon de Commandes Linux. |
 | USER-001-T01 | TEST-USER-001-13 | Leçon 1 du parcours Introduction terminée ; la leçon 2 a un exercice de lecture → bouton de reprise → leçon 2 ouverte à son titre, pas au quiz. Revenir → « Reprendre la leçon », toujours au début. |
+| USER-001-T01 | TEST-USER-001-55 | Ouvrir la leçon 10, puis la leçon 8, puis Retour → « Reprendre » reste à 8, que le navigateur ait gardé la page 10 ou non. Recharger la page 10 → « Reprendre » passe à 10. Autre essai : Retour, puis Suivant → « Reprendre » reste à 8. |
 | USER-001-T02 : présenter la progression | TEST-USER-001-06 | Module terminé et badge acquis → publier une leçon de plus dans ce module → « en cours, 6 sur 7 », badge et points inchangés. Dans un autre module, réussir seulement un exercice → « en cours », 0 leçon terminée. |
 | USER-001-T02 | TEST-USER-001-07 | Leçon terminée puis retirée du catalogue → nombre de leçons sans elle, points inchangés, son titre sous « Autres réussites », sans lien. |
 | USER-001-T02 | TEST-USER-001-08 | Exercice réussi mais non enregistré → ouvrir le tableau de bord dans un autre onglet → il n'est pas compté. |

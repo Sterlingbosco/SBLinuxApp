@@ -1,7 +1,7 @@
 # Hors connexion et onglets
 
-Phase documentaire 4 · **Proposition à arbitrer, rien n'est développé** · Complète l'[architecture du
-code](architecture-du-code.md), qui explique les mots employés ici. Fiches : `UI-001-F01`, `CORE-001-F02`,
+Phase documentaire 4 · **Accepté le 28 décembre 2026 (DEC-060), rien n'est développé** · Complète l'[architecture
+du code](architecture-du-code.md), qui explique les mots employés ici. Fiches : `UI-001-F01`, `CORE-001-F02`,
 `CORE-001-F03`, `CORE-001-F04`.
 
 **À qui sert ce document ?** À la personne qui écrira ces deux parties, les plus délicates du site. Il répond à
@@ -197,20 +197,20 @@ toutes les pages : celles déjà gardées sont téléchargées de nouveau. Les f
    bloqué, une fois le site rouvert.
 2. Nouveau service worker installé alors que la version active reste l'ancienne (TEST-CORE-001-34, 38). Accord
    donné dans deux onglets, leçon gardée entre-temps (TEST-CORE-001-45).
-3. Service worker en erreur, puis qui ne répond pas : le site s'ouvre avec le réseau. **Test à écrire** dans
-   `CORE-001-F04`.
+3. Cache ou base en erreur ou trop lents : le site s'ouvre avec le réseau. Service worker qui ne répond plus : sa
+   réparation prend la place (TEST-CORE-001-53).
 4. Version défectueuse : trois liens suivis, second onglet, place refusée (TEST-CORE-001-47, TEST-OSS-001-43).
    Même chose après un format plus récent (TEST-CORE-001-43).
 5. Version 1.2.0 active et 1.3.0 publiée : ouvrir une leçon et la garder (TEST-CORE-001-52).
-6. Base du hors connexion effacée, cache encore présent. **Test à écrire.**
+6. Base du hors connexion effacée, cache encore présent (TEST-CORE-001-54).
 7. Fichier manquant juste après une mise en ligne : la préparation échoue proprement et se reprend
    (TEST-CORE-001-24).
 8. Leçon 10, puis leçon 8, puis Retour : « Reprendre » reste à 8, que la page ait été gardée ou non. Recharger :
-   « Reprendre » passe à 10. **Test à écrire** dans `USER-001-F01`.
+   « Reprendre » passe à 10 (TEST-USER-001-55).
 
-## À arbitrer
+## Choix acceptés (DEC-060)
 
-| Choix proposé | Pourquoi | Alternative |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Une note courte par ouverture, au lieu de liens reliés à l'onglet de départ (`rel="opener"`) ; **modifie DEC-059** | Marche aussi avec Ctrl + clic et le clic du milieu. Limite : la note sert dix secondes au plus, mais peut rester dans le navigateur jusqu'à la prochaine visite. Elle montre une page ouverte et l'heure, jamais les mots cherchés. | Garder les liens reliés, sans Ctrl + clic. |
 | Menu du navigateur ou stockage refusé : ouverture ordinaire quand la page précédente ne suffit pas ; **limite à DEC-026, DEC-027 et DEC-028, modifie TEST-UI-001-14** | Le site ne peut pas connaître ce choix. | Changer la règle de « Reprendre ». |
@@ -228,9 +228,8 @@ documents.
 ## Passation
 
 - **Phase documentaire 5 (données) :** forme de `version.json`, de la liste et de la base du hors connexion.
-- **Après accord :** mettre à jour `UI-001-F01` (son « Moyen retenu » décrit encore `rel="opener"`),
-  `USER-001-F01`, `USER-001-F02`, `CORE-001-F03`, `CORE-001-F04`, TEST-UI-001-14, TEST-CORE-001-46 et [les
-  outils](choix-des-outils.md) ; écrire les trois tests manquants.
+- **Report de DEC-060 :** fait dans les fiches et dans [les outils](choix-des-outils.md) ; liste dans
+  l'[audit](../00_PROJECT_AUDIT.md).
 
 ## Sources
 

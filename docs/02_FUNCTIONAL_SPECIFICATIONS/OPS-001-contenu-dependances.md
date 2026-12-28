@@ -70,7 +70,7 @@ Les règles sont dans leur fiche. Ce tableau dit seulement où les trouver ; en 
 | Projets | Étape sans critère ou sans corrigé | [PROJ-001-F03](PROJ-001-regles-communes.md) |
 | Images | Description absente ; figure utile marquée décorative | [UI-001-F04](UI-001-illustrations-mouvement.md) |
 | Droits | Élément repris sans licence ou sans accord | [OSS-001-F01](OSS-001-licence-attribution.md) |
-| Contenu actif, brouillon compris | Balise HTML dans une leçon (DEC-059), script, page extérieure incluse, lien `javascript:`, lien autre qu'une adresse `https` ou une page du site, image SVG contenant un script | [Audit §4](../00_PROJECT_AUDIT.md) et cette fiche |
+| Contenu actif, brouillon compris | Balise HTML dans un contenu, quel qu'il soit (DEC-059 et DEC-060), script, page extérieure incluse, lien `javascript:`, lien autre qu'une adresse `https` ou une page du site, image SVG contenant un script | [Audit §4](../00_PROJECT_AUDIT.md) et cette fiche |
 
 **Balise HTML refusée, texte permis.** Un cours peut montrer `<stdio.h>` ou une balise dans un extrait de
 code. Elle s'affiche alors comme du texte. Une balise écrite hors d'un extrait est refusée, car Astro la
@@ -243,6 +243,7 @@ NFR-06 ; cahier §§11.2 et 16. **Aucun de ces essais n'est encore exécuté.**
 | OPS-001-T08 | TEST-OPS-001-29 | Contrôle mensuel : nouvelle faille, réponse sans fin, redirection vers une adresse privée → faille signalée, durée limitée, redirection refusée ; aucun message ni commit, PR et livraisons non bloquées. Adresses externes : TEST-EDU-001-14. |
 | OPS-001-T06 | TEST-OPS-001-30 | Erreur grave dans une leçon en ligne, aucun relecteur → repasser la leçon en brouillon et corriger les liens → livraison acceptée, page d'explication, acquis gardés. Même cas avec « retrait seulement » → accepté ; un mot ajouté ou une négation enlevée → refus. Autre leçon relue qui menait à celle-ci → lien enlevé avec « retrait seulement », sa relecture reste valable. Lien douteux retiré → accepté, « Lien retiré, remplacement en cours » affiché. |
 | OPS-001-T04 | TEST-OPS-001-48 | Leçon en brouillon avec `<b>`, un bouton, un script ou un lien `http` hors d'un extrait → refus, avec l'endroit. `<stdio.h>` et `<script>` dans un extrait de code → acceptés et affichés comme du texte. |
+| OPS-001-T04 | TEST-OPS-001-51 | Même essai dans une définition du glossaire, une question, un exercice, une étape de projet et un texte du site → refus à chaque fois, avec l'endroit ; extraits de code acceptés (DEC-060). |
 | OPS-001-T08 | TEST-OPS-001-49 | Pages fabriquées → chercher la règle du navigateur, les scripts, les styles et les liens → règle présente avant tout script ou style, aucun script ni style écrit dans la page. Lien vers un autre site sans `rel="noopener noreferrer"`, ou relié à l'onglet de départ, ou page sans règle → refus. |
 | OPS-001-T07 | TEST-OPS-001-50 | Faille grave dans un outil de fabrication → mêmes refus que pour une bibliothèque du site. Correction imposée sans raison notée → refus. |
 
@@ -291,8 +292,8 @@ nouvelle relecture.
 
 ## Passation
 
-- **Phase documentaire 5 (données) :** proposer d'étendre le refus du HTML aux définitions, quiz et projets,
-  DEC-059 ne parlant que des leçons ; format des contenus, états, liste des identifiants, relectures.
+- **Phase documentaire 5 (données) :** le refus du HTML vaut pour tous les contenus (DEC-060) ; format des
+  contenus, états, liste des identifiants, relectures.
 - **Architecture (DEC-059) :** npm avec versions exactes, `npm audit`, alertes de GitHub entre deux contrôles
   et règle du navigateur sont choisis. Reste à écrire l'outil de contrôle des contenus.
 - **`OPS-001-F02` :** les mêmes contrôles sur le commit publié ; étiquette et failles vérifiées après

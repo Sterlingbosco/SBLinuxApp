@@ -182,15 +182,19 @@ protégée refusée par un départ silencieux dans le même onglet.
 
 Une application installée peut ouvrir une autre fenêtre et utiliser un stockage différent.
 Les conditions F02 restent vraies : pas de transfert implicite d'acquis ou de cours gardés.
-La propagation du contexte doit être prouvée avec les navigateurs retenus, y compris les
-commandes natives d'ouverture et l'application installée ; voir le paragraphe suivant.
+La propagation du contexte doit être prouvée avec les navigateurs retenus et l'application
+installée, dans la limite acceptée ci-dessous pour le menu du navigateur.
 
-**Moyen retenu (DEC-059).** Entre nos pages, un lien « nouvel onglet » qui doit garder l'origine reste relié à
-l'onglet de départ (`rel="opener"`). Un lien vers un autre site ne l'est jamais : il porte `rel="noopener
-noreferrer"`. L'essai du 28 décembre 2026,
-avec Chrome, a gardé l'origine ainsi. **Avec Ctrl + clic, elle est perdue :** ce cas n'est pas résolu, et
-TEST-UI-001-14 échouerait aujourd'hui. Ctrl + Entrée, le clic du milieu et le menu du navigateur restent à
-essayer. À traiter au premier lot de code ; changer la règle demanderait un accord.
+**Moyen retenu (DEC-060).** La page de départ laisse une petite note, valable dix secondes : page visée, « ne change
+pas le fil » oui ou non, heure. Jamais les mots cherchés. La page d'arrivée la lit, l'efface et garde la réponse
+dans l'historique de l'onglet. Le détail est dans
+[Hors connexion et onglets](../04_ARCHITECTURE/hors-connexion-et-onglets.md). Un lien vers un autre site porte
+`rel="noopener noreferrer"`.
+
+**Limite acceptée (DEC-060).** Le site ne voit pas le menu du navigateur « Ouvrir dans un nouvel onglet ». Il regarde
+alors le type de la page précédente. Quand cela ne suffit pas, par exemple de la recherche vers une leçon,
+l'ouverture est ordinaire : la leçon change le fil. C'est pareil si le stockage est refusé. Aucune réussite n'est
+touchée.
 
 ## Clavier, retours et cas dégradés
 
@@ -247,7 +251,7 @@ enregistrée dans le contexte testé, pas supposée transférée d'un autre navi
 | UI-001-T04 | TEST-UI-001-11 | Recherche protégée ouverte depuis la leçon 10, leçon 9 relue → précédente vers la leçon 8 → « Reprendre » vise 8. Retour jusqu'à la recherche, autre terme puis résultat leçon 7 → « Reprendre » reste 8, l'origine de cette recherche n'a pas changé. Depuis l'exercice d'origine, Accueil ou Sauvegarde → rappel de remise au départ visible ; Retour remet l'essai au début, acquis enregistrés inchangés. |
 | UI-001-T05 : naviguer en mode dégradé | TEST-UI-001-12 | Catalogue gardé, leçon absente puis retirée, réseau coupé → mention et messages F01 adaptés ; dans le message d'indisponibilité, liens de sortie vers parcours et recherche proposés seulement si leurs pages sont disponibles. Sans catalogue : erreur et réessai, pas de plan fictif. Indicateur réseau négatif seul : aucun lien désactivé. |
 | UI-001-T05 | TEST-UI-001-13 | Progression inaccessible puis format trop récent → accéder aux parcours, au glossaire et à Affichage → lecture et réglages disponibles sans faux zéro, effacement ni promesse de sauvegarde. Depuis l'accueil, le barème reste accessible selon DEC-022. |
-| UI-001-T04 | TEST-UI-001-14 | Navigateur puis application installée, chaque contexte avec sa dernière leçon enregistrée → ouvrir les aides par clic, clavier et commandes natives de nouvel onglet → règles de contexte prouvées sans origine dans l'URL ou l'export. Ouvrir une source externe → pas d'adresse d'origine transmise ni d'accès à l'onglet de départ ; si le système change de stockage, aucun acquis supposé transféré. |
+| UI-001-T04 | TEST-UI-001-14 | Navigateur puis application installée, chaque contexte avec sa dernière leçon enregistrée → ouvrir les aides par clic, Ctrl + clic, clic du milieu, Entrée et Ctrl + Entrée → règles de contexte prouvées sans origine dans l'URL ou l'export, aucune note restante. Par le menu du navigateur : leçon 10 → recherche, puis clic simple sur la leçon 9 → « Reprendre » reste 10 ; recherche protégée → leçon 9 par le menu → « Reprendre » vise 9 (DEC-060). Puis localStorage et sessionStorage refusés, progression disponible : règle gardée si la page précédente suffit ; sinon, ouverture ordinaire. Ouvrir une source externe → pas d'adresse d'origine transmise ni d'accès à l'onglet de départ ; si le système change de stockage, aucun acquis supposé transféré. |
 | UI-001-T05 | TEST-UI-001-15 | Lien de navigation vers route inexistante, module sans passage, brouillon, destination de suite absente, page courante mal identifiée → contrôle de contenu et parcours de recette → défaut nommé. Catalogue valide, clavier/lecteur d'écran à 360 px → même ordre de lecture et d'action, lien courant réel et aucun doublon de navigation caché. |
 
 ## Décisions
@@ -290,8 +294,9 @@ confirmations alignée sur les règles acceptées, cibles des raccourcis précis
   Tester le texte agrandi et le zoom, pas seulement un rendu à largeur normale.
 - **`UI-001-F03` :** attente, page absente, catalogue et progression illisibles ; garder
   la navigation utilisable quand ses données sont présentes, sans inventer de destinations.
-- **Premier lot de code (DEC-059) / CORE-001 :** prouver la conservation d'origine sans URL ni progression, y
-  compris avec les ouvertures natives et la fenêtre installée ; restaurer les focus selon F01.
+- **Premier lot de code (DEC-059, DEC-060) / CORE-001 :** prouver la conservation d'origine sans URL ni
+  progression, y compris dans la fenêtre installée. Avec le menu du navigateur, vérifier la limite acceptée.
+  Restaurer les focus selon F01.
 - **`EDU-001` / `PROJ-001` :** ordre publié, rattachements et place des projets restent la
   source des liens ; les raccourcis ne deviennent pas une seconde liste à maintenir.
 

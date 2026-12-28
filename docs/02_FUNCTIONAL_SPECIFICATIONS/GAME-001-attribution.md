@@ -42,7 +42,7 @@ elle ne rapporte rien (DEC-025).
 | Exercice vérifié, devenu lecture, puis de nouveau vérifié, déjà réussi | Non |
 | Même réussite dans deux onglets | Une seule fois |
 | Réussite non enregistrée | Non, tant que l'enregistrement n'a pas réussi |
-| Réussite non enregistrée, obtenue avant un effacement dans un autre onglet | Non : elle ne peut plus être enregistrée (`USER-001-F02`) |
+| Réussite non enregistrée, obtenue avant un effacement dans un autre onglet | Non : elle ne peut plus être enregistrée (`USER-001-F02`). Exception : stockage inaccessible depuis l'ouverture de la page (DEC-060) ; elle est alors enregistrée et compte une fois |
 | Réussite obtenue après « Effacer ma progression » | Oui : tout est reparti de zéro |
 
 **Identifiants.** Corriger un quiz ou un exercice garde son identifiant (EDU-002-F05). Un

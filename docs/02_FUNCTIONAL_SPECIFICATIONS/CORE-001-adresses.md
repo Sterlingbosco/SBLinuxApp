@@ -75,8 +75,9 @@ Elles s'ajoutent toutes à l'adresse du site, appelée ici « racine ».
 
 Ouvrir une page n'enregistre aucune réussite. Une leçon ouverte par son adresse devient la « dernière
 leçon ouverte », sauf dans les cas déjà fixés (DEC-026 à DEC-028). La recharger dans l'un de ces cas
-ne change toujours pas « Reprendre ». Cette origine reste propre à l'onglet : elle n'est ni dans
-l'adresse, ni dans la progression, ni dans l'export. La même adresse, copiée puis ouverte ailleurs,
+ne change toujours pas « Reprendre ». Y revenir par Retour ou Suivant ne le change pas non plus (DEC-060).
+L'origine passe par une petite note, valable dix secondes, puis reste dans l'historique de l'onglet : elle
+n'est ni dans l'adresse, ni dans la progression, ni dans l'export. La même adresse, copiée puis ouverte ailleurs,
 suit donc la règle habituelle.
 
 ## Quand la page n'existe pas
