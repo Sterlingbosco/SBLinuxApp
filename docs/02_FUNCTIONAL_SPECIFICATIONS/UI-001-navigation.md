@@ -183,7 +183,14 @@ protégée refusée par un départ silencieux dans le même onglet.
 Une application installée peut ouvrir une autre fenêtre et utiliser un stockage différent.
 Les conditions F02 restent vraies : pas de transfert implicite d'acquis ou de cours gardés.
 La propagation du contexte doit être prouvée avec les navigateurs retenus, y compris les
-commandes natives d'ouverture et l'application installée ; aucun mécanisme n'est choisi ici.
+commandes natives d'ouverture et l'application installée ; voir le paragraphe suivant.
+
+**Moyen retenu (DEC-059).** Entre nos pages, un lien « nouvel onglet » qui doit garder l'origine reste relié à
+l'onglet de départ (`rel="opener"`). Un lien vers un autre site ne l'est jamais : il porte `rel="noopener
+noreferrer"`. L'essai du 28 décembre 2026,
+avec Chrome, a gardé l'origine ainsi. **Avec Ctrl + clic, elle est perdue :** ce cas n'est pas résolu, et
+TEST-UI-001-14 échouerait aujourd'hui. Ctrl + Entrée, le clic du milieu et le menu du navigateur restent à
+essayer. À traiter au premier lot de code ; changer la règle demanderait un accord.
 
 ## Clavier, retours et cas dégradés
 
@@ -283,7 +290,7 @@ confirmations alignée sur les règles acceptées, cibles des raccourcis précis
   Tester le texte agrandi et le zoom, pas seulement un rendu à largeur normale.
 - **`UI-001-F03` :** attente, page absente, catalogue et progression illisibles ; garder
   la navigation utilisable quand ses données sont présentes, sans inventer de destinations.
-- **DEC-003 / CORE-001 :** prouver la conservation d'origine sans URL ni progression, y
+- **Premier lot de code (DEC-059) / CORE-001 :** prouver la conservation d'origine sans URL ni progression, y
   compris avec les ouvertures natives et la fenêtre installée ; restaurer les focus selon F01.
 - **`EDU-001` / `PROJ-001` :** ordre publié, rattachements et place des projets restent la
   source des liens ; les raccourcis ne deviennent pas une seconde liste à maintenir.

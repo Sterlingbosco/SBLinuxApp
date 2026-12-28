@@ -19,8 +19,8 @@ peuvent être indisponibles indépendamment.
 **Périmètre.** Préparation et activation d'une version, pages anciennes encore ouvertes,
 échec d'ouverture et retrait des fichiers devenus inutiles. Le format et la conversion
 des acquis restent ceux de [USER-001-F02](USER-001-sauvegarde-locale.md).
-Le socle et les unités sont ceux de F03 (DEC-032). Aucun code, format
-de fichier ou outil PWA n'est choisi ; DEC-003 et le domaine restent ouverts.
+Le socle et les unités sont ceux de F03 (DEC-032). Le service worker sera écrit pour le projet (DEC-059).
+Aucun code n'existe ; le domaine reste ouvert.
 
 ## Exemple : finir le quiz avant de changer de version
 
@@ -275,7 +275,7 @@ d'outil ne valent essai d'une mise à jour réelle.
 Corrigé : ouverture d'une page avant l'activation et
 rechargement vers la version publiée ajoutés, avec `TEST-CORE-001-52`.
 
-- **DEC-003 / architecture :** prouver activation cohérente, versions par page, rétention des
+- **Architecture (DEC-059) :** prouver activation cohérente, versions par page, rétention des
   fichiers et coexistence d'onglets ; distinguer activation du service worker et choix de
   version visible. Ne pas appliquer un exemple de nettoyage global de caches.
 - **`USER-001` :** garder les contrôles de format avant chaque écriture dès la première version ;

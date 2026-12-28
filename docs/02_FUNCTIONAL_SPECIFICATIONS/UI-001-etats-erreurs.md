@@ -130,6 +130,20 @@ sur l'hôte. Les parties lisibles restent utilisables. Si l'ouverture complète 
 recommencée, le rechargement suit l'avertissement de perte du travail, pas ce réessai ciblé.
 Un échec de « Recommencer » garde au contraire le message et le travail définis par LAB-001-F05.
 
+### Scripts absents ou en échec
+
+À la place du quiz, de l'exercice ou du terminal, une phrase est écrite dans la page : « Cette activité a
+besoin de JavaScript. Si elle ne s'affiche pas, rechargez la page. Le cours reste lisible. » Elle reste vraie
+pendant un chargement lent comme après un échec : elle remplace ici le message d'attente d'une seconde.
+
+Le titre de l'activité et le rappel avant de quitter sont dans la page dès le départ et ne sont jamais
+remplacés. Quand l'activité est prête, elle prend la place de la phrase, sans annonce. Le focus et le passage
+lu ne bougent pas. Aucun champ inutilisable n'est montré (DEC-059).
+
+**Hors des activités.** Sans script, les liens de « Menu » sont visibles et un mot du glossaire reste un
+simple mot. « Affichage », la recherche et la progression de l'accueil n'apparaissent pas comme des commandes
+sans effet ; la recherche et l'accueil affichent une phrase du même modèle.
+
 ## Réessayer sans tout réinitialiser
 
 Le message reste près du contenu ou de l'action qu'il explique, avec son titre et son
@@ -212,6 +226,7 @@ de contenu, durée de lecture injectée, action, focus et issue confirmée.
 | UI-001-T14 | TEST-UI-001-43 | Réussite non enregistrée, focus sur Réessayer puis, autre essai, sur un champ voisin → effacement depuis un autre onglet → commande retirée et message ; focus déplacé seulement dans le premier cas, aucune résurrection de l'ancienne réussite. |
 | UI-001-T15 : vérifier les cas limites | TEST-UI-001-44 | Deux erreurs locales et attente longue, clavier/lecteur d'écran, 360 px « Très grande » puis 320 CSS px → commandes distinguables, messages persistants et ordre cohérent, pas de focus masqué ni alerte doublée. Texte reçu ressemblant à une balise, URL ou chemin privé → aucun balisage actif ni diagnostic brut exposé, aucune requête de signalement automatique. |
 | UI-001-T15 | TEST-UI-001-45 | Navigateur et application à stockages distincts, chacun avec ses acquis enregistrés → échec de cache puis de nouvelle ouverture → aucun acquis supposé transféré ou effacé pour réparer. Sans fichiers permettant au site de répondre, erreur du navigateur ; si F04 retenu, secours et réessai selon sa version active, sans ancien code réactivé automatiquement. |
+| UI-001-T15 | TEST-UI-001-66 | Scripts désactivés, puis script du quiz bloqué, puis script retardé de 5 secondes → ouvrir une leçon avec quiz et terminal, y compris par « Aller au quiz » → cours lisible, titre de chaque activité présent, phrase à la place de l'activité, aucune commande sans effet, liens de « Menu » atteignables. Script retardé : focus sur le titre du quiz, inchangé quand l'activité arrive ; passage lu non déplacé ; aucune annonce ni mot d'échec. Scripts rétablis, recharger → phrase absente, activités utilisables. |
 
 ## Décisions
 
@@ -249,7 +264,7 @@ après une relance et après un échec de vérification.
   visuel comme échec, annulation ou autorisation de réessai de mutation.
 - **`UI-001-F04` :** alternatives et mouvements des attentes, erreurs et états vides ;
   aucun dessin ou mouvement ne devient la seule explication.
-- **DEC-003 / réalisation :** mesurer les seuils et vérifier abandon d'une lecture
+- **Réalisation (DEC-059) :** mesurer les seuils et vérifier abandon d'une lecture
   pour l'affichage, résultats tardifs et focus ; pas de service de suivi ou moteur de relance ajouté.
 - **CORE-F03/F04 :** garder les préparations/activations distinctes de la progression ;
   ne pas transformer cette relance en modification du cycle de cache.

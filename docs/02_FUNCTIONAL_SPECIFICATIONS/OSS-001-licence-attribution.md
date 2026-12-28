@@ -247,6 +247,12 @@ la WBS : les sources externes restent créditées. **Aucun de ces cas n'est enco
 | OSS-001-T05 : retirer un élément contesté | TEST-OSS-001-10 | Leçon déjà réussie contenant l'élément → le retirer et publier → élément et crédit absents de la nouvelle version ; ancienne copie hors ligne retirée au nettoyage de CORE-001-F04 ; réussite et points inchangés. |
 | OSS-001-T06 : régler le nom et les marques | TEST-OSS-001-11 | Avant la mise en ligne → réponse de la Linux Foundation, sous-licence, nouveau nom ou risque accepté, noté par le mainteneur. Sans décision notée → pas de mise en ligne. |
 
+## Outils de fabrication (DEC-059)
+
+Des outils sous LGPL (sharp) ou MPL (lightningcss) sont acceptés **pour fabriquer le site seulement**. Ils ne
+sont ni modifiés, ni copiés dans le dépôt, ni envoyés à l'élève. Si une partie devait arriver dans le navigateur,
+la règle du tableau ci-dessus s'appliquerait : demander d'abord au mainteneur.
+
 ## Décisions
 
 **Déjà fixé :** licence MIT, sans seconde licence pour les contenus originaux (DEC-004) ; outils jamais
@@ -300,7 +306,7 @@ avis juridique.
   licences ».
 - **`PROJ-001` :** le fichier que l'élève peut copier vient du projet ; dire simplement qu'il est sous
   MIT.
-- **Architecture (DEC-003) :** forme et emplacement des fiches et des textes de licence.
+- **Architecture (DEC-059) :** forme et emplacement des fiches et des textes de licence.
 
 **Suite :** `OSS-001-F02`, issues, PR et revue.
 

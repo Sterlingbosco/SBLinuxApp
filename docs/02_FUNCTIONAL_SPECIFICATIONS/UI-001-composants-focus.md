@@ -267,7 +267,7 @@ les choix ci-dessus (DEC-035). Ni ces avis ni cet accord ne valent preuve d'acce
 Corrigé : pas de
 confirmation avant un corrigé, « Repartir de zéro » ajouté.
 
-- **DEC-003 / réalisation :** vérifier d'abord les contrôles natifs et leurs limites sur la
+- **Réalisation (DEC-059) :** vérifier d'abord les contrôles natifs et leurs limites sur la
   matrice retenue ; aucune dépendance d'interface n'est justifiée par ce seul inventaire.
 - **`EDU-002` / `LAB-001` :** l'interface ne change ni les valeurs admises, ni l'évaluation
   d'un essai, ni ses réinitialisations ; pas de commande du terminal exécutée sur l'hôte.

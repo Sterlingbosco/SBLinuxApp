@@ -195,7 +195,7 @@ au système. Cette liste est un minimum de recette retenu, pas une compatibilit�
 synchronisation automatique (DEC-018 et DEC-019), conditions des réussites et des récompenses.
 L'installation et le hors-ligne sont demandés par le cahier ; les choix d'installation
 ci-dessous sont acceptés sous DEC-031. Le cycle de cache relève de F03.
-DEC-003 reste ouverte : aucun framework, stockage ou outil PWA n'est choisi ici.
+Le manifeste est écrit pour le projet, sans outil tout fait (DEC-059).
 
 | Choix retenu (DEC-031) | Pourquoi | Alternative écartée |
 | --- | --- | --- |
@@ -224,7 +224,7 @@ les essais sur appareils.
 - **`USER-001` :** conserver les messages et l'import de première visite ; une application à
   stockage distinct est un contexte supplémentaire, pas une synchronisation.
 - **`UI-001` :** volet, noms, icônes, navigation sans commandes du navigateur et focus.
-- **`OPS-001` et DEC-003 :** vérifier manifeste et ressources dans les fichiers publiés,
+- **`OPS-001` et architecture :** vérifier manifeste et ressources dans les fichiers publiés,
   puis l'installation sous l'adresse réelle. Prouver aussi les ouvertures en nouvel onglet
   sans perdre l'origine de consultation prévue par recherche, glossaire et projets.
 

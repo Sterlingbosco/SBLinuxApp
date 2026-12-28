@@ -1,6 +1,6 @@
 # OPS-001-F02 — Fabriquer le site et le mettre en ligne
 
-**Règles acceptées (DEC-056), non développées · MVP, à compléter après DEC-003.**
+**Règles acceptées (DEC-056), non développées · MVP, à compléter avec le premier code.**
 [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier §11.2](../Cahier_de_charge.md) · [Contrôles des
 PR](OPS-001-controles-pr.md) · [Contrôles avant publication](OPS-001-contenu-dependances.md) · [Versions et
 livraison](OSS-001-versions-livraison.md).
@@ -8,7 +8,8 @@ livraison](OSS-001-versions-livraison.md).
 **OPS-001-US06.** En tant que mainteneur, je veux que le site mis en ligne soit exactement celui qui a été contrôlé
 et essayé, et pouvoir réparer vite, pour ne pas tromper un élève.
 
-**Prérequis.** Les outils choisis (DEC-003), les contrôles de `F01` et `F03`, la liste
+**Prérequis.** Les [outils choisis](../04_ARCHITECTURE/choix-des-outils.md) (DEC-059), les contrôles de `F01`
+et `F03`, la liste
 d'[OSS-001-F04](OSS-001-versions-livraison.md) remplie.
 **Déclencheur.** La fusion de la PR de livraison, puis l'étiquette. Les deux sont des gestes du mainteneur
 (DEC-045).
@@ -17,7 +18,10 @@ d'[OSS-001-F04](OSS-001-versions-livraison.md) remplie.
 **Périmètre.** De la fusion au site vérifié sur GitHub Pages. Le numéro, les notes et la liste à remplir restent
 dans OSS-001-F04.
 
-**Ce qui attend DEC-003.** Outils, commandes, versions et dossier produit. Ce document décrit les étapes et leurs
+**Outils (DEC-059).** Astro fabrique des fichiers fixes, avec Node 26 et npm, dans GitHub Actions. La
+fabrication n'a aucun secret, ne peut que lire le dépôt et ne met rien en ligne. Les statistiques d'usage
+d'Astro sont désactivées. **Ce qui attend le premier code :**
+commandes, durées et dossier produit. Ce document décrit les étapes et leurs
 preuves ; il ne contient donc aucun fichier de workflow.
 
 ## Un exemple
@@ -173,9 +177,10 @@ un essai complet. Si elle devient mainteneur, l'approbation des PR par une autre
 (DEC-043).
 
 **Répétition avant le premier lancement.** Tout le chemin, envoi compris, est exercé dans un dépôt d'essai
-**public**, car GitHub ne propose l'accord obligatoire que pour les dépôts publics avec les offres courantes. Il
-publie une seule page neutre, « Essai technique » : ni cours, ni nom du projet, ni donnée enregistrée dans le
-navigateur. Ce n'est pas une version du site. Le dépôt est supprimé ensuite.
+**public**, car GitHub ne propose l'accord obligatoire que pour les dépôts publics avec les offres courantes.
+Il publie seulement des pages neutres, « Essai technique » : ni cours, ni nom du projet, ni donnée enregistrée
+dans le navigateur. Une page d'accueil, une page à une adresse profonde et une page 404 suffisent à essayer
+les réponses de l'hébergeur (DEC-059). Ce n'est pas une version du site. Le dépôt est supprimé ensuite.
 
 **Premier lancement.** `1.0.0` n'est annoncée qu'après l'essai du vrai site, installation et hors ligne compris. Un
 défaut est réparé en `1.0.1` avant l'annonce.
@@ -228,7 +233,7 @@ confirmer à l'essai : fusion depuis un avis privé avec une branche protégée,
 
 ## Passation
 
-- **DEC-003 :** compléter outils, commandes, dossier produit, durées et navigateurs d'essai, puis faire relire
+- **Premier lot de code (DEC-059) :** compléter commandes, dossier produit et durées, puis faire relire
   cette fiche et les vrais workflows.
 - **Mainteneur :** domaine propre ou `github.io`, à choisir avant la première vraie fabrication.
 - **Réglages GitHub :** environnement, création d'étiquettes et source Pages « GitHub Actions », jamais une
@@ -249,9 +254,9 @@ confirmer à l'essai : fusion depuis un avis privé avec une branche protégée,
 
 Contre-relecture favorable des cinq profils. Dernières retouches reprises de leurs textes, sans nouvelle relecture.
 
-**Suite :** chaque fonctionnalité de la WBS a sa fiche ; celle-ci reste à compléter après DEC-003. Choix
+**Suite :** chaque fonctionnalité de la WBS a sa fiche ; celle-ci reste à compléter avec le premier code. Choix
 acceptés (DEC-056) ; les maquettes et l'identité visuelle aussi
-(DEC-057 et DEC-058). Vient l'architecture avec DEC-003 (phase 4). Le
+(DEC-057 et DEC-058). Les outils sont choisis (DEC-059) ; vient l'architecture du code (phase 4). Le
 mainteneur lit ce lot avant la mise en ligne (DEC-043).
 
 ## Sources

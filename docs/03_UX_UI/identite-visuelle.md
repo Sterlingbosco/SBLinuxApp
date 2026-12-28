@@ -315,7 +315,7 @@ mainteneur a accepté les choix (DEC-058). Aucun essai n'a été fait.
 
 ## Passation
 
-- **Architecture (phase 4, DEC-003) :** ces valeurs ne choisissent aucun outil. Les écrire une seule fois dans le
+- **Architecture (phase 4, DEC-059) :** CSS simple, sans Tailwind. Écrire ces valeurs une seule fois dans le
   code, sous des noms de rôle (« action », « juste »), pas de couleur.
 - **`CORE-001-F02` :** produire les PNG à partir du signe. Ne pas déclarer d'icône recadrable sans l'avoir
   dessinée et vérifiée.
@@ -326,7 +326,7 @@ mainteneur a accepté les choix (DEC-058). Aucun essai n'a été fait.
 - **Après le lancement :** six autres badges, avec leurs cours ou projets ; coloration, avec l'éditeur Device
   Tree. Thème sombre seulement si un besoin est montré.
 
-**Suite :** architecture et DEC-003 (phase 4).
+**Suite :** architecture (phase 4).
 
 ## Sources
 

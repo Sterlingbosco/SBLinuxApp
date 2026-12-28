@@ -12,7 +12,7 @@ l'écrire en plusieurs fois sans rien oublier.
 dangereux, pour ne pas compter sur ma seule attention.
 
 **Prérequis.** Le format des contenus, fixé avec le modèle de données (phase documentaire 5). Pour les
-bibliothèques, le choix des outils (DEC-003).
+bibliothèques, les outils choisis (DEC-059, [choix des outils](../04_ARCHITECTURE/choix-des-outils.md)).
 **Déclencheur.** Une PR, une livraison, ou le contrôle mensuel.
 **Données.** Contenus, identifiants déjà publiés, relectures, sources, bibliothèques et leurs licences.
 
@@ -70,7 +70,11 @@ Les règles sont dans leur fiche. Ce tableau dit seulement où les trouver ; en 
 | Projets | Étape sans critère ou sans corrigé | [PROJ-001-F03](PROJ-001-regles-communes.md) |
 | Images | Description absente ; figure utile marquée décorative | [UI-001-F04](UI-001-illustrations-mouvement.md) |
 | Droits | Élément repris sans licence ou sans accord | [OSS-001-F01](OSS-001-licence-attribution.md) |
-| Contenu actif, brouillon compris | Script, page extérieure incluse, lien `javascript:`, image SVG contenant un script | [Audit §4](../00_PROJECT_AUDIT.md) et cette fiche |
+| Contenu actif, brouillon compris | Balise HTML dans une leçon (DEC-059), script, page extérieure incluse, lien `javascript:`, lien autre qu'une adresse `https` ou une page du site, image SVG contenant un script | [Audit §4](../00_PROJECT_AUDIT.md) et cette fiche |
+
+**Balise HTML refusée, texte permis.** Un cours peut montrer `<stdio.h>` ou une balise dans un extrait de
+code. Elle s'affiche alors comme du texte. Une balise écrite hors d'un extrait est refusée, car Astro la
+laisserait agir dans la page.
 
 Les contenus sont lus comme des données, sans être exécutés, selon [F01](OPS-001-controles-pr.md).
 
@@ -152,7 +156,10 @@ Une bibliothèque est un morceau de code écrit par d'autres. Ces règles s'appl
   sauf accord écrit.
 - **Licence connue** pour tout ce qui arrive dans le navigateur, selon [OSS-001-F01](OSS-001-licence-attribution.md).
 - **Aucun chargement depuis un autre site** pendant la visite : le site doit marcher hors ligne et ne pas
-  signaler les élèves à un tiers.
+  signaler les élèves à un tiers. Chaque page porte aussi une règle qui demande au navigateur de les refuser
+  (DEC-059).
+- **Correction imposée.** Quand un outil amène un paquet avec une faille, une version corrigée peut être
+  imposée. La raison est notée, et son retrait est essayé à chaque mise à jour de cet outil (DEC-059).
 
 **Une faille connue** peut être annoncée sans que le projet change. Elle ne doit pas rendre rouge la PR d'une
 personne qui corrige une faute.
@@ -163,7 +170,8 @@ personne qui corrige une faute.
 | Livraison : sa PR, sa fusion, puis après l'étiquette, 24 heures au plus avant l'envoi (DEC-056) | Toutes | Faille grave : pas de mise en ligne sans réponse écrite |
 | Chaque mois | Toutes | Signalée au mainteneur ; ne bloque pas les PR |
 
-**Grave** veut dire « élevé » ou « critique » dans la source choisie avec DEC-003. Un niveau inconnu compte comme
+**Grave** veut dire « élevé » ou « critique » dans `npm audit`, outils de fabrication compris (DEC-059). Un
+niveau inconnu compte comme
 grave jusqu'à lecture. Les autres sont signalées, sans bloquer.
 
 **Répondre à une faille grave :** mettre à jour, retirer ou remplacer. Si la partie touchée n'est pas utilisée, ou
@@ -234,6 +242,9 @@ NFR-06 ; cahier §§11.2 et 16. **Aucun de ces essais n'est encore exécuté.**
 | OPS-001-T08 | TEST-OPS-001-28 | 32 leçons dont trois brouillons → demander le lancement → 29 comptées, refus : il en faut au moins 30. |
 | OPS-001-T08 | TEST-OPS-001-29 | Contrôle mensuel : nouvelle faille, réponse sans fin, redirection vers une adresse privée → faille signalée, durée limitée, redirection refusée ; aucun message ni commit, PR et livraisons non bloquées. Adresses externes : TEST-EDU-001-14. |
 | OPS-001-T06 | TEST-OPS-001-30 | Erreur grave dans une leçon en ligne, aucun relecteur → repasser la leçon en brouillon et corriger les liens → livraison acceptée, page d'explication, acquis gardés. Même cas avec « retrait seulement » → accepté ; un mot ajouté ou une négation enlevée → refus. Autre leçon relue qui menait à celle-ci → lien enlevé avec « retrait seulement », sa relecture reste valable. Lien douteux retiré → accepté, « Lien retiré, remplacement en cours » affiché. |
+| OPS-001-T04 | TEST-OPS-001-48 | Leçon en brouillon avec `<b>`, un bouton, un script ou un lien `http` hors d'un extrait → refus, avec l'endroit. `<stdio.h>` et `<script>` dans un extrait de code → acceptés et affichés comme du texte. |
+| OPS-001-T08 | TEST-OPS-001-49 | Pages fabriquées → chercher la règle du navigateur, les scripts, les styles et les liens → règle présente avant tout script ou style, aucun script ni style écrit dans la page. Lien vers un autre site sans `rel="noopener noreferrer"`, ou relié à l'onglet de départ, ou page sans règle → refus. |
+| OPS-001-T07 | TEST-OPS-001-50 | Faille grave dans un outil de fabrication → mêmes refus que pour une bibliothèque du site. Correction imposée sans raison notée → refus. |
 
 ## Décisions et hypothèses
 
@@ -280,9 +291,10 @@ nouvelle relecture.
 
 ## Passation
 
-- **Phase documentaire 5 (données) :** format des contenus, états, liste des identifiants, relectures.
-- **DEC-003 :** outil de contrôle, gestion des versions de bibliothèques, source des failles connues ;
-  alertes de GitHub entre deux contrôles ; blocage des chargements extérieurs par le navigateur.
+- **Phase documentaire 5 (données) :** proposer d'étendre le refus du HTML aux définitions, quiz et projets,
+  DEC-059 ne parlant que des leçons ; format des contenus, états, liste des identifiants, relectures.
+- **Architecture (DEC-059) :** npm avec versions exactes, `npm audit`, alertes de GitHub entre deux contrôles
+  et règle du navigateur sont choisis. Reste à écrire l'outil de contrôle des contenus.
 - **`OPS-001-F02` :** les mêmes contrôles sur le commit publié ; étiquette et failles vérifiées après
   l'étiquette, 24 heures au plus avant l'envoi (DEC-056) ; un refus empêche de produire ou d'envoyer le site.
 - **`OSS-001-F02`, report fait (DEC-047) :** fichiers sensibles complétés avec les relectures, « forme

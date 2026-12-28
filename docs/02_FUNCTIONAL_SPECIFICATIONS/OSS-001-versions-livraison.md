@@ -314,7 +314,7 @@ l'élève (DEC-033) ; nom réglé avant la mise en ligne (DEC-042) ; retraits et
 
 **Suite :** `OPS-001-F01`, contrôles des PR. La [mise en ligne](OPS-001-mise-en-ligne.md) (`OPS-001-F02`,
 DEC-056) complète cette fiche : accord sous 24 heures, création des étiquettes réservée au mainteneur, essais
-sans site public. Ses commandes attendent DEC-003.
+sans site public. Ses commandes attendent le premier code.
 
 ## Sources
 

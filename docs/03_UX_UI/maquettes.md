@@ -878,8 +878,8 @@ relecture. Le mainteneur a accepté les choix (DEC-057). Aucun essai n'a été f
 ## Passation
 
 - **[Identité visuelle](identite-visuelle.md) :** acceptée (DEC-058).
-- **DEC-003 :** ces écrans ne choisissent aucun outil. La barre du bas et le clavier virtuel sont à essayer sur de
+- **DEC-059 :** ces écrans ne choisissent aucun outil. La barre du bas et le clavier virtuel sont à essayer sur de
   vrais téléphones.
 - **Après le lancement :** notes, révisions, défis, niveaux et anglais auront leurs écrans avec leur lot.
 
-**Suite :** architecture (phase 4, DEC-003).
+**Suite :** architecture (phase 4).

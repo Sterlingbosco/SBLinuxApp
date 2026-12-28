@@ -312,7 +312,8 @@ Profils consultés : `ela-pwa` et `ela-exigences`.
   hors connexion, y compris par un lien partagé.
 - **`UI-001` :** « Rechercher », puis « Affichage » (DEC-020) dans l'en-tête, sur deux lignes si
   nécessaire. Sur la page de recherche, le lien est signalé comme page actuelle.
-- **Architecture (DEC-003) :** les mots cherchés ne figurent ni dans l'adresse envoyée à
+- **Architecture (DEC-059) :** index écrit pour le projet, produit à la fabrication ; les mots cherchés ne
+  figurent ni dans l'adresse envoyée à
   l'hébergeur, ni dans l'adresse d'origine transmise à un autre site, même si l'élève valide avant
   la fin du chargement.
 - **Essai sur téléphone :** nouvel onglet dans le site installé, retour aux résultats.

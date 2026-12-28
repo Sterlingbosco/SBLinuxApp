@@ -20,7 +20,7 @@ du cache peut être refusé, incomplet ou supprimé par le navigateur.
 Le remplacement d'une version, son activation et sa récupération relèvent de `CORE-001-F04`.
 Les invariants de cohérence nécessaires sont rappelés ici, pas un algorithme de mise à jour.
 La progression relève de `USER-001`. Aucun cache ni service worker n'est implémenté dans ce lot.
-DEC-003 et le domaine ne sont pas choisis.
+Le service worker sera écrit pour le projet (DEC-059). Le domaine n'est pas choisi.
 
 ## Exemple : préparer une leçon pour le train
 
@@ -234,9 +234,9 @@ Corrigé : titre, « Réessayer » et limite de Safari repris.
 - **`CORE-001-F04` :** activation et récupération, anciennes pages, retrait et remplacement
   d'unités, nettoyage des anciennes versions sans perte d'acquis. Préciser le devenir des
   anciennes unités complètes ; respecter les cas 24, 28 et 34 et les contrats F01/F02.
-- **DEC-003 :** mécanisme de préparation complète et de vérification, portée du service worker,
-  stockage du cache séparé de la progression ; évaluer le stockage persistant sans le promettre
-  ni le rendre obligatoire pour lire. Aucun framework ni outil de génération n'est choisi ici.
+- **Architecture (DEC-059) :** mécanisme de préparation complète et de vérification, portée du service worker,
+  stockage du cache séparé de la progression ; demande de stockage persistant selon USER-001-F02, jamais
+  promise ni obligatoire pour lire. La liste des fichiers de chaque leçon est produite à la fabrication.
 - **`UI-001` :** états de disponibilité, boutons distincts pour préparer et ouvrir une page,
   navigation sans réseau et absence de vol de focus.
 - **`OPS-001` :** valider les fichiers nécessaires par unité, puis refaire les essais sous
