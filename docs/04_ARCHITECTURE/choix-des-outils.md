@@ -1,17 +1,17 @@
 # DEC-003 — Choisir les outils du site
 
-Phase documentaire 4 · **Proposition à arbitrer, rien n'est développé** · Concerne toute la première version
+Phase documentaire 4 · **Choix acceptés (DEC-059), rien n'est développé** · Concerne toute la première version
 (MVP). [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier §10](../Cahier_de_charge.md) ·
 [Méthode, §8](../recommandation.md) · [Décisions](../00_PROJECT_AUDIT.md).
 
 **La question.** Le cahier propose React, Vite et d'autres outils, « à valider avant l'implémentation ».
 Conviennent-ils au site décrit par nos fiches ?
 
-**La réponse proposée.** Pas tous. Le site est surtout fait de pages à lire, avec quelques parties actives. Un
-outil qui **fabrique les pages à l'avance**, [Astro](https://docs.astro.build/), lui convient mieux. On garderait
-TypeScript, et Vite, qu'Astro contient déjà. On se passerait de React au lancement.
+**La réponse.** Pas tous. Le site est surtout fait de pages à lire, avec quelques parties actives. Un
+outil qui **fabrique les pages à l'avance**, [Astro](https://docs.astro.build/), lui convient mieux. On garde
+TypeScript, et Vite, qu'Astro contient déjà. **Il n'y a pas de React dans le projet.**
 
-**Ce document propose les outils.** Le découpage du code, les dossiers et les contrats entre les parties viennent
+**Ce document fixe les outils.** Le découpage du code, les dossiers et les contrats entre les parties viennent
 dans le document suivant.
 
 ## Ce que le site exige
@@ -97,9 +97,8 @@ n'ont pas été essayés.
 | **Contre** | Beaucoup de paquets pour fabriquer. Trois versions majeures entre décembre 2024 et juin 2026. Moins connu que React. | Contredit DEC-030. Rien à lire sans script. | Charge React sur chaque page. Écrit des scripts dans chaque page : notre règle du navigateur les bloquerait. |
 | **Si l'outil disparaît** | Refaire l'habillage des pages. Leçons et règles gardées. | Refaire l'interface. | Refaire l'interface. |
 
-**Recommandation : A, avec C comme solution de repli.** B est écarté par une règle déjà acceptée. C fonctionne,
-mais impose React à toutes les pages. Y passer demanderait aussi d'adapter la règle du navigateur, ce qui n'a pas
-été essayé.
+**Choix : A.** B est écarté par une règle déjà acceptée. C fonctionne, mais impose React à toutes les pages :
+il est écarté, car le mainteneur ne veut pas de React.
 
 **Qui tient Astro ?** Le projet est libre, sous licence MIT. Son équipe a rejoint l'entreprise Cloudflare en
 janvier 2026, qui annonce le garder ouvert à tous les hébergeurs. C'est un risque à suivre, pas un blocage.
@@ -107,9 +106,9 @@ janvier 2026, qui annonce le garder ouvert à tous les hébergeurs. C'est un ris
 **Coût.** Tous ces outils sont gratuits. Le vrai coût est l'entretien : les mises à jour, et le code hors
 connexion écrit par nous.
 
-## Les outils proposés
+## Les outils retenus
 
-| Besoin | Proposition | Idée du cahier | Pourquoi |
+| Besoin | Outil retenu | Idée du cahier | Pourquoi |
 | --- | --- | --- | --- |
 | Fabriquer les pages | Astro 7, en fichiers fixes | Vite | Vite est dedans. |
 | Écrire le code | TypeScript 6.0, réglage strict | TypeScript | Version 7 plus tard, quand les outils de contrôle l'acceptent. |
@@ -137,29 +136,31 @@ cherche des défauts d'accessibilité.
 
 **Playwright** essaie Chromium, Firefox et WebKit. WebKit ressemble à Safari, mais ne remplace pas un vrai iPhone.
 
-**Écarts au cahier §10.1 :** React, Tailwind, Motion, MDX, la bibliothèque de composants, la bibliothèque de
-diagrammes et l'éditeur de code ne sont pas retenus au lancement. Le plan du cahier « mettre en place React,
-TypeScript et Vite » change donc aussi.
+**Écarts au cahier §10.1 :** React n'est pas retenu. Tailwind, Motion, MDX, la bibliothèque de composants, la
+bibliothèque de diagrammes et l'éditeur de code ne le sont pas au lancement. Le plan du cahier « mettre en
+place React, TypeScript et Vite » change donc aussi.
 
 ### Facile ou difficile à changer ensuite
 
 | Facile | Difficile après le lancement |
 | --- | --- |
 | Tests, règles d'écriture, version de TypeScript ou de Node, aspect | **Adresse du site et des pages.** Changer de domaine ferait perdre l'accès à la progression, sauf export fait avant. À choisir avant la mise en ligne. |
-| Ajouter Preact ou React sur une page, avec un accord | Forme des données gardées chez l'élève : il faut les convertir. Forme des leçons : 32 fichiers à reprendre. |
+| Ajouter un petit outil d'affichage sur une page, avec un accord | Forme des données gardées chez l'élève : il faut les convertir. Forme des leçons : 32 fichiers à reprendre. |
 | Remplacer Astro : du travail pour nous, mais rien à changer chez l'élève | **Service worker :** une version défectueuse reste chez l'élève. Son adresse ne doit pas changer, et sa réparation doit être essayée. |
 
 ### Si un besoin change
 
-- **Une partie active devient trop compliquée.** Essayer Preact ou React sur cette seule page. Il faudra autoriser
-  le script d'Astro par son empreinte, donc demander un accord.
+- **Une partie active devient trop compliquée.** Simplifier d'abord son code. Si cela ne suffit pas, comparer
+  de petits outils d'affichage, sans React, sur cette seule page. Preact ressemble à React, mais c'est un
+  autre projet : l'employer demanderait un nouvel accord, avec une règle du navigateur adaptée.
 - **Des comptes arrivent.** Les pages et les leçons ne sont pas à refaire. Il faudra ajouter la connexion et la
   synchronisation, un domaine propre (DEC-053) et ce service dans la règle du navigateur. Ses réponses ne seront
   jamais gardées hors connexion.
-- **Astro ne convient plus.** Les règles du quiz, du terminal, des points et de la sauvegarde seraient écrites
-  sans lui. Le contrôle des leçons, l'index et la liste hors connexion aussi.
+- **Astro ne convient plus.** Une nouvelle comparaison est faite, sans React. Les règles du quiz, du terminal,
+  des points et de la sauvegarde doivent être écrites sans lui. Le contrôle des leçons, l'index et la liste hors
+  connexion aussi.
 
-## Règles proposées
+## Règles à respecter
 
 **Dans le code**
 
@@ -215,7 +216,7 @@ TypeScript et Vite » change donc aussi.
 
 **Pour les licences.** L'outil d'images d'Astro, sharp, contient des parties sous LGPL. L'outil de style
 lightningcss est sous MPL, et il est présent dans les trois essais. Ils servent à fabriquer et ne partent pas dans
-le navigateur. L'accord demandé ici se limite à cet usage (`OSS-001-F01`).
+le navigateur. L'accord donné se limite à cet usage (`OSS-001-F01`).
 
 ## À prouver au premier lot de code
 
@@ -232,9 +233,9 @@ montrer ceci **avant** d'écrire les leçons suivantes :
 | **D'où vient l'élève** : clic, Ctrl + clic, menu du navigateur, rechargement, Retour, site installé | TEST-UI-001-09 à 11, 14 | Demander un accord pour changer la règle. |
 | **Retour** : même endroit, focus sur le lien quitté, essai vide | TEST-CORE-001-03 | Rouvrir le choix d'Astro ou la règle. |
 | **Réglage** appliqué sans saut, gardé dans l'onglet si l'écriture est refusée, oublié au rechargement | TEST-USER-001-53 | Si tout stockage est refusé, demander un accord sur `USER-001-F04`. |
-| **Terminal et association** au clavier, sur la page traduite par le navigateur aussi | `LAB-001`, `EDU-002`, `I18N-001-F01` | Essayer Preact sur cette page. |
+| **Terminal et association** au clavier, sur la page traduite par le navigateur aussi | `LAB-001`, `EDU-002`, `I18N-001-F01` | Simplifier, puis comparer de petits outils sans React. |
 | **Deux onglets** enregistrent la même réussite ; stockage refusé | `USER-001-F02`, `GAME-001-F02` | Revoir le stockage. |
-| **Règle du navigateur et liens externes** sous Chrome, Firefox et Safari | TEST-UI-001-14, TEST-EDU-001-10 ; le reste à écrire | Corriger le code. Ne pas élargir la règle sans accord. |
+| **Règle du navigateur et liens externes** sous Chrome, Firefox et Safari | TEST-UI-001-14, TEST-EDU-001-10, TEST-OPS-001-49 ; essai de blocage dans chaque navigateur à écrire | Corriger le code. Ne pas élargir la règle sans accord. |
 | **Fabrication** sous Linux, dans GitHub Actions, sans script d'installation | `OPS-001-F01` | Revoir le paquet en cause. |
 | **Poids** sous le repère | À écrire | Revoir le code, puis le repère. |
 
@@ -243,12 +244,15 @@ profondes et la réponse 404 seront essayées avec des pages neutres, dans le d�
 `OPS-001-F02`. La leçon elle-même est essayée en local. Si une page publiée ne répond pas « trouvée », corriger la
 fabrication, puis rouvrir le choix d'Astro si cela ne suffit pas.
 
-## À arbitrer
+## Choix retenus (DEC-059)
 
-| Choix proposé | Pourquoi | Alternative |
+Le mainteneur a accepté ces choix le 28 décembre 2026, avec un changement : **pas de React**. Nous comprenons
+que cela vaut aussi pour la solution de repli ; à confirmer.
+
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
-| Astro, pages fabriquées à l'avance ; **écart au cahier §10.1** | Vraies pages, légères, lisibles sans script. | React Router, plus lourd ; Vite et React seul, contraire à DEC-030. |
-| Pas de React ni de bibliothèque de composants au lancement ; **écart au cahier §10.1** | Peu de parties actives. Limite : chaque contrôle est écrit à la main. | Preact ou React sur les pages actives. |
+| Astro, pages fabriquées à l'avance ; **écart au cahier §10.1** | Vraies pages, légères, lisibles sans script. | React Router ; Vite et React seul, contraire à DEC-030. |
+| Pas de React, ni de bibliothèque de composants au lancement ; **écart au cahier §10.1** | Décision du mainteneur. Peu de parties actives. Limite : chaque contrôle est écrit à la main. | React sur les pages actives. |
 | TypeScript 6.0 plutôt que 7 | Les outils de contrôle n'acceptent pas encore la 7. | TypeScript 7 sans contrôle des pages. |
 | CSS simple, sans Tailwind ni Motion ; **écart au cahier §10.1** | Peu de valeurs, une seule animation. | Tailwind. |
 | Markdown et données vérifiées, textes du site compris, sans MDX ; HTML refusé dans une leçon, **ce qui étend DEC-047** ; **écart au cahier §10.1** | Aucun code dans une leçon. | MDX ; ou une courte liste de HTML permis. |
@@ -266,7 +270,7 @@ fabrication, puis rouvrir le choix d'Astro si cela ne suffit pas.
 | Phrase affichée si les scripts échouent | L'élève comprend pourquoi le quiz ne répond pas. | Rien. |
 | Liens « nouvel onglet » du site reliés à l'onglet de départ, pour garder l'origine ; jamais pour un autre site | Seul essai réussi avec un nouvel onglet. Limite : Ctrl + clic n'est pas résolu. | Changer la règle de « Reprendre » (DEC-026 à DEC-028). |
 | 60 ko de scripts compressés au plus par leçon ; **précise NFR-01** | Un repère clair dès le début. | Pas de limite. |
-| React Router comme repli si Astro échoue aux preuves | Déjà essayé, avec de vraies pages. | Refaire une comparaison. |
+| Si Astro échoue aux preuves, nouvelle comparaison sans React | Suite de « pas de React », à confirmer. | React Router comme repli. |
 | Premier lot limité à une leçon complète et à des pages d'essai, pour prouver le tableau ci-dessus | Un mauvais choix se voit avant d'écrire 32 leçons. | Tout construire, puis essayer. |
 | Pages neutres pour essayer les adresses et le 404 dans le dépôt temporaire ; **étend DEC-056** | Seul moyen d'essayer le vrai GitHub Pages sans publier de cours. | Attendre le lancement. |
 | Fichiers sensibles ajoutés avec le premier code (liste dans la passation) ; **étend DEC-043** | Ils décident du code installé et des protections. | Les relire comme un fichier ordinaire. |
@@ -295,12 +299,13 @@ nouvelle relecture.
   et langue inventée (`I18N-001-F01`) ; fiches de crédit (`OSS-001-F01`).
 - **Phase documentaire 5 (données) :** forme des leçons, du quiz, du catalogue et de la sauvegarde ; taille
   maximale d'une sauvegarde (`USER-001-F03`).
-- **Après accord :** noter la décision dans l'audit ; mettre à jour `CORE-001-F01`, qui dit « React et Vite
-  restent à évaluer », `OPS-001-F01`, `F02` et `F03`, `OSS-001-F01` (licences), `F03` (« Lancer le site ») et
-  `F04`.
+- **Report de DEC-059 :** fait dans les fiches du lancement (liste dans l'[audit](../00_PROJECT_AUDIT.md)).
+  Les commandes, le dossier produit et la partie « Lancer le site » viennent avec le premier code
+  (`OPS-001-F01`, `OPS-001-F02`, `OSS-001-F03`).
 - **Fichiers sensibles à prévoir** avec le premier code : `package.json`, `package-lock.json`, `.npmrc`, les
   réglages d'Astro et des outils de test et d'écriture, le modèle de page qui contient la règle du navigateur, le
-  service worker et les contrôles des leçons (`OSS-001-F02`). Leur ajout demande l'accord du mainteneur.
+  service worker et les contrôles des leçons (`OSS-001-F02`). Leur ajout est accepté (DEC-059) ; la liste est
+  dans `OSS-001-F02`.
 
 ## Sources
 

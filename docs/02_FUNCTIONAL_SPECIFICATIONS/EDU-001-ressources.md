@@ -309,6 +309,6 @@ humaine.
 - **`OSS-001-F01`,** traité (DEC-042) : modèle de crédit d'un élément repris, licences acceptées, courte citation,
   messages affichés par un outil, mentions de marques, dont l'usage de « Linux » dans le nom du projet.
 - **`UI-001` :** aspect d'un lien externe ; accès à « Ressources ».
-- **Architecture (DEC-003) :** aucun contenu externe chargé ; adresse d'origine non transmise.
+- **Architecture (DEC-059) :** aucun contenu externe chargé ; adresse d'origine non transmise.
 
 **Suite :** [`CORE-001-F01`](CORE-001-adresses.md), ouvrir chaque page par son adresse et l'actualiser.

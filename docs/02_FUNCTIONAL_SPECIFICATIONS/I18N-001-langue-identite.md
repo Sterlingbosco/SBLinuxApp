@@ -178,8 +178,8 @@ relecture.
 - **Phase documentaire 5 (données) :** format des textes par langue ; identifiants des parties ; une seule ligne
   par identifiant, un état par langue, une ligne par adresse `en/` ; dire si corriger une seule traduction change
   le numéro de version.
-- **DEC-003 :** comportement d'une page traduite par le navigateur ; outil pour les textes du site, les formes du
-  nombre et la langue inventée.
+- **Architecture (DEC-059) :** textes du site dans des fichiers de données. Reste à fixer : comportement d'une
+  page traduite par le navigateur, formes du nombre et langue inventée.
 - **`OPS-001-F03`, report fait (DEC-048) :** ces refus sont dans le tableau des contrôles ; une relecture et une
   empreinte par langue.
 - **`I18N-001-F02` :** choix de la langue, contenu non traduit sans mélanger deux langues, traduction en retard,

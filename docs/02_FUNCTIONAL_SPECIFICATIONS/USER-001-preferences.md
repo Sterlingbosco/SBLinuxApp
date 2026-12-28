@@ -99,7 +99,7 @@ exécuté.
 | USER-001-T14 | TEST-USER-001-47 | Appareil sans demande, « Toujours réduites » → animation d'essai → images fixes, « Étape suivante », mêmes informations ; réussir un quiz → message affiché, aucune animation. « Comme sur l'appareil », animation d'essai à l'étape 3, puis réduction activée sur l'appareil → image fixe de l'étape 3, sans recharger. Réduction déjà demandée à l'ouverture → aucune animation, même au premier affichage. |
 | USER-001-T15 : retenir les réglages | TEST-USER-001-48 | « Grande » et « Toujours réduites », leçon en cache → fermer, rouvrir, réseau coupé → appliqués dès le premier affichage. Effacer la progression → réglages inchangés. « Rétablir », fermer, rouvrir → valeurs de départ. |
 | USER-001-T15 | TEST-USER-001-49 | Taille enregistrée invalide, animations enregistrées sur « Toujours réduites », acquis présents → ouvrir → taille normale, animations réduites, acquis affichés, aucun message. Progression illisible, « Grande » enregistrée → texte agrandi ; changer la taille → enregistrée, données de progression identiques. |
-| USER-001-T15 | TEST-USER-001-53 | « Très grande » enregistrée, puis écriture refusée → choisir « Grande » → réglage appliqué, message annoncé une fois. Changer de leçon, quitter l'onglet, y revenir → toujours appliqué. Choisir « Normale », encore refusé → message visible, pas de nouvelle annonce. « Rétablir », refusé → un seul message, « Réglages d'origine rétablis, mais non enregistrés sur cet appareil. », lu une fois, focus sur le bouton. Recharger → « Très grande ». Écriture rétablie, choisir, puis refusée de nouveau, choisir → échec annoncé de nouveau. Autre essai, stockage inaccessible → ouvrir → valeurs de départ, sans message sur les réglages ; choisir « Grande » → appliquée, message d'échec. |
+| USER-001-T15 | TEST-USER-001-53 | « Très grande » enregistrée, puis écriture refusée → choisir « Grande » → réglage appliqué, message annoncé une fois. Changer de leçon, quitter l'onglet, y revenir → toujours appliqué. Choisir « Normale », encore refusé → message visible, pas de nouvelle annonce. « Rétablir », refusé → un seul message, « Réglages d'origine rétablis, mais non enregistrés sur cet appareil. », lu une fois, focus sur le bouton. Ouvrir une leçon dans un nouvel onglet → « Très grande », le réglage enregistré. Recharger → « Très grande ». Écriture rétablie, choisir, puis refusée de nouveau, choisir → échec annoncé de nouveau. Autre essai, stockage inaccessible → ouvrir → valeurs de départ, sans message sur les réglages ; choisir « Grande » → appliquée, message d'échec. |
 | USER-001-T15 | TEST-USER-001-50 | Deux onglets, exercice en cours dans le second → changer la taille dans le premier et les animations dans le second, revenir à chacun → les deux réglages sont pris ; travail, focus et passage affiché conservés, aucune annonce. |
 | USER-001-T16 : régler sans la vue ni la souris | TEST-USER-001-51 | Clavier et lecteur d'écran → ouvrir « Affichage » → état ouvert lu, focus sur le bouton ; Tab → nom du groupe et choix actif lus ; flèche → nouveau choix lu une fois, focus visible, choix reconnaissable sans la couleur ; « Rétablir » → message lu une fois, focus inchangé ; Tab et Maj+Tab → sortie possible ; Échap depuis le panneau → fermé, focus sur le bouton. Au toucher avec lecteur d'écran → ouvrir, choisir, refermer par le bouton. |
 
@@ -137,8 +137,13 @@ ne valent pas validation humaine.
   permet pas, revoir la règle du focus avant de développer. Composants extensibles en
   « Très grande ». Images fixes de chaque animation (`UI-001-F04`, `LAB-002-F01`). Ce réglage
   ne remplace pas une commande de pause sur les animations longues.
-- **Architecture (DEC-003) :** appliquer les réglages avant le premier affichage et les ranger à
-  part de la progression. Le cahier (§10.5) propose LocalStorage ; à confirmer.
+- **Architecture (DEC-059) :** les réglages sont dans localStorage, à part de la progression, et lus par un
+  petit fichier avant le premier affichage. Un choix non enregistré est gardé dans l'onglet (sessionStorage),
+  passe avant l'ancien choix enregistré et s'efface au rechargement, à la fermeture ou quand un choix plus
+  récent est enregistré dans un autre onglet. Un nouvel onglet ne le reprend pas, même si le navigateur a
+  copié sessionStorage : à prouver, y compris quand un onglet fermé est rouvert. Si tout stockage est refusé,
+  le garder
+  d'une page à l'autre reste à prouver ; changer cette règle demanderait un accord.
 
 **Sources** (W3C, WCAG 2.2) consultées le 26 décembre 2026 :
 [1.4.4, texte à 200 %](https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html), que le zoom

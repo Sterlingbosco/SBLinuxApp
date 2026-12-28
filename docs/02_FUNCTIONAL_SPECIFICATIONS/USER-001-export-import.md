@@ -11,7 +11,7 @@ fichier et la reprendre ailleurs, sans rien perdre de ce que l'autre appareil co
 **Périmètre.** Ce lot dit ce que contient le fichier, comment le site le contrôle et ce que
 voit l'élève. La façon de réunir deux progressions est déjà fixée par
 [EDU-002-F05](EDU-002-reussite.md). Le format technique du fichier relève de
-l'architecture (DEC-003).
+l'architecture.
 
 ## Exemple : de l'ordinateur au téléphone
 
@@ -240,7 +240,7 @@ pas validation humaine.
 
 **Passation.**
 
-- **Architecture (DEC-003) :** format du fichier, marque du site absente du téléchargement tel quel,
+- **Architecture :** format du fichier, marque du site absente du téléchargement tel quel,
   taille et nombre d'éléments maximaux, comportement quand l'historique approche de la limite.
 - **`USER-001-F04` :** les préférences restent hors du fichier (DEC-020).
 - **`GAME-001` :** un badge importé reste acquis, même si sa condition a changé.

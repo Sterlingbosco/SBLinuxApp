@@ -202,7 +202,7 @@ traduites, état de publication par langue.
 Contre-relecture favorable des trois profils. Dernières retouches reprises de leurs textes, sans nouvelle
 relecture.
 
-**Suite :** `OPS-001-F02`, fabrication et mise en ligne, sans choisir les outils (DEC-003).
+**Suite :** `OPS-001-F02`, fabrication et mise en ligne, sans choisir les outils (choisis ensuite par DEC-059).
 
 ## Sources
 

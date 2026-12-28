@@ -234,7 +234,8 @@ sous le chemin du dépôt. Aucun de ces cas n'est encore développé ni exécut�
 **Déjà fixé :** site statique sur GitHub Pages (DEC-001) ; identifiants stables et accès direct aux
 leçons (`EDU-001`) ; essai remis au départ quand on quitte ou recharge la page (DEC-010, DEC-011,
 DEC-016) ; changement d'identifiant confirmé (DEC-023) ; « Reprendre » (DEC-026 à DEC-028) ; mots
-cherchés non envoyés (DEC-027). React et Vite restent à évaluer (DEC-003).
+cherchés non envoyés (DEC-027). Astro fabrique un fichier par page, sans React (DEC-059, [choix des
+outils](../04_ARCHITECTURE/choix-des-outils.md)).
 
 **Accepté ensuite (DEC-030) :**
 
@@ -247,7 +248,7 @@ cherchés non envoyés (DEC-027). React et Vite restent à évaluer (DEC-003).
 | Adresse publiée jamais réutilisée ; ancienne adresse suivie ou expliquée, ce qui étend DEC-023 aux adresses | Les liens envoyés par un formateur restent bons. | Page d'erreur simple. |
 | Contenu retiré : page d'explication avec le lien du remplaçant, réponse « trouvée » | L'élève comprend et choisit. | Ouvrir le remplaçant sans prévenir. |
 | Passage inconnu : début de la page, sans message | La page demandée est bien là. | Un message à chaque fois. |
-| Chaque page publiée répond « trouvée » | Liens vérifiables. Limite les techniques possibles, à respecter dans DEC-003. | Une seule page d'entrée qui fait tout, avec une réponse « introuvable » de l'hébergeur. |
+| Chaque page publiée répond « trouvée » | Liens vérifiables. Limite les techniques possibles ; respecté par DEC-059. | Une seule page d'entrée qui fait tout, avec une réponse « introuvable » de l'hébergeur. |
 | Même message pour une adresse inconnue et un contenu jamais publié | Le site n'annonce pas un contenu non prêt. | Dire « bientôt disponible ». |
 | Liste des adresses publiées gardée dans le dépôt, complétée par une personne | Chaque ajout ou retrait est relu dans sa PR. | Relever les adresses du site en ligne. |
 | Publication refusée si une adresse disparaît sans explication | L'oubli est vu avant l'élève. | Un simple avertissement. |
@@ -268,7 +269,7 @@ humaine.
 - **Contre-relecture des six profils, sans point bloquant :** contenu repassé en brouillon distingué
   d'un contenu jamais publié ; notions et fiches ajoutées à la liste ; titre d'une leçon retirée
   permis dans le catalogue.
-- **Technique laissée ouverte :** l'attente et l'échec de chargement dépendent de DEC-003.
+- **Technique laissée ouverte :** réglée ensuite par DEC-059 : un vrai changement de page.
 
 ## Passation
 
@@ -285,8 +286,8 @@ humaine.
 - **`I18N-001` :** mêmes identifiants sous `en/`.
 - **`OPS-001` :** contrôles ci-dessus ; essais refaits sur le site réel, environ dix minutes après la
   mise en ligne : l'hébergeur essayé laisse garder ses pages dix minutes.
-- **Architecture (DEC-003) :** une réponse « trouvée » pour chaque page publiée ; un seul réglage de
-  chemin ; mots cherchés après `#` ; focus au titre à l'arrivée. Comparer, avec les mêmes tests, un
-  chargement ordinaire et des pages chargées par le site : changement de page, attente, échec.
+- **Architecture (DEC-059) :** une réponse « trouvée » pour chaque page publiée ; un seul réglage de chemin ;
+  mots cherchés après `#` ; focus au titre à l'arrivée. Le chargement ordinaire est retenu ; Retour, position
+  et focus sont à prouver au premier lot de code.
 
 **Suite :** `CORE-001-F02`, installer le site sur son appareil.

@@ -10,7 +10,7 @@ ne sont pas enregistrées.
 
 **Périmètre.** Ce lot dit ce qui est enregistré, quand, et comment ne rien perdre par la
 faute du site. L'export et l'import relèvent de `USER-001-F03`, les préférences
-d'affichage de `F04`. La technique de stockage sera choisie en architecture (DEC-003).
+d'affichage de `F04`. La progression sera rangée dans IndexedDB (DEC-059).
 
 ## Exemple : une mise à jour pendant la semaine
 
@@ -56,6 +56,17 @@ Tout reste dans le navigateur. Rien n'est envoyé.
   réussite, pas ceux du nouvel essai d'enregistrement.
 - **La dernière leçon ouverte est secondaire.** Si elle est illisible ou refusée, les acquis
   restent lisibles et aucun message d'erreur n'apparaît.
+
+### Demander au navigateur de garder plus longtemps
+
+Après la première réussite **enregistrée**, obtenue ou importée, le site demande une fois au navigateur de
+garder ses données
+plus longtemps (DEC-059). Jamais à l'arrivée. La réussite est annoncée sans attendre la réponse. Certains
+navigateurs posent alors une question à l'élève.
+Un accord, un refus ou une fonction absente ne changent rien à l'écran : le conseil d'exporter reste, et
+le site ne promet rien. Il ne redemande pas ensuite. Ce fait est noté à côté des réglages, jamais dans la
+progression ni dans l'export. « Effacer ma progression » et « Rétablir les réglages d'origine » le gardent. Il
+est noté avant la demande ; s'il ne peut pas l'être, le site ne demande rien.
 
 ### Plusieurs onglets
 
@@ -211,6 +222,7 @@ la progression. Aucun de ces cas n'est encore développé ni exécuté.
 | USER-001-T08 | TEST-USER-001-32 | Champ du mauvais type → données illisibles, inchangées. Identifiant inconnu contenant des balises, bien formé par ailleurs → affiché comme du texte, sans lien ni effet. |
 | USER-001-T09 : effacer | TEST-USER-001-29 | 7 leçons terminées, donnée témoin d'un autre projet à la même adresse → effacer, « Garder ma progression » → inchangé. Réussite non enregistrée connue de la page → avertissement lu dans la confirmation. « Exporter d'abord » → confirmation ouverte, rien d'effacé. Confirmer → première visite ; leçons en cache, préférences et donnée témoin conservées. Effacement refusé → confirmation fermée, rien n'est supprimé, focus sur le message. |
 | USER-001-T09 | TEST-USER-001-30 | Clavier et lecteur d'écran à 360 px → ouvrir la confirmation → conséquences lues une fois, focus sur « Garder ma progression » ; Tab et Maj+Tab ne passent que par les trois boutons, la lecture libre n'atteint pas le reste de la page ; Échap → retour au bouton. Geste Retour au toucher → fermée, progression intacte. Boutons entiers, l'un sous l'autre. Confirmer → « Progression effacée » et titre lus une fois. |
+| USER-001-T05 | TEST-USER-001-54 | Première visite → lire deux leçons → aucune demande au navigateur. Réussir un quiz → une seule demande, après l'enregistrement. Refuser, puis accepter dans un autre essai, puis navigateur sans cette fonction → même écran, conseil d'exporter présent. Autre réussite, puis nouvelle visite → pas de nouvelle demande. Effacer la progression, rétablir les réglages, réussir un quiz → pas de nouvelle demande. Première réussite importée → une demande. Question laissée sans réponse → réussite annoncée et enregistrée. Note refusée → aucune demande, réussite enregistrée. |
 
 ## Décisions et hypothèses
 
@@ -248,8 +260,10 @@ Profils consultés : `ela-progression-locale` et `ela-exigences`.
 
 **Passation.**
 
-- **Architecture (DEC-003) :** le stockage retenu doit permettre une opération indivisible
-  entre onglets et une suppression complète. Évaluer la demande de stockage persistant.
+- **Architecture (DEC-059) :** IndexedDB doit prouver une opération indivisible entre onglets et une
+  suppression complète. Effacer vide les données dans une transaction, sans supprimer la base, et garde un
+  repère d'effacement sans donnée personnelle pour les onglets ouverts. Un ancien onglet ne doit bloquer ni la
+  conversion ni l'effacement : essai avec deux onglets.
 - **Adresse du site, à décider avant la mise en ligne :** `sterlingbosco.github.io` sert les
   sites Pages de ce compte, sauf ceux qui ont leur propre domaine. Ils partagent la même
   origine, donc le même stockage et ses quotas. Des noms propres au projet évitent les

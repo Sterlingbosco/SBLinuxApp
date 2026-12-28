@@ -205,7 +205,7 @@ liste à tenir à la main. Le texte de la licence MIT ne change pas.
 | Bouton de GitHub renommé ou interface traduite | Le guide donne aussi le but de chaque étape. Une issue suffit pour signaler le changement. |
 | Personne sans compte GitHub | Limite connue de [F02](OSS-001-issues-pr-revue.md) : contact du projet à créer avant la mise en ligne. |
 | Changement important déjà commencé | Ouvrir une PR en brouillon pour discuter avant de continuer. |
-| Code du site, plus tard | Une partie « Lancer le site » est ajoutée quand l'architecture est choisie (DEC-003). Rien n'est promis avant. |
+| Code du site, plus tard | Une partie « Lancer le site » est ajoutée avec le premier code (outils choisis par DEC-059). Rien n'est promis avant. |
 
 ## Traçabilité et recette future
 
@@ -270,7 +270,7 @@ précisions reprises. Ces avis ne valent pas validation humaine.
 - **`OPS-001-F01` :** contrôle automatique des liens et des identifiants, pour que chacun puisse le lancer ;
   contrôle d'attribution qui ne refuse pas une personne prénommée Claude ou Devin.
 - **Mainteneur :** trouver une personne débutante pour suivre le parcours 1.
-- **Architecture (DEC-003) :** partie « Lancer le site ».
+- **Premier lot de code (DEC-059) :** partie « Lancer le site », avec Node 26 et npm.
 
 **Suite :** `OSS-001-F04`, versions et notes de livraison.
 

@@ -72,11 +72,13 @@ mensuel ([DEC-029](EDU-001-ressources.md)).
 
 ### Quand le site aura du code
 
-Les contrôles demandés par le cahier §11.2 s'ajoutent quand les outils sont choisis (DEC-003), dans cet
-ordre : installation des dépendances sans changer les versions choisies ; types ; règles d'écriture du code ;
-tests unitaires ; tests d'intégration ; fabrication du site ; contrôles de sécurité. Types, écriture et tests
+Les contrôles demandés par le cahier §11.2 s'ajoutent avec le premier code (DEC-059), dans cet ordre :
+installation avec npm, sans changer les versions choisies ni lancer de script ; types, avec TypeScript ;
+règles d'écriture du code, avec ESLint et Prettier ; tests unitaires puis d'intégration, avec Vitest ;
+fabrication du site, avec Astro ; contrôles de sécurité, dont `npm audit`. Types, écriture et tests
 donnent chacun leur résultat, même si l'un échoue ; la fabrication attend leur réussite. Les essais dans un
-navigateur, au clavier et hors ligne, auront leur place avec DEC-003. Le déploiement ne se fait jamais depuis
+navigateur, au clavier et hors ligne, emploient Playwright et axe ; leur place est fixée avec le premier code.
+Le déploiement ne se fait jamais depuis
 une PR.
 
 **Pas de contrôle vide en attendant.** Un contrôle vert qui ne vérifie rien trompe tout le monde.
@@ -262,10 +264,11 @@ Aucun point bloquant ; contre-relecture favorable des cinq, dernières précisio
 - **Reports faits dans les fiches (DEC-046) :** autorisation et règle de relance dans `OSS-001-F02` ; prénom dans `OSS-001-F03` et son
   TEST-OSS-001-29.
 - **`OPS-001-F02` :** fabrication et mise en ligne, seulement pour un commit de `main` dont les contrôles sont
-  verts ; attend DEC-003.
+  verts ; commandes à écrire avec le premier code.
 - **`OPS-001-F03` :** règles de publication des leçons, glossaire, projets, adresses, licences, secrets et
   bibliothèques ; accord entre numéro, étiquette et `CHANGELOG.md` ; contrôle mensuel des adresses externes.
-- **Architecture (DEC-003) :** commandes de types, d'écriture du code et de tests, lançables sur son ordinateur.
+- **Premier lot de code (DEC-059) :** commandes de types, d'écriture du code et de tests, lançables sur son
+  ordinateur.
 
 **Suite :** `OPS-001-F03`, pour la partie qui ne dépend pas des outils.
 

@@ -267,7 +267,8 @@ après le réessai d'une image.
   ou de focus ; contrôle inactif mais identifiable si la réduction rend son action impossible.
 - **CORE / OPS :** inclure les variantes nécessaires dans l'unité et les contrôles de
   publication ; vérifier provenance et absence de ressource active tierce.
-- **DEC-003 :** choisir la réalisation la plus simple capable de ces comportements, pas
+- **Réalisation (DEC-059) :** SVG et CSS, sans bibliothèque ; choisir la réalisation la plus simple capable de
+  ces comportements, pas
   un moteur d'animation à partir de ce seul contrat.
 
 **Suite :** `LAB-002-F01`, séquence de
