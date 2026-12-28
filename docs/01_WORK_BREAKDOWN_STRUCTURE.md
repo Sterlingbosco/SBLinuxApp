@@ -24,6 +24,9 @@ leur exigence et ajoutent un suffixe (`LAB-001-F01`, par exemple).
 | I. Contribution · OSS-001 | [F01 licence et attribution](02_FUNCTIONAL_SPECIFICATIONS/OSS-001-licence-attribution.md) ; [F02 issues/PR et revue](02_FUNCTIONAL_SPECIFICATIONS/OSS-001-issues-pr-revue.md) ; [F03 guide de contribution](02_FUNCTIONAL_SPECIFICATIONS/OSS-001-guide-contribution.md) ; [F04 versionnement et notes de livraison](02_FUNCTIONAL_SPECIFICATIONS/OSS-001-versions-livraison.md) | Décision du mainteneur | Dépôt utilisable depuis un clone neuf. Aucun auteur ou co-auteur assistant. Les sources externes restent créditées. |
 | Transverse · I18N-001 | [F01 séparation langue/identité](02_FUNCTIONAL_SPECIFICATIONS/I18N-001-langue-identite.md) ; [F02 traduction et contrôle de parité](02_FUNCTIONAL_SPECIFICATIONS/I18N-001-traduction.md) | EDU-001 | FR au MVP, catalogue anglais ultérieur ; traduire un titre ne change pas la clé de progression. |
 
+Le [contrat technique du terminal](06_LABS/terminal-simule.md), proposé en phase 6, détaille `LAB-001-F01` à `F05`.
+Il ne crée pas de nouvelle fonctionnalité et ne valide pas implicitement ses seuils ni le modèle de données.
+
 ## Ordre de spécification
 
 1. **Première histoire (EDU-001-US01).** En tant que débutant, je choisis le parcours Introduction et ouvre la première leçon sans compte. Voir la [SFD catalogue](02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) et son prolongement, le [format d'une leçon](02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md), puis les règles [du quiz](02_FUNCTIONAL_SPECIFICATIONS/EDU-002-quiz.md), [de l'exercice](02_FUNCTIONAL_SPECIFICATIONS/EDU-002-exercice.md) et [des corrections](02_FUNCTIONAL_SPECIFICATIONS/EDU-002-correction.md), et enfin [ce qui compte comme une réussite](02_FUNCTIONAL_SPECIFICATIONS/EDU-002-reussite.md). Ce sont des règles de conception, acceptées ou à relire selon le statut de chaque document, pas des fonctionnalités implémentées.
