@@ -33,6 +33,8 @@ locaux et les conditions d'un éventuel service ; elles n'autorisent aucune exé
 Le [référentiel pédagogique proposé](07_PEDAGOGIE/referentiel-mvp.md), phase 7, rattache les productions des
 32 leçons à `EDU-002-F01`, en s'appuyant sur `EDU-001-F02/F04`. Il prépare les plans détaillés et l'essai humain
 du témoin sans compter ces plans comme des contenus publiés.
+Les [plans Introduction](07_PEDAGOGIE/plans-introduction.md) détaillent les six premiers repères sous le même
+`EDU-002-F01` ; ils ne remplacent ni les cours ni l'essai humain du témoin.
 
 ## Ordre de spécification
 
