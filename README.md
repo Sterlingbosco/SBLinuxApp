@@ -60,6 +60,7 @@ ni de déploiement Pages.
 | Savoir quelles données existent et comment les écrire | [Modèle de données](docs/05_DATA_MODEL/modele-de-donnees.md) · [Écrire les contenus](docs/05_DATA_MODEL/contenus.md) · [Progression](docs/05_DATA_MODEL/progression.md) |
 | Relire le fonctionnement technique du terminal, avant son code | [Contrat technique proposé](docs/06_LABS/terminal-simule.md) |
 | Relire les illustrations du démarrage, du Device Tree et du noyau | [Contrat technique proposé](docs/06_LABS/visualisations.md) |
+| Distinguer simulations futures, TP locaux et service distant | [Frontières des laboratoires](docs/06_LABS/laboratoires-futurs.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
 **Prochaine tâche :** chaque fonctionnalité de la WBS a sa fiche. Les choix des fiches sont acceptés (DEC-006 à DEC-060), sauf
@@ -70,8 +71,9 @@ Les [outils du site](docs/04_ARCHITECTURE/choix-des-outils.md) sont choisis : As
 L'[architecture du code](docs/04_ARCHITECTURE/architecture-du-code.md) est acceptée (DEC-060) : la phase documentaire 4
 est finie. Le [modèle de données](docs/05_DATA_MODEL/modele-de-donnees.md) (phase 5) est proposé : ses choix attendent
 l'accord du mainteneur. La phase 6 comprend les contrats proposés du [terminal](docs/06_LABS/terminal-simule.md)
-et des [illustrations](docs/06_LABS/visualisations.md), sans code. Viennent ensuite les autres laboratoires,
-la pédagogie (7), le plan de développement (8),
+et des [illustrations](docs/06_LABS/visualisations.md), ainsi que les
+[frontières des laboratoires futurs](docs/06_LABS/laboratoires-futurs.md), sans code ni ouverture de service.
+La suite documentaire est la pédagogie (7), puis le plan de développement (8),
 les tests (9), la feuille de route (10) et la préparation au code (11).
 Restent soumis à validation : le
 [catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`) et le
