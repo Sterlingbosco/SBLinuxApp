@@ -56,6 +56,7 @@ ni de déploiement Pages.
 | Comprendre ce qui préparera une autre langue | [Langue et identifiants](docs/02_FUNCTIONAL_SPECIFICATIONS/I18N-001-langue-identite.md) · [Traduction](docs/02_FUNCTIONAL_SPECIFICATIONS/I18N-001-traduction.md) |
 | Travailler sur le dépôt | [Contribution](CONTRIBUTING.md) · [Règles partagées](AGENTS.md) · [Sécurité](SECURITY.md) |
 | Comprendre le choix des outils du site | [Comparaison et essai](docs/04_ARCHITECTURE/choix-des-outils.md) |
+| Savoir où ranger chaque partie du code | [Architecture du code](docs/04_ARCHITECTURE/architecture-du-code.md) · [Hors connexion et onglets](docs/04_ARCHITECTURE/hors-connexion-et-onglets.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
 **Prochaine tâche :** chaque fonctionnalité de la WBS a sa fiche. Les choix sont acceptés (DEC-006 à DEC-059), sauf
@@ -63,7 +64,8 @@ pour les deux fiches citées ci-dessous. Les
 [maquettes](docs/03_UX_UI/maquettes.md) et l'[identité visuelle](docs/03_UX_UI/identite-visuelle.md) sont
 acceptées (DEC-057 et DEC-058) : la phase documentaire 3 est finie.
 Les [outils du site](docs/04_ARCHITECTURE/choix-des-outils.md) sont choisis : Astro, sans React (DEC-059).
-Vient l'architecture du code (phase 4).
+L'[architecture du code](docs/04_ARCHITECTURE/architecture-du-code.md) est proposée, à arbitrer.
+Vient ensuite le modèle de données (phase documentaire 5).
 Restent soumis à validation : le
 [catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`) et le
 [format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md).
