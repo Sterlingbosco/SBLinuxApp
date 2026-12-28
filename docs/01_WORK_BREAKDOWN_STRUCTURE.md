@@ -30,6 +30,9 @@ Le [contrat technique des illustrations](06_LABS/visualisations.md) détaille de
 sans avancer les éditeurs ni les simulateurs reportés.
 Les [frontières techniques de LAB-003](06_LABS/laboratoires-futurs.md) séparent les simulations futures, les guides
 locaux et les conditions d'un éventuel service ; elles n'autorisent aucune exécution ni entrée dans le MVP.
+Le [référentiel pédagogique proposé](07_PEDAGOGIE/referentiel-mvp.md), phase 7, rattache les productions des
+32 leçons à `EDU-002-F01`, en s'appuyant sur `EDU-001-F02/F04`. Il prépare les plans détaillés et l'essai humain
+du témoin sans compter ces plans comme des contenus publiés.
 
 ## Ordre de spécification
 

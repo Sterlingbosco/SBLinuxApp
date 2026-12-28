@@ -6,8 +6,10 @@ Exercice de lecture `intro-chemin-temperature-exercice`, version 1 ·
 Français · Parcours *Introduction à Linux* ·
 Niveau 0, débutant · 10 minutes, à vérifier à l'essai · Aucun prérequis Linux, compte ou matériel.
 
-À la fin, vous pourrez **attribuer son rôle à chaque acteur d'une lecture de
-température** et **convertir en degrés Celsius la valeur lue dans cet exemple**.
+À la fin, vous pourrez :
+
+- **Attribuer au capteur, au pilote dans le noyau et à l'application leurs rôles dans une lecture de température.**
+- **Convertir en degrés Celsius une valeur donnée en millièmes de degré Celsius.**
 
 <a id="chemin-mesure"></a>
 
@@ -97,6 +99,8 @@ degrés Celsius. *(Objectif : convertir la valeur lue.)*
 
 **2. Qui fait quoi ?** Associez chaque description au **capteur**, au **pilote** ou
 à l'**application**. *(Objectif : attribuer les rôles.)*
+
+Cette association compte pour une seule question : les trois paires doivent être justes.
 
 - Fait partie du noyau et dialogue avec le composant sur le bus I²C.
 - Tourne en espace utilisateur et lit le fichier sous `/sys`.

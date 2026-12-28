@@ -61,6 +61,7 @@ ni de déploiement Pages.
 | Relire le fonctionnement technique du terminal, avant son code | [Contrat technique proposé](docs/06_LABS/terminal-simule.md) |
 | Relire les illustrations du démarrage, du Device Tree et du noyau | [Contrat technique proposé](docs/06_LABS/visualisations.md) |
 | Distinguer simulations futures, TP locaux et service distant | [Frontières des laboratoires](docs/06_LABS/laboratoires-futurs.md) |
+| Relier objectifs, exercices et critères des 32 leçons prévues | [Référentiel pédagogique proposé](docs/07_PEDAGOGIE/referentiel-mvp.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
 **Prochaine tâche :** chaque fonctionnalité de la WBS a sa fiche. Les choix des fiches sont acceptés (DEC-006 à DEC-060), sauf
@@ -73,7 +74,9 @@ est finie. Le [modèle de données](docs/05_DATA_MODEL/modele-de-donnees.md) (ph
 l'accord du mainteneur. La phase 6 comprend les contrats proposés du [terminal](docs/06_LABS/terminal-simule.md)
 et des [illustrations](docs/06_LABS/visualisations.md), ainsi que les
 [frontières des laboratoires futurs](docs/06_LABS/laboratoires-futurs.md), sans code ni ouverture de service.
-La suite documentaire est la pédagogie (7), puis le plan de développement (8),
+La phase 7 commence avec le [référentiel pédagogique](docs/07_PEDAGOGIE/referentiel-mvp.md),
+la relecture documentaire du témoin et le protocole de son essai humain, encore à réaliser.
+Viennent ensuite les plans détaillés des modules, puis le plan de développement (8),
 les tests (9), la feuille de route (10) et la préparation au code (11).
 Restent soumis à validation : le
 [catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`) et le
