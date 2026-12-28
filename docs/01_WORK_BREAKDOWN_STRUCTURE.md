@@ -26,6 +26,8 @@ leur exigence et ajoutent un suffixe (`LAB-001-F01`, par exemple).
 
 Le [contrat technique du terminal](06_LABS/terminal-simule.md), proposé en phase 6, détaille `LAB-001-F01` à `F05`.
 Il ne crée pas de nouvelle fonctionnalité et ne valide pas implicitement ses seuils ni le modèle de données.
+Le [contrat technique des illustrations](06_LABS/visualisations.md) détaille de même `LAB-002-F01` à `F03`,
+sans avancer les éditeurs ni les simulateurs reportés.
 
 ## Ordre de spécification
 
