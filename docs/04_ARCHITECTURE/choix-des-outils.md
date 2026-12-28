@@ -80,8 +80,9 @@ React, en demande 8,4, sans compter un script écrit dans la page.
 | Lien « nouvel onglet » relié à l'onglet de départ (`rel="opener"`) | Oui |
 | Ctrl + clic | **Non**. La nouvelle page connaît seulement l'adresse de la page précédente. |
 
-Le dernier cas n'est donc **pas résolu**. Il ne dépend pas de l'outil : le navigateur décide. `rel="opener"` est
-réservé aux liens entre nos pages.
+Le dernier cas ne dépend pas de l'outil : le navigateur décide. **Un autre moyen l'a résolu
+ensuite pour Ctrl + clic, dans Chrome :** une petite note laissée par la page de départ
+([DEC-060](hors-connexion-et-onglets.md)). Le menu du navigateur reste une limite acceptée.
 
 **Limites de l'essai.** Un seul ordinateur, sous Windows, avec Chrome et un serveur local qui imite GitHub Pages.
 TypeScript 6.0 pour A, 7.1 pour B et C. Leçons courtes, sans image ni terminal : les vraies pages seront plus
@@ -118,7 +119,7 @@ connexion écrit par nous.
 | Leçons et textes du site | Markdown pour les leçons ; fichiers de données vérifiés pour le quiz, les exercices et les textes de l'interface ; **sans MDX** | Markdown/MDX | MDX permet du code dans une leçon : plus difficile à relire. |
 | Éditeur de code | **Aucun au lancement** | Monaco ou CodeMirror | Les exercices du lancement sont des champs et des choix (DEC-011). À comparer avec l'éditeur Device Tree. |
 | Progression | IndexedDB, dans le navigateur | IndexedDB | Permet les transactions. |
-| Réglages d'affichage | localStorage | LocalStorage | Lus tout de suite, avant le premier affichage. |
+| Réglages d'affichage, et note de passage vers un nouvel onglet (DEC-060) | localStorage | LocalStorage | Lus tout de suite, avant le premier affichage. |
 | État de l'onglet | sessionStorage, et l'historique du navigateur pour l'origine de chaque page | — | Survit au changement de page et au rechargement. Une recherche retrouvée par Retour garde sa propre origine. À prouver. |
 | Hors connexion | Un service worker écrit pour le projet, avec la liste des fichiers de chaque leçon produite à la fabrication | Service workers | Règles par leçon et par version (DEC-032, DEC-033). |
 | Installation | Un manifeste écrit pour le projet | PWA | Quelques lignes déjà décrites (DEC-031, DEC-058). Son chemin suit le réglage d'adresse du site. |
@@ -180,8 +181,8 @@ place React, TypeScript et Vite » change donc aussi.
 
 **Pour la sécurité**
 
-- **Une leçon ne contient ni HTML, ni SVG avec script, ni lien autre qu'une adresse `https` ou une page du site**,
-  même en brouillon. Le contrôle est essayé avec un exemple faux qui doit être refusé.
+- **Un contenu ne contient ni HTML, ni SVG avec script, ni lien autre qu'une adresse `https` ou une page du site**,
+  même en brouillon (étendu des leçons à tous les contenus par DEC-060). Le contrôle est essayé avec un exemple faux qui doit être refusé.
 - **Une règle en tête de chaque page**, avant tout script ou style, n'accepte que les fichiers du site, sans
   script ni style écrit dans la page :
 
@@ -196,13 +197,14 @@ place React, TypeScript et Vite » change donc aussi.
   nôtre dans un cadre et ne couvre pas le service worker. Elle n'arrête pas un script piégé déjà placé dans nos
   fichiers. Sur `github.io`, les autres sites du même compte partagent le même stockage, et leurs fichiers sont
   acceptés aussi.
-- **Liens.** `rel="opener"` sert seulement entre nos pages, pour les liens « nouvel onglet » qui doivent garder
-  l'origine. Tout lien vers un autre site porte `rel="noopener noreferrer"` : ce site ne reçoit pas l'adresse de
-  la page quittée et n'a pas accès à son onglet (`EDU-001-F03`). Un contrôle refuse le contraire. Les mots
-  cherchés restent après `#`, donc hors de l'adresse transmise.
-- **État de l'onglet.** Il ne garde que l'origine protégée et un réglage non enregistré. Jamais de mot cherché, de
-  réponse, de commande ni de progression. Une valeur inconnue est ignorée. Un onglet relié peut en recevoir une
-  copie : il n'y prend que l'origine.
+- **Liens.** L'origine passe d'une page à l'autre par une petite note, sans `rel="opener"`
+  ([DEC-060](hors-connexion-et-onglets.md)). Tout lien vers un autre site porte `rel="noopener noreferrer"` : ce
+  site ne reçoit pas l'adresse de la page quittée et n'a pas accès à son onglet (`EDU-001-F03`). Un contrôle
+  refuse le contraire. Les mots cherchés restent après `#`, donc hors de l'adresse transmise. Un réglage
+  (`same-origin`) donne l'adresse de la page précédente à nos pages seulement.
+- **État de l'onglet.** Il ne garde que l'origine protégée, l'identifiant du lien quitté, la note de passage et un
+  réglage non enregistré. Jamais de mot cherché, de
+  réponse, de commande ni de progression. Une valeur inconnue est ignorée.
 - **Versions exactes** dans le dépôt, empreinte de chaque paquet vérifiée. Aucun script lancé pendant
   l'installation (`OPS-001-F03`).
 - **Deux corrections imposées**, `domutils` et `css-what`, notées avec leur raison. Essayer de les retirer à
@@ -226,11 +228,11 @@ montrer ceci **avant** d'écrire les leçons suivantes :
 
 | À prouver | Tests | Si cela échoue |
 | --- | --- | --- |
-| **Mise à jour** avec deux onglets, interrompue, puis choisie, sans mélange de versions | TEST-CORE-001-24, 25, 34, 36 à 41, 45, 48, 52 | Revoir le service worker, puis essayer Workbox. |
+| **Mise à jour** avec deux onglets, interrompue, puis choisie, sans mélange de versions | TEST-CORE-001-24, 25, 34, 36 à 41, 45, 48, 52, 54 | Revoir le service worker, puis essayer Workbox. |
 | **Leçon gardée**, navigateur fermé, puis rouverte sur un vrai iPhone et un vrai Android, dans l'onglet puis par l'icône | TEST-CORE-001-17, 29 | Même chose. |
-| **Réparation** d'une version défectueuse déjà installée | TEST-CORE-001-47, TEST-OSS-001-43 | Revoir le service worker. Pas de lancement tant que la réparation échoue. |
+| **Réparation** d'une version défectueuse déjà installée | TEST-CORE-001-47, 53, TEST-OSS-001-43 | Revoir le service worker. Pas de lancement tant que la réparation échoue. |
 | **Liste des fichiers** d'une leçon, sans oubli | TEST-CORE-001-22, 26, 35 | Corriger la liste. |
-| **D'où vient l'élève** : clic, Ctrl + clic, menu du navigateur, rechargement, Retour, site installé | TEST-UI-001-09 à 11, 14 | Demander un accord pour changer la règle. |
+| **D'où vient l'élève** : clic, Ctrl + clic, clic du milieu, rechargement, Retour, site installé ; menu du navigateur et stockage refusé dans la limite de DEC-060 | TEST-UI-001-09 à 11, 14 | Demander un accord pour changer la règle. |
 | **Retour** : même endroit, focus sur le lien quitté, essai vide | TEST-CORE-001-03 | Rouvrir le choix d'Astro ou la règle. |
 | **Réglage** appliqué sans saut, gardé dans l'onglet si l'écriture est refusée, oublié au rechargement | TEST-USER-001-53 | Si tout stockage est refusé, demander un accord sur `USER-001-F04`. |
 | **Terminal et association** au clavier, sur la page traduite par le navigateur aussi | `LAB-001`, `EDU-002`, `I18N-001-F01` | Simplifier, puis comparer de petits outils sans React. |
@@ -246,8 +248,8 @@ fabrication, puis rouvrir le choix d'Astro si cela ne suffit pas.
 
 ## Choix retenus (DEC-059)
 
-Le mainteneur a accepté ces choix le 28 décembre 2026, avec un changement : **pas de React**. Nous comprenons
-que cela vaut aussi pour la solution de repli ; à confirmer.
+Le mainteneur a accepté ces choix le 28 décembre 2026, avec un changement : **pas de React**, ni au
+lancement ni comme solution de repli (confirmé avec DEC-060).
 
 | Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
@@ -268,9 +270,9 @@ que cela vaut aussi pour la solution de repli ; à confirmer.
 | Outils sous LGPL et MPL acceptés, pour la fabrication seulement | Ils n'arrivent pas chez l'élève. | Chercher d'autres outils. |
 | Règle du navigateur ci-dessus dans chaque page | Limite les dégâts d'une erreur : script écrit dans la page ou venu d'un autre domaine. | Pas de règle. |
 | Phrase affichée si les scripts échouent | L'élève comprend pourquoi le quiz ne répond pas. | Rien. |
-| Liens « nouvel onglet » du site reliés à l'onglet de départ, pour garder l'origine ; jamais pour un autre site | Seul essai réussi avec un nouvel onglet. Limite : Ctrl + clic n'est pas résolu. | Changer la règle de « Reprendre » (DEC-026 à DEC-028). |
+| **Remplacé par une note (DEC-060).** Liens « nouvel onglet » du site reliés à l'onglet de départ, pour garder l'origine ; jamais pour un autre site | Seul essai réussi avec un nouvel onglet. Limite : Ctrl + clic n'est pas résolu. | Changer la règle de « Reprendre » (DEC-026 à DEC-028). |
 | 60 ko de scripts compressés au plus par leçon ; **précise NFR-01** | Un repère clair dès le début. | Pas de limite. |
-| Si Astro échoue aux preuves, nouvelle comparaison sans React | Suite de « pas de React », à confirmer. | React Router comme repli. |
+| Si Astro échoue aux preuves, nouvelle comparaison sans React | Suite de « pas de React ». Confirmé par DEC-060. | React Router comme repli. |
 | Premier lot limité à une leçon complète et à des pages d'essai, pour prouver le tableau ci-dessus | Un mauvais choix se voit avant d'écrire 32 leçons. | Tout construire, puis essayer. |
 | Pages neutres pour essayer les adresses et le 404 dans le dépôt temporaire ; **étend DEC-056** | Seul moyen d'essayer le vrai GitHub Pages sans publier de cours. | Attendre le lancement. |
 | Fichiers sensibles ajoutés avec le premier code (liste dans la passation) ; **étend DEC-043** | Ils décident du code installé et des protections. | Les relire comme un fichier ordinaire. |

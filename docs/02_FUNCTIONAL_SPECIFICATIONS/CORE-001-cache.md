@@ -140,7 +140,8 @@ leçon d'aide dans un nouvel onglet conserve les règles de « Reprendre » exis
   n'efface ni la réussite ni les fichiers utilisables préparés dans l'autre.
 - **Place insuffisante.** Pas de suppression automatique d'un autre cours utilisable ou
   de progression pour réussir une préparation. L'échec reste visible et réessayable.
-  Ce lot n'ajoute pas de gestionnaire de téléchargements ni de bouton d'effacement
+  La version précédente du site peut être retirée si aucune page ne l'utilise (DEC-060) ;
+  les cours de la version active restent. Ce lot n'ajoute pas de gestionnaire de téléchargements ni de bouton d'effacement
   du cache au MVP ; un tel besoin serait à arbitrer séparément.
 - **Effacement volontaire.** « Effacer ma progression » garde les cours et les préférences
   (DEC-018). Inversement, nettoyer nos seuls fichiers de cache ne doit jamais appeler

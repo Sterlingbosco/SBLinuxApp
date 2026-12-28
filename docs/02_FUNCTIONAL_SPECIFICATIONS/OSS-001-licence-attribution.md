@@ -124,8 +124,9 @@ fichiers modifiés.
 - **Sur le site :** une page « Crédits et licences » réunit la licence MIT du projet, tous les éléments
   repris et les bibliothèques livrées au navigateur, avec leurs mentions et leurs textes. Un lien en
   bas de chaque page y mène.
-- **« Vos données », sur la même page dès le lancement (DEC-056) :** ce que le site garde sur l'appareil, et
-  le fait que GitHub enregistre l'adresse réseau des visiteurs.
+- **« Vos données », sur la même page dès le lancement (DEC-056) :** ce que le site garde sur l'appareil, y
+  compris la petite note laissée entre deux pages (DEC-060), et le fait que GitHub enregistre l'adresse réseau des
+  visiteurs.
 - **La partie des crédits est préparée à partir des fiches.** Personne ne la recopie à la main.
 - **Deux pages différentes :** « Ressources » liste ce vers quoi le site renvoie ; « Crédits et licences »,
   ce qu'il reprend ou livre.

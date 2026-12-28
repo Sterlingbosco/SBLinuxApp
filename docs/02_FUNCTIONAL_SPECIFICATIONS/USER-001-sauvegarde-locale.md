@@ -74,11 +74,12 @@ est noté avant la demande ; s'il ne peut pas l'être, le site ne demande rien.
   cet instant, pas de ce qu'il avait lu à son ouverture. Lire, calculer (leçon ou projet
   terminé, badge) et écrire forment une seule opération, qu'aucun autre onglet ne peut interrompre.
   Deux acquis identiques suivent le départage de EDU-002-F05.
-- **Après un effacement.** Un onglet resté ouvert ne réécrit pas les anciens acquis. Une
-  réussite non enregistrée, obtenue avant l'effacement, ne peut plus l'être : « Réessayer »
-  disparaît et le site affiche « Votre progression a été effacée dans un autre onglet. »
-  Chaque écriture vérifie donc qu'aucun effacement n'a eu lieu depuis la réussite. Une
-  réussite obtenue ensuite est nouvelle : elle s'enregistre normalement.
+- **Après un effacement.** Un onglet resté ouvert ne réécrit pas les anciens acquis. Une réussite non enregistrée,
+  obtenue avant l'effacement, ne peut plus l'être : « Réessayer » disparaît et le site affiche « Votre progression
+  a été effacée dans un autre onglet. » Chaque écriture vérifie donc qu'aucun effacement n'a eu lieu depuis la
+  réussite. Une réussite obtenue ensuite est nouvelle : elle s'enregistre normalement. **Une exception
+  (DEC-060) :** si le stockage était inaccessible depuis l'ouverture de la page, elle ne peut pas savoir qu'un
+  effacement a eu lieu. « Réessayer » enregistre alors la réussite, pour ne pas en perdre une vraie.
 - **Ancienne page, nouveau format.** Une page dont le format est plus ancien que celui
   des données enregistrées n'écrit plus. Ce n'est pas le moment d'ouverture de l'onglet
   qui décide : dès la première version du site, le format est contrôlé avant chaque écriture.
@@ -156,6 +157,8 @@ s'il y a lieu, réussite non enregistrée qui n'y figurera pas.
 
 Tout ce que liste « Ce qui est enregistré » est supprimé ensemble, restes d'une conversion
 compris. Les leçons en cache, les préférences et les fichiers déjà téléchargés restent.
+Les petites notes qui disent d'où vient l'élève (`UI-001-F01`, DEC-060) sont retirées juste après. Si ce retrait
+échoue, l'effacement reste réussi ; elles sont retirées à la prochaine ouverture du site.
 
 Si la suppression échoue, rien n'est supprimé : « Votre progression n'a pas pu être effacée.
 Elle est intacte. » ou, pour « Repartir de zéro » : « Les données n'ont pas pu être
@@ -214,6 +217,7 @@ la progression. Aucun de ces cas n'est encore développé ni exécuté.
 | USER-001-T06 : écrire depuis plusieurs onglets | TEST-USER-001-22 | Deux onglets ouverts sur deux leçons → réussir le quiz de l'une, puis de l'autre, sans recharger → les deux réussites sont conservées. Refaire avec deux écritures déclenchées au même moment → même résultat. Même essai avec l'exercice et le quiz d'une même leçon → leçon terminée une seule fois. |
 | USER-001-T06 | TEST-USER-001-23 | Deux onglets, 7 leçons terminées → effacer dans l'un, réussir un quiz dans l'autre → seuls existent le résultat, le quiz réussi et, si rien d'autre n'est demandé, la leçon terminée. Autre cas : réussite non enregistrée dans un onglet, effacement dans l'autre, stockage rétabli → « Réessayer » a disparu, message d'effacement, rien n'est écrit. Si le focus était sur « Réessayer », il va au message, lu une fois ; sinon, il est inchangé et le message est annoncé une fois. |
 | USER-001-T06 | TEST-USER-001-24 | Page déjà chargée avec le format 1, puis données converties au format 2 par une autre version du site → réussir un quiz dans cette ancienne page → rien n'est écrit, mention « Non enregistré », sans « Réessayer ». Focus sur le score ; score, « Non enregistré » et message de mise à jour, qui annonce la perte au rechargement, lus ensemble une fois. Données converties intactes. |
+| USER-001-T06 | TEST-USER-001-56 | Stockage refusé dès l'ouverture de la page, quiz réussi → rétablir le stockage, « Réessayer » → réussite enregistrée une fois, sans message d'effacement. Même départ, mais progression effacée dans un autre onglet avant de réessayer → seule cette réussite est enregistrée, aucun ancien acquis ne revient. Autre essai : aucun effacement auparavant, stockage lisible mais écriture refusée, quiz réussi dans A ; première réussite enregistrée dans B, écriture rétablie → « Réessayer » dans A ajoute la sienne, sans message d'effacement. |
 | USER-001-T07 : changer de format | TEST-USER-001-25 | Données de chaque ancien format publié (un format d'essai tant qu'il n'en existe qu'un), dont une réussite de leçon inconnue du catalogue → ouvrir le site → mêmes réussites, dates, jours locaux, versions, résultats, questions fausses et badges qu'avant. |
 | USER-001-T07 | TEST-USER-001-26 | Interrompre la conversion à chaque étape, puis rouvrir → acquis complets, conversion terminée une seule fois. Interrompre juste avant le retrait de l'ancienne version, rouvrir, réussir un quiz, rouvrir → réussite conservée. Effacer, rouvrir → toujours vide. |
 | USER-001-T07 | TEST-USER-001-27 | Format plus récent que le site en cache et de structure inconnue de lui, réseau coupé → message de reconnexion, données identiques octet pour octet, ni « Repartir de zéro », ni « Effacer ». Réseau rétabli, recharger → acquis affichés. |
@@ -242,7 +246,7 @@ enregistrée, fusion et réévaluation
 | Effacement complet seulement, en gardant leçons en cache et préférences | Une règle claire. Ces données ne sont pas des acquis. | Effacer un parcours ou une leçon ; tout supprimer. |
 | Message propre au format plus récent, **qui remplace le message commun de `F01`** | Il dit quoi faire : recharger. | Garder « Votre progression ne peut pas être lue ». |
 | Une page dont le format est plus ancien que celui des données n'écrit plus | Elle ne connaît pas le nouveau format ; un autre onglet qui le connaît peut continuer. | Recharger automatiquement, au risque de perdre le travail en cours. |
-| Une réussite en attente disparaît si la progression est effacée ailleurs | L'effacement demandé est respecté. | La laisser s'enregistrer. |
+| Une réussite en attente disparaît si la progression est effacée ailleurs, sauf l'exception de DEC-060 | L'effacement demandé est respecté. | La laisser s'enregistrer. |
 | Garder le score de tous les quiz envoyés, même ratés | Déjà prévu par EDU-002-F02 et F05 ; prépare l'historique. | Garder seulement les acquis, ce qui rouvrirait ces règles. |
 
 **Revue spécialisée.** `ela-progression-locale` a relevé deux points bloquants, corrigés : deux
@@ -260,9 +264,9 @@ Profils consultés : `ela-progression-locale` et `ela-exigences`.
 
 **Passation.**
 
-- **Architecture (DEC-059) :** IndexedDB doit prouver une opération indivisible entre onglets et une
-  suppression complète. Effacer vide les données dans une transaction, sans supprimer la base, et garde un
-  repère d'effacement sans donnée personnelle pour les onglets ouverts. Un ancien onglet ne doit bloquer ni la
+- **Architecture (DEC-059) :** IndexedDB doit prouver une opération indivisible entre onglets et une suppression
+  complète. Effacer vide les données dans une transaction, sans supprimer la base, et change un repère
+  d'effacement au hasard, à part et sans donnée personnelle (DEC-060). Un ancien onglet ne doit bloquer ni la
   conversion ni l'effacement : essai avec deux onglets.
 - **Adresse du site, à décider avant la mise en ligne :** `sterlingbosco.github.io` sert les
   sites Pages de ce compte, sauf ceux qui ont leur propre domaine. Ils partagent la même

@@ -256,7 +256,8 @@ Contre-relecture favorable des cinq profils. Dernières retouches reprises de le
 
 **Suite :** chaque fonctionnalité de la WBS a sa fiche ; celle-ci reste à compléter avec le premier code. Choix
 acceptés (DEC-056) ; les maquettes et l'identité visuelle aussi
-(DEC-057 et DEC-058). Les outils sont choisis (DEC-059) ; vient l'architecture du code (phase 4). Le
+(DEC-057 et DEC-058). Les outils sont choisis (DEC-059) ; l'architecture du code aussi (DEC-060) ; vient le
+modèle de données (phase 5). Le
 mainteneur lit ce lot avant la mise en ligne (DEC-043).
 
 ## Sources

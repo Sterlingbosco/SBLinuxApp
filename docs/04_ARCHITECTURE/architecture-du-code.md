@@ -1,8 +1,8 @@
 # Architecture du code du site
 
-Phase documentaire 4 · **Proposition à arbitrer, rien n'est développé** · Concerne toute la première version
-(MVP). [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier §10](../Cahier_de_charge.md) · [Méthode,
-§8](../recommandation.md) · [Outils choisis](choix-des-outils.md) (DEC-059) · [Hors connexion et
+Phase documentaire 4 · **Accepté le 28 décembre 2026 (DEC-060), rien n'est développé** · Concerne toute la
+première version (MVP). [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier §10](../Cahier_de_charge.md) ·
+[Méthode, §8](../recommandation.md) · [Outils choisis](choix-des-outils.md) (DEC-059) · [Hors connexion et
 onglets](hors-connexion-et-onglets.md)
 
 **À qui sert ce document ?** À la personne qui écrira le code. Il dit où ranger chaque chose, qui a le droit
@@ -260,7 +260,7 @@ Ces règles ont leur document : [Hors connexion et onglets](hors-connexion-et-on
 - la version d'une page ouverte change seulement après l'accord de l'élève ;
 - une leçon est « Disponible » quand tous ses fichiers sont gardés et vérifiés ;
 - une version défectueuse est évitée, sans rien effacer ;
-- si le service worker échoue, le site s'ouvre avec le réseau.
+- si les fichiers gardés sont illisibles ou trop lents, le site s'ouvre avec le réseau.
 
 ## Quand quelque chose échoue
 
@@ -288,8 +288,8 @@ Les règles de [DEC-059](choix-des-outils.md) s'appliquent. Dans le code :
 
 - **Un texte reste un texte.** Contenu, saisie, fichier importé et adresse ne sont jamais insérés comme du HTML.
   Un contrôle refuse `innerHTML`, `insertAdjacentHTML` et `set:html`.
-- **Contenus.** Un script, ou une balise HTML hors d'un extrait de code, est refusé. DEC-059 le dit pour les
-  leçons ; l'appliquer à tous les contenus est à arbitrer.
+- **Contenus.** Un script, ou une balise HTML hors d'un extrait de code, est refusé. La règle vaut pour tous les
+  contenus (DEC-059 et DEC-060).
 - **Contrôler à chaque entrée :** contenu, progression, réglages, état de l'onglet et de l'historique, note de
   passage, base du hors connexion, `version.json`, liste, fichier importé, texte après `#`, messages reçus **par**
   le service worker et **par** la page. Une valeur inconnue est ignorée ou refusée.
@@ -352,9 +352,9 @@ dans [leur document](hors-connexion-et-onglets.md).
 2. Deux onglets : même réussite, effacement, conversion, puis « Réessayer » (TEST-USER-001-22, 23, 31 ;
    TEST-GAME-001-09, 17).
 
-## À arbitrer
+## Choix acceptés (DEC-060)
 
-| Choix proposé | Pourquoi | Alternative |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Quatre parties dans le navigateur, avec des règles isolées, et le hors connexion à côté | Rôles clairs, tests rapides. | Un dossier par module du cahier. |
 | Dossiers rangés par rôle ; **écart aux exemples du cahier §§10.3 et 11** | Chaque chose a une seule place. | Dossiers `features`, `hooks`, `stores` et `labs`. |
@@ -399,9 +399,9 @@ phrases ont été ajoutées telles que proposées.
 - **Phase documentaire 6 (laboratoires) :** règles du terminal et des visualisations ; limites de la simulation.
   Ligne très longue, grande sortie et grand nombre de fichiers (`LAB-001-F05`).
 - **Phase documentaire 8 :** ordre des tâches du premier lot.
-- **Après accord :** noter la décision. Ajouter à `OSS-001-F02` et à `CODEOWNERS` les fichiers sensibles du code :
-  `outils/`, `src/gabarits/`, `src/hors-connexion/`, réglages d'Astro, de TypeScript, d'ESLint et des essais.
-  Citer la note de passage dans « Vos données » (`OSS-001-F01`, DEC-056).
+- **Report de DEC-060 :** fait dans les fiches (liste dans l'[audit](../00_PROJECT_AUDIT.md)). Avec le premier
+  code, mettre aussi dans `CODEOWNERS` les fichiers sensibles : `outils/`, `src/gabarits/`, `src/hors-connexion/`,
+  réglages d'Astro, de TypeScript, d'ESLint et des essais.
 
 ## Sources
 
