@@ -63,7 +63,8 @@ des pages, ses acquis, la possibilité de relire ses fichiers d'export et les na
 - **Le changement le plus important décide.** Les chiffres placés à sa droite repartent à zéro.
 - **Un numéro majeur n'autorise pas à perdre des acquis.** Le site relit toujours les acquis et les exports
   de chaque format publié ([USER-001-F03](USER-001-export-import.md)). Exemple de changement majeur : ne plus
-  prendre en charge un ancien navigateur, après l'avoir annoncé.
+  prendre en charge un ancien navigateur, après l'avoir annoncé. La sortie normale d'une version de navigateur, quand une
+  plus récente la pousse hors des deux dernières (DEC-063), n'est pas un changement majeur (DEC-064).
 - **Un numéro publié ne bouge plus.** Une erreur se corrige avec un nouveau numéro.
 - **Pas de version pour une PR de documentation du projet.** Tant qu'aucun site n'existe, aucun numéro.
 
@@ -238,7 +239,7 @@ formats déjà écrits, comme le prévoit CORE-001-F04, et sous un **nouveau num
 
 | Tâche | Test futur | État initial → action → résultat attendu |
 | --- | --- | --- |
-| OSS-001-T14 : choisir le numéro | TEST-OSS-001-34 | Version 1.2.1 en ligne → livrer une faute corrigée, puis une leçon, puis la fin annoncée d'un ancien navigateur → 1.2.2, 1.3.0, 2.0.0. Leçon et faute ensemble → 1.3.0 seulement. Retrait d'une fonction → numéro mineur. |
+| OSS-001-T14 : choisir le numéro | TEST-OSS-001-34 | Version 1.2.1 en ligne → livrer une faute corrigée, puis une leçon, puis la fin annoncée d'un ancien navigateur → 1.2.2, 1.3.0, 2.0.0. Leçon et faute ensemble → 1.3.0 seulement. Retrait d'une fonction → numéro mineur. Sortie normale d'un navigateur hors des deux dernières versions → pas de numéro majeur. |
 | OSS-001-T14 | TEST-OSS-001-35 | Essai ouvert, utilisé et gardé hors ligne → « Version d'essai » et avertissement visibles. Puis ouvrir 1.0.0 dans le même navigateur → première visite normale, aucun message d'acquis illisibles, données de l'essai intactes. |
 | OSS-001-T15 : dire ce qui change | TEST-OSS-001-36 | Personne qui n'a pas suivi le projet, version avec une leçon ajoutée, un quiz corrigé et une leçon retirée → lire « Nouveautés » → elle dit ce qui change pour elle et ce que deviennent ses acquis. |
 | OSS-001-T15 | TEST-OSS-001-37 | Accueil gardé en 1.2.0, version 1.3.0 publiée → sans réseau : « version 1.2.0 », notes lisibles. Avec réseau, leçon non gardée : « version 1.3.0 » et notes de 1.3.0 ; accueil inchangé. 1.3.0 activée dans un second onglet : le premier garde 1.2.0, sans rechargement. |

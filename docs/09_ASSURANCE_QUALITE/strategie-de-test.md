@@ -18,8 +18,8 @@ Les cas eux-mêmes sont dans les fiches ; la [matrice](matrice-de-tracabilite.md
 | Niveau | Ce qui l'exécute | Où est le test | Quand | Cas |
 | --- | --- | --- | --- | ---: |
 | **Règle** | Vitest, sans navigateur | À côté de la règle, dans `src/regles/` | Chaque PR | 44 |
-| **Fabrication** | Vitest sur des fichiers d'exemple, justes et faux | Avec les outils, dans `outils/` | Chaque PR | 56 |
-| **Navigateur** | Playwright, avec axe | `essais/` | Chaque PR | 347 |
+| **Fabrication** | Vitest sur des fichiers d'exemple, justes et faux | Avec les outils, dans `outils/` | Chaque PR | 57 |
+| **Navigateur** | Playwright, avec axe | `essais/` | Chaque PR | 348 |
 | **Dépôt** | GitHub, ou un dépôt temporaire | Fiches `OPS-001` et `OSS-001` | Quand le réglage change, et avant une livraison | 49 |
 | **Personne seule** | Recette à la main | Compte rendu | À la tâche indiquée, et avant une livraison | 36 |
 
@@ -35,7 +35,7 @@ partie automatique ne suffit pas. La [matrice](matrice-de-tracabilite.md#répart
 | **Fonctionnels** | Le résultat attendu d'une fiche, pour l'élève | Le cas de recette de la fiche, au niveau de la matrice | TEST-EDU-002-09 : révéler le corrigé, recommencer |
 | **De bout en bout** | Un parcours entier : accueil, leçon, quiz, exercice, retour | Playwright, sur le site fabriqué, sous `/SBLinuxApp/` | TEST-EDU-001-03 : du plan à la leçon |
 | **Écrans (*responsive*)** | 360, 768, 1024 et 1440 px, les trois tailles de texte, puis 320 px et zoom 400 % | Playwright ; un vrai téléphone avant une livraison | TEST-UI-001-27 : rien ne déborde |
-| **Application et hors ligne** | Garder une leçon, rouvrir sans réseau, changer de version, réparer | Playwright avec un serveur d'essai ; installation, iPhone et Android à la main | TEST-CORE-001-09 à 54 |
+| **Application et hors ligne** | Garder une leçon, rouvrir sans réseau, changer de version, réparer | Playwright avec un serveur d'essai ; installation, iPhone et Android à la main | TEST-CORE-001-09 à 55 |
 | **Accessibilité** | Clavier, focus, annonces, contrastes ; objectif WCAG 2.2 AA | axe à chaque PR ; à la main, avec les trois lecteurs d'écran (DEC-063) : NVDA avec Firefox et Chrome sous Windows, VoiceOver avec Safari sur iPhone, TalkBack avec Chrome sur Android, pour la leçon, le quiz et le terminal (TEST-LAB-001-28) ; contraste élevé de Windows (TEST-UI-001-61) | TEST-UI-001-31 : finir un quiz au clavier |
 | **Sécurité** | Aucun secret, aucun chargement d'un autre site, HTML refusé, import sans effet s'il est invalide, failles des paquets | Fabrication et Navigateur ; `npm audit` | TEST-OPS-001-48 à 50, 57, 60 ; TEST-USER-001-36 (import) ; TEST-EDU-001-10 (requêtes) |
 | **Performance** | Au plus 60 ko de scripts compressés par leçon (DEC-059) ; attente annoncée | Mesure à la fabrication ; essai avec réseau lent | TEST-UI-001-33 : réseau retardé |
@@ -153,11 +153,9 @@ restant ; les dernières corrections sont reprises.
 
 Ces avis ne valent pas validation humaine. Les niveaux sont proposés ; aucun test n'existe encore.
 
-**À arbitrer, signalé à la relecture de DEC-063 :** `OSS-001-F04` classe l'abandon d'un ancien navigateur en version
-majeure. Avec « les deux dernières versions majeures », chaque nouvelle version en sort une de la liste. Proposition : ce
-glissement normal ne change pas le numéro majeur.
+**Décidé ensuite (DEC-064) :** la sortie normale d'un ancien navigateur ne change pas le numéro majeur.
 
 **Fait ensuite :** les corrections du modèle de données (cas de sauvegarde, figures SVG avec TEST-OPS-001-60). La
-lecture de l'en-tête des leçons reste à arbitrer, dans les [contenus](../05_DATA_MODEL/contenus.md).
+même lecture de l'en-tête par le contrôle et la page est acceptée (DEC-064, TEST-OPS-001-61).
 
 **Suite documentaire :** la [feuille de route](../10_ROADMAP/feuille-de-route.md) (10), puis la préparation au code (11).

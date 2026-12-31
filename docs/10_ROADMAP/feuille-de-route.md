@@ -1,6 +1,6 @@
 # Feuille de route
 
-Phase documentaire 10 · **Proposée le 31 décembre 2026, rien n'est développé** · Du lancement `1.0.0` à la suite.
+Phase documentaire 10 · **Acceptée le 31 décembre 2026 (DEC-064), rien n'est développé** · Du lancement `1.0.0` à la suite.
 
 **Pour qui :** le mainteneur, qui choisit l'ordre, et toute personne qui veut savoir ce qui vient ensuite.
 
@@ -9,7 +9,7 @@ pas recopié ici.
 
 ## L'idée
 
-1. **Une étape à la fois** ([choix 3](#à-arbitrer), proposé).
+1. **Une étape à la fois** (DEC-064).
 2. **Des étapes nommées, sans numéro réservé.** Le numéro publié suit ce que l'élève constate
    ([`OSS-001-F04`](../02_FUNCTIONAL_SPECIFICATIONS/OSS-001-versions-livraison.md)) : `1.1.0` pour un ajout, `2.0.0` si
    une promesse s'arrête ou si l'élève doit agir. Le cadrage demandait MVP, 1.0, 1.5 et 2.0 ; DEC-045 s'en écarte déjà :
@@ -21,14 +21,14 @@ pas recopié ici.
 
 | Étape | Ce que l'élève y gagne | Cas de recette | Service en ligne |
 | --- | --- | ---: | --- |
-| **0. Lancement `1.0.0`** | 32 leçons, quiz, exercices, terminal simulé, deux projets, hors ligne | 532 | Non |
+| **0. Lancement `1.0.0`** | 32 leçons, quiz, exercices, terminal simulé, deux projets, hors ligne | 534 | Non |
 | **1. Revenir et progresser** | Notes, révisions, historique, progression détaillée, niveaux, défis, régularité | 38 | Non |
 | **2. De nouveaux cours** | La suite du programme et d'autres projets | à écrire | Non |
 | **3. Pratiquer plus loin** | Ateliers simulés (noyau, pilotes, réseau) et travaux pratiques sur son propre ordinateur | 27 | Non |
 | **4. En anglais** | Le site et des cours en anglais | 9 | Non |
 | **5. Avec un service** | Compte, synchronisation, compilation à distance | 27 | **Oui** |
 
-L'ordre des étapes 1 à 5 est le [choix 1](#à-arbitrer). Le service est proposé en dernier parce que lui seul demande un
+L'ordre des étapes 1 à 5 est le [choix 1](#choix-acceptés-dec-064). Le service vient en dernier parce que lui seul demande un
 budget, un suivi et, pour les comptes, des données personnelles.
 
 Une correction urgente (sécurité, élément contesté, erreur qui trompe) n'attend pas l'étape suivante. Chaque version,
@@ -65,7 +65,7 @@ même corrective, demande l'accord du mainteneur.
 | Dépend de | Plans de leçons et fiches à écrire, comme en phase 7 ; une personne qui relit chaque sujet |
 | Livrables | Des modules relus, avec leurs exercices |
 | Risques | Aucune personne pour relire un sujet pointu ; une leçon qui exige du matériel sans le dire |
-| Sortie | Chapitres reportés du niveau 2 et modules des niveaux 6 et 7 en ligne ([choix 3](#à-arbitrer)) ; l'ajout ne touche que `contenu/` (TEST-OPS-001-59) |
+| Sortie | Chapitres reportés du niveau 2 et modules des niveaux 6 et 7 en ligne ([choix 3](#choix-acceptés-dec-064)) ; l'ajout ne touche que `contenu/` (TEST-OPS-001-59) |
 
 Ces leçons sont celles que l'étape 3 attend. Les autres cours continuent ensuite, à côté des étapes suivantes.
 
@@ -106,7 +106,7 @@ Comptes et compilation sont **deux décisions séparées** : l'un peut ouvrir sa
 
 ## Backlog après le lancement
 
-Les [fonctionnalités déjà spécifiées](../02_FUNCTIONAL_SPECIFICATIONS/), dans l'ordre proposé. Le nombre de cas donne une
+Les [fonctionnalités déjà spécifiées](../02_FUNCTIONAL_SPECIFICATIONS/), dans l'ordre retenu. Le nombre de cas donne une
 idée de la taille, pas une durée. « Attend » liste les dépendances ; le reste de l'ordre est une préférence.
 
 | Rang | Fonctionnalité | Étape | Cas | Attend |
@@ -136,14 +136,12 @@ demande d'abord sa spécification.
 
 ## Jalons, et ce qu'il faut obtenir
 
-Pas de date ([choix 2](#à-arbitrer)) : un jalon est atteint quand son résultat se constate.
+Pas de date ([choix 2](#choix-acceptés-dec-064)) : un jalon est atteint quand son résultat se constate.
 
 | Jalon | Tâche du plan | À obtenir avant, ou à décider à ce moment |
 | --- | --- | --- |
 | Contrôle des documents actif | 0.1 | Lecture et fusion de la PR nº 39 ; accord pour rendre « Documents » obligatoire |
 | Le code peut commencer | 0.4 | **Accord écrit du mainteneur pour commencer le code** ; catalogue et format de leçon (0.2) ; qui fusionne les PR de code (choix 6 du plan) ; phases 9 à 11 finies |
-| Contenus lus | 1.6 | En-tête des leçons lu une seule fois ([à arbitrer](../05_DATA_MODEL/contenus.md)) |
-| Hors connexion | 1.33 | Champ `format` de la liste et reprise d'une leçon incomplète ([à arbitrer](../05_DATA_MODEL/progression.md)) |
 | Leçon témoin essayée | 0.5 | Une personne débutante et une relectrice |
 | Essais sur appareils | 1.41 et 1.43 | Un iPhone, un Android, les lecteurs d'écran ; un dépôt temporaire |
 | Preuve faite | 1.44 | À ce moment : continuer, corriger ou revoir ; durée limite des contrôles |
@@ -155,8 +153,6 @@ Pas de date ([choix 2](#à-arbitrer)) : un jalon est atteint quand son résultat
 
 - **L'adresse choisie en 6.8 pèse sur l'étape 5.** Elle demande un domaine propre, et changer d'adresse fait perdre les
   acquis à qui n'a pas exporté.
-- **Avant la version qui suit `1.0.0` :** dire si la sortie normale d'un ancien navigateur change le numéro majeur
-  ([à arbitrer](../09_ASSURANCE_QUALITE/strategie-de-test.md)).
 
 ## Tailles et planning
 
@@ -195,11 +191,11 @@ d'[`OPS-001-F02`](../02_FUNCTIONAL_SPECIFICATIONS/OPS-001-mise-en-ligne.md) :
 | | Prêt à commencer (*Definition of Ready*) | Terminé (*Definition of Done*) |
 | --- | --- | --- |
 | **Une tâche** | Les [prérequis communs](../08_PLAN_DEVELOPPEMENT/plan-de-developpement.md#lire-une-tâche) du plan | [Quand une tâche est-elle finie ?](../08_PLAN_DEVELOPPEMENT/plan-de-developpement.md#quand-une-tâche-est-elle-finie-) |
-| **Une étape** ([choix 4](#à-arbitrer)) | Étape précédente en ligne ; fiches acceptées, ou plans de leçons pour des cours ; reports des « Passation » de ces fiches faits ; tâches écrites et ordonnées comme au plan ; cas de recette placés | Cas exigés par `OSS-001-F04` réussis ; un manque sur les essais seulement, accepté par le mainteneur avec sa raison écrite, jamais sur une relecture ; version publiée et vérifiée |
+| **Une étape** ([choix 4](#choix-acceptés-dec-064)) | Étape précédente en ligne ; fiches acceptées, ou plans de leçons pour des cours ; reports des « Passation » de ces fiches faits ; tâches écrites et ordonnées comme au plan ; cas de recette placés | Cas exigés par `OSS-001-F04` réussis ; un manque sur les essais seulement, accepté par le mainteneur avec sa raison écrite, jamais sur une relecture ; version publiée et vérifiée |
 
-## À arbitrer
+## Choix acceptés (DEC-064)
 
-| Choix proposé | Raison | Autre possibilité |
+| Choix accepté | Raison | Possibilité écartée |
 | --- | --- | --- |
 | 1. Après le lancement : revenir et progresser, nouveaux cours, ateliers, anglais, puis service ; dans chaque étape, les rangs du backlog | La première étape emploie des données enregistrées dès le premier jour ; les ateliers attendent des cours ; le service coûte et engage | Nouveaux cours d'abord : plus à apprendre, mais rien de plus pour revenir |
 | 2. Ni date ni durée, comme pour le plan ; ordre revu après chaque étape | Aucune mesure n'existe | Donner des dates indicatives, sans base |
@@ -216,6 +212,6 @@ points bloquants, corrigés.
 | `ela-pilotage` | Dépendances fausses : travaux pratiques placés derrière un service, ateliers sans leurs cours, révisions avant les marques, conditions d'un service mal attribuées, étape 2 sans fin. Corrigé ; la fin de l'étape 2 est proposée au choix 3. |
 | `ela-gouvernance` | Accords omis (début du code, livraison, service), règle de fin trop permissive, phrase contraire à DEC-056. Corrigé. |
 
-Ces avis ne valent pas validation humaine.
+Ces avis ne valent pas validation humaine. Les quatre choix ont été acceptés ensuite (DEC-064).
 
 **Suite documentaire :** la préparation au code (11).

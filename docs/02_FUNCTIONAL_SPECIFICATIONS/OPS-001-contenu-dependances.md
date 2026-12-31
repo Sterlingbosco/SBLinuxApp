@@ -253,6 +253,7 @@ NFR-06 ; cahier §§11.2 et 16. **Aucun de ces essais n'est encore exécuté.**
 | OPS-001-T08 | TEST-OPS-001-57 | Page fabriquée d'essai à laquelle on ajoute un script d'un autre site → l'ouvrir dans les trois moteurs → script non exécuté dans chacun, refus noté (DEC-047). |
 | OPS-001-T04 | TEST-OPS-001-59 | Ajouter une leçon d'essai complète → comparer les fichiers changés → seuls des fichiers de `contenu/` changent ; dans un site d'essai local, brouillons compris, la leçon apparaît dans le plan et la recherche (NFR-08, DEC-060). |
 | OPS-001-T04 | TEST-OPS-001-60 | Figures SVG d'essai, une par défaut : script, attribut `on…`, `foreignObject`, animation, lien `javascript:`, adresse extérieure dans un lien ou un style, `DOCTYPE` qui en appelle une → contrôler → chaque figure refusée, avec le fichier et l'endroit. Une figure SVG faite de formes, de texte et d'une référence interne (`#…`) → acceptée. |
+| OPS-001-T04 | TEST-OPS-001-61 | En-têtes de leçon d'essai à l'écriture ambiguë (clé écrite deux fois, valeur entre guillemets) → contrôler et fabriquer → le contrôle et la page lisent les mêmes valeurs, ou le fichier est refusé avec l'endroit. |
 
 ## Décisions et hypothèses
 
