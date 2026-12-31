@@ -618,5 +618,5 @@ référence extérieure (TEST-OPS-001-60) ; traduction avec un indice de moins.
 **À essayer au premier lot de code :** la leçon témoin écrite dans ce format, avec le nouveau moteur Markdown
 d'Astro 7. Les noms de passage et les liens courts demandent une petite extension ; elle n'a pas été essayée.
 
-**À arbitrer, signalé à la relecture de ce modèle, pas décidé :** l'en-tête contrôlé et celui que la page emploie
-viendraient de la même lecture ; sinon le contrôle pourrait accepter ce que le site lit autrement.
+**Même lecture (DEC-064) :** le contrôle et la page lisent l'en-tête de la même façon ; sinon le contrôle pourrait accepter
+ce que le site lit autrement (TEST-OPS-001-61).

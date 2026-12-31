@@ -72,6 +72,9 @@ Ainsi, accepter une correction ne transforme pas sans prévenir un cours gardé 
 publié en cours nécessitant une connexion. Cette politique demande parfois davantage de
 place : en cas de refus, l'ancienne version reste utilisable et la préparation attend.
 
+Le numéro de `format` de `version.json` et de la liste est lu en premier. Inconnu, le fichier est traité comme invalide : la
+version n'est ni préparée ni activée (DEC-064).
+
 Juste avant la bascule, revérifier les conditions et les unités devenues complètes entre-temps
 dans un autre onglet. Si elles ne sont plus réunies, ne pas activer ni recharger : expliquer
 que la préparation doit être terminée. Une candidate dépassée ne réactive pas une ancienne
@@ -234,6 +237,7 @@ Reprendre la matrice F02 et les cas F03 concernés.
 | --- | --- | --- |
 | CORE-001-T14 : préparer une nouvelle version | TEST-CORE-001-36 | Version 1, socle et deux unités gardées, autres cours jamais ouverts → détecter à l'ouverture une version 2 qui change une unité → « prête » seulement avec socle 2, écran d'échec indépendant et unités toujours publiées complètes, aucune autre leçon téléchargée. Fichier de secours manquant : pas d'état prêt. Unité retirée : explication suffisante, sans nouveau téléchargement de son texte. |
 | CORE-001-T14 | TEST-CORE-001-37 | Quiz commencé et réussite non enregistrée dans la page 1 → interrompre chaque partie de la préparation 2, puis refuser l'écriture du cache → version 1 utilisable, réponses et résultat en attente conservés, réessai de mise à jour distinct de l'enregistrement. Reprendre TEST-CORE-001-24. |
+| CORE-001-T14 | TEST-CORE-001-55 | Version 1 active, socle et une leçon gardés, un acquis enregistré → publier une version 2 dont le `version.json` a un format inconnu ; autre essai, `version.json` connu et liste au format inconnu → ouvrir en ligne → rien n'est préparé ni activé, issue d'un fichier invalide, la version 1 reste lisible sans réseau, acquis inchangé. |
 | CORE-001-T15 : choisir l'activation | TEST-CORE-001-38 | Version 2 prête, terminal avec deux commandes → ouvrir la confirmation, puis « Rester ici », Échap et Retour dans trois essais → même travail, adresse et version active ; focus revenu, pas de rechargement. |
 | CORE-001-T15 | TEST-CORE-001-39 | Page avec travail et réussite non enregistrée, acquis déjà gardés → confirmation affiche les deux types de perte/conservation ; confirmer → nouvelle version à la même adresse et au passage connu, essai au début, acquis gardés. Leçon ouverte depuis un projet ou une recherche → « Reprendre » inchangé après rechargement. |
 | CORE-001-T16 : conserver les essais en cours | TEST-CORE-001-40 | Deux onglets au même format de données ; quiz, exercice puis étape commencés en version 1 dans A → activer 2 dans B → A non rechargé, critères et notation 1, résultat identifié en version 1. Nouvelle ouverture : version 2 ; production du projet reconstruite avec cette version, pas la version de l'acquis ancien. |

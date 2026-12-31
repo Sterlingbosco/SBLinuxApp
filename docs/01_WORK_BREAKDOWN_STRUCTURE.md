@@ -44,8 +44,8 @@ fonctionnelles du lancement en 107 tâches de travail. Leurs numéros (`1.13`) s
 remplacent aucun identifiant de cette WBS.
 La [stratégie de test](09_ASSURANCE_QUALITE/strategie-de-test.md), phase 9 (neuf choix acceptés, DEC-063), et sa
 [matrice](09_ASSURANCE_QUALITE/matrice-de-tracabilite.md) relient chaque fonctionnalité du lancement à ses cas de
-recette. La phase 9 a ajouté quatre cas aux fiches : TEST-OPS-001-56 à 59 ; TEST-OPS-001-60 (figures SVG) a suivi.
-La [feuille de route proposée](10_ROADMAP/feuille-de-route.md), phase 10, range les fonctionnalités d'après le lancement.
+recette. La phase 9 a ajouté quatre cas aux fiches : TEST-OPS-001-56 à 59 ; TEST-OPS-001-60 (figures SVG) a suivi, puis TEST-OPS-001-61 et TEST-CORE-001-55 (DEC-064).
+La [feuille de route](10_ROADMAP/feuille-de-route.md) acceptée (DEC-064), phase 10, range les fonctionnalités d'après le lancement.
 
 ## Ordre de spécification
 

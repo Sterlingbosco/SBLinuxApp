@@ -93,7 +93,8 @@ est celle des pages à ouvrir. Un nouveau service worker ne change donc pas les 
 - **Des fichiers dont le nom contient l'empreinte :** scripts, styles, images, polices, données des activités,
   catalogue et index. Deux versions ne se mélangent pas.
 - **Des fichiers à adresse fixe :** pages, `version.json`, manifeste, icônes, service worker.
-- **`version.json` :** le numéro de la version publiée et le nom de sa liste.
+- **`version.json` :** son numéro de format, le numéro de la version publiée et le nom de sa liste. La liste porte le même
+  champ ; un format inconnu n'est ni préparé ni activé (DEC-064).
 - **Une liste hors connexion par version :** les fichiers du **socle** (le minimum commun à toutes les pages), de
   chaque leçon et de chaque projet, avec leur empreinte ; les retraits et les renvois.
 

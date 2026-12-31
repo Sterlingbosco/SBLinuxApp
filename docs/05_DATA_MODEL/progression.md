@@ -140,8 +140,8 @@ Cela ne résout pas la collision de deux ouvertures de la même adresse, limite 
 
 | Fichier | Champs |
 | --- | --- |
-| `version.json` | `version` (par exemple `1.2.0`) et `liste`, le nom de la liste |
-| Liste hors connexion | `version` ; `fichiers` : adresse, empreinte et taille ; `socle` ; `lecons` et `projets` : leurs fichiers ; `retraits` et `renvois`, tirés de la liste des identifiants |
+| `version.json` | `format` (nombre entier, 1 au lancement), `version` (par exemple `1.2.0`) et `liste`, le nom de la liste |
+| Liste hors connexion | `format` ; `version` ; `fichiers` : adresse, empreinte et taille ; `socle` ; `lecons` et `projets` : leurs fichiers ; `retraits` et `renvois`, tirés de la liste des identifiants |
 
 L'empreinte est un calcul SHA-256 que le navigateur sait faire seul. Les adresses sont écrites après la racine du
 site. Une adresse qui sort de cette racine est refusée.
@@ -154,13 +154,11 @@ progression n'est jamais concernée.
 
 **Comparer deux versions :** nombre par nombre. `1.10.0` est donc plus récente que `1.9.0`.
 
-**À arbitrer, signalé à la relecture de ce modèle, pas décidé :**
+**Numéro de format (DEC-064).** `format` est lu en premier. Un format inconnu n'est ni préparé ni activé : le site garde sa
+version actuelle (TEST-CORE-001-55).
 
-- Un champ `format`, 1 au lancement, dans `version.json` et dans la liste hors connexion, un format inconnu n'étant ni
-  préparé ni activé. Il faudrait aussi dire ce que voit alors l'élève, et comment la préparation reprend.
-- La reprise, sans nouvelle demande, d'une leçon ou d'un projet demandé mais pas encore complet, quand la préparation a
-  échoué ou est dépassée. Cela modifierait DEC-033, qui ne prépare que les unités déjà disponibles. Le réessai par
-  l'élève (DEC-032) et l'ajout à la version en préparation (DEC-060) sont déjà acquis.
+**Pas de reprise automatique (DEC-064)** d'une leçon ou d'un projet resté incomplet : DEC-033 ne change pas. L'élève peut
+relancer (DEC-032).
 
 ## Choix acceptés (DEC-061)
 

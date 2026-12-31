@@ -101,7 +101,7 @@ des [illustrations](../06_LABS/visualisations.md).
 
 | Tâche | Résultat attendu et limites | Fichiers | Dépend de | Taille | Priorité |
 | --- | --- | --- | --- | --- | --- |
-| **1.33** Lister les fichiers à garder | `version.json` et une liste par version, avec empreintes. Un fichier oublié fait échouer la fabrication. | `outils/` ◆ | 1.9, 1.10 | M | Critique |
+| **1.33** Lister les fichiers à garder | `version.json` et une liste par version, avec numéro de format et empreintes. Un fichier oublié fait échouer la fabrication. | `outils/` ◆ | 1.9, 1.10 | M | Critique |
 | **1.34** Garder une leçon | Tout télécharger, vérifier, puis seulement annoncer « Disponible ». Une interruption ne donne jamais une fausse annonce. | `src/hors-connexion/`, `src/gabarits/` ◆ | 1.5, 1.33 | L | Critique |
 | **1.35** Répondre sans réseau | Page gardée, page non gardée, adresse inconnue, cache lent ou illisible : chacun sa réponse. | `src/hors-connexion/` ◆ | 1.34 | M | Critique |
 | **1.36** Préparer une nouvelle version | À côté de l'ancienne, sans toucher aux pages ouvertes. Reprise après une coupure. | `src/hors-connexion/` ◆ | 1.35 | L | Critique |
@@ -129,7 +129,7 @@ des [illustrations](../06_LABS/visualisations.md).
 | 1.4 | UI-001-T01, T06, OPS-001-T08 | TEST-UI-001-01, 02 ; **partiels :** TEST-UI-001-16, 18 (fin en 1.28) ; TEST-UI-001-17 (fin en 4.1) |
 | 1.5 | UI-001-T10 | Partielle. Page juste → vert dans les trois navigateurs ; défaut volontaire → rouge |
 | 1.6 | OPS-001-T04 | Partielle. Champ inconnu, valeur coupée par `#`, YAML incorrect → fichier, ligne et correction ; exemple juste → accepté |
-| 1.7 | EDU-002-T02, OPS-001-T04 | Partielle. Fichier d'essai avec deux passages, un lien court et un extrait → adresses, lien et nature affichés ; HTML → refus |
+| 1.7 | EDU-002-T02, OPS-001-T04 | Partielle. Fichier d'essai avec deux passages, un lien court et un extrait → adresses, lien et nature affichés ; HTML → refus ; TEST-OPS-001-61 |
 | 1.8 | EDU-002-T01, T05, T10 | Partielle. Un exemple faux par règle écrite dans cette tâche → refus nommé ; règles couvertes listées dans la PR |
 | 1.9 | EDU-002-F01 | Les deux leçons passent la tâche 1.8 ; TEST-EDU-002-06 vérifié en lecture |
 | 1.10 | EDU-001-T01 | Partielle. Même contenu fabriqué deux fois → mêmes empreintes ; un mot changé → autre nom de fichier |
@@ -159,7 +159,7 @@ des [illustrations](../06_LABS/visualisations.md).
 | 1.34 | CORE-001-T09, T10, T11 | TEST-CORE-001-22, 24 à 26, 28, 32 ; **partiels :** TEST-CORE-001-34 (fin en 1.37) ; TEST-CORE-001-21, 23 (fin en 4.9) |
 | 1.35 | CORE-001-T12 | TEST-LAB-001-07, 38, 50 ; TEST-EDU-002-13 ; TEST-CORE-001-27, 30, 31 ; **partiels :** TEST-CORE-001-29 (fin en 1.41) |
 | 1.36 | CORE-001-T14 | TEST-CORE-001-37 ; **partiels :** TEST-CORE-001-36 (fin en 1.38) |
-| 1.37 | CORE-001-T15, T16 | TEST-EDU-002-15, 32 ; TEST-LAB-001-45 ; TEST-CORE-001-34, 38 à 41, 43 à 45, 50, 52 ; **partiels :** TEST-CORE-001-42 (fin en 3.2) |
+| 1.37 | CORE-001-T15, T16 | TEST-EDU-002-15, 32 ; TEST-LAB-001-45 ; TEST-CORE-001-34, 38 à 41, 43 à 45, 50, 52, 55 ; **partiels :** TEST-CORE-001-42 (fin en 3.2) |
 | 1.38 | CORE-001-T17 | TEST-CORE-001-36, 47 à 49, 53, 54 ; **partiels :** TEST-OSS-001-43 (fin en 6.6) |
 | 1.39 | CORE-001-T13, T18 | TEST-CORE-001-33, 35, 46, 51 |
 | 1.40 | CORE-001-T05 | TEST-CORE-001-09, 10 |
