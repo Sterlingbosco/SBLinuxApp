@@ -129,8 +129,9 @@ de la date UTC.
 
 **Limites.** La taille est vérifiée avant la lecture, le nombre d'éléments avant leur
 traitement. L'export applique les mêmes limites : si elles sont dépassées, il le dit au lieu
-de préparer un fichier qui serait refusé ensuite. L'architecture les fixe très au-dessus d'un
-usage normal.
+de préparer un fichier qui serait refusé ensuite. Elles sont très au-dessus d'un usage
+normal (DEC-061) : 10 Mo (10 000 000 octets), 20 000 résultats de quiz, 5 000 réussites et 500 badges. Le
+[format exact](../05_DATA_MODEL/progression.md) est lisible par l'élève et n'est pas chiffré.
 
 - Export impossible : « Votre progression est trop volumineuse pour être exportée. Elle reste
   enregistrée sur cet appareil. »
@@ -205,6 +206,9 @@ ni exécuté. La réunion elle-même est vérifiée par TEST-EDU-002-59, 60, 62 
 | USER-001-T12 | TEST-USER-001-42 | Appareil avec une dernière leçon ouverte → importer un fichier qui en porte une autre → celle de l'appareil est gardée. Appareil neuf → celle du fichier. Si elle est invalide → ignorée, acquis importés. |
 | USER-001-T12 | TEST-USER-001-43 | Données de l'appareil illisibles → importer → refus, données identiques. Télécharger, « Repartir de zéro », importer la sauvegarde valable de départ → sa progression. Importer le fichier téléchargé tel quel → refus. |
 | USER-001-T13 : importer sans la vue ni la souris | TEST-USER-001-44 | Clavier et lecteur d'écran à 360 px, première visite → « J'ai une sauvegarde à importer » → focus sur « Importer une sauvegarde ». Fermer le sélecteur → focus au bouton. Choisir un fichier → focus sur le titre du résumé. Tab jusqu'à « Ajouter » → avertissement lu avec le bouton. Confirmer → message lu une fois avec le total. Autre essai, fichier refusé → message lu une fois. Lecture ralentie → « Lecture du fichier » annoncé une fois ; se déplacer pendant l'attente → focus inchangé, résultat annoncé. Boutons et long nom de fichier entiers, page non élargie. |
+| USER-001-T11 | TEST-USER-001-59 | Appareil sans progression → importer un fichier au maximum exact de chaque limite → accepté. Un octet, un essai, une réussite ou un badge de plus → refus entier, appareil inchangé (DEC-061). |
+| USER-001-T10 | TEST-USER-001-60 | Progression de l'appareil au-dessus d'une limite → réussir un quiz, rouvrir, puis exporter → acquis gardés ; export refusé avec le message prévu, rien n'est retiré (DEC-061). |
+| USER-001-T11 | TEST-USER-001-61 | Quiz de 3 questions, 2 justes, seuil 80, déclaré réussi → importer → refus. Version de contenu 10 000 → pas refusée pour cette raison (DEC-061). |
 
 ## Décisions et hypothèses
 
@@ -240,8 +244,8 @@ pas validation humaine.
 
 **Passation.**
 
-- **Architecture :** format du fichier, marque du site absente du téléchargement tel quel,
-  taille et nombre d'éléments maximaux, comportement quand l'historique approche de la limite.
+- **Report de DEC-061 :** format du fichier, marque du site et limites sont fixés dans
+  [La progression](../05_DATA_MODEL/progression.md).
 - **`USER-001-F04` :** les préférences restent hors du fichier (DEC-020).
 - **`GAME-001` :** un badge importé reste acquis, même si sa condition a changé.
 

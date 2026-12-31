@@ -133,7 +133,7 @@ Un TP de F05 est une autre nature de réussite : **40 points**, une fois ; il ne
 terminer une leçon. Lire une trace, parcourir des étapes ou compiler sans la vérification prévue ne crée pas
 automatiquement une réussite pédagogique.
 
-Le [modèle proposé de phase 5](../05_DATA_MODEL/modele-de-donnees.md) ne stocke pas encore les TP.
+Le [modèle de données](../05_DATA_MODEL/modele-de-donnees.md) ne stocke pas encore les TP.
 Avant leur activation, définir et vérifier ensemble nature, identifiant stable, version, unicité et dates de
 réussite, lecture/écriture, migrations, export/import, calcul des points et historique.
 Garder les acquis et leurs points après retrait du TP. La participation d'un TP à la régularité reste à arbitrer
@@ -249,8 +249,8 @@ mesures des guides, essais des fiches et preuves d'isolation restent à faire da
 **Base :** `f08e00a`, après les contrats locaux terminal et illustrations, non publiés. Une future PR devra garder
 ce découpage et cibler la branche précédente tant que les lots antérieurs ne sont pas intégrés.
 **Sortie du cadrage de phase 6 :** contrats MVP `LAB-001/002`, limites et conditions après lancement `LAB-003`
-documentés comme propositions ; ni simulateurs ni isolation validés. Les arbitrages du modèle et des contrats
-restent ouverts.
+documentés comme propositions ; ni simulateurs ni isolation validés. Le modèle de données et les contrats MVP sont acceptés depuis (DEC-061) ; les propositions de ce
+document, prévues après le lancement, ne le sont pas.
 **Suite :** phase 7, référentiel pédagogique et relecture de la leçon témoin existante ; ne pas produire tout le
 catalogue avant son essai débutant et sa relecture Linux. Aucune condition d'ouverture de laboratoire distant
 n'est une dépendance de la rédaction de ce référentiel.

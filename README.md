@@ -58,8 +58,8 @@ ni de déploiement Pages.
 | Comprendre le choix des outils du site | [Comparaison et essai](docs/04_ARCHITECTURE/choix-des-outils.md) |
 | Savoir où ranger chaque partie du code | [Architecture du code](docs/04_ARCHITECTURE/architecture-du-code.md) · [Hors connexion et onglets](docs/04_ARCHITECTURE/hors-connexion-et-onglets.md) |
 | Savoir quelles données existent et comment les écrire | [Modèle de données](docs/05_DATA_MODEL/modele-de-donnees.md) · [Écrire les contenus](docs/05_DATA_MODEL/contenus.md) · [Progression](docs/05_DATA_MODEL/progression.md) |
-| Relire le fonctionnement technique du terminal, avant son code | [Contrat technique proposé](docs/06_LABS/terminal-simule.md) |
-| Relire les illustrations du démarrage, du Device Tree et du noyau | [Contrat technique proposé](docs/06_LABS/visualisations.md) |
+| Relire le fonctionnement technique du terminal, avant son code | [Contrat technique](docs/06_LABS/terminal-simule.md) |
+| Relire les illustrations du démarrage, du Device Tree et du noyau | [Contrat technique](docs/06_LABS/visualisations.md) |
 | Distinguer simulations futures, TP locaux et service distant | [Frontières des laboratoires](docs/06_LABS/laboratoires-futurs.md) |
 | Relier objectifs, exercices et critères des 32 leçons prévues | [Référentiel pédagogique proposé](docs/07_PEDAGOGIE/referentiel-mvp.md) |
 | Préparer les six leçons Introduction, sans les publier | [Plans détaillés proposés](docs/07_PEDAGOGIE/plans-introduction.md) |
@@ -69,16 +69,16 @@ ni de déploiement Pages.
 | Préparer les cinq leçons Device Tree, sans les publier | [Plans détaillés proposés](docs/07_PEDAGOGIE/plans-device-tree.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
-**Prochaine tâche :** chaque fonctionnalité de la WBS a sa fiche. Les choix des fiches sont acceptés (DEC-006 à DEC-060), sauf
+**Prochaine tâche :** chaque fonctionnalité de la WBS a sa fiche. Les choix des fiches sont acceptés (DEC-006 à DEC-061), sauf
 pour les deux fiches citées ci-dessous. Les
 [maquettes](docs/03_UX_UI/maquettes.md) et l'[identité visuelle](docs/03_UX_UI/identite-visuelle.md) sont
 acceptées (DEC-057 et DEC-058) : la phase documentaire 3 est finie.
 Les [outils du site](docs/04_ARCHITECTURE/choix-des-outils.md) sont choisis : Astro, sans React (DEC-059).
 L'[architecture du code](docs/04_ARCHITECTURE/architecture-du-code.md) est acceptée (DEC-060) : la phase documentaire 4
-est finie. Le [modèle de données](docs/05_DATA_MODEL/modele-de-donnees.md) (phase 5) est proposé : ses choix attendent
-l'accord du mainteneur. La phase 6 comprend les contrats proposés du [terminal](docs/06_LABS/terminal-simule.md)
-et des [illustrations](docs/06_LABS/visualisations.md), ainsi que les
-[frontières des laboratoires futurs](docs/06_LABS/laboratoires-futurs.md), sans code ni ouverture de service.
+est finie. Le [modèle de données](docs/05_DATA_MODEL/modele-de-donnees.md) (phase 5) est accepté, avec
+les contrats de la phase 6 (DEC-061) : ceux du [terminal](docs/06_LABS/terminal-simule.md)
+et des [illustrations](docs/06_LABS/visualisations.md). Les
+[frontières des laboratoires futurs](docs/06_LABS/laboratoires-futurs.md) restent proposées, sans code ni ouverture de service.
 La phase 7 commence avec le [référentiel pédagogique](docs/07_PEDAGOGIE/referentiel-mvp.md),
 la relecture documentaire du témoin et le protocole de son essai humain, encore à réaliser.
 Les plans des modules [Introduction](docs/07_PEDAGOGIE/plans-introduction.md),

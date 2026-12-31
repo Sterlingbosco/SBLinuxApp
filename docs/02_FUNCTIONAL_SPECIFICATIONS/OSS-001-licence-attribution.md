@@ -302,6 +302,8 @@ avis juridique.
   mention de copyright du projet cite aussi les autres contributeurs.
 - **`OSS-001-F04` :** signaler retraits d'éléments et changements de licence dans les notes de
   livraison.
+- **DEC-061 :** le paquet `yaml` (licence ISC) sert à la fabrication ; il n'est pas livré au navigateur. Les droits d'une
+  figure sont écrits dans sa fiche de `licences/`.
 - **`OPS-001-F03` :** contrôles automatiques et inventaire des bibliothèques.
 - **`UI-001` / `CORE-001` :** adresse, lien de bas de page et présence hors ligne de « Crédits et
   licences ».

@@ -11,7 +11,7 @@ l'écrire en plusieurs fois sans rien oublier.
 **OPS-001-US04.** En tant que mainteneur, je veux que le site refuse un contenu incomplet, non relu ou
 dangereux, pour ne pas compter sur ma seule attention.
 
-**Prérequis.** Le format des contenus, fixé avec le modèle de données (phase documentaire 5). Pour les
+**Prérequis.** Le [format des contenus](../05_DATA_MODEL/contenus.md) (DEC-061). Pour les
 bibliothèques, les outils choisis (DEC-059, [choix des outils](../04_ARCHITECTURE/choix-des-outils.md)).
 **Déclencheur.** Une PR, une livraison, ou le contrôle mensuel.
 **Données.** Contenus, identifiants déjà publiés, relectures, sources, bibliothèques et leurs licences.
@@ -86,8 +86,7 @@ considérée comme contrôlée. La liste des règles non automatisées est affic
 Un identifiant relie les acquis d'un élève à un contenu. Le changer sans le vouloir ferait perdre une réussite,
 ou donnerait des points deux fois ([GAME-001-F02](GAME-001-attribution.md)).
 
-- **Une seule liste** garde tous les identifiants entrés dans `main` : parcours, modules, chapitres, leçons, quiz,
-  exercices, projets, étapes, badges, notions, ressources. Elle contient aussi les adresses de CORE-001-F01.
+- **Une seule liste** garde tous les identifiants entrés dans `main` : parcours, modules, leçons, quiz, exercices, projets, étapes, badges, notions, ressources et figures. Un identifiant est unique dans tout le site. Elle contient aussi les adresses de CORE-001-F01, les renvois et les retraits (DEC-061).
 - **Chaque ligne dit** « jamais publié », « publié », « changé » ou « retiré ». Les règles d'adresse ne s'appliquent
   pas à un contenu jamais publié.
 - **La ligne passe à « publié »** dans la PR qui met le contenu « à publier », sans attendre la mise en ligne. Un
@@ -244,6 +243,10 @@ NFR-06 ; cahier §§11.2 et 16. **Aucun de ces essais n'est encore exécuté.**
 | OPS-001-T06 | TEST-OPS-001-30 | Erreur grave dans une leçon en ligne, aucun relecteur → repasser la leçon en brouillon et corriger les liens → livraison acceptée, page d'explication, acquis gardés. Même cas avec « retrait seulement » → accepté ; un mot ajouté ou une négation enlevée → refus. Autre leçon relue qui menait à celle-ci → lien enlevé avec « retrait seulement », sa relecture reste valable. Lien douteux retiré → accepté, « Lien retiré, remplacement en cours » affiché. |
 | OPS-001-T04 | TEST-OPS-001-48 | Leçon en brouillon avec `<b>`, un bouton, un script ou un lien `http` hors d'un extrait → refus, avec l'endroit. `<stdio.h>` et `<script>` dans un extrait de code → acceptés et affichés comme du texte. |
 | OPS-001-T04 | TEST-OPS-001-51 | Même essai dans une définition du glossaire, une question, un exercice, une étape de projet et un texte du site → refus à chaque fois, avec l'endroit ; extraits de code acceptés (DEC-060). |
+| OPS-001-T04 | TEST-OPS-001-52 | Un défaut à la fois, avec son exemple juste : `#` après une valeur, droits, version d'outil ou réponse sans guillemets, champ inconnu, titre sans nom de passage, code sans nature, schéma sans description, leçon sans « À retenir », quiz de 2 puis de 21 questions → contrôler → refus avec le fichier et la ligne ; `version: 1` d'un quiz, 3 et 20 questions acceptées (DEC-061). |
+| OPS-001-T04 | TEST-OPS-001-53 | Leçon placée dans deux modules, quiz employé par deux leçons, prérequis en boucle, contenu à publier sans parent, projet placé après une leçon d'un autre parcours, identifiant déjà pris par une autre nature, question retirée réutilisée → refus dans chaque cas (DEC-061). |
+| OPS-001-T04 | TEST-OPS-001-54 | Réponse changée sans nouvelle version ni « même sens », version qui diminue, étape, leçon, module ou projet retiré sans `dans` → refus. Faute de frappe avec « même sens » et « forme seulement » → accepté, même version. « Même sens » seul, sans exception ni nouvelle relecture → refus (DEC-061). |
+| OPS-001-T04 | TEST-OPS-001-55 | Question `valeur` ou `association` sans erreur prévue, deux erreurs du même critère sous le même `id`, exercice de lecture sans réponse type, corrigé du terminal dont une commande est refusée, `{champ:…}` ou `{partie:…}` sans correspondance → refus. Attendu `"8,5"` → `8,5` juste en français, `8.5` juste en anglais (DEC-061). |
 | OPS-001-T08 | TEST-OPS-001-49 | Pages fabriquées → chercher la règle du navigateur, les scripts, les styles et les liens → règle présente avant tout script ou style, aucun script ni style écrit dans la page. Lien vers un autre site sans `rel="noopener noreferrer"`, ou relié à l'onglet de départ, ou page sans règle → refus. |
 | OPS-001-T07 | TEST-OPS-001-50 | Faille grave dans un outil de fabrication → mêmes refus que pour une bibliothèque du site. Correction imposée sans raison notée → refus. |
 
@@ -292,8 +295,9 @@ nouvelle relecture.
 
 ## Passation
 
-- **Phase documentaire 5 (données) :** le refus du HTML vaut pour tous les contenus (DEC-060) ; format des
-  contenus, états, liste des identifiants, relectures.
+- **Report de DEC-061 :** format, états, liste des identifiants et relectures sont fixés dans
+  [Les contenus](../05_DATA_MODEL/contenus.md). Les contrôles sont écrits pour le projet, sans Zod ; le paquet `yaml`
+  lit les fichiers à la fabrication et n'est jamais livré au navigateur.
 - **Architecture (DEC-059) :** npm avec versions exactes, `npm audit`, alertes de GitHub entre deux contrôles
   et règle du navigateur sont choisis. Reste à écrire l'outil de contrôle des contenus.
 - **`OPS-001-F02` :** les mêmes contrôles sur le commit publié ; étiquette et failles vérifiées après

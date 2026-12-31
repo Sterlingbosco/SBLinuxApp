@@ -1,6 +1,6 @@
 # Modèle de données du site
 
-Phase documentaire 5 · **Proposition à arbitrer, rien n'est développé** · Première version (MVP).
+Phase documentaire 5 · **Accepté le 31 décembre 2026 (DEC-061), rien n'est développé** · Première version (MVP).
 [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Cahier §10](../Cahier_de_charge.md) ·
 [Méthode, §9](../recommandation.md) · [Architecture du code](../04_ARCHITECTURE/architecture-du-code.md) (DEC-060)
 
@@ -185,9 +185,9 @@ puis essayé :
 
 L'essai lit les données et compare des textes. Il n'exécute ni terminal, ni page du site.
 
-## À arbitrer
+## Choix acceptés (DEC-061)
 
-| Choix proposé | Pourquoi | Alternative |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Pas de chapitre au lancement : parcours, module, leçon ; **écart au cahier et à `EDU-001`** | Cinq modules de 5 à 8 leçons sont assez courts. | Un niveau de plus, presque vide. |
 | Identifiant unique dans tout le site ; **précise DEC-030** | Aucune confusion entre deux natures. | Unique par nature seulement. |
@@ -217,7 +217,7 @@ Six relectures croisées en lecture seule et leurs contre-relectures ont couvert
 | `ela-donnees` | **Bloquant :** erreurs prévues sans identifiant, contraire à DEC-048 ; phrases de recherche et commandes sans place ; parcours d'un contenu retiré perdu. Corrigé, avec dix autres précisions. |
 | `ela-projets-guides` | Documents communs, code pris pour du Markdown, place des documents. Corrigé. |
 | `ela-pedagogie` | **Bloquant :** la leçon témoin ne s'écrivait pas en entier. Exemples complets, encadré « À retenir », description d'un schéma en texte, prérequis d'un parcours et mots expliqués ajoutés. |
-| `ela-quiz` | Reconnaissance d'une association imprécise, erreur prévue non exigée, règle de version incomplète, aucun extrait possible dans une question. Corrigé ; le dernier point est à arbitrer. |
+| `ela-quiz` | Reconnaissance d'une association imprécise, erreur prévue non exigée, règle de version incomplète, aucun extrait possible dans une question. Corrigé ; le dernier point est accepté (DEC-061). |
 | Contre-relecture | `ela-exercices` : aucun bloquant, cinq remarques reprises, puis `\|2` pour un relevé décalé, essayé. `ela-donnees` : bloquants levés ; trois contradictions restantes (`dans`, `meme-sens`, identifiants des réponses) corrigées avec ses formulations. `ela-quiz` : favorable, deux oublis mineurs repris. |
 
 Le comptage de la méthode est confirmé : 25 entités, regroupées en 19 lignes. Aucun point bloquant restant sur
@@ -235,13 +235,10 @@ la proposition de phase 5. **Aucun de ces avis ne vaut validation humaine**, ni 
 - **Vérifications de reprise :** 179 documents, 895 liens internes, 60 décisions et 614 cas de recette futurs
   contrôlés, sans référence absente, doublon ni trou de numérotation des recettes ; 46 profils et 92 définitions
   natives conformes ; attribution des 67 commits depuis `4e73bec` contrôlée. Aucun test applicatif exécuté.
-- **Phase documentaire 6 (laboratoires) :** détail de la situation de départ et des critères du terminal, dans la
-  forme proposée ici, après arbitrage du modèle. Les exercices réels restent hors du MVP.
+- **Phase documentaire 6 (laboratoires) :** détail de la situation de départ et des critères du terminal, fait dans la forme fixée ici (DEC-061). Les exercices réels restent hors du MVP.
 - **Phase documentaire 7 (pédagogie) :** plan de chaque leçon, avec les champs de cette page.
 - **Phase documentaire 8 :** outils de contrôle des contenus, une tâche par nature.
-- **Après accord :** noter la décision ; retirer les chapitres d'`UI-001-F01`, d'`UI-001-F02` et des maquettes ;
-  mettre à jour `EDU-001`, `EDU-002-F01` à `F05`, `PROJ-001-F03`, `LAB-001-F01`, `USER-001-F02` et `F03`,
-  `I18N-001-F01`, `OPS-001-F03`, `OSS-001-F01`, `OSS-001-F02` et la liste des dossiers de l'architecture.
+- **Report de DEC-061 :** fait dans les fiches ; liste dans l'[audit](../00_PROJECT_AUDIT.md).
 
 ## Sources
 

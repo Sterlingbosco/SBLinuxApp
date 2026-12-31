@@ -120,14 +120,13 @@ ne ferme pas un exercice et ne modifie pas « Reprendre ».
 
 ## Se repérer dans un parcours
 
-La page du plan affiche ses objectifs et prérequis, puis modules, chapitres et leçons dans
+La page du plan affiche ses objectifs et prérequis, puis modules et leçons dans
 l'ordre publié. Un prérequis non acquis conseille sans bloquer. Les projets restent placés
 après la leçon prévue et ne comptent pas comme des leçons (DEC-007 et DEC-026).
 
 Dans une leçon, les repères donnent son parcours de rattachement et son module ; ils viennent
 du catalogue, pas du titre ni de la dernière page visitée. Le parcours et le module mènent
-au plan et à son passage de module selon F01. Le chapitre peut être écrit sans devenir une
-page fictive. Le titre courant est identifiable, sans lien qui ne ferait que recharger l'essai.
+au plan et à son passage de module selon F01. Le titre courant est identifiable, sans lien qui ne ferait que recharger l'essai.
 
 « Retour au plan » reste accessible depuis la leçon, indépendamment de l'historique du
 navigateur. Au bas du contenu : « Leçon précédente », si elle existe, puis
@@ -186,7 +185,9 @@ La propagation du contexte doit être prouvée avec les navigateurs retenus et l
 installée, dans la limite acceptée ci-dessous pour le menu du navigateur.
 
 **Moyen retenu (DEC-060).** La page de départ laisse une petite note, valable dix secondes : page visée, « ne change
-pas le fil » oui ou non, heure. Jamais les mots cherchés. La page d'arrivée la lit, l'efface et garde la réponse
+pas le fil » oui ou non, heure. Jamais les mots cherchés. Elle porte aussi le repère d'effacement
+de la progression ; s'il a changé ou ne peut pas être lu, elle n'est pas appliquée. Si le repère n'a pas
+pu être lu au départ, aucune note n'est laissée (DEC-061). La page d'arrivée la lit, l'efface et garde la réponse
 dans l'historique de l'onglet. Le détail est dans
 [Hors connexion et onglets](../04_ARCHITECTURE/hors-connexion-et-onglets.md). Un lien vers un autre site porte
 `rel="noopener noreferrer"`.
@@ -268,7 +269,7 @@ changement de page et de réussite (DEC-008, DEC-011, DEC-015, DEC-030), accueil
 | Six accès communs vers les seules pages existantes | Éviter rubriques vides et doublons de pages ; regroupement du §5.2 explicite. | Ajouter des pages Modules, Laboratoire ou Projets avant d'en avoir défini le besoin. |
 | Navigation latérale sur ordinateur, Accueil / Parcours / Menu en bas sur mobile | Respecter le principe du cahier, sans tasser six liens dans une barre. | Même barre supérieure pour tous les écrans. |
 | Rechercher et Affichage toujours dans l'en-tête | Appliquer leurs accès déjà acceptés sans les enfouir dans un menu. | Réviser ces décisions pour les ranger dans Menu. |
-| Repères du parcours et module, sans nouvelles pages de chapitre | Comprendre le contexte d'une adresse directe avec les données existantes. | Arborescence complète à côté de chaque leçon. |
+| Repères du parcours et module. **Modifié par DEC-061 :** pas de chapitre au lancement | Comprendre le contexte d'une adresse directe avec les données existantes. | Arborescence complète à côté de chaque leçon. |
 | Précédente et suivante selon l'ordre publié, sans blocage ni passage automatique | Faciliter lecture et révision ; ne pas confondre navigation et réussite. | Seulement la suite déjà prévue par EDU-002. |
 | Accès globaux Glossaire et Ressources avec ouvertures contextualisées ci-dessus | Consulter l'aide sans quitter l'exercice, sans inventer d'exception aux règles de reprise. | Garder uniquement leurs accès déjà décrits depuis parcours, recherche et définitions. |
 | Rappel avant les sorties d'activité, pas de confirmation à chaque lien | Expliquer la perte du travail sans bloquer toute circulation. | Confirmation systématique à chaque changement de page. |

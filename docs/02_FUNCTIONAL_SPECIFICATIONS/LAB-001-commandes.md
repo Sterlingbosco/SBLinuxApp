@@ -81,9 +81,13 @@ aussi la contenir. C'est à l'apprenant d'interpréter la ligne entière.
   Signaler un sous-répertoire inaccessible sans en révéler les descendants ;
   poursuivre sur les branches accessibles. L'exercice n'utilise pas de
   privilèges administrateur. Dans **tout** scénario, les créations
-  appartiennent à l'utilisateur simulé et à son groupe principal (par défaut
+  appartiennent à l'utilisateur simulé et à son groupe principal, écrit dans le départ (DEC-061 ; ici
   `eleve:eleve`), droits `755` pour un répertoire, `644` pour un fichier.
   Ce sont des conventions de simulation, pas des valeurs universelles de Linux.
+- **Sortie trop longue (DEC-061).** Une sortie compte au plus 65 536 caractères
+  (points de code Unicode). Au-delà, rien n'est affiché en partie : le bilan dit
+  qu'elle est trop longue pour être affichée ici, sans la confondre avec une absence
+  de résultat. L'état ne change pas.
 - À 360 px et au clavier, la commande saisie, la sortie et l'explication
   portent des libellés distincts. Un bilan pédagogique, séparé de la sortie,
   est visible et annoncé une fois **par envoi non vide**, même répété :
@@ -114,6 +118,7 @@ le futur simulateur, pas dans un terminal de développement.
 | LAB-001-T09 | TEST-LAB-001-14 | `notes` appartient à `eleve:eleve`, droits `644` → `chmod 640 notes` puis `ls -l` → `-rw-r-----`, mêmes propriétaire et groupe. `chmod 648 notes` ou changement d'un fichier appartenant à un autre utilisateur → refus, droits inchangés. |
 | LAB-001-T10 | TEST-LAB-001-15 | Scénario en cache hors ligne, processus fictif `42 capteur` fourni → `ps` → la ligne figure dans la liste dont le libellé « fictive » est visible et lu. `ip` ou `rm notes` → commande non simulée, état intact ; aucun accès réseau ou hôte. |
 | LAB-001-T11 : rendre le retour lisible | TEST-LAB-001-16 | Au clavier à 360 px avec lecteur d'écran → créer un répertoire, lire un fichier vide, chercher sans correspondance, saisir deux fois une forme refusée → bilans distincts de la sortie, chacun annoncé une fois, y compris le refus répété. Lire un fichier long → focus dans la saisie ; parcourir la sortie puis revenir à la saisie au clavier, sans élargir la page ni perdre le brouillon. Recharger → départ de F01, aucune commande rejouée. |
+| LAB-001-T10 | TEST-LAB-001-53 | Utilisateur `eleve`, groupes `capteurs` puis `eleve`, groupe principal `eleve`, répertoire courant `eleve:capteurs` en `755` → `mkdir logs`, `touch notes`, puis `ls -l` → les deux en `eleve eleve`, ni premier groupe de la liste ni groupe du parent. Fichier de 65 536 caractères sans fin de ligne → `cat` → texte entier. Répertoire de 1 000 fichiers aux noms de 100 caractères → `ls` → bilan « trop longue pour être affichée », aucune sortie partielle, état inchangé (DEC-061). |
 | LAB-001-T10 | TEST-LAB-001-17 | Dans `/extraits`, le relevé `dev.txt` décrit un périphérique de la carte fictive → `cat dev.txt` puis `ls -l` → le premier affiche le relevé fourni ; le second identifie `dev.txt` comme fichier ordinaire (`-`), pas comme périphérique. |
 
 **Acquis du cadrage :** arborescence virtuelle par exercice, vérification de

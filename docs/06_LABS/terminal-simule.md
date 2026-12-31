@@ -1,8 +1,8 @@
 # LAB-001 — Contrat technique du terminal simulé
 
-Phase documentaire 6 · **Proposition à arbitrer, rien n'est développé** · MVP.
+Phase documentaire 6 · **Accepté le 31 décembre 2026 (DEC-061), rien n'est développé** · MVP.
 [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Architecture](../04_ARCHITECTURE/architecture-du-code.md) ·
-[Données proposées](../05_DATA_MODEL/contenus.md).
+[Données](../05_DATA_MODEL/contenus.md).
 
 **Acteur et objectif.** Un débutant manipule les fichiers d'une carte fictive, comprend le résultat d'une commande
 et vérifie sa production, sans toucher à son ordinateur. Un auteur prépare un scénario reproductible.
@@ -16,9 +16,7 @@ Ce contrat détaille les cinq fonctions acceptées, sans en créer une sixième 
 [saisie F03](../02_FUNCTIONAL_SPECIFICATIONS/LAB-001-aide-historique.md),
 [vérification F04](../02_FUNCTIONAL_SPECIFICATIONS/LAB-001-verification.md) et
 [remise au départ F05](../02_FUNCTIONAL_SPECIFICATIONS/LAB-001-reinitialisation.md).
-Ces fiches et DEC-011 à DEC-016 restent prioritaires. Les seuils et précisions nouveaux ci-dessous sont proposés.
-La publication de la phase 5 par la PR nº 59 n'a pas accepté ses arbitrages : les noms de champs restent
-conditionnels à ceux du modèle, pas les comportements déjà fixés.
+Ces fiches et DEC-011 à DEC-016 restent prioritaires. Les seuils et précisions nouveaux ci-dessous sont acceptés (DEC-061), comme les noms de champs du modèle de données.
 
 ## 1. Une règle, pas un petit Linux
 
@@ -39,13 +37,13 @@ de points et aucun appel à « Vérifier » ne change les fichiers.
 
 ## 2. Le départ et l'état vivant
 
-Le fichier de l'activité transporte une liste d'entrées ordinaires, comme le propose la phase 5 :
+Le fichier de l'activité transporte une liste d'entrées ordinaires, comme dans le modèle de données :
 
 | Donnée | Contraintes du contrat |
 | --- | --- |
 | Identifiant et version de l'exercice | Ceux de l'activité et des critères chargés, sinon ouverture impossible |
 | `utilisateur`, `groupes` | Identité fictive, sans privilège administrateur |
-| `groupe-principal` | Proposition : membre de `groupes`, pour les créations F02 ; ne pas le déduire du groupe du parent |
+| `groupe-principal` | Membre de `groupes`, pour les créations F02 ; ne pas le déduire du groupe du parent |
 | `repertoire` | Chemin absolu d'un répertoire existant et traversable au départ |
 | `entrees` | Racine `/` unique ; chemin absolu canonique, type, propriétaire, groupe, droits ; texte pour un fichier |
 | `processus` | Liste fictive si `ps` est employé : PID entier positif unique et texte de commande ; aucune lecture de `/proc` réel |
@@ -60,7 +58,7 @@ espace ou tabulation, contrôle ASCII (U+0000 à U+001F et U+007F), guillemet, b
 `*`, `?`, `[`, `|`, `&`, `;`, `<`, `>`, `$` ou U+0060. Ce sont les limites des noms du scénario, pas celles de Linux.
 Cela n'interdit pas `.` et `..` comme composants de navigation dans une commande.
 
-**Groupe principal :** le [format des contenus](../05_DATA_MODEL/contenus.md) propose maintenant ce champ, nécessaire
+**Groupe principal :** le [format des contenus](../05_DATA_MODEL/contenus.md) contient ce champ (DEC-061), nécessaire
 pour respecter F02. Les exemples à un seul groupe gardent
 le même sens. Les créations ont `755` ou `644`, même si le parent porte d'autres droits : convention de simulation,
 pas une implémentation de `umask`, des ACL ou de tous les comportements Linux.
@@ -133,12 +131,12 @@ Le moteur rend des codes et des données ; les textes de l'interface viennent de
 Une erreur interne n'est pas un constat « faux » de l'exercice. L'activité conserve le travail et suit
 [UI-001-F03](../02_FUNCTIONAL_SPECIFICATIONS/UI-001-etats-erreurs.md), sans réussite transmise.
 
-## 4. Limites proposées, pas des limites de Linux
+## 4. Limites du site, pas des limites de Linux
 
 Ces valeurs répondent à la passation de F05 sur les lignes, sorties et arborescences trop grandes.
 Elles devront être essayées sur les huit leçons, puis sur téléphone ; aucune mesure n'est revendiquée ici.
 
-| Élément | Maximum proposé | Au dépassement |
+| Élément | Maximum | Au dépassement |
 | --- | --- | --- |
 | Fichier JSON produit pour l'activité, métadonnées et processus compris | 1 048 576 octets UTF-8, avant décodage JSON | Chargement refusé, pas de départ vide ; même contrôle du fichier produit à la fabrication |
 | Ligne | 4 096 points de code Unicode | Pas d'envoi : saisie conservée, message local, aucune exécution ni entrée d'historique |
@@ -155,13 +153,19 @@ Ils ne remplacent pas les limites de l'import de progression et n'effacent jamai
 Un refus de capacité sur une cible intervient comme les autres erreurs de cette cible ; il n'annule pas les
 créations précédentes. Une lecture trop grande ne change pas l'état.
 
-**Exception proposée à préciser en F03 :** une ligne trop longue n'est pas une ligne envoyée. Le refus intervient
+**Exception, précisée en F03 (DEC-061) :** une ligne trop longue n'est pas une ligne envoyée. Le refus intervient
 avant le moteur ; ne pas la raccourcir silencieusement. Si une insertion ou un collage dépasserait ce maximum,
 le refuser en entier, garder le brouillon antérieur et expliquer le refus. Le message ne prétend pas que la
-commande est invalide sous Linux. Le champ reste utilisable ; appliquer les règles de focus d'une saisie invalide
-de [UI-001-F02](../02_FUNCTIONAL_SPECIFICATIONS/UI-001-composants-focus.md).
+commande est invalide sous Linux. Le champ reste utilisable et garde le focus ; message, lien au champ et annonce
+suivent [F03](../02_FUNCTIONAL_SPECIFICATIONS/LAB-001-aide-historique.md).
 Un collage multiligne est aussi refusé avant insertion : ne pas laisser le champ joindre silencieusement les
 lignes avant que l'analyse puisse les contrôler. Le moteur refuse lui-même les retours à la ligne en appel direct.
+**À préciser avant le code du terminal :** une seule ligne copiée avec son retour à la ligne final est-elle refusée ?
+Lu strictement, oui. Deux propositions, à arbitrer : garder ce refus, avec
+le message « Ici, collez une seule commande à la fois. » ; ou retirer ce seul retour final, sans rien envoyer (conseillé par
+`ela-accessibilite` : une ligne copiée d'une leçon en contient souvent un).
+**À préciser aussi :** les fins de ligne comptent-elles dans les 65 536 caractères d'une sortie ? Proposition : oui,
+chacune pour un caractère.
 
 Pas de retrait automatique d'anciennes commandes ou sorties : DEC-013 les conserve dans l'essai.
 Le coût mémoire d'un long historique reste à mesurer ; si un plafond devient nécessaire, il demandera un
@@ -219,7 +223,7 @@ Le terminal ne modélise ni signaux, ni services, ni accès matériels réels, n
 ## 7. Traçabilité et preuves à réaliser
 
 Exigence `LAB-001` → F01 à F05 → histoires US01 à US05 → tâches techniques ci-dessous.
-Les cas `TEST-LAB-001-01` à `TEST-LAB-001-52` restent définis dans les fiches fonctionnelles.
+Les cas `TEST-LAB-001-01` à `TEST-LAB-001-55` restent définis dans les fiches fonctionnelles.
 Les preuves P01 à P14 sont locales à ce document, **proposées et non exécutées** ; elles ne sont ni de nouvelles
 fonctionnalités WBS, ni des tests applicatifs livrés.
 
@@ -229,33 +233,32 @@ fonctionnalités WBS, ni des tests applicatifs livrés.
 | LAB-001-T23 : analyser puis appliquer | P02 : départ de la leçon 8 → `mkdir a -p b`, puis `mkdir a logs b` avec un fichier `logs` → aucun effet du premier ; `a` et `b` créés par le second, `logs` intact ; `find . -name -notes` → refus du nom nu | F02, TEST-LAB-001-10 |
 | LAB-001-T23 | P03 : `logs` existe → chercher via `absent/../logs` et `fichier/..` → deux refus sans simplification anticipée ; `../../..` ne sort pas de la racine | F01, TEST-LAB-001-04 |
 | LAB-001-T23 | P04 : `eleve`, membre de `capteurs`, propriétaire d'un parent `eleve:capteurs` en `575` → créer dedans → refus sans cumul ; fichier du propriétaire en `444` → `touch` réussit sans changer le texte ; deux départs distincts avec fichier d'autrui en `666` ou `444` → succès ou refus | F02, TEST-LAB-001-11 |
-| LAB-001-T24 : borner sans tronquer | P05 : ligne de 4 096 points de code → admise à l'analyse ; insertion qui ferait 4 097 → insertion refusée entière, brouillon antérieur et fichiers intacts ; appel direct à l'analyse avec 4 097 → refus sans action ; même essai avec caractères hors du plan de base | F03, seuil proposé |
-| LAB-001-T24 | P06 : 1 023 entrées et deux créations → première atteint 1 024, suivante refusée ; recommencer → départ inchangé ; profondeur 32 acceptée, 33 refusée | F01/F02, seuils proposés |
-| LAB-001-T24 | P07 : lecture produisant exactement 65 536 points de code puis un de plus → sortie complète puis refus explicite, jamais « aucune correspondance » ; aucun fichier changé | F02, seuil proposé |
+| LAB-001-T24 : borner sans tronquer | P05 : ligne de 4 096 points de code → admise à l'analyse ; insertion qui ferait 4 097 → insertion refusée entière, brouillon antérieur et fichiers intacts ; appel direct à l'analyse avec 4 097 → refus sans action ; même essai avec caractères hors du plan de base | F03, TEST-LAB-001-55 |
+| LAB-001-T24 | P06 : 1 023 entrées et deux créations → première atteint 1 024, suivante refusée ; recommencer → départ inchangé ; profondeur 32 acceptée, 33 refusée | F01/F02, TEST-LAB-001-54 |
+| LAB-001-T24 | P07 : lecture produisant exactement 65 536 points de code puis un de plus → sortie complète puis refus explicite, jamais « aucune correspondance » ; aucun fichier changé | F02, TEST-LAB-001-53 |
 | LAB-001-T25 : relier activité et règles | P08 : `pwd`, `touch` d'un fichier existant puis création → historique complet ; ancien bilan marqué dépassé seulement après le vrai changement ; suggestions, aide et composition ne soumettent rien | F03/F04, TEST-LAB-001-23 et TEST-LAB-001-37 |
 | LAB-001-T25 | P09 : état complet, brouillon non envoyé → vérifier deux fois → même bilan, aucun effet ; leçon 8 : autre démarche juste → même réussite | F04, TEST-LAB-001-29 et TEST-LAB-001-30 |
 | LAB-001-T26 : remettre au départ | P10 : deux onglets modifiés, indice ouvert et réussite non enregistrée → recommencer dans un onglet → seul son essai est remplacé ; indice et réussite en attente conservés, quiz intact ; échec du reset → travail intact | F05, TEST-LAB-001-44 et TEST-LAB-001-48 |
 | LAB-001-T27 : publication et accès | P11 : corrigé, variante juste, erreurs prévues, départ → rejouer séparément à la fabrication et dans le navigateur → mêmes résultats et messages ; scénario incohérent refusé avant publication | F04, TEST-LAB-001-39 |
 | LAB-001-T27 | P12 : exercice en cache, hors ligne, stockage refusé, clavier/lecteur d'écran et 360 px → commandes, aide et reset utilisables, une annonce utile par action, focus prévu, aucun accès hôte ni trace dans l'export ; répéter à 320 CSS px et avec zoom | F01/F03/F05, TEST-LAB-001-08, TEST-LAB-001-28 et TEST-LAB-001-50 |
 | LAB-001-T23 | P13 : dans `/projet`, propriétaire du répertoire, `chmod 600 /projet` → `pwd` rend `/projet` ; `cd ..` et recherche d'un enfant par chemin relatif refusés sans changer le courant ; `cd /` réussit si `/` est traversable ; rétablir les droits par le chemin absolu permet de revenir | F01/F02, traversée et classe propriétaire |
-| LAB-001-T24 | P14 : JSON produit de 1 048 576 octets UTF-8 puis un de plus, avec métadonnées et texte non ASCII → contrôle à la fabrication et avant décodage dans l'activité → accepté puis refusé ; aucun départ inventé. Chemin canonique de 4 096 points puis un de plus → admis puis refusé sans raccourcissement | F01, seuils proposés |
+| LAB-001-T24 | P14 : JSON produit de 1 048 576 octets UTF-8 puis un de plus, avec métadonnées et texte non ASCII → contrôle à la fabrication et avant décodage dans l'activité → accepté puis refusé ; aucun départ inventé. Chemin canonique de 4 096 points puis un de plus → admis puis refusé sans raccourcissement | F01, seuils acceptés (DEC-061) |
 
 Le jeu de publication couvre les huit leçons Terminal : 7, 8, 9, 10, 11, 13, 14 et 21
 ([couverture](../02_FUNCTIONAL_SPECIFICATIONS/EDU-001-couverture-mvp.md)).
 Il comprend une autre démarche juste quand elle existe et un exemple pour chaque erreur prévue, avec tous les
 champs remplis. Le code et les jeux fictifs seront versionnés au premier lot d'implémentation, pas générés ici.
 
-## 8. Arbitrages et passation
+## 8. Choix acceptés et passation
 
-| Choix proposé | Raison | Alternative |
+| Choix retenu (DEC-061) | Raison | Alternative écartée |
 | --- | --- | --- |
 | Fonction pure et index `Map`, sans bibliothèque | Dix commandes, données bornées, mêmes règles à la fabrication et dans le navigateur | Système de fichiers virtuel ou shell existant, plus vaste que le périmètre |
 | Groupe principal explicite dans le départ | Les créations respectent F02 avec plusieurs groupes | Donner ce sens au premier groupe de la liste |
 | Limites de la section 4 et refus sans troncature | Préserver l'appareil et ne pas mentir sur une sortie partielle | Autres seuils après mesure mobile |
 | Refus d'insertion trop longue avant envoi ; précision à F03 | Préserver le texte antérieur sans conserver une ligne géante dans l'historique | Refuser seulement à l'envoi, avec le texte complet conservé dans le champ |
 
-Les choix de données de phase 5 restent ouverts ; aucune nouvelle décision n'est enregistrée dans l'audit.
-Après arbitrage, reporter les champs et seuils dans le modèle et dans F01/F02/F03 ; ne pas modifier les règles
+Report fait dans F01, F02 et F03 (TEST-LAB-001-53 à 55). Ne pas modifier les règles
 fonctionnelles silencieusement à l'implémentation.
 
 **Relectures :** quatre lectures croisées et quatre contre-relectures du résultat, sans réserve bloquante restante.

@@ -26,12 +26,13 @@ leçon.
 
 ### Comment l'information passe
 
-1. **La page de départ laisse une note :** le chemin visé, « protégée » oui ou non, et l'heure. Rien d'autre,
+1. **La page de départ laisse une note :** le chemin visé, « protégée » oui ou non, l'heure et le repère
+   d'effacement (DEC-061). Rien d'autre,
    jamais les mots cherchés.
 2. **Où ?** Pour un clic simple, dans l'onglet (sessionStorage). Pour un nouvel onglet, dans localStorage, avec
    **une note par ouverture** : trois Ctrl + clic rapprochés ne se mélangent pas.
 3. **La page d'arrivée lit la note** qui porte son chemin, puis l'efface. Une note de plus de dix secondes, ou
-   dont l'heure est dans le futur, ne sert jamais. Cette durée sera mesurée sur un téléphone lent. **Chaque page
+   dont l'heure est dans le futur, ne sert jamais. Une note dont le repère a changé non plus. Cette durée sera mesurée sur un téléphone lent. **Chaque page
    du site efface à son ouverture toutes les notes périmées,** même celles d'une autre page. Si l'élève ne revient
    pas, une note peut donc rester sur l'appareil.
 4. **Elle garde la réponse dans son entrée d'historique.** Le rechargement et Retour la retrouvent. Une entrée qui
@@ -231,7 +232,7 @@ documents.
 
 ## Passation
 
-- **Phase documentaire 5 (données) :** forme de `version.json`, de la liste et de la base du hors connexion.
+- **Phase documentaire 5 (données), faite (DEC-061) :** forme de `version.json`, de la liste et de la base du hors connexion.
 - **Report de DEC-060 :** fait dans les fiches et dans [les outils](choix-des-outils.md) ; liste dans
   l'[audit](../00_PROJECT_AUDIT.md).
 

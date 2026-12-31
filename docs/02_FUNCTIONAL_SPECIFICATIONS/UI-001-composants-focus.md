@@ -136,8 +136,7 @@ reste à vérifier avec les navigateurs retenus, pas à supposer accessible par 
 
 ## Cartes de modules et espace disponible
 
-**Dans le plan.** Un module est un groupe ouvert : titre, chapitres
-et liens de leçons publiées dans l'ordre du catalogue. La carte est un contenant, pas un
+**Dans le plan.** Un module est un groupe ouvert : titre et liens de leçons publiées dans l'ordre du catalogue. La carte est un contenant, pas un
 bouton géant qui entoure d'autres liens. Pas de nouvelle page de module ni d'accordéon
 à ouvrir avant de trouver la première leçon. Le passage de module reste adressable selon F01.
 
@@ -209,7 +208,7 @@ noter navigateur, appareil, taille, zoom, préférences et jeu de données.
 | UI-001-T08 : distinguer panneaux et confirmations | TEST-UI-001-23 | Travail en cours → ouvrir Menu, Affichage puis définition dans trois essais → focus conservé pour les deux premiers, sur la notion pour la troisième ; Tab peut sortir, Échap limité à son panneau, fermeture vers la commande ; travail conservé. Affichage fermé : son bouton et le passage lu sont visibles ensemble. |
 | UI-001-T08 | TEST-UI-001-24 | Travail terminal à perdre puis effacement de progression → ouvrir les confirmations respectives → choix sûr initial, conséquences lues une fois, fond inaccessible aux trois modes d'entrée, Tab contenu, clic extérieur sans effet. Échap puis Retour : annulation vers le déclencheur, rien effacé. Même contrôle pour « Repartir de zéro » avec des données illisibles : focus sur « Garder les données ». |
 | UI-001-T08 | TEST-UI-001-25 | Confirmer un recommencement puis un effacement, avec refus injecté dans deux autres essais → consigne, titre d'accueil ou message métier selon le résultat, aucun focus sur un bouton disparu. Exporter d'abord depuis l'effacement garde la confirmation ouverte et n'efface rien. |
-| UI-001-T09 : présenter les modules et les grands contenus | TEST-UI-001-26 | Plan avec module de plusieurs chapitres, brouillon et progression inaccessible → cartes ouvertes, ordre publié, vraies destinations de leçons, pas de lien global englobant ni de page module inventée ; nombre publié distinct d'un faux total de réussites à zéro. |
+| UI-001-T09 : présenter les modules et les grands contenus | TEST-UI-001-26 | Plan avec un module de plusieurs leçons, brouillon et progression inaccessible → cartes ouvertes, ordre publié, vraies destinations de leçons, pas de lien global englobant ni de page module inventée ; nombre publié distinct d'un faux total de réussites à zéro. |
 | UI-001-T09 | TEST-UI-001-27 | 360 px « Très grande », puis reflow 320 CSS px et zoom 400 %, noms longs, code et tableau larges → cartes/commandes passent à la ligne, pas de débordement de page, cadres larges parcourus au clavier et au toucher, Tab en sort. Clavier virtuel ouvert : champ et action non recouverts. |
 | UI-001-T10 : vérifier lisibilité et conservation | TEST-UI-001-28 | États normal, focus, sélectionné, juste/faux, réponse verrouillée → mesurer contrastes et zones actives, lire sans couleur → seuils textuels et non textuels respectés, focus identifiable, commandes hors phrase au moins 44 × 44 CSS px ; renvois dans les phrases testés selon leur exception sans recouvrement. |
 | UI-001-T10 | TEST-UI-001-29 | Action lente, double activation, puis autre champ ou nouvel essai avant réponse → pas d'exécution métier répétée ni d'anciens champs restaurés. Lecture d'import ou information d'arrière-plan : règles conditionnelles de focus et annonce unique ; aucun score acquis inventé. |

@@ -37,7 +37,10 @@ commence le premier jour aura donc un historique complet quand ces pages exister
 adresse. Le score de chaque quiz envoyé est enregistré, même non réussi. Le total des points
 ne l'est pas : il se recalcule à partir des réussites, ce qui évite deux chiffres différents.
 
-Tout reste dans le navigateur. Rien n'est envoyé.
+Tout reste dans le navigateur. Rien n'est envoyé. La forme exacte est dans
+[La progression](../05_DATA_MODEL/progression.md) (DEC-061). Dans un format connu, un champ inconnu rend les données
+illisibles : le perdre sans le dire serait pire. Tout champ ajouté, retiré ou
+qui change de sens, et toute valeur ou limite nouvelle, augmente donc la version du format.
 
 ## Règles
 
@@ -159,6 +162,7 @@ Tout ce que liste « Ce qui est enregistré » est supprimé ensemble, restes d'
 compris. Les leçons en cache, les préférences et les fichiers déjà téléchargés restent.
 Les petites notes qui disent d'où vient l'élève (`UI-001-F01`, DEC-060) sont retirées juste après. Si ce retrait
 échoue, l'effacement reste réussi ; elles sont retirées à la prochaine ouverture du site.
+Une note restée là n'est plus appliquée : elle porte l'ancien repère d'effacement (DEC-061).
 
 Si la suppression échoue, rien n'est supprimé : « Votre progression n'a pas pu être effacée.
 Elle est intacte. » ou, pour « Repartir de zéro » : « Les données n'ont pas pu être
@@ -227,6 +231,8 @@ la progression. Aucun de ces cas n'est encore développé ni exécuté.
 | USER-001-T09 : effacer | TEST-USER-001-29 | 7 leçons terminées, donnée témoin d'un autre projet à la même adresse → effacer, « Garder ma progression » → inchangé. Réussite non enregistrée connue de la page → avertissement lu dans la confirmation. « Exporter d'abord » → confirmation ouverte, rien d'effacé. Confirmer → première visite ; leçons en cache, préférences et donnée témoin conservées. Effacement refusé → confirmation fermée, rien n'est supprimé, focus sur le message. |
 | USER-001-T09 | TEST-USER-001-30 | Clavier et lecteur d'écran à 360 px → ouvrir la confirmation → conséquences lues une fois, focus sur « Garder ma progression » ; Tab et Maj+Tab ne passent que par les trois boutons, la lecture libre n'atteint pas le reste de la page ; Échap → retour au bouton. Geste Retour au toucher → fermée, progression intacte. Boutons entiers, l'un sous l'autre. Confirmer → « Progression effacée » et titre lus une fois. |
 | USER-001-T05 | TEST-USER-001-54 | Première visite → lire deux leçons → aucune demande au navigateur. Réussir un quiz → une seule demande, après l'enregistrement. Refuser, puis accepter dans un autre essai, puis navigateur sans cette fonction → même écran, conseil d'exporter présent. Autre réussite, puis nouvelle visite → pas de nouvelle demande. Effacer la progression, rétablir les réglages, réussir un quiz → pas de nouvelle demande. Première réussite importée → une demande. Question laissée sans réponse → réussite annoncée et enregistrée. Note refusée → aucune demande, réussite enregistrée. |
+| USER-001-T08 | TEST-USER-001-57 | Format connu avec un champ inconnu, un score à virgule, une date impossible ou une `version` sur une leçon → ouvrir → données illisibles, inchangées. Format plus récent avec un champ inconnu → message du format plus récent, pas « illisibles » (DEC-061). |
+| USER-001-T09 | TEST-USER-001-58 | L'onglet A laisse une note de passage, l'onglet B efface et le retrait de la note échoue → ouvrir la page visée → note non appliquée, ouverture ordinaire. Repère illisible à l'arrivée → ouverture ordinaire aussi ; illisible au départ → aucune note laissée (DEC-061). |
 
 ## Décisions et hypothèses
 

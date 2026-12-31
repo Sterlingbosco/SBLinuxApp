@@ -267,7 +267,8 @@ Leurs contre-relectures sont conformes après reprise des dernières corrections
 
 - **`USER-001-F01` à `F03`, `EDU-002-F05`, `GAME-001-F01` et `F02` :** reports faits.
 - **`EDU-001` :** décrire un projet dans le catalogue (étapes, grille, production, leçon qu'il
-  suit), garder le titre et le parcours des projets retirés, ajouter les contrôles ci-dessus.
+  suit), garder le titre et le parcours des projets retirés, ajouter les contrôles ci-dessus. Fait par DEC-061 : le système et
+  les documents communs sont écrits une fois, dans le projet ; chaque étape porte la partie qu'elle ajoute.
 - **`CORE-001` :** mettre un projet en cache en une fois.
 - **Essai sur téléphone :** onglet déchargé par le navigateur, site installé, retour à l'étape.
 

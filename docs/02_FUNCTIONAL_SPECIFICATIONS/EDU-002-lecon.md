@@ -11,7 +11,8 @@ quelle compétence cette manipulation évalue, sans déduire l'objectif du titre
 
 ## Contrat éditorial
 
-Le contrat porte sur le sens des données, pas sur un format de stockage.
+Le contrat porte sur le sens des données. Leur écriture, en Markdown pour le cours et en YAML pour le quiz et l'exercice,
+est dans [Les contenus](../05_DATA_MODEL/contenus.md) (DEC-061). Le quiz et l'exercice suivent l'état de leur leçon.
 Une leçon publiée doit satisfaire les quatre groupes suivants :
 
 | Partie | Contenu exigé | Comment la relire |

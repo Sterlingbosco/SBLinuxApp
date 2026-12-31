@@ -33,6 +33,18 @@ la liste des lignes déjà envoyées dans cet essai.
   l'historique, vider le champ et montrer la commande, sa sortie et son bilan
   séparément. Après `cd`, l'invite reflète le chemin effectivement atteint, pas
   celui demandé en cas de refus.
+- **Ligne trop longue (DEC-061).** Une ligne compte au plus 4 096 caractères (points
+  de code Unicode). Une saisie ou un collage qui dépasserait ce maximum est refusé
+  en entier avant l'envoi. Le texte déjà présent et le focus restent dans le champ ;
+  un message, annoncé une fois, dit que c'est une limite de ce site, pas de Linux.
+  Rien n'entre dans l'historique. Un collage de plusieurs lignes est aussi refusé en
+  entier, avec sa propre raison : « Ici, collez une seule commande à la fois. »
+  Message d'une ligne trop longue : « Ici, une ligne compte au plus 4 096 caractères.
+  C'est une limite de ce site, pas de Linux. Rien n'a été ajouté. » Le message est
+  affiché sous le champ et lié à lui : il est relu quand on revient au champ. Il
+  disparaît dès que le texte change ou est envoyé. Des touches refusées à la suite ne
+  le font pas annoncer de nouveau ; un nouveau collage refusé, oui. Le texte gardé
+  reste valable : le champ n'est pas signalé en erreur.
 - `man`, `help` et `--help` sont refusés selon F02. Leur bilan ajoute : « Ici,
   utilisez le bouton Aide. Cette demande peut être valable dans un vrai terminal. »
 - Le champ demande au téléphone de ne pas ajouter de majuscule et de ne pas
@@ -87,6 +99,7 @@ la liste des lignes déjà envoyées dans cet essai.
 | Action | Focus ensuite | Annonce, une seule fois |
 | --- | --- | --- |
 | Entrée dans le champ | Reste dans le champ | Le bilan de F02, sans seconde annonce de l'invite |
+| Saisie ou collage refusé (DEC-061) | Reste dans le champ, texte et curseur inchangés | La raison, aussi affichée et liée au champ |
 | Bouton « Envoyer » | Reste sur le bouton | Le même bilan |
 | Rappel par bouton | Reste sur le bouton, pour pouvoir continuer | « Commande 1 sur 2 : pwd », la 1 étant la plus ancienne, puis « Brouillon : ca » ou « Brouillon vide » |
 | Rappel par Haut ou Bas | Reste dans le champ, curseur en fin de ligne | La même |
@@ -145,6 +158,7 @@ n'est pas encore développé.
 | LAB-001-T13 | TEST-LAB-001-26 | `pwd` envoyé, `ls` dans le champ → demander le corrigé → `ls` lisible mais impossible à envoyer, raison affichée, sortie de `pwd` et aide consultables. Au lecteur d'écran, atteindre le champ → lecture seule et raison lues. Recommencer → champ et historique vides, départ de F01, saisie possible. Même blocage après une réussite. |
 | LAB-001-T14 | TEST-LAB-001-27 | `notes` existe → envoyer `man grep`, `help`, puis `grep --help` → trois entrées, fichiers inchangés, bouton « Aide » nommé dans chaque bilan. |
 | LAB-001-T12 | TEST-LAB-001-28 | À 360 px, au toucher, avec lecteur d'écran et un chemin long → envoyer deux commandes, les rappeler par les boutons, compléter puis annuler → les annonces du tableau, chacune une seule fois ; annuler ramène au bouton sans autre message ; le rappel n'ouvre pas le clavier de l'écran, page non élargie. Saisir `gr` → pas de majuscule ajoutée (noter le clavier utilisé). Compléter, puis appuyer sur `grep` → champ `grep` suivi d'un espace, focus dans le champ, aucun envoi. |
+| LAB-001-T12 | TEST-LAB-001-55 | `ls` dans le champ → coller un texte qui porte la ligne à 4 097 caractères, puis un texte de deux lignes → deux refus, chacun avec sa raison et annoncé une fois ; `ls` intact, historique vide, focus dans le champ. `ls` suivi de 4 094 espaces (4 096 caractères) → envoyer → liste affichée, une entrée. Ligne de 4 096 caractères contenant des émojis → collage non refusé pour sa longueur. Dans une ligne de 4 096 caractères, taper trois lettres de suite → rien n'est ajouté, une seule annonce. Quitter le champ, y revenir → raison lue avec lui. Effacer un caractère → message retiré (DEC-061). |
 
 ## Décisions et hypothèses
 

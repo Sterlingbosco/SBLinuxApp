@@ -17,7 +17,7 @@ possible dans un navigateur sans faire semblant de compiler ou de mesurer.
 ## Les 32 leçons
 
 `N2.20` désigne le chapitre 20 du niveau 2 du cahier. « Chapitre » renvoie ici
-à ce programme, pas au chapitre du catalogue décrit dans EDU-001 : une leçon
+à ce programme ; le catalogue du site n'a pas de chapitres au lancement (DEC-061) : une leçon
 peut en réunir plusieurs. Le numéro de ligne sert à discuter du tableau ; ce
 n'est ni un identifiant de leçon ni une clé de progression. Les titres sont
 provisoires. Trois types d'activité :

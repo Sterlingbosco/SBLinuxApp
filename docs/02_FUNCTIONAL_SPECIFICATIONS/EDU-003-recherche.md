@@ -47,7 +47,8 @@ aussi arrivée en premier.
 - **Dix commandes au lancement,** celles du [terminal simulé](LAB-001-commandes.md). Les autres
   leçons qui emploient une commande apparaissent comme leçons.
 - **Module seul dans son parcours :** pas de ligne à lui, car il ouvrirait le même plan.
-- **Exercices et chapitres.** Ils se trouvent par leur leçon ; ils n'ont pas de ligne à eux.
+- **Exercices.** Ils se trouvent par leur leçon ; ils n'ont pas de ligne à eux. Le site n'a pas de chapitres au
+  lancement (DEC-061).
 - **Jamais de réponse dévoilée.** Les questions de quiz, indices, corrigés et réponses attendues ne
   sont pas dans la liste de recherche : ni comparés, ni montrés, ni proposés. Le résumé d'un
   exercice dit ce qu'il faut faire, pas la réponse.
@@ -273,7 +274,7 @@ résultats revus de `kernel`, `journaux`, `i2c` et `peripheriques` ont suivi ave
 | Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Comparer titres, objectifs, résumés et notions abordées, pas le texte complet | Résultats plus justes et liste légère, utilisable hors connexion. | Chercher dans tout le texte des leçons. |
-| Trouver exercices et chapitres par leur leçon, **alors que le §9.3 les cite à part** | Ils n'ont pas de page à eux. | Une ligne pour chacun. |
+| Trouver exercices et chapitres par leur leçon, **alors que le §9.3 les cite à part**. **Modifié par DEC-061 :** pas de chapitre au lancement | Ils n'ont pas de page à eux. | Une ligne pour chacun. |
 | Exiger tous les mots, accepter un début de mot dès trois caractères | Résultats précis, saisie courte. | Un seul mot suffit, ou mots entiers seulement. |
 | Présenter seulement les dix commandes simulées | Chacune a une leçon et un exercice. | Ajouter celles que les cours citent. |
 | Une commande ouvre le passage qui l'explique | L'élève n'a pas à parcourir la leçon. | Ouvrir la leçon à son début. |

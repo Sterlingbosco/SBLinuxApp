@@ -9,7 +9,7 @@ sans m'inscrire, pour savoir ce que je vais apprendre et par quelle
 manipulation commencer. Un formateur peut utiliser le même lien pour diriger
 sa classe vers la leçon.
 
-**Périmètre.** Catalogue, fiche parcours, ordre des modules/chapitres/leçons,
+**Périmètre.** Catalogue, fiche parcours, ordre des modules et des leçons,
 prérequis et accès direct. L'évaluation relève d'EDU-002, l'enregistrement
 d'une réussite de USER-001. Une consultation ne vaut pas une réussite.
 
@@ -24,7 +24,8 @@ d'une réussite de USER-001. Une consultation ne vaut pas une réussite.
 
 ## Règles, données et cas alternatifs
 
-- Le catalogue utilise des identifiants stables de parcours, module, chapitre et leçon, une langue, un ordre explicite et un état de publication. Un titre peut être corrigé sans casser les liens ou la progression. Deux IDs identiques ou une référence inexistante doivent faire échouer la validation de contenu avant publication.
+- Le catalogue utilise des identifiants stables de parcours, module et leçon, uniques dans tout le site (DEC-061), une langue, un ordre explicite et un état de publication. Un titre peut être corrigé sans casser les liens ou la progression. Deux IDs identiques ou une référence inexistante doivent faire échouer la validation de contenu avant publication.
+- **Pas de chapitre au lancement (DEC-061) :** un module contient directement ses leçons. C'est un écart au cahier §3.2 : cinq modules de 5 à 8 leçons sont assez courts. Chaque lien entre contenus est écrit à un seul endroit ; le format est dans [Les contenus](../05_DATA_MODEL/contenus.md).
 - La durée est indicative et les prérequis sont des liens ou des notions lisibles. **Règle acceptée ([DEC-007](../00_PROJECT_AUDIT.md)) :** un prérequis non acquis conseille une leçon précédente sans bloquer un lecteur qui a déjà la compétence.
 - Pour un nouvel invité, absence d'historique ne signifie pas échec. Selon la règle ci-dessus, afficher « Prérequis conseillé » avec un lien de révision et conserver « Commencer ». Ce conseil n'inscrit aucune réussite dans le suivi.
 - Catalogue vide : annoncer « Aucun parcours publié » plutôt qu'un écran en chargement permanent. Un parcours sans leçon publiée ne propose pas d'action « Commencer ».

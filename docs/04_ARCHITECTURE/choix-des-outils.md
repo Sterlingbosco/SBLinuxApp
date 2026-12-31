@@ -299,8 +299,8 @@ nouvelle relecture.
   nom propre au projet ; « Disponible » seulement après relecture du cache ; le numéro de version en bas de page,
   qui change toutes les pages à chaque livraison ; délais d'attente et résultats tardifs (`UI-001-F03`) ; pluriels
   et langue inventée (`I18N-001-F01`) ; fiches de crédit (`OSS-001-F01`).
-- **Phase documentaire 5 (données) :** forme des leçons, du quiz, du catalogue et de la sauvegarde ; taille
-  maximale d'une sauvegarde (`USER-001-F03`).
+- **Phase documentaire 5 (données), faite (DEC-061) :** forme des leçons, du quiz, du catalogue et de la sauvegarde ;
+  taille maximale de 10 Mo (`USER-001-F03`). Le paquet `yaml` s'ajoute aux outils de fabrication, jamais au navigateur.
 - **Report de DEC-059 :** fait dans les fiches du lancement (liste dans l'[audit](../00_PROJECT_AUDIT.md)).
   Les commandes, le dossier produit et la partie « Lancer le site » viennent avec le premier code
   (`OPS-001-F01`, `OPS-001-F02`, `OSS-001-F03`).
