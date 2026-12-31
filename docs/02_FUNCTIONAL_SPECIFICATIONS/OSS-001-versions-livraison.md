@@ -174,7 +174,8 @@ un domaine propre, [réglages de sécurité](CORE-001-adresses.md) faits ; conta
 - toutes les leçons, définitions et projets relus par une personne qui connaît Linux ; définitions
   sourcées ; les quatorze ressources
   ouvertes par une personne, le fichier du projet 2 contrôlé avec `dt-validate` ;
-- parcours complet sur téléphone, au clavier, avec un lecteur d'écran et hors ligne ;
+- parcours complet sur téléphone, au clavier, avec les trois lecteurs d'écran (NVDA, VoiceOver,
+  TalkBack ; DEC-063) et hors ligne ;
   contrastes et niveau AA des règles d'accessibilité WCAG 2.2 vérifiés ;
 - essai hors ligne réussi sur un iPhone, et répétition complète de la mise en ligne dans un dépôt d'essai
   public et neutre (DEC-056) ;

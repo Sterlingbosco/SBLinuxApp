@@ -117,7 +117,7 @@ des [illustrations](../06_LABS/visualisations.md).
 | **1.41** Essayer sur de vrais appareils | Un iPhone et un Android, leçon rouverte sans réseau, dans l'onglet puis par l'icône ; NVDA, VoiceOver, TalkBack. Moyens déjà fixés par `OPS-001-F02` : câble pour Android, serveur local en `https` pour l'iPhone. | compte rendu | 1.25, 1.31, 1.32, 1.38, 1.40 | L | **Personne** |
 | **1.42** Mesurer le poids et la protection | Scripts d'une leçon sous 60 ko compressés, mesure gardée. Un script étranger est bloqué dans les trois navigateurs. | `outils/` ◆, `essais/` | 1.25, 1.27, 1.31, 1.38 | S | Haute |
 | **1.43** Essayer le vrai GitHub Pages | Pages neutres seulement, dans un dépôt temporaire : adresses profondes et réponse 404. Aucun cours. Dépôt créé et supprimé par le mainteneur. | dépôt temporaire | 1.3, 1.4 | S | **Personne** |
-| **1.44** Écrire le bilan de la preuve | Chaque ligne du tableau « À prouver » a un résultat. Le mainteneur décide : continuer, corriger, ou revoir un choix. | `docs/04_ARCHITECTURE/` | 1.22, 1.25, 1.27, 1.39, 1.41, 1.42, 1.43 | S | **Personne** |
+| **1.44** Écrire le bilan de la preuve | Chaque ligne du tableau « À prouver » a un résultat. Les durées des contrôles sont relevées. Le mainteneur décide : continuer, corriger, ou revoir un choix, et fixe la durée limite et les seuils (DEC-063). | `docs/04_ARCHITECTURE/` | 1.22, 1.25, 1.27, 1.39, 1.41, 1.42, 1.43 | S | **Personne** |
 
 **Fiches et recette du lot**
 

@@ -41,7 +41,7 @@ la liste des lignes déjà envoyées dans cet essai.
   entier, avec sa propre raison : « Ici, collez une seule commande à la fois. »
   Une seule ligne suivie de son retour à la ligne n'est pas refusée (DEC-062) : ce
   retour est retiré avant l'insertion, la limite se compte ensuite et rien n'est
-  envoyé. Un retour collé seul ne change rien, sans message (précision à confirmer). Un collage de plusieurs
+  envoyé. Un retour collé seul ne change rien, sans message (DEC-063). Un collage de plusieurs
   lignes, même trop long, donne la raison « une seule commande ».
   Message d'une ligne trop longue : « Ici, une ligne compte au plus 4 096 caractères.
   C'est une limite de ce site, pas de Linux. Rien n'a été ajouté. » Le message est

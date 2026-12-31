@@ -159,7 +159,8 @@ accord, chaque PR de cours attend sa lecture : elle modifie deux listes sensible
   dans le dépôt.
 - Les cas de recette viennent des fiches ; ce plan n'en crée pas. « Partielle » décrit une vérification de travail, pas un
   nouveau cas.
-- La phase 9 dira quels cas sont automatiques et lesquels demandent une personne.
+- La [matrice de traçabilité](../09_ASSURANCE_QUALITE/matrice-de-tracabilite.md) (phase 9) dit quels cas sont automatiques
+  et lesquels demandent une personne.
 
 ## Relectures et passation
 
