@@ -44,7 +44,7 @@ Ces tâches seront relues après le bilan de la preuve (1.44) : ce que la preuve
 | 2.7 | PROJ-001-T10 | TEST-PROJ-001-26 |
 | 2.8 | EDU-003-T08, EDU-001-T09 | Partielle. Exemple juste et faux par règle ; la relecture des notions vient en 5.8 |
 | 2.9 | GAME-001-T02, T08 | TEST-GAME-001-04, 05, 24 |
-| 2.10 | I18N-001-T01, T02, T03 | TEST-I18N-001-01, 02, 04 à 07, 09 ; **partiels :** TEST-I18N-001-03, 08 (fin en 4.10) |
+| 2.10 | I18N-001-T01, T02, T03 | TEST-I18N-001-04 à 07, 09 ; **partiels :** TEST-I18N-001-01, 02 (fin en 3.7) ; TEST-I18N-001-03, 08 (fin en 4.10) |
 | 2.11 | OSS-001-T01 | TEST-OSS-001-01, 02 |
 | 2.12 | OPS-001-T06 | TEST-OPS-001-23, 24, 30 |
 
@@ -60,7 +60,7 @@ Ces tâches seront relues après le bilan de la preuve (1.44) : ce que la preuve
 | **3.4** Finir panneaux et confirmations | Focus, Échap, retour au bouton, rien d'effacé par erreur. | `src/gabarits/` ◆ | 1.44 | M | Haute |
 | **3.5** Faire le panneau Affichage | Taille du texte et animations, sans perdre un essai en cours. | `src/gabarits/` ◆ | 3.4 | M | Normale |
 | **3.6** Exporter la progression | Fichier lisible, avertissements avant l'envoi vers l'appareil. | `src/activites/`, `src/donnees/` | 3.2 | M | Haute |
-| **3.7** Importer une sauvegarde | Contrôler, montrer, puis ajouter après accord. Un refus ne change rien. | `src/activites/`, `src/donnees/` | 3.6, 3.4 | L | Haute |
+| **3.7** Importer une sauvegarde | Contrôler, montrer, puis ajouter après accord. Un refus ne change rien. | `src/activites/`, `src/donnees/` | 2.10, 3.6, 3.4 | L | Haute |
 | **3.8** Effacer ou repartir de zéro | Confirmation claire, « Exporter d'abord », message si la suppression échoue. | `src/activites/` | 3.6, 3.4 | M | Haute |
 | **3.9** Montrer barème et badges | Règles expliquées, badges obtenus ou non, reconnaissables sans couleur. | `src/pages/`, `src/activites/` | 3.2 | M | Normale |
 | **3.10** Expliquer une page absente | Adresse inconnue, changée ou retirée ; navigation utilisable sans script. | `src/pages/`, `outils/` ◆ | 2.1, 3.1 | M | Haute |
@@ -77,7 +77,7 @@ Ces tâches seront relues après le bilan de la preuve (1.44) : ce que la preuve
 | 3.4 | UI-001-T07, T08, T10 | TEST-UI-001-19, 20, 22, 23, 25, 28 à 31, 60 à 62, 64 |
 | 3.5 | USER-001-T14, T16, UI-001-T17 | TEST-USER-001-45 à 53 ; TEST-UI-001-03, 49 à 51, 63 |
 | 3.6 | USER-001-T10 | TEST-USER-001-33 à 35, 60 |
-| 3.7 | USER-001-T11, T12, T13 | TEST-EDU-002-59, 60, 63 ; TEST-GAME-001-14, 23 ; TEST-USER-001-36 à 42, 44, 59, 61 ; TEST-UI-001-21, 41 ; **partiels :** TEST-USER-001-43 (fin en 3.8) |
+| 3.7 | USER-001-T11, T12, T13 | TEST-EDU-002-59, 60, 63 ; TEST-GAME-001-14, 23 ; TEST-USER-001-36 à 42, 44, 59, 61 ; TEST-UI-001-21, 41 ; TEST-I18N-001-01, 02 ; **partiels :** TEST-USER-001-43 (fin en 3.8) |
 | 3.8 | USER-001-T08, T09 | TEST-GAME-001-12 ; TEST-USER-001-28 à 30, 32, 43, 57, 58 ; TEST-UI-001-24 |
 | 3.9 | GAME-001-T03, T09 | TEST-GAME-001-06, 07, 25, 26 |
 | 3.10 | CORE-001-T03, EDU-001-T04, UI-001-T05 | TEST-CORE-001-05, 06, 08 ; TEST-EDU-001-04 ; TEST-UI-001-12, 13, 15 |
@@ -132,7 +132,7 @@ Ces tâches seront relues après le bilan de la preuve (1.44) : ce que la preuve
 
 | Tâche | Résultat attendu et limites | Fichiers | Dépend de | Taille | Priorité |
 | --- | --- | --- | --- | --- | --- |
-| **5.1** Écrire Introduction à Linux | Leçons 1 à 6, dont la leçon témoin corrigée après son essai. | `contenu/fr/`, `contenu/identifiants.yaml`, `contenu/relectures.yaml` ◆ | 0.5, 1.44, 2.4, 4.2 | L | Critique |
+| **5.1** Écrire Introduction à Linux | Leçons 1 à 6, dont la leçon témoin corrigée après son essai. | `contenu/fr/`, `contenu/identifiants.yaml`, `contenu/relectures.yaml` ◆ | 0.5, 1.44, 2.4, 3.1, 4.2, 4.4 | L | Critique |
 | **5.2** Écrire Commandes Linux | Leçons 7 à 14 ; chaque corrigé rejoué par le contrôle. | `contenu/fr/`, `contenu/identifiants.yaml`, `contenu/relectures.yaml` ◆ | 5.1, 2.5, 4.15 | L | Critique |
 | **5.3** Écrire Architecture Kernel | Leçons 15 à 21, sources Linux 6.12. | `contenu/fr/`, `contenu/identifiants.yaml`, `contenu/relectures.yaml` ◆ | 2.5, 4.1, 4.13, 4.15, 5.1 | L | Critique |
 | **5.4** Écrire Démarrage | Leçons 22 à 27 et la figure du démarrage. | `contenu/fr/`, `contenu/identifiants.yaml`, `contenu/relectures.yaml` ◆ | 5.1, 4.1, 4.12 | L | Critique |
@@ -146,7 +146,7 @@ Ces tâches seront relues après le bilan de la preuve (1.44) : ce que la preuve
 
 | Tâche | Exigences et tâches fonctionnelles | Cas de recette à réussir à la fin de la tâche |
 | --- | --- | --- |
-| 5.1 | EDU-002-T02, T03 | Partielle. Pour chaque leçon : contrôles du lot 2, plan de phase 7 suivi. Elle reste en brouillon jusqu'à sa relecture, notée avec 2.12 |
+| 5.1 | EDU-002-T02, T03 | Partielle. Pour chaque leçon : contrôles du lot 2, plan de phase 7 suivi. Elle reste en brouillon jusqu'à sa relecture, notée avec 2.12 ; TEST-OPS-001-59 |
 | 5.2 | EDU-002-T02, T03 | Partielle. Même chose ; TEST-LAB-001-09 rejoué avec la leçon 8 |
 | 5.3 | EDU-002-T02, T03, LAB-002-T11, T13, T14 | Partielle. Même chose ; TEST-EDU-002-02, 03 |
 | 5.4 | EDU-002-T03, LAB-002-T01, T02 | TEST-LAB-002-01 à 05 |

@@ -124,7 +124,7 @@ des [illustrations](../06_LABS/visualisations.md).
 | Tâche | Exigences et tâches fonctionnelles | Cas de recette à réussir à la fin de la tâche |
 | --- | --- | --- |
 | 1.1 | CORE-001-T01 | Partielle. Depuis un clone neuf : installer, fabriquer, ouvrir la page aux deux chemins |
-| 1.2 | OPS-001-T02 | Partielle. Un exemple interdit par règle → refus nommé ; le corriger → vert |
+| 1.2 | OPS-001-T02 | Partielle. Un exemple interdit par règle → refus nommé ; le corriger → vert ; TEST-OPS-001-58 |
 | 1.3 | OPS-001-T02, T07 | TEST-OPS-001-06 à 08, 14 |
 | 1.4 | UI-001-T01, T06, OPS-001-T08 | TEST-UI-001-01, 02 ; **partiels :** TEST-UI-001-16, 18 (fin en 1.28) ; TEST-UI-001-17 (fin en 4.1) |
 | 1.5 | UI-001-T10 | Partielle. Page juste → vert dans les trois navigateurs ; défaut volontaire → rouge |
@@ -164,7 +164,7 @@ des [illustrations](../06_LABS/visualisations.md).
 | 1.39 | CORE-001-T13, T18 | TEST-CORE-001-33, 35, 46, 51 |
 | 1.40 | CORE-001-T05 | TEST-CORE-001-09, 10 |
 | 1.41 | CORE-001-T07, UI-001-T14 | Partielle. Sur chaque téléphone : leçon gardée puis rouverte. Lecteurs d'écran sur les deux leçons → quiz et exercice terminés, chaque bilan lu une fois ; TEST-UI-001-14 ; TEST-CORE-001-29 ; contrat du terminal, P12 ; **partiels :** TEST-CORE-001-17 (fin en 3.11) |
-| 1.42 | OPS-001-T08 | Partielle. Un script étranger → bloqué ; scripts de la leçon mesurés après compression, 60 ko au plus ; **partiels :** TEST-EDU-001-10 (fin en 4.9) ; TEST-OPS-001-49 (fin en 6.5) |
+| 1.42 | OPS-001-T08 | Partielle. Un script étranger → bloqué ; scripts de la leçon mesurés après compression, 60 ko au plus ; TEST-OPS-001-56, 57 ; **partiels :** TEST-EDU-001-10 (fin en 4.9) ; TEST-OPS-001-49 (fin en 6.5) |
 | 1.43 | CORE-001-T01 | Partielle. Pages neutres seulement ; **partiels :** TEST-CORE-001-01 (fin en 6.10) |
 | 1.44 | DEC-059 | Chaque ligne de « Ce que la preuve doit montrer » : réussi, échoué ou non essayé |
 

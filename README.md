@@ -68,6 +68,7 @@ ni de déploiement Pages.
 | Préparer les six leçons Démarrage, sans les publier | [Plans détaillés proposés](docs/07_PEDAGOGIE/plans-demarrage.md) |
 | Préparer les cinq leçons Device Tree, sans les publier | [Plans détaillés proposés](docs/07_PEDAGOGIE/plans-device-tree.md) |
 | Savoir dans quel ordre le site sera programmé | [Plan de développement](docs/08_PLAN_DEVELOPPEMENT/plan-de-developpement.md) · [Lots 0 et 1](docs/08_PLAN_DEVELOPPEMENT/premier-lot.md) · [Lots 2 à 6](docs/08_PLAN_DEVELOPPEMENT/lots-suivants.md) |
+| Savoir comment le site sera essayé | [Stratégie de test proposée](docs/09_ASSURANCE_QUALITE/strategie-de-test.md) · [Exigences, fonctionnalités et cas de recette](docs/09_ASSURANCE_QUALITE/matrice-de-tracabilite.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
 **Prochaine tâche :** chaque fonctionnalité de la WBS a sa fiche. Les choix des fiches sont acceptés (DEC-006 à DEC-062), sauf
@@ -89,7 +90,9 @@ Les plans des modules [Introduction](docs/07_PEDAGOGIE/plans-introduction.md),
 [Device Tree](docs/07_PEDAGOGIE/plans-device-tree.md) sont proposés : les 32 leçons ont leur plan.
 L'essai humain de la leçon témoin reste à faire avant d'écrire les cours. Le
 [plan de développement](docs/08_PLAN_DEVELOPPEMENT/plan-de-developpement.md) (phase 8) est accepté (DEC-062) ; seule
-l'extension de l'accord de fusion au code reste à arbitrer. Prochain lot : la stratégie de test (9), puis la feuille de route (10) et la préparation au code (11).
+l'extension de l'accord de fusion au code reste à arbitrer. La
+[stratégie de test](docs/09_ASSURANCE_QUALITE/strategie-de-test.md) (phase 9) est proposée, avec des choix à arbitrer.
+Prochain lot : la feuille de route (10), puis la préparation au code (11).
 Restent soumis à validation : le
 [catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`) et le
 [format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md).
