@@ -223,7 +223,7 @@ DEC-054).
 | « Demande de garder les données déjà faite » | localStorage, entrée à part | Oui ou non. « Rétablir » les réglages n'y touche pas |
 | État de l'onglet | sessionStorage et historique | Réglage non enregistré ; origine de la page |
 | Note de passage | sessionStorage pour un clic simple ; localStorage pour un nouvel onglet, une entrée par ouverture | Chemin visé, protégée ou non, heure et repère d'effacement (DEC-061). Jamais exportée. Effacée à la lecture, sinon à la prochaine ouverture du site |
-| Version du site à ouvrir | Autre base IndexedDB, propre au hors connexion | Version active, version à éviter, version en préparation, leçons et projets complets |
+| Version du site à ouvrir | Autre base IndexedDB, propre au hors connexion | Version active, version à éviter, version en préparation ; socle, leçons et projets complets |
 | Fichiers du site | Cache du navigateur | Pages, images, données des activités |
 
 **Pourquoi un seul document ?** Chaque enregistrement lit le document, le contrôle, ajoute la réussite et le

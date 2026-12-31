@@ -23,7 +23,7 @@ Ces tâches seront relues après le bilan de la preuve (1.44) : ce que la preuve
 | **2.3** Finir le contrôle des leçons | Toutes les règles de TEST-OPS-001-52 à 55, avec exemple juste et faux. | `outils/` ◆ | 2.1 | M | Critique |
 | **2.4** Contrôler les corrections | Passage à relire présent, erreur prévue jamais juste, textes complets. | `outils/` ◆ | 2.3 | M | Critique |
 | **2.5** Contrôler un exercice de terminal | Rejouer le corrigé, une autre démarche et chaque erreur prévue. | `outils/` ◆ | 2.3 | M | Haute |
-| **2.6** Contrôler les figures | Description, source, droits ; SVG sans script. | `outils/` ◆ | 2.3 | M | Critique |
+| **2.6** Contrôler les figures | Description, source, droits ; SVG sans contenu actif ni référence extérieure. | `outils/` ◆ | 2.3 | M | Critique |
 | **2.7** Contrôler les projets | Étapes, critères, corrigés, grille, parties de la production. | `outils/` ◆ | 2.5 | M | Haute |
 | **2.8** Contrôler notions et ressources | Longueur, source, langue, version, adresse `https`. | `outils/` ◆ | 2.1 | M | Normale |
 | **2.9** Contrôler points et badges | Barème complet, badge lié à un module réel. | `outils/` ◆ | 2.2 | S | Normale |
@@ -40,7 +40,7 @@ Ces tâches seront relues après le bilan de la preuve (1.44) : ce que la preuve
 | 2.3 | OPS-001-T04, EDU-002-T01, T05, T10 | TEST-OPS-001-18 à 20, 48, 51 à 55 ; TEST-EDU-002-01, 06, 17, 18 |
 | 2.4 | EDU-002-T17 | TEST-EDU-002-34, 35 |
 | 2.5 | LAB-001-T18, T27 | TEST-LAB-001-39 ; contrat du terminal, P11 |
-| 2.6 | UI-001-T20, LAB-002-T05, T10, T21 | TEST-UI-001-56, 57, 59 ; TEST-LAB-002-11, 12, 23 à 26 ; contrat des illustrations, P09 |
+| 2.6 | UI-001-T20, LAB-002-T05, T10, T21 | TEST-OPS-001-60 ; TEST-UI-001-56, 57, 59 ; TEST-LAB-002-11, 12, 23 à 26 ; contrat des illustrations, P09 |
 | 2.7 | PROJ-001-T10 | TEST-PROJ-001-26 |
 | 2.8 | EDU-003-T08, EDU-001-T09 | Partielle. Exemple juste et faux par règle ; la relecture des notions vient en 5.8 |
 | 2.9 | GAME-001-T02, T08 | TEST-GAME-001-04, 05, 24 |

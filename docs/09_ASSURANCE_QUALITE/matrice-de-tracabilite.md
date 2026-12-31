@@ -8,7 +8,7 @@ Elle relie chaque exigence à ses fonctionnalités, histoires, tâches et cas de
 départ, son action et son résultat attendu, reste **dans la fiche** : il n'est pas recopié ici. Les tâches techniques
 `LAB-001-T22` à `T27` et `LAB-002-T17` à `T21` sont dans les contrats de la phase 6, avec leurs preuves P.
 
-Elle porte sur les **531 cas de recette du lancement**, répartis sur 45 fonctionnalités. Les 101 cas des
+Elle porte sur les **532 cas de recette du lancement**, répartis sur 45 fonctionnalités. Les 101 cas des
 fonctionnalités prévues après le lancement restent dans leurs fiches.
 
 **Chaîne complète :** exigence (le domaine et son critère) → fonctionnalité → histoire → tâche fonctionnelle → cas de
@@ -129,7 +129,7 @@ recette → tâche du plan qui le termine.
 | --- | --- | --- | --- | --- |
 | **OPS-001-F01** [contrôles de PR](../02_FUNCTIONAL_SPECIFICATIONS/OPS-001-controles-pr.md) | OPS-001-US01, OPS-001-US02 | OPS-001-T01 à T03 | TEST-OPS-001-01 à 17, 58 | 0.1, 1.2, 1.3 |
 | **OPS-001-F02** [build et déploiement Pages](../02_FUNCTIONAL_SPECIFICATIONS/OPS-001-mise-en-ligne.md) | OPS-001-US06 | OPS-001-T13 à T16 | TEST-OPS-001-40 à 47 | 6.4, 6.5, 6.6 |
-| **OPS-001-F03** [validation de contenu et dépendances](../02_FUNCTIONAL_SPECIFICATIONS/OPS-001-contenu-dependances.md) | OPS-001-US03, OPS-001-US04 | OPS-001-T04 à T08 | TEST-OPS-001-18 à 30, 48 à 57, 59 | 1.42, 2.1, 2.3, 2.12, 5.1, 6.5, 6.7 |
+| **OPS-001-F03** [validation de contenu et dépendances](../02_FUNCTIONAL_SPECIFICATIONS/OPS-001-contenu-dependances.md) | OPS-001-US03, OPS-001-US04 | OPS-001-T04 à T08 | TEST-OPS-001-18 à 30, 48 à 57, 59, 60 | 1.42, 2.1, 2.3, 2.6, 2.12, 5.1, 6.5, 6.7 |
 
 ## I. Contribution · OSS-001
 
@@ -160,7 +160,7 @@ sont décrits dans la [stratégie](strategie-de-test.md#les-cinq-niveaux).
 | Niveau | Cas | Liste |
 | --- | ---: | --- |
 | Règle | 44 | TEST-EDU-002-07, 08, 14, 36, 37, 39, 47 à 49, 56, 62 ; TEST-EDU-003-01 à 04, 19 ; TEST-GAME-001-02, 03, 08, 10, 20 ; TEST-LAB-001-01, 03 à 05, 09, 11 à 14, 17, 29, 31, 32, 34 à 36, 40, 41, 43, 53, 54, 57 ; TEST-PROJ-001-18 |
-| Fabrication | 55 | TEST-CORE-001-07, 10, 35 ; TEST-EDU-001-01, 06, 07, 12 ; TEST-EDU-002-01, 06, 17, 18, 34, 35 ; TEST-EDU-003-09, 18 ; TEST-GAME-001-04, 16, 24 ; TEST-I18N-001-04, 05 ; TEST-LAB-001-39 ; TEST-LAB-002-11, 12, 24 à 26 ; TEST-OPS-001-01, 02, 04, 16, 18 à 24, 28, 30, 41, 48, 49, 51 à 56, 58 ; TEST-OSS-001-01, 02, 06 ; TEST-PROJ-001-09, 26 ; TEST-UI-001-57 |
+| Fabrication | 56 | TEST-CORE-001-07, 10, 35 ; TEST-EDU-001-01, 06, 07, 12 ; TEST-EDU-002-01, 06, 17, 18, 34, 35 ; TEST-EDU-003-09, 18 ; TEST-GAME-001-04, 16, 24 ; TEST-I18N-001-04, 05 ; TEST-LAB-001-39 ; TEST-LAB-002-11, 12, 24 à 26 ; TEST-OPS-001-01, 02, 04, 16, 18 à 24, 28, 30, 41, 48, 49, 51 à 56, 58, 60 ; TEST-OSS-001-01, 02, 06 ; TEST-PROJ-001-09, 26 ; TEST-UI-001-57 |
 | Navigateur | 347 | TEST-CORE-001-01 à 06, 08, 09, 11, 12, 14 à 28, 30 à 34, 36 à 54 ; TEST-EDU-001-02 à 05, 08 à 11, 13 ; TEST-EDU-002-02 à 05, 09 à 13, 15, 16, 19 à 33, 38, 40, 43 à 46, 50 à 55, 57 à 61, 63, 64 ; TEST-EDU-003-05 à 08, 10 à 17 ; TEST-GAME-001-01, 05 à 07, 09, 11 à 15, 17 à 19, 21 à 23, 25, 26 ; TEST-I18N-001-01 à 03, 06 à 09 ; TEST-LAB-001-02, 06 à 08, 10, 15, 16, 18 à 28, 30, 33, 37, 38, 42, 44 à 52, 55, 56 ; TEST-LAB-002-06 à 10, 19 à 23, 35 à 38 ; TEST-OPS-001-57 ; TEST-OSS-001-03 à 05, 07, 10, 35, 37, 38, 43 ; TEST-PROJ-001-01 à 08, 10 à 17, 19 à 25, 27 ; TEST-UI-001-01 à 56, 58 à 61, 63 à 66 ; TEST-USER-001-01 à 61 |
 | Dépôt | 49 | TEST-EDU-001-14 ; TEST-OPS-001-03, 06 à 15, 17, 25 à 27, 29, 40, 42 à 47, 50, 59 ; TEST-OSS-001-12 à 33, 42 |
 | Personne seule | 36 | TEST-CORE-001-13, 29 ; TEST-EDU-002-41, 42 ; TEST-LAB-002-01 à 05, 13 à 18, 27 à 34 ; TEST-OPS-001-05 ; TEST-OSS-001-08, 09, 11, 34, 36, 39 à 41, 44 à 46 ; TEST-UI-001-62 |

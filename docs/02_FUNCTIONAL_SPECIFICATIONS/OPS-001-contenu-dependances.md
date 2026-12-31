@@ -70,7 +70,7 @@ Les règles sont dans leur fiche. Ce tableau dit seulement où les trouver ; en 
 | Projets | Étape sans critère ou sans corrigé | [PROJ-001-F03](PROJ-001-regles-communes.md) |
 | Images | Description absente ; figure utile marquée décorative | [UI-001-F04](UI-001-illustrations-mouvement.md) |
 | Droits | Élément repris sans licence ou sans accord | [OSS-001-F01](OSS-001-licence-attribution.md) |
-| Contenu actif, brouillon compris | Balise HTML dans un contenu, quel qu'il soit (DEC-059 et DEC-060), script, page extérieure incluse, lien `javascript:`, lien autre qu'une adresse `https` ou une page du site, image SVG contenant un script | [Audit §4](../00_PROJECT_AUDIT.md) et cette fiche |
+| Contenu actif, brouillon compris | Balise HTML dans un contenu, quel qu'il soit (DEC-059 et DEC-060), script, page extérieure incluse, lien `javascript:`, lien autre qu'une adresse `https` ou une page du site, image SVG contenant un script, un gestionnaire d'événement, `foreignObject`, une animation, une ressource ou une référence extérieure ([contrat des illustrations](../06_LABS/visualisations.md), DEC-061) | [Audit §4](../00_PROJECT_AUDIT.md) et cette fiche |
 
 **Balise HTML refusée, texte permis.** Un cours peut montrer `<stdio.h>` ou une balise dans un extrait de
 code. Elle s'affiche alors comme du texte. Une balise écrite hors d'un extrait est refusée, car Astro la
@@ -252,6 +252,7 @@ NFR-06 ; cahier §§11.2 et 16. **Aucun de ces essais n'est encore exécuté.**
 | OPS-001-T08 | TEST-OPS-001-56 | Leçon d'essai avec quiz et terminal → mesurer ses scripts compressés, scripts communs compris → 60 ko ou moins : acceptée ; au-delà : refus avec le poids et la leçon (DEC-059). |
 | OPS-001-T08 | TEST-OPS-001-57 | Page fabriquée d'essai à laquelle on ajoute un script d'un autre site → l'ouvrir dans les trois moteurs → script non exécuté dans chacun, refus noté (DEC-047). |
 | OPS-001-T04 | TEST-OPS-001-59 | Ajouter une leçon d'essai complète → comparer les fichiers changés → seuls des fichiers de `contenu/` changent ; dans un site d'essai local, brouillons compris, la leçon apparaît dans le plan et la recherche (NFR-08, DEC-060). |
+| OPS-001-T04 | TEST-OPS-001-60 | Figures SVG d'essai, une par défaut : script, attribut `on…`, `foreignObject`, animation, lien `javascript:`, adresse extérieure dans un lien ou un style, `DOCTYPE` qui en appelle une → contrôler → chaque figure refusée, avec le fichier et l'endroit. Une figure SVG faite de formes, de texte et d'une référence interne (`#…`) → acceptée. |
 
 ## Décisions et hypothèses
 

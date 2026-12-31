@@ -36,7 +36,7 @@ ce qui est gardé. Rien de tout cela ne quitte l'appareil, sauf l'export demand�
 | --- | --- |
 | `format` | Nombre entier, 1 au lancement. **Lu en premier** |
 | `nature` | `quiz`, `exercice`, `lecon`, `etape` ou `projet` |
-| `id`, `quiz` | Écriture d'un identifiant, 60 caractères au plus. Un identifiant inconnu du catalogue est gardé |
+| `id`, `quiz`, chaque élément de `fausses` | Écriture d'un identifiant, 60 caractères au plus. Un identifiant inconnu du catalogue est gardé |
 | `version` | Entier positif représentable exactement en JavaScript, comme dans les contenus. Obligatoire pour `quiz`, `exercice` et `etape` ; absent pour `lecon` et `projet` |
 | `date` | L'instant, en temps universel, au format `AAAA-MM-JJTHH:mm:ss.sssZ`, avec une date et une heure valides. Une date future est acceptée |
 | `jour` | Date civile valide `AAAA-MM-JJ`, gardée telle qu'affichée par l'appareil. Au plus un jour calendaire d'écart avec le jour UTC de `date`, sans recalcul selon le fuseau actuel |
@@ -102,7 +102,8 @@ Cela ne résout pas la collision de deux ouvertures de la même adresse, limite 
   que `reussites`, `essais` et `badges`. Les champs de l'enveloppe sont contrôlés eux aussi, avant de réunir les
   données ; un champ inconnu n'est pas supprimé par une copie intermédiaire.
 - **Nom du fichier :** `embedded-linux-academy-2027-02-01.json`.
-- **`derniere-lecon`** peut manquer. Si elle est invalide, elle est ignorée et le reste est importé.
+- **`derniere-lecon`** peut manquer. `lecon` et `parcours` suivent l'écriture d'un identifiant. Si elle est invalide, elle
+  est ignorée et le reste est importé.
 - **Des données illisibles téléchargées « telles quelles »** ne sont pas transformées en sauvegarde. Leur nom de
   fichier contient `donnees-illisibles`, mais le nom n'est pas un contrôle. À l'import, leur contenu passe par les
   mêmes vérifications que tout fichier : on ne suppose ni sa forme, ni l'absence de la marque `sauvegarde`.
@@ -145,11 +146,21 @@ Cela ne résout pas la collision de deux ouvertures de la même adresse, limite 
 L'empreinte est un calcul SHA-256 que le navigateur sait faire seul. Les adresses sont écrites après la racine du
 site. Une adresse qui sort de cette racine est refusée.
 
-**Gardées sur l'appareil :** `active`, `precedente`, `a-eviter`, `preparation` (une version chacune) et `complets`,
-les leçons et projets entièrement vérifiés, par version. Ces données se reconstruisent : si leur forme change, elles
-sont refaites, pas converties. La progression n'est jamais concernée.
+**Gardées sur l'appareil :** `active`, `precedente`, `a-eviter` et `preparation` (une version chacune), et `complets` :
+pour chaque version, le socle, les leçons et les projets vérifiés au moment de l'écriture ; les fichiers sont revérifiés
+avant d'annoncer « Disponible » ou d'activer. Ces données se reconstruisent : si leur forme change, elles sont refaites,
+pas converties ; le nouveau service worker lit d'abord l'ancienne forme (DEC-060) et ne devine pas la version. La
+progression n'est jamais concernée.
 
 **Comparer deux versions :** nombre par nombre. `1.10.0` est donc plus récente que `1.9.0`.
+
+**À arbitrer, signalé à la relecture de ce modèle, pas décidé :**
+
+- Un champ `format`, 1 au lancement, dans `version.json` et dans la liste hors connexion, un format inconnu n'étant ni
+  préparé ni activé. Il faudrait aussi dire ce que voit alors l'élève, et comment la préparation reprend.
+- La reprise, sans nouvelle demande, d'une leçon ou d'un projet demandé mais pas encore complet, quand la préparation a
+  échoué ou est dépassée. Cela modifierait DEC-033, qui ne prépare que les unités déjà disponibles. Le réessai par
+  l'élève (DEC-032) et l'ajout à la version en préparation (DEC-060) sont déjà acquis.
 
 ## Choix acceptés (DEC-061)
 
