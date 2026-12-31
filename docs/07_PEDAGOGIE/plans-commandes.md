@@ -16,7 +16,8 @@ le terminal simulé ou sur des documents.
 et une panne. Aucune commande n'est exécutée sur l'appareil du lecteur ni sur une carte.
 
 Les repères 07 à 14 et O1/O2 sont locaux à ce plan. Les intentions de quiz ne sont pas des énoncés rédigés :
-avant publication, écrire chaque énoncé, ses choix et une phrase par mauvais choix (DEC-012), puis les faire relire.
+avant publication, écrire chaque énoncé, ses choix et une phrase par mauvais choix, puis les faire relire. Une question
+qui demande une valeur ou une association a aussi au moins une erreur prévue (DEC-012).
 L'essai débutant et la relecture humaine Linux du témoin restent à réaliser avant la production en série.
 
 ## Cadre commun
@@ -49,9 +50,10 @@ Règles reprises sans changement :
 - La liste de `ps` est fictive et porte cette mention. Les relevés de `/dev`, `/proc` et `/sys` sont des
   fichiers texte, pas des périphériques. `ls -l` les affiche comme fichiers ordinaires.
 - La page d'une leçon de type Terminal porte « Terminal simulé ». Le mot « fictif » est visible et lu.
-- Recommencer, recharger ou consulter le corrigé suivent [EDU-002-F03](../02_FUNCTIONAL_SPECIFICATIONS/EDU-002-exercice.md)
-  et [LAB-001-F05](../02_FUNCTIONAL_SPECIFICATIONS/LAB-001-reinitialisation.md). Une réussite enregistrée
-  n'est jamais retirée.
+- Recommencer, recharger ou consulter le corrigé suivent
+  [EDU-002-F03](../02_FUNCTIONAL_SPECIFICATIONS/EDU-002-exercice.md) et
+  [LAB-001-F05](../02_FUNCTIONAL_SPECIFICATIONS/LAB-001-reinitialisation.md). Une réussite enregistrée n'est jamais
+  retirée.
 - Réussite, consultation du corrigé et panne technique suivent EDU-002-F02, F03 et F05. Ces plans ne les
   redéfinissent pas : une commande refusée n'est ni une erreur prévue d'exercice ni une réponse fausse.
 
@@ -68,21 +70,22 @@ clavier ; aucune action ne dépend du survol, de la couleur ou d'un glisser-dép
 **Prérequis conseillés :** aucun. Le cours définit terminal, invite, répertoire courant et chemin.
 
 **Situation et déroulé à préparer.**
-1. Partir du boîtier de surveillance : son application écrit un journal, et il faut retrouver ce journal.
+1. Partir du boîtier de surveillance : il faut retrouver le répertoire qui contient les réglages de son application.
 2. Présenter le terminal simulé, l'invite, l'envoi d'une ligne et la différence entre sortie et bilan.
    Renvoyer à l'aide du terminal, qui n'est pas une onzième commande.
 3. Définir la racine `/`, le répertoire courant, `.` et `..`, un chemin absolu et un chemin relatif.
 4. Introduire `pwd`, `ls` et `cd`. Préciser que `ls` ne montre que les enfants directs et masque les noms
    qui commencent par `.` ; que `cd` sans succès laisse au même endroit ; que l'invite montre le chemin atteint.
-5. Schéma à produire : un petit arbre, le répertoire courant signalé et deux chemins vers le même répertoire.
+5. Schéma à produire : un petit arbre avec `/var/log/archives` et `/usr/bin`, repris au quiz, le répertoire courant
+   signalé et deux chemins vers le même répertoire.
    Description : un chemin part de `/` ou du répertoire courant ; `..` remonte d'un niveau ; à la racine,
    `..` reste à la racine.
 
-**Manipulation/exercice.** Départ : `/`, avec `etc/`, `usr/bin/`, `var/log/` et `var/log/archives/`.
-Consigne : « Placez-vous dans le répertoire `archives`. » Un critère : le répertoire courant est
-`/var/log/archives`. Erreur prévue : rester dans `/var/log`. Indice : « Un chemin relatif part du répertoire
-courant ; depuis `/`, il commence ici par `var`. » Corrigé à rédiger : une démarche parmi d'autres,
-par exemple `cd var/log/archives`, puis `pwd` pour confirmer ; un chemin absolu donne le même résultat.
+**Manipulation/exercice.** Départ : `/`, avec `projet/config/` et `projet/logs/`, comme le prévoit déjà
+TEST-LAB-001-32. Consigne : « Placez-vous dans le répertoire `config` du projet. » Un critère : le répertoire
+courant est `/projet/config`. Erreur prévue : rester dans `/projet`, que le message nomme sans donner la suite.
+Indice : « Un chemin relatif part du répertoire courant. Où êtes-vous, et que montre `ls` ? » Corrigé à rédiger :
+`cd projet`, puis `cd config`, puis `pwd` pour confirmer ; `cd /projet/config` donne le même résultat.
 Recommander `pwd` pour vérifier sans compter sur l'invite.
 Le chemin absolu du répertoire des programmes, `/usr/bin`, est évalué au quiz et non dans un champ :
 le contrat de vérification ne prévoit de champ que pour les leçons 9, 10, 11, 13, 14 et 21. Ajouter la leçon 7
@@ -109,8 +112,10 @@ Le contenu de cette leçon est déjà fixé par les fiches acceptées ; le plan 
 - Déroulé à préparer : ce que font `mkdir` et `touch` ; une commande réussie peut ne rien afficher ;
   un parent doit exister avant ce qu'il contient ; une ligne à plusieurs cibles traite celles-ci de gauche
   à droite. Mentionner que `touch` ne modèle ici aucune date.
-- Erreur prévue principale : un fichier nommé `logs`. Le message propose « Recommencer », faute de
-  commande pour supprimer. Une erreur non prévue, par exemple un fichier `log` seul, renvoie au passage à relire.
+- Erreurs prévues : un fichier à la place d'un répertoire, `logs` ou `config` ; des majuscules, `Logs` ou `Config` ;
+  `reseau.conf` créé dans `/projet`. Pour la première, le message propose « Recommencer », faute de commande pour
+  supprimer. Le cours ajoute qu'un vrai Linux permet de supprimer ou de renommer un fichier. Une erreur non prévue,
+  par exemple un fichier `log` seul, renvoie au passage à relire.
 - Deux indices déjà décrits : l'un oriente, l'autre donne le rôle de chaque commande.
 
 | Quiz à préparer | Cible | Réponse et raisonnement à développer |
@@ -139,9 +144,10 @@ Le contenu de cette leçon est déjà fixé par les fiches acceptées ; le plan 
 5. Schéma à produire : les trois commandes et ce qu'elles affichent, sans arborescence décorative.
 
 **Manipulation/exercice.** Départ : `/projet`, avec `a/reseau.conf` et `b/reseau.conf`.
-Les fichiers `reseau.conf` contiennent `intervalle=30` et une ligne commentée `# ancien intervalle=10`.
+Le premier contient `intervalle=30` et une ligne commentée `# ancien intervalle=10` ; le second, `intervalle=60`.
 Consigne : « Trouvez le fichier `reseau.conf` qui se trouve dans `a`, puis donnez l'intervalle en vigueur. »
-Un critère : le champ, de type valeur, contient `30`. Erreur prévue : `10`, pris sur la ligne commentée.
+Un critère : le champ, de type valeur, contient `30`. Erreurs prévues : `10`, pris sur la ligne commentée ;
+`60`, lu dans le fichier de `b`.
 Indice : « Une ligne qui commence par `#` n'est pas un réglage actif. »
 Corrigé à rédiger : `find . -name reseau.conf`, puis `cat a/reseau.conf`, en expliquant la lecture de la ligne.
 
@@ -161,8 +167,8 @@ Cette leçon est conseillée avant la 21.
 **Prérequis conseillés :** 09. Définir propriétaire, groupe, autres et droit avant `ls -l`.
 
 **Situation et déroulé à préparer.**
-1. Sur le boîtier, un fichier de notes doit être lisible par le groupe de maintenance, sans être modifiable
-   par lui ni accessible aux autres.
+1. Sur le boîtier, un fichier de mesures est ouvert à tous. Le groupe `capteurs` doit seulement le lire, et les
+   autres n'ont pas à y accéder.
 2. Présenter les trois classes de droits et les trois droits `r`, `w`, `x`. L'ordre des classes est celui
    de `ls -l` : propriétaire, groupe, autres. Les droits d'un répertoire ne se confondent pas avec ceux
    de son contenu.
@@ -174,12 +180,15 @@ Cette leçon est conseillée avant la 21.
 5. Rappeler qu'une classe s'applique une seule fois : la sienne si l'on est propriétaire, sinon celle du groupe,
    sinon celle des autres.
 
-**Manipulation/exercice.** Départ : `/projet`, utilisateur simulé `eleve`, fichier `notes` appartenant à `eleve`,
-droits `644`. Consigne : « Rendez `notes` lisible par son groupe, sans qu'il puisse le modifier, et sans accès
-pour les autres. » Un critère : les neuf droits sont exactement `640`. Erreurs prévues : `777`, qui dépasse la
-demande ; `644`, qui laisse l'accès aux autres. Indice :
-« Lisez `ls -l` après votre changement : la ligne montre les droits obtenus. » Corrigé à rédiger : `chmod 640 notes`,
-puis `ls -l`, avec la lecture des neuf caractères.
+**Manipulation/exercice.** L'exercice est déjà fixé par
+[LAB-001-F04](../02_FUNCTIONAL_SPECIFICATIONS/LAB-001-verification.md) ; le plan le reprend sans le modifier.
+Départ : utilisateur `eleve`, dans `/projet`, membre des groupes `eleve` et `capteurs`, ce que la page indique ;
+`mesures.txt`, à `eleve:capteurs`, droits `666`. Consigne : « Vous pouvez lire et modifier ce fichier ; le groupe
+peut seulement le lire ; les autres n'ont aucun droit. Personne ne peut l'exécuter. » Un critère : les neuf droits
+sont exactement `640`. Erreurs prévues, dans cet ordre : droits en trop des autres, du groupe, puis du
+propriétaire ; ensuite, droits manquants. Par exemple, `777`, `660` et `600` ont chacun leur message. Indice :
+« Lisez `ls -l` après votre changement : la ligne montre les droits obtenus. » Corrigé à rédiger : `chmod 640
+mesures.txt`, puis `ls -l`, avec la lecture des neuf caractères.
 
 | Quiz à préparer | Cible | Réponse et raisonnement à développer |
 | --- | --- | --- |
@@ -242,7 +251,8 @@ variable et commentaire.
 
 **Manipulation/exercice.** Départ : un script affiché, interpréteur indiqué, sans terminal.
 Consigne : « Choisissez l'affichage exact de ce script, puis donnez la valeur de la variable après sa
-dernière affectation. » Deux critères : le choix de l'affichage ; la valeur saisie. Erreurs prévues : choisir
+dernière affectation. » Deux critères : le choix de l'affichage ; la valeur, saisie dans un champ de
+forme texte pour que le nom de la variable y soit une réponse fausse, pas une saisie refusée. Erreurs prévues : choisir
 un affichage qui inclut le commentaire ; donner le nom de la variable au lieu de sa valeur. Indice :
 « Seules les commandes produisent un affichage. » Corrigé à rédiger : le déroulé ligne à ligne et l'affichage.
 
@@ -261,7 +271,7 @@ un affichage qui inclut le commentaire ; donner le nom de la variable au lieu de
 **Prérequis conseillés :** 09, et la leçon 4 pour `hwmon`. Définir périphérique, pilote et relevé.
 
 **Situation et déroulé à préparer.**
-1. Une maintenance demande d'identifier le stockage et le capteur du boîtier, sans ouvrir le boîtier.
+1. Une maintenance demande d'identifier le stockage, la mémoire et la température du boîtier, sans ouvrir le boîtier.
 2. `/dev` contient des entrées qui désignent des périphériques ; la première lettre de la ligne de `ls -l`
    distingue bloc (`b`) et caractère (`c`). `/proc` expose des informations sur les processus et le noyau ;
    `/sys` expose des réglages et des valeurs fournis par les pilotes.
@@ -272,12 +282,14 @@ un affichage qui inclut le commentaire ; donner le nom de la variable au lieu de
    répertoires nommés à leur place. Description : le programme lit une valeur que le noyau expose ; il ne
    dialogue pas directement avec le composant.
 
-**Manipulation/exercice.** Départ : `/`, avec `/extraits/peripheriques.txt` et `/extraits/capteur.txt`,
-écrits pour cette leçon.
-Consigne : « Nommez le périphérique de stockage, puis la valeur du capteur en degrés Celsius. » Deux critères,
-un par champ. Erreurs prévues : choisir un périphérique caractère ; donner la valeur brute en millièmes.
-Indice : « Lisez la légende du relevé avant ses lignes. » Corrigé à rédiger : `cat /extraits/peripheriques.txt`
-et `cat /extraits/capteur.txt`, puis la lecture de la première lettre et de l'unité.
+**Manipulation/exercice.** Départ : `/`, avec `/extraits/peripheriques.txt`, `/extraits/proc.txt` et
+`/extraits/capteur.txt`, copies inventées de `/dev`, `/proc` et `/sys`, écrites pour cette leçon. Consigne :
+« Nommez le périphérique de stockage. Donnez la mémoire totale en kio, puis la valeur du capteur en degrés
+Celsius. » L'extrait de `/proc` donne la mémoire totale et la mémoire disponible ; sa légende explique l'unité : 1
+kio vaut 1 024 octets, et `/proc` l'écrit `kB`. Trois critères, un par champ. Erreurs prévues : choisir un
+périphérique caractère ; donner la mémoire disponible ; donner la valeur brute en millièmes. Indice : « Lisez la
+légende du relevé avant ses lignes. » Corrigé à rédiger : `cat` sur chacun des trois relevés, puis la lecture de la
+première lettre et de l'unité.
 
 | Quiz à préparer | Cible | Réponse et raisonnement à développer |
 | --- | --- | --- |
@@ -304,16 +316,18 @@ et `cat /extraits/capteur.txt`, puis la lecture de la première lettre et de l'u
    réduit les lignes ; la lecture de la ligne donne le service, pas la commande.
 
 **Manipulation/exercice.** Départ : `/`, avec `/var/log/systeme.txt`, écrit pour cette leçon et différent de
-celui du projet. Consigne : « Nommez le service en échec, puis le PID du processus qui a écrit l'alerte. »
+celui du projet. Le système d'init y est nommé `systemd`, avec le PID 1.
+L'alerte est une ligne écrite par une autre application. Consigne : « Nommez le service en échec, puis le PID du
+processus qui a écrit la ligne marquée ALERTE. »
 Deux critères, un par champ. Réponses acceptées pour le service : `sshd` et `sshd.service`. Erreurs prévues :
-donner le nom du système d'init ; donner un PID qui n'est pas entre crochets sur la ligne d'alerte.
+donner `systemd` ; donner `1`, le PID de `systemd`, au lieu de celui de l'alerte.
 Indice : « Le système d'init parle du service ; il n'est pas le service. » Corrigé à rédiger : `grep -F` sur le
 mot utile, puis la lecture des lignes, avec la différence entre ligne sans correspondance et fichier introuvable.
 
 | Quiz à préparer | Cible | Réponse et raisonnement à développer |
 | --- | --- | --- |
 | Associer une ligne de journal à son auteur | O2 | Le nom avant les crochets ; le nombre entre crochets est son PID |
-| Choisir ce qu'indique une ligne du système d'init sur un service | O1 | Le service nommé a échoué ; le système d'init rapporte l'échec |
+| Choisir ce qu'indique une ligne où le système d'init signale l'échec d'un service | O1 | Le service nommé a échoué ; le système d'init rapporte l'échec |
 | Choisir la différence entre « Aucune ligne correspondante » et « Fichier introuvable » | O1 | Le texte cherché n'est pas dans le fichier lu ; le fichier n'a pas pu être ouvert |
 
 **Résumé/suite.** Filtrer, puis lire l'origine et le sens d'une ligne ; projet 1 conseillé s'il est publié.
@@ -356,9 +370,9 @@ n'est exécuté sur un cours publié, un terminal simulé ou avec un participant
 
 ## Relectures, arbitrages et passation
 
-Scénarios, objectifs et durées sont proposés. Aucun identifiant, format de données ou barème n'est accepté ici.
-Le contenu de la leçon 8 reprend les fiches acceptées sans changement. La ressource systemd reste à arbitrer.
-Un champ de réponse en leçon 7 supposerait d'ajouter cette leçon au contrat de vérification ; ce choix n'est pas fait ici.
+Scénarios, objectifs et durées sont proposés. Aucun identifiant, format de données ou barème n'est accepté ici. Le
+contenu de la leçon 8 reprend les fiches acceptées sans changement. La ressource systemd reste à arbitrer. Un champ
+de réponse en leçon 7 supposerait d'ajouter cette leçon au contrat de vérification ; ce choix n'est pas fait ici.
 **Relectures :** six lectures croisées, puis quatre contre-relectures ciblées ; aucun blocage documentaire restant.
 
 | Profil ou mandats consultés | Constats et traitement |
@@ -370,7 +384,12 @@ Un champ de réponse en leçon 7 supposerait d'ajouter cette leçon au contrat d
 | `ela-quiz` | Erreurs prévues non déclenchables en 9 et 11, et commande refusée confondue avec une erreur en 10 ; corrigées. Contre-relecture favorable pour les huit plans. |
 | `ela-ressources`, `ela-accessibilite`, `ela-recette`, `ela-licences` | Lectures automatiques datées et séparées des contrôles humains, ressource systemd laissée à arbitrer, huit scénarios et références existantes ; avis favorable. |
 
-Ces avis ne valident ni les durées, ni les scénarios définitifs, ni les cours à écrire.
-**Base :** `f0e3fee`, plans Introduction locaux non publiés ; conserver le découpage des lots dans une future PR.
-**Suite documentaire :** plans du module Architecture Kernel, sept leçons ; l'essai débutant et la relecture
-humaine du témoin restent requis avant les cours en série.
+**Correction du 31 décembre 2026,** après comparaison avec `LAB-001-F04` et DEC-006 : départ et critère des leçons 7
+et 10, erreurs prévues de la leçon 8, valeurs différentes en leçon 9, forme du champ en leçon 12, extrait de `/proc`
+en leçon 13, alerte distincte de `systemd` en leçon 14. Écarts trouvés par `ela-exercices` ; règle des erreurs prévues
+au quiz rappelée par `ela-quiz`. Contre-relecture d'`ela-exercices` favorable.
+
+Ces avis ne valident ni les durées, ni les scénarios définitifs, ni les cours à écrire. **Base :** `f0e3fee`, plans
+Introduction locaux non publiés ; conserver le découpage des lots dans une future PR. **Suite documentaire :**
+[plans du module Architecture Kernel](plans-kernel.md), sept leçons ; l'essai débutant et la relecture humaine du
+témoin restent requis avant les cours en série.
