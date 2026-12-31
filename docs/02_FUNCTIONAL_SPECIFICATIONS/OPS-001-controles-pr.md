@@ -108,7 +108,8 @@ le contrôle. Ne pas lancer cette commande dans la PR d'une autre personne avant
 - **Pas de double travail.** Aujourd'hui, une branche du dépôt lance chaque contrôle deux fois : à l'envoi et
   dans la PR. **Règle (DEC-046) :** dans la PR, puis sur `main` seulement. Une branche sans PR n'est
   alors plus contrôlée : lancer la commande chez soi ou ouvrir une PR en brouillon.
-- **Une durée limitée,** cinq minutes pendant la conception. Un nouvel envoi arrête le contrôle devenu inutile
+- **Une durée limitée,** cinq minutes pendant la conception. Avec les essais en navigateur, la limite sera fixée après
+  mesure au bilan de la preuve (DEC-063). Un nouvel envoi arrête le contrôle devenu inutile
   de la même PR. Sur `main`, aucun contrôle n'est arrêté par le suivant. « Identités Git » n'a pas encore de
   durée limitée.
 
@@ -201,7 +202,7 @@ se font dans un dépôt d'essai avec les mêmes réglages.
 | OPS-001-T01 | TEST-OPS-001-03 | Même version du dépôt sous Linux, macOS, Windows et GitHub → lancer la commande propre au système → même résultat, aucun fichier modifié. Dossier sans document → échec, pas de vert. |
 | OPS-001-T01 | TEST-OPS-001-04 | Adresse externe en panne → contrôler → aucun effet. |
 | OPS-001-T01 | TEST-OPS-001-05 | Personne débutante, message d'erreur de lien → corriger sans aide → contrôle vert. |
-| OPS-001-T02 : lancer les contrôles | TEST-OPS-001-06 | PR d'une branche du dépôt et PR d'un *fork* → envoyer deux fois de suite → un seul résultat par contrôle pour le dernier envoi, ancien arrêté. Pour le *fork*, après autorisation. Fusionner → contrôles sur `main` ; s'ils sont rouges, seule la réparation est fusionnée. Contrôle qui ne finit pas → arrêté après cinq minutes, sans vert. |
+| OPS-001-T02 : lancer les contrôles | TEST-OPS-001-06 | PR d'une branche du dépôt et PR d'un *fork* → envoyer deux fois de suite → un seul résultat par contrôle pour le dernier envoi, ancien arrêté. Pour le *fork*, après autorisation. Fusionner → contrôles sur `main` ; s'ils sont rouges, seule la réparation est fusionnée. Contrôle qui ne finit pas → arrêté après la durée limite (cinq minutes pendant la conception), sans vert. |
 | OPS-001-T02 | TEST-OPS-001-07 | PR qui ne change qu'une image, puis PR qui ne change qu'un texte → tous les contrôles obligatoires se lancent, aucun « sauté ». PR contenant un commit d'assistant, dirigée vers une autre branche puis vers `main` → contrôle relancé, échec. |
 | OPS-001-T02 | TEST-OPS-001-08 | Contrôle rouge, absent ou annulé, puis `main` qui avance → essayer de fusionner, mainteneur compris → refus dans les quatre cas. |
 | OPS-001-T03 : protéger les contrôles | TEST-OPS-001-09 | PR d'une autre personne qui rend « Documents » toujours vert → relecture demandée au mainteneur, fichier visible dans la liste, PR non fusionnée malgré le vert. |

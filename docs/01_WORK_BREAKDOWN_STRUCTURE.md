@@ -42,7 +42,7 @@ Les [plans Introduction](07_PEDAGOGIE/plans-introduction.md) détaillent les six
 Le [plan de développement](08_PLAN_DEVELOPPEMENT/plan-de-developpement.md) accepté (DEC-062), phase 8, range les tâches
 fonctionnelles du lancement en 107 tâches de travail. Leurs numéros (`1.13`) servent à ce plan seulement et ne
 remplacent aucun identifiant de cette WBS.
-La [stratégie de test proposée](09_ASSURANCE_QUALITE/strategie-de-test.md), phase 9, et sa
+La [stratégie de test](09_ASSURANCE_QUALITE/strategie-de-test.md), phase 9 (neuf choix acceptés, DEC-063), et sa
 [matrice](09_ASSURANCE_QUALITE/matrice-de-tracabilite.md) relient chaque fonctionnalité du lancement à ses cas de
 recette. La phase 9 a ajouté quatre cas aux fiches : TEST-OPS-001-56 à 59.
 

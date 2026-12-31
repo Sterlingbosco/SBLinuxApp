@@ -175,7 +175,7 @@ le numéro de la leçon, par exemple « 5.2, leçon 9 ». Plans : [Introduction]
 | **6.6** Approuver, envoyer, vérifier | Accord du mainteneur, envoi, contrôle des adresses, réparation essayée dans un dépôt temporaire. | `.github/workflows/` ◆ | 6.5 | L | Critique |
 | **6.7** Contrôler chaque mois | Failles et adresses mortes signalées, sans commit ni message automatique. | `.github/workflows/` ◆ | 6.5 | M | Normale |
 | **6.8** Régler nom, adresse et contact | Domaine, contact du projet, question à la Linux Foundation. Changer d'adresse après le lancement ferait perdre l'accès aux acquis. | audit, réglages du dépôt ◆ | — | M | **Personne** |
-| **6.9** Faire la recette complète | Tous les cas du lancement joués ou expliqués, critères du cahier §16 vérifiés. Leçons, projets, notions et ressources relus et « à publier ». Lots sans relecture humaine lus (DEC-043). | compte rendu de recette, emplacement fixé en phase 9 | 3.5, 3.7, 3.8, 3.9, 3.10, 3.11, 3.12, 4.4, 4.6, 4.7, 4.10, 5.6, 5.7, 5.8, 5.9, 6.1, 6.3, 6.6, 6.7, 2.9, 2.10 | L | **Personne** |
+| **6.9** Faire la recette complète | Tous les cas du lancement joués ou expliqués, critères du cahier §16 vérifiés. Leçons, projets, notions et ressources relus et « à publier ». Lots sans relecture humaine lus (DEC-043). | compte rendu de recette, `docs/09_ASSURANCE_QUALITE/comptes-rendus/<numéro>.md` (DEC-063) | 3.5, 3.7, 3.8, 3.9, 3.10, 3.11, 3.12, 4.4, 4.6, 4.7, 4.10, 5.6, 5.7, 5.8, 5.9, 6.1, 6.3, 6.6, 6.7, 2.9, 2.10 | L | **Personne** |
 | **6.10** Publier `1.0.0` | Version d'essai corrigée, accord propre à cette livraison (DEC-045), site vérifié en ligne. | étiquette, réglages ◆ | 6.8, 6.9 | M | **Personne** |
 
 **Fiches et recette du lot**

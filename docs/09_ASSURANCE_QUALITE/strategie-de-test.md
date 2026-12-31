@@ -1,6 +1,6 @@
 # Stratégie de test et qualité
 
-Phase documentaire 9 · **Proposé le 31 décembre 2026, aucun test n'est encore écrit ni joué** · Lancement `1.0.0`.
+Phase documentaire 9 · **Neuf choix acceptés le 31 décembre 2026 (DEC-063), aucun test n'est encore écrit ni joué** · Lancement `1.0.0`.
 
 **Pour qui :** la personne qui programme un essai, celle qui relit une PR, et le mainteneur qui décide d'une livraison.
 Les cas eux-mêmes sont dans les fiches ; la [matrice](matrice-de-tracabilite.md) les relie aux exigences.
@@ -36,7 +36,7 @@ partie automatique ne suffit pas. La [matrice](matrice-de-tracabilite.md#répart
 | **De bout en bout** | Un parcours entier : accueil, leçon, quiz, exercice, retour | Playwright, sur le site fabriqué, sous `/SBLinuxApp/` | TEST-EDU-001-03 : du plan à la leçon |
 | **Écrans (*responsive*)** | 360, 768, 1024 et 1440 px, les trois tailles de texte, puis 320 px et zoom 400 % | Playwright ; un vrai téléphone avant une livraison | TEST-UI-001-27 : rien ne déborde |
 | **Application et hors ligne** | Garder une leçon, rouvrir sans réseau, changer de version, réparer | Playwright avec un serveur d'essai ; installation, iPhone et Android à la main | TEST-CORE-001-09 à 54 |
-| **Accessibilité** | Clavier, focus, annonces, contrastes ; objectif WCAG 2.2 AA | axe à chaque PR ; à la main (choix 9) : NVDA avec Firefox et Chrome sous Windows, VoiceOver avec Safari sur iPhone, TalkBack avec Chrome sur Android, pour la leçon, le quiz et le terminal (TEST-LAB-001-28) ; contraste élevé de Windows (TEST-UI-001-61) | TEST-UI-001-31 : finir un quiz au clavier |
+| **Accessibilité** | Clavier, focus, annonces, contrastes ; objectif WCAG 2.2 AA | axe à chaque PR ; à la main, avec les trois lecteurs d'écran (DEC-063) : NVDA avec Firefox et Chrome sous Windows, VoiceOver avec Safari sur iPhone, TalkBack avec Chrome sur Android, pour la leçon, le quiz et le terminal (TEST-LAB-001-28) ; contraste élevé de Windows (TEST-UI-001-61) | TEST-UI-001-31 : finir un quiz au clavier |
 | **Sécurité** | Aucun secret, aucun chargement d'un autre site, HTML refusé, import sans effet s'il est invalide, failles des paquets | Fabrication et Navigateur ; `npm audit` | TEST-OPS-001-48 à 50, 57 ; TEST-USER-001-36 (import) ; TEST-EDU-001-10 (requêtes) |
 | **Performance** | Au plus 60 ko de scripts compressés par leçon (DEC-059) ; attente annoncée | Mesure à la fabrication ; essai avec réseau lent | TEST-UI-001-33 : réseau retardé |
 | **Contenus** | Fichiers valides ; corrigé rejoué ; sources ; relecture Linux ; un débutant | Fabrication, puis Personne | TEST-LAB-001-39 ; TEST-EDU-002-41 |
@@ -51,6 +51,7 @@ personne.
 | --- | --- |
 | Moteurs automatiques | Chromium, Firefox et WebKit, par Playwright. WebKit ne remplace pas un iPhone |
 | Appareils réels | La matrice de `CORE-001-F02` : Chrome sur Android ; Safari sur iPhone et iPad ; Edge sur Windows ; Safari sur macOS ; un navigateur sans installation, par exemple Firefox |
+| Navigateurs pris en charge | Les deux dernières versions majeures de Chrome, Edge, Firefox et Safari (DEC-063) |
 | Versions | Notées dans le compte rendu : appareil, système, navigateur, date, adresse, état du stockage et du cache |
 | Adresse du site | Toujours essayer sous `/SBLinuxApp/` **et** à la racine |
 | Hors connexion | Couper vraiment : suivre la méthode de [`OPS-001-F02`](../02_FUNCTIONAL_SPECIFICATIONS/OPS-001-mise-en-ligne.md) |
@@ -70,7 +71,7 @@ jamais un vrai secret révoqué.
 | Moment | Ce qui tourne | Ce qu'un échec bloque |
 | --- | --- | --- |
 | Pendant la tâche | Les tests de la tâche | Rien n'est annoncé fini |
-| Chaque PR | Installation, types, ESLint et Prettier, Vitest, fabrication, `npm audit`, Playwright avec axe (choix 4 et 5) | La fusion ([`OPS-001-F01`](../02_FUNCTIONAL_SPECIFICATIONS/OPS-001-controles-pr.md), `F03`). Une faille grave ne bloque que si la PR change des paquets |
+| Chaque PR | Installation, types, ESLint et Prettier, Vitest, fabrication, `npm audit`, Playwright avec axe (DEC-063) | La fusion ([`OPS-001-F01`](../02_FUNCTIONAL_SPECIFICATIONS/OPS-001-controles-pr.md), `F03`). Une faille grave ne bloque que si la PR change des paquets |
 | Avant une livraison | Tout ce qui précède ; les failles de tous les paquets, revérifiées 24 heures au plus avant l'envoi ; la recette à la main demandée par `OSS-001-F04` selon le changement, complète au lancement | La mise en ligne ([`OSS-001-F04`](../02_FUNCTIONAL_SPECIFICATIONS/OSS-001-versions-livraison.md)) |
 | Chaque mois | Adresses externes et failles | Rien ; une alerte (DEC-029, DEC-047) |
 
@@ -83,7 +84,7 @@ jamais un vrai secret révoqué.
 
 ## La recette à la main et son compte rendu
 
-Une page par version (choix 6), `docs/09_ASSURANCE_QUALITE/comptes-rendus/<numéro>.md`, créée avec la première recette.
+Une page par version (DEC-063), `docs/09_ASSURANCE_QUALITE/comptes-rendus/<numéro>.md`, créée avec la première recette.
 Le dossier n'existe pas avant. Aucune donnée personnelle : un participant est « débutant 1 » ; ni capture montrant un
 compte, ni nom d'appareil personnel.
 
@@ -98,7 +99,7 @@ fiche permet au mainteneur d'accepter, avec sa raison écrite.
 
 | Exigence | Comment elle est vérifiée | Cas ou tâche |
 | --- | --- | --- |
-| NFR-01 Performance | 60 ko de scripts au plus ; autres seuils à fixer après mesure (choix 3) | TEST-OPS-001-56 ; TEST-UI-001-33 pour l'attente annoncée ; tâche 1.42 |
+| NFR-01 Performance | 60 ko de scripts au plus ; autres seuils à fixer après mesure (DEC-063) | TEST-OPS-001-56 ; TEST-UI-001-33 pour l'attente annoncée ; tâche 1.42 |
 | NFR-02 Smartphone et ordinateur | Quatre largeurs, puis vrais appareils | TEST-UI-001-01, 02, 27, 31, 54 ; TEST-USER-001-52 |
 | NFR-03 Clavier | Playwright, axe et essai à la main | TEST-UI-001-31 ; TEST-LAB-001-21, 28 |
 | NFR-04 Code modulaire et typé | Types et frontières refusées par ESLint | TEST-OPS-001-58 ; tâches 1.1 à 1.3 |
@@ -106,7 +107,7 @@ fiche permet au mainteneur d'accepter, avec sa raison écrite.
 | NFR-06 Aucun secret exposé | Recherche à la fabrication et avant livraison | TEST-OPS-001-20, 27, 41 |
 | NFR-07 Cours hors ligne | Leçon gardée puis rouverte sans réseau | TEST-CORE-001-17, 22 |
 | NFR-08 Ajouter sans refonte | Une leçon ajoutée ne touche que `contenu/` | TEST-OPS-001-59 |
-| NFR-09 Documentation | Guide du développeur, depuis un clone neuf ; documentation de l'élève : **aucun cas** (choix 8) | TEST-OSS-001-25 à 33 ; tâche 6.3 |
+| NFR-09 Documentation | Guide du développeur, depuis un clone neuf ; documentation de l'élève : **aucun cas** : les aides dans les pages suffisent au lancement (DEC-063) | TEST-OSS-001-25 à 33 ; tâche 6.3 |
 | NFR-10 Navigateurs modernes | Trois moteurs, puis la matrice d'appareils | Tâches 1.5, 1.41 et 6.9 ; TEST-CORE-001-13 pour l'installation |
 | NFR-11 Contenu et interface séparés | Texte absent refusé ; langue inventée d'essai | TEST-I18N-001-01 à 09 |
 | NFR-12 Navigation et retour pédagogique | Essais avec des débutants | TEST-EDU-002-41, 42 pour le retour ; TEST-EDU-001-03 pour la navigation, **à constater** aussi en 0.5 et 5.9 |
@@ -119,13 +120,13 @@ critique a au moins un cas automatique vert.
 
 ## Pas de chiffre de couverture
 
-La mesure **proposée** (choix 1) est la [matrice](matrice-de-tracabilite.md) : chaque cas du lancement a une tâche qui le termine, et
+La mesure retenue (DEC-063) est la [matrice](matrice-de-tracabilite.md) : chaque cas du lancement a une tâche qui le termine, et
 chaque règle programmée a un essai juste et un faux. Un pourcentage de lignes exécutées ne dit pas si le résultat est
 juste.
 
-## À arbitrer
+## Choix acceptés (DEC-063)
 
-| Choix proposé | Raison | Autre possibilité |
+| Choix accepté | Raison | Possibilité écartée |
 | --- | --- | --- |
 | 1. Aucun objectif de pourcentage de couverture | La matrice dit ce qui est prouvé | Exiger 80 % des lignes |
 | 2. Navigateurs pris en charge : les deux dernières versions majeures de Chrome, Edge, Firefox et Safari | Une promesse qu'on peut essayer | La dernière seulement, ou aucune promesse écrite |
@@ -135,7 +136,7 @@ juste.
 | 6. Comptes rendus dans le dépôt, une page par version | Relisibles par tous, sans service en plus | Dans la PR de livraison seulement |
 | 7. Durée limite des contrôles avec navigateur : fixée après mesure au bilan 1.44 | Les cinq minutes de DEC-046 valent pour la conception | Garder cinq minutes |
 | 8. « Documentation utilisateur » (NFR-09) : les aides dans les pages suffisent au lancement | Aucun guide séparé n'est prévu | Écrire un guide de l'élève et son cas de recette |
-| 9. Les trois lecteurs d'écran avant `1.0.0`. **Préciserait `OSS-001-F04`**, qui en demande un | Chacun trouve des défauts différents | Un seul |
+| 9. Les trois lecteurs d'écran avant `1.0.0`. **Précise `OSS-001-F04`**, qui en demandait un | Chacun trouve des défauts différents | Un seul |
 
 ## Relectures et passation
 
@@ -151,6 +152,10 @@ restant ; les dernières corrections sont reprises.
 | `ela-pwa` | Promesses que Playwright ne tient pas sur Firefox et WebKit. Précisé ; à essayer à la tâche 1.5. |
 
 Ces avis ne valent pas validation humaine. Les niveaux sont proposés ; aucun test n'existe encore.
+
+**À arbitrer, signalé à la relecture de DEC-063 :** `OSS-001-F04` classe l'abandon d'un ancien navigateur en version
+majeure. Avec « les deux dernières versions majeures », chaque nouvelle version en sort une de la liste. Proposition : ce
+glissement normal ne change pas le numéro majeur.
 
 **Suite documentaire :** corrections du modèle de données signalées par les relecteurs (identifiants des cas de
 sauvegarde, SVG piégé, lecture de l'en-tête des leçons), puis la feuille de route (10) et la préparation au code (11).

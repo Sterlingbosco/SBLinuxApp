@@ -1,6 +1,6 @@
 # Matrice de traçabilité
 
-Phase documentaire 9 · **Proposé le 31 décembre 2026, aucun test n'est encore écrit ni joué** · Suite de la
+Phase documentaire 9 · **Établie le 31 décembre 2026, aucun test n'est encore écrit ni joué** · Suite de la
 [stratégie de test](strategie-de-test.md).
 
 Elle relie chaque exigence à ses fonctionnalités, histoires, tâches et cas de recette, puis aux tâches du
