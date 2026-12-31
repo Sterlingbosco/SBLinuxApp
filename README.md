@@ -70,6 +70,7 @@ ni de déploiement Pages.
 | Savoir dans quel ordre le site sera programmé | [Plan de développement](docs/08_PLAN_DEVELOPPEMENT/plan-de-developpement.md) · [Lots 0 et 1](docs/08_PLAN_DEVELOPPEMENT/premier-lot.md) · [Lots 2 à 6](docs/08_PLAN_DEVELOPPEMENT/lots-suivants.md) |
 | Savoir comment le site sera essayé | [Stratégie de test](docs/09_ASSURANCE_QUALITE/strategie-de-test.md) · [Exigences, fonctionnalités et cas de recette](docs/09_ASSURANCE_QUALITE/matrice-de-tracabilite.md) |
 | Savoir ce qui vient après le lancement | [Feuille de route](docs/10_ROADMAP/feuille-de-route.md) |
+| Préparer la programmation (non autorisée avant la tâche 0.4) | [Contexte](docs/PROJECT_CONTEXT.md) · [Règles pour coder](docs/AGENT_RULES.md) · [Backlog](docs/IMPLEMENTATION_BACKLOG.md) · [Décisions d'architecture](docs/ARCHITECTURE_DECISIONS.md) · [Critères communs](docs/ACCEPTANCE_CRITERIA.md) · Modèles de [fiche](docs/FEATURE_SPEC_TEMPLATE.md) et de [tâche](docs/TASK_TEMPLATE.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
 **Prochaine tâche :** chaque fonctionnalité de la WBS a sa fiche. Les choix des fiches sont acceptés (DEC-006 à DEC-064), sauf
@@ -95,7 +96,10 @@ l'extension de l'accord de fusion au code reste à arbitrer. La
 [stratégie de test](docs/09_ASSURANCE_QUALITE/strategie-de-test.md) (phase 9) est acceptée pour ses neuf choix (DEC-063).
 La
 [feuille de route](docs/10_ROADMAP/feuille-de-route.md) (phase 10) est acceptée (DEC-064).
-Prochain lot : la préparation au code (11).
+La
+préparation au code (phase 11) est proposée : les phases documentaires 0 à 11 sont rédigées, la 11 attendant l'accord du mainteneur.
+**Avant le premier code :** fusionner les contrôles des documents (PR nº 39), accepter le catalogue et le format de
+leçon, puis autoriser le début du code (tâches 0.1, 0.2 et 0.4 du [premier lot](docs/08_PLAN_DEVELOPPEMENT/premier-lot.md)).
 Restent soumis à validation : le
 [catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`) et le
 [format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md).
