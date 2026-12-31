@@ -60,8 +60,8 @@ espace ou tabulation, contrôle ASCII (U+0000 à U+001F et U+007F), guillemet, b
 `*`, `?`, `[`, `|`, `&`, `;`, `<`, `>`, `$` ou U+0060. Ce sont les limites des noms du scénario, pas celles de Linux.
 Cela n'interdit pas `.` et `..` comme composants de navigation dans une commande.
 
-**Groupe principal :** le format de phase 5 ne le distingue pas encore des autres groupes. Le champ proposé
-comble ce manque pour respecter F02 ; il devra être reporté après accord. Les exemples à un seul groupe gardent
+**Groupe principal :** le [format des contenus](../05_DATA_MODEL/contenus.md) propose maintenant ce champ, nécessaire
+pour respecter F02. Les exemples à un seul groupe gardent
 le même sens. Les créations ont `755` ou `644`, même si le parent porte d'autres droits : convention de simulation,
 pas une implémentation de `umask`, des ACL ou de tous les comportements Linux.
 

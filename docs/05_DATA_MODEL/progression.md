@@ -123,8 +123,9 @@ Cela ne résout pas la collision de deux ouvertures de la même adresse, limite 
 
 ## Changer de format
 
-- **Quand passer à 2 ?** Dès qu'un champ est ajouté, retiré ou change de sens. Une ancienne page ne comprendrait pas
-  le nouveau champ et le perdrait en récrivant.
+- **Quand passer à 2 ?** Dès qu'un champ est ajouté, retiré ou change de sens, **et dès qu'une valeur ou une limite
+  nouvelle est permise**, par exemple une nature « défi ». Une ancienne page ne comprendrait pas la nouveauté : elle la
+  perdrait en récrivant, ou dirait les données illisibles au lieu de « format plus récent ».
 - **Une conversion par numéro :** de 1 à 2, puis de 2 à 3. Un très ancien document passe par toutes, l'une après
   l'autre. Chaque conversion est une règle : elle reçoit un document et en rend un autre.
 - **Aucune conversion n'est retirée.**
