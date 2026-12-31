@@ -170,7 +170,7 @@ le numéro de la leçon, par exemple « 5.2, leçon 9 ». Plans : [Introduction]
 | **6.1** Afficher crédits et licences | Page fabriquée depuis les fiches ; retrait rapide d'un élément contesté. | `src/pages/`, `outils/` ◆ | 2.11 | M | Haute |
 | **6.2** Écrire « Nouveautés » | Un seul texte pour le site et GitHub ; numéro choisi selon la règle. | `CHANGELOG.md`, `src/pages/` | 1.44 | S | Haute |
 | **6.3** Compléter le guide et essayer issues, revue et fusion | « Lancer le site » essayé depuis un clone neuf, sous Windows et Linux. Modèles d'issue, revue et fusion essayés selon leurs cas. | `CONTRIBUTING.md` ◆ | 1.44 | M | Normale |
-| **6.4** Fabriquer une fois et garder les fichiers | Empreintes comparées ; les fichiers essayés sont ceux qui partent. | `.github/workflows/` ◆ | 2.12, 1.44 | M | Critique |
+| **6.4** Fabriquer une fois et garder les fichiers | Empreintes comparées ; fabrication après la fusion, et les fichiers contrôlés partent sans nouvelle fabrication. | `.github/workflows/` ◆ | 2.12, 1.44 | M | Critique |
 | **6.5** Contrôler une livraison | Contenus relus, volumes, failles, notes, anciens exports lisibles. | `outils/`, `.github/workflows/` ◆ | 6.4, 6.2 | M | Critique |
 | **6.6** Approuver, envoyer, vérifier | Accord du mainteneur, envoi, contrôle des adresses, réparation essayée dans un dépôt temporaire. | `.github/workflows/` ◆ | 6.5 | L | Critique |
 | **6.7** Contrôler chaque mois | Failles et adresses mortes signalées, sans commit ni message automatique. | `.github/workflows/` ◆ | 6.5 | M | Normale |

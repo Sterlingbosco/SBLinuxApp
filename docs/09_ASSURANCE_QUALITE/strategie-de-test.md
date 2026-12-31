@@ -157,7 +157,7 @@ Ces avis ne valent pas validation humaine. Les niveaux sont proposés ; aucun te
 majeure. Avec « les deux dernières versions majeures », chaque nouvelle version en sort une de la liste. Proposition : ce
 glissement normal ne change pas le numéro majeur.
 
-**Fait ensuite :** les corrections du modèle de données (cas de sauvegarde, figures SVG avec TEST-OPS-001-60, en-tête
-des leçons).
+**Fait ensuite :** les corrections du modèle de données (cas de sauvegarde, figures SVG avec TEST-OPS-001-60). La
+lecture de l'en-tête des leçons reste à arbitrer, dans les [contenus](../05_DATA_MODEL/contenus.md).
 
-**Suite documentaire :** la feuille de route (10), puis la préparation au code (11).
+**Suite documentaire :** la [feuille de route](../10_ROADMAP/feuille-de-route.md) (10), puis la préparation au code (11).
