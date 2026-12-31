@@ -69,6 +69,7 @@ ni de déploiement Pages.
 | Préparer les cinq leçons Device Tree, sans les publier | [Plans détaillés proposés](docs/07_PEDAGOGIE/plans-device-tree.md) |
 | Savoir dans quel ordre le site sera programmé | [Plan de développement](docs/08_PLAN_DEVELOPPEMENT/plan-de-developpement.md) · [Lots 0 et 1](docs/08_PLAN_DEVELOPPEMENT/premier-lot.md) · [Lots 2 à 6](docs/08_PLAN_DEVELOPPEMENT/lots-suivants.md) |
 | Savoir comment le site sera essayé | [Stratégie de test](docs/09_ASSURANCE_QUALITE/strategie-de-test.md) · [Exigences, fonctionnalités et cas de recette](docs/09_ASSURANCE_QUALITE/matrice-de-tracabilite.md) |
+| Savoir ce qui vient après le lancement | [Feuille de route proposée](docs/10_ROADMAP/feuille-de-route.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
 **Prochaine tâche :** chaque fonctionnalité de la WBS a sa fiche. Les choix des fiches sont acceptés (DEC-006 à DEC-063), sauf
@@ -92,7 +93,9 @@ L'essai humain de la leçon témoin reste à faire avant d'écrire les cours. Le
 [plan de développement](docs/08_PLAN_DEVELOPPEMENT/plan-de-developpement.md) (phase 8) est accepté (DEC-062) ; seule
 l'extension de l'accord de fusion au code reste à arbitrer. La
 [stratégie de test](docs/09_ASSURANCE_QUALITE/strategie-de-test.md) (phase 9) est acceptée pour ses neuf choix (DEC-063).
-Prochain lot : les corrections du modèle de données, puis la feuille de route (10) et la préparation au code (11).
+La
+[feuille de route](docs/10_ROADMAP/feuille-de-route.md) (phase 10) est proposée, avec quatre choix à arbitrer.
+Prochain lot : la préparation au code (11).
 Restent soumis à validation : le
 [catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`) et le
 [format de leçon](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-002-lecon.md).
