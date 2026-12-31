@@ -457,4 +457,4 @@ leçon 15 aidait encore trop : le message est maintenant une question générale
 
 Ces avis ne valident ni les durées, ni les cours à écrire. Aucun ne vaut validation humaine.
 
-**Suite documentaire :** plans du module Démarrage, leçons 22 à 27.
+**Suite documentaire :** [plans du module Démarrage](plans-demarrage.md), leçons 22 à 27.
