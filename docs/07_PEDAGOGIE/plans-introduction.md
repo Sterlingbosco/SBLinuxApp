@@ -13,8 +13,7 @@ Phase documentaire 7 · **Plans proposés, pas six cours prêts à publier**.
 construction et cible d'un programme. Aucun noyau, script ou compilateur n'est lancé.
 
 Les repères 01 à 06 et O1/O2 sont locaux à ce plan, pas des identifiants à créer dans le catalogue.
-Les chapitres N0.x sont ceux du programme, pas un échelon du catalogue. L'arbitrage de phase 5 sur cet échelon
-reste ouvert ; ces plans ne le suppriment ni ne le valident.
+Les chapitres N0.x sont ceux du programme, pas un échelon du catalogue. Le catalogue n'a pas de chapitres au lancement (DEC-061).
 Les intentions de quiz ne sont pas des énoncés finalisés ni un fichier d'activité. Avant publication, rédiger
 chaque énoncé, tous ses choix et les explications de chaque mauvais choix selon DEC-012, puis les faire relire.
 L'essai débutant et la relecture humaine Linux du témoin restent à réaliser avant production des autres cours
@@ -317,7 +316,7 @@ précises et les observations humaines. Aucun résultat sur carte, navigateur, c
 | `ela-pedagogie` | Définition de l'interface série, facteur KiB/MiB et correspondance préfixe/cible rendus explicites avant les questions ; contre-relecture favorable. Durées et compréhension réelles restent à éprouver. |
 | `ela-linux-embarque` | Rôles, contraintes M/P, couches, GNU/BusyBox et limites du bureau/embarqué cohérents ; avis favorable. Qualification des sources et avis humain toujours nécessaires avant les cours. |
 | `ela-toolchains` | Métadonnées fictives, hôte/cible/ABI et limites de la liaison statique explicites ; contre-relecture favorable après ajout des libellés à côté des préfixes et de la variante de quiz. |
-| `ela-catalogue` | Six types et douze chapitres conformes ; contre-relecture distinguant prérequis 03 et suite 05 du témoin. L'échelon chapitre du catalogue reste un arbitrage de phase 5, non tranché par ce plan. |
+| `ela-catalogue` | Six types et douze chapitres conformes ; contre-relecture distinguant prérequis 03 et suite 05 du témoin. L'échelon chapitre du catalogue, alors ouvert, est écarté depuis par DEC-061. |
 | `ela-quiz` | Rattachements des intentions 01/02 précisés ; quiz 06 fondé sur un autre binaire au nom trompeur, pas la recopie de l'exercice. Contre-relecture favorable ; les énoncés/distracteurs complets restent à écrire. |
 | `ela-ressources`, `ela-accessibilite`, `ela-licences`, `ela-recette` | Dates et limites des lectures automatiques, refus d'accès, textes alternatifs, droits et huit scénarios de relecture/recette correctement séparés des validations humaines ou navigateur ; avis favorable. |
 

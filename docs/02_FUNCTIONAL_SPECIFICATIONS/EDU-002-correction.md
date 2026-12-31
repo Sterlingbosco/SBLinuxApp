@@ -51,6 +51,8 @@ comprend pourquoi.
 
 ### Ce que l'auteur écrit
 
+Les champs à remplir sont dans [Les contenus](../05_DATA_MODEL/contenus.md) (DEC-061).
+
 **Pour une question de quiz.** Une explication générale, qui donne la bonne réponse et
 le raisonnement ; une phrase par erreur prévue ; un passage à relire.
 

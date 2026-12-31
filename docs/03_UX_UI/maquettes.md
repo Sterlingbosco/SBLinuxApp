@@ -11,8 +11,7 @@ pas :** les couleurs, la police et les espaces. Voir l'[identité visuelle](iden
 
 **Règle de lecture.** Une fiche est le document qui décrit les règles d'une partie du site. Les fiches de la
 [phase 2](../02_FUNCTIONAL_SPECIFICATIONS/UI-001-navigation.md) font foi : si un dessin contredit une fiche, le
-dessin est faux. Les codes DEC renvoient aux décisions déjà prises. Les textes de leçon, de parcours et de
-chapitre sont des exemples ; `...` coupe un texte.
+dessin est faux. Les codes DEC renvoient aux décisions déjà prises. Les textes de leçon et de parcours sont des exemples ; `...` coupe un texte.
 
 **Les signes :** `[ … ]` un bouton, `→` un lien, `( )` un choix, `(•)` le choix sélectionné, `[ Choisir : … ]` une
 liste à ouvrir, `[____]` un champ à remplir, `·` une séparation. Chaque dessin a sa description écrite juste
@@ -143,7 +142,7 @@ téléphone, sans le cadre commun.** Sur ordinateur, l'ordre des blocs est le m�
 - **À l'arrivée,** la lecture commence au titre de la page, ou au passage demandé.
 - **Un seul titre de niveau 1 par page :** son nom. Niveau 2 : les parties de l'accueil et d'un projet, les
   modules d'un plan, les passages d'une leçon, l'exercice, le quiz, le titre des résultats de recherche, les
-  lettres du glossaire, les groupes de ressources. Niveau 3 : chapitres, questions, étapes d'un projet, chaque
+  lettres du glossaire, les groupes de ressources. Niveau 3 : questions, étapes d'un projet, chaque
   résultat, notions, fiches de ressources et résumé d'import.
 
 <a id="affichage"></a>
@@ -338,12 +337,10 @@ le bouton. Ce n'est pas une fenêtre. Rien n'est ajouté avant la confirmation.
 |                                      |
 | Module Commandes Linux               |
 |   1 sur 8 terminée                   |
-|   Se repérer et ranger               |
 |     → Se repérer dans l'arborescence |
 |       Terminée                       |
 |     → Créer une arborescence         |
 |       Exercice réussi, reste le quiz |
-|   Lire et chercher                   |
 |     Connexion nécessaire             |
 |     → Lire et rechercher             |
 |       À faire                        |
@@ -355,8 +352,7 @@ le bouton. Ce n'est pas une fenêtre. Rien n'est ajouté avant la confirmation.
 ```
 
 **En mots.** Le premier dessin est la liste des parcours : public, nombre de leçons, objectif, première leçon,
-état et lien vers le plan. Le second est un plan : objectif, prérequis, bouton pour continuer, puis le module, ses
-chapitres et l'état de chaque leçon. Le module est un cadre ouvert, pas un bouton : seuls les liens s'ouvrent. Le
+état et lien vers le plan. Le second est un plan : objectif, prérequis, bouton pour continuer, puis le module, ses leçons et l'état de chaque leçon. Le module est un cadre ouvert, pas un bouton : seuls les liens s'ouvrent. Le
 projet est à sa place, après la leçon qu'il suit, et n'est pas compté parmi les leçons. « Prérequis conseillé » ne
 bloque rien. « Connexion nécessaire » est écrit avant le lien, et seulement sans réseau.
 

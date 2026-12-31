@@ -70,8 +70,9 @@ prévues, non.
 
 **État de départ d'un terminal.** L'exercice précise le répertoire courant, les
 fichiers et les répertoires, avec leur contenu, leur propriétaire, leur groupe et
-leurs droits. S'ils servent, il précise aussi l'utilisateur, ses groupes et les
-processus visibles.
+leurs droits. S'ils servent, il précise aussi l'utilisateur, ses groupes, son groupe principal (DEC-061) et les
+processus visibles. Les fichiers à écrire sont dans
+[Les contenus](../05_DATA_MODEL/contenus.md).
 
 **Formes de réponse.** Un critère porte sur le résultat, jamais sur la suite de
 commandes ou de clics :

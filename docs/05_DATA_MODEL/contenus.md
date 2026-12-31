@@ -1,6 +1,6 @@
 # Écrire les contenus
 
-Phase documentaire 5 · **Proposition à arbitrer, rien n'est développé** · Complète le
+Phase documentaire 5 · **Accepté le 31 décembre 2026 (DEC-061), rien n'est développé** · Complète le
 [modèle de données](modele-de-donnees.md).
 
 **À qui sert ce document ?** À l'auteur d'un cours. Il montre quels fichiers écrire et ce que le contrôle refusera.
@@ -576,9 +576,9 @@ navigateur : c'est la limite acceptée d'un site sans serveur (DEC-010).
 **Les contrôles sont écrits pour le projet,** avec un seul paquet : `yaml`, employé à la fabrication seulement. Les
 mêmes petites fonctions contrôlent aussi la progression dans le navigateur, où aucun paquet n'est permis (DEC-060).
 
-## À arbitrer
+## Choix acceptés (DEC-061)
 
-| Choix proposé | Pourquoi | Alternative |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | YAML pour les quiz, exercices et listes ; Markdown pour les cours | Se lit et se relit sans outil. Limite : des pièges, d'où les règles d'écriture. | JSON : plus sûr, mais pénible pour du texte. |
 | Paquet `yaml`, à la fabrication ; **complète DEC-059** | Il donne le numéro de ligne des erreurs. | Écrire notre propre lecteur. |
@@ -599,10 +599,9 @@ mêmes petites fonctions contrôlent aussi la progression dans le navigateur, o�
 | Contrôles écrits pour le projet | Mêmes règles à la fabrication et dans le navigateur. | Zod, déjà employé par Astro, pour la fabrication. |
 | `figures/`, `catalogue.yaml` et les deux listes ajoutés ; **complète DEC-060** | Ces contenus n'avaient pas de place. | Les ranger dans `lecons/`. |
 
-## Contrôles à écrire après accord
+## Contrôles à écrire
 
-Dans `OPS-001-F03`, chacun avec un exemple juste et un exemple faux : `#` après une valeur ; droits, version ou
-réponse sans guillemets ; champ inconnu ; titre sans nom de passage ; code sans nature ; leçon placée dans deux
+TEST-OPS-001-52 à 55 (`OPS-001-F03`) en reprennent l'essentiel. Chacun de ces points est à écrire avec un exemple juste et un exemple faux : `#` après une valeur ; droits, version d'outil ou réponse sans guillemets ; champ inconnu ; titre sans nom de passage ; code sans nature ; leçon placée dans deux
 modules ; quiz employé par deux leçons ; prérequis en boucle ; identifiant déjà pris par une autre nature ; contenu
 changé sans nouvelle version ni « même sens » ; version d'activité entière, au plus 9 007 199 254 740 991, acceptée,
 version d'outil numérique refusée ; attendu `"8,5"` comparé à `8.5` en anglais et à `8,5` en français ; exercice de

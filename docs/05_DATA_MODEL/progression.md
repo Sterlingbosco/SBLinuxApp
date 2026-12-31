@@ -1,6 +1,6 @@
 # La progression et les données du site sur l'appareil
 
-Phase documentaire 5 · **Proposition à arbitrer, rien n'est développé** · Complète le
+Phase documentaire 5 · **Accepté le 31 décembre 2026 (DEC-061), rien n'est développé** · Complète le
 [modèle de données](modele-de-donnees.md). Règles : `USER-001-F02`, `USER-001-F03`, `USER-001-F04`, `EDU-002-F05` et
 [Hors connexion et onglets](../04_ARCHITECTURE/hors-connexion-et-onglets.md).
 
@@ -65,7 +65,7 @@ contradiction : le document ou le fichier est refusé.
 | localStorage | `embedded-linux-academy:taille-texte` | `normale`, `grande` ou `tres-grande` |
 | localStorage | `embedded-linux-academy:animations` | `appareil` ou `reduites` |
 | localStorage | `embedded-linux-academy:garder-demande` | `oui`, ou rien |
-| localStorage ou sessionStorage | `embedded-linux-academy:passage:<au hasard>` | Note de passage : `vers`, `protegee`, `heure`, `repere` (proposé ci-dessous) |
+| localStorage ou sessionStorage | `embedded-linux-academy:passage:<au hasard>` | Note de passage : `vers`, `protegee`, `heure`, `repere` (voir ci-dessous) |
 | IndexedDB `embedded-linux-academy-fichiers:<chemin>` | Un par adresse du site | Le hors connexion, plus bas |
 
 Une valeur inconnue dans un réglage donne la valeur de départ, sans message.
@@ -79,7 +79,7 @@ transaction que la progression et la dernière leçon. Il n'est jamais exporté,
 (DEC-060). Un repère qui n'a pas pu être lu reste « inconnu », différent de « absent » ; les règles de reprise de
 DEC-060 s'appliquent, notamment TEST-USER-001-56.
 
-**Précision proposée pour les notes de passage :** elles portent aussi le `repere` connu à leur création (`null`
+**Notes de passage (DEC-061) :** elles portent aussi le `repere` connu à leur création (`null`
 s'il était absent). Sans repère connu, aucune note n'est créée. À l'arrivée, le site contrôle ce repère avant
 d'appliquer la note. S'il a changé, la note
 est périmée, même si sa suppression après l'effacement a échoué. Si le repère ne peut pas être lu, aucune note
@@ -151,9 +151,9 @@ sont refaites, pas converties. La progression n'est jamais concernée.
 
 **Comparer deux versions :** nombre par nombre. `1.10.0` est donc plus récente que `1.9.0`.
 
-## À arbitrer
+## Choix acceptés (DEC-061)
 
-| Choix proposé | Pourquoi | Alternative |
+| Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
 | Champs en français, comme les fiches ; **suit DEC-060** | Une personne peut lire son propre fichier. | Noms anglais. |
 | Champ inconnu refusé dans un format connu | Le perdre sans le dire serait pire. | L'ignorer. |
@@ -166,7 +166,7 @@ sont refaites, pas converties. La progression n'est jamais concernée.
 ## Tests
 
 Les cas de recette sont déjà décrits, **pas exécutés** : TEST-USER-001-17 à 43, TEST-USER-001-56 et
-TEST-EDU-002-59 à 63. Après accord, compléter les recettes de `USER-001-F02` et `F03` :
+TEST-EDU-002-59 à 63. DEC-061 y ajoute TEST-USER-001-57 à 61, écrits dans `USER-001-F02` et `F03`. Les règles à couvrir :
 
 | Contrôle | État initial → action → résultat attendu |
 | --- | --- |

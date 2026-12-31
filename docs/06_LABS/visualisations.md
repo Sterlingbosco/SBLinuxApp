@@ -1,6 +1,6 @@
 # LAB-002 — Contrat technique des illustrations
 
-Phase documentaire 6 · **Proposition à arbitrer, rien n'est développé** · Illustrations du MVP.
+Phase documentaire 6 · **Accepté le 31 décembre 2026 (DEC-061), rien n'est développé** · Illustrations du MVP.
 [WBS](../01_WORK_BREAKDOWN_STRUCTURE.md) · [Architecture](../04_ARCHITECTURE/architecture-du-code.md) ·
 [Illustrations et mouvement](../02_FUNCTIONAL_SPECIFICATIONS/UI-001-illustrations-mouvement.md).
 
@@ -14,12 +14,11 @@ une hiérarchie documentaire pour le DTS, deux figures distinctes pour le lien m
 Les règles acceptées de [F01 démarrage](../02_FUNCTIONAL_SPECIFICATIONS/LAB-002-demarrage.md),
 [F02 nœuds et propriétés](../02_FUNCTIONAL_SPECIFICATIONS/LAB-002-noeuds-proprietes.md) et
 [F03 matériel–noyau](../02_FUNCTIONAL_SPECIFICATIONS/LAB-002-materiel-noyau.md), DEC-038 à DEC-040,
-DEC-058 à DEC-060 et UI-001 restent prioritaires. Ce document prépare leur réalisation ; il n'accepte pas les
-choix encore proposés du [modèle de contenus](../05_DATA_MODEL/contenus.md).
+DEC-058 à DEC-060 et UI-001 restent prioritaires. Ce document prépare leur réalisation, avec le [modèle de contenus](../05_DATA_MODEL/contenus.md) accepté par DEC-061.
 
 ## 1. Ce que le navigateur reçoit
 
-**Choix proposé : fabriquer les explications en HTML, charger les SVG comme images.** Pas de modèle de matériel
+**Choix retenu (DEC-061) : fabriquer les explications en HTML, charger les SVG comme images.** Pas de modèle de matériel
 à interpréter, de compilateur de DTS ni de bibliothèque graphique. Le dessin n'est pas la source du texte :
 perdre l'image ne fait pas perdre l'information.
 
@@ -32,14 +31,13 @@ perdre l'image ne fait pas perdre l'information.
 | Extrait DTS et explications F02 | Texte échappé, liste imbriquée, repères expliqués | Ni arbre ARIA, ni analyse syntaxique ou sélection de nœud |
 | Deux figures et tableaux F03 | Deux ensembles séparés ; version courte distincte | Pas de défilement d'étapes ni de simulation du bus |
 
-Si la proposition de phase 5 est acceptée, les SVG et leurs métadonnées seront dans `contenu/fr/figures/`.
-Le lien court `figure:` reste lui aussi proposé. Aucun dossier de contenu vide ni fichier de figure factice
+Les SVG et leurs métadonnées seront dans `contenu/fr/figures/`, appelés par le lien court `figure:` (DEC-061). Aucun dossier de contenu vide ni fichier de figure factice
 n'est créé ici. La présente spécification n'ajoute ni registre de médias ni nouveau schéma général.
 
 La fabrication vérifie les références puis assemble la page avec les ressources de sa version. Les gabarits
 restent dans `src/gabarits/` ; les quelques interactions relèvent de `src/activites/` selon DEC-060.
 Elles ne lisent pas la progression. Les contrôles éditoriaux restent dans la fabrication et les règles.
-Aucune dépendance supplémentaire n'est proposée.
+Aucune dépendance supplémentaire n'est nécessaire.
 
 ## 2. Un contexte explicite par représentation
 
@@ -191,16 +189,15 @@ Aucune figure, interface, compilation `dtc`/`dt-validate`, session navigateur ou
 pour ce lot. Les références techniques sont celles des fiches : U-Boot 2024.10, Linux 6.12, Devicetree Specification
 0.4 et les bindings qu'elles citent ; aucune mise à jour implicite de ces versions.
 
-## 7. Arbitrages, relectures et passation
+## 7. Choix acceptés, relectures et passation
 
-| Proposition technique | Motif | Alternative |
+| Choix retenu (DEC-061) | Motif | Alternative écartée |
 | --- | --- | --- |
 | HTML initial complet et SVG en image native | Explication indépendante des scripts et absence de contenu SVG injecté | Dessin SVG intégré au HTML, avec vérifications et gestion des noms supplémentaires |
-| Amélioration progressive de F01 seulement | C'est la seule navigation par étapes acceptée ; F02/F03 restent fixes | Tout laisser visible sans navigation, à arbitrer par rapport à F01 |
+| Amélioration progressive de F01 seulement | C'est la seule navigation par étapes acceptée ; F02/F03 restent fixes | Tout laisser visible sans navigation |
 | Pas de modèle DTS ni de moteur de graphe | Les extraits sont connus et le MVP est documentaire | Parseur, éditeur ou diagramme interactif, hors du périmètre accepté |
 
-Ces choix de réalisation sont proposés, pas une DEC nouvelle. Après accord, reporter les précisions de rendu
-dans les gabarits et contrôles prévus ; ne pas créer une API ou un service pour trois illustrations.
+Reporter les précisions de rendu dans les gabarits et contrôles, au premier code ; ne pas créer une API ou un service pour trois illustrations.
 **Relectures :** quatre lectures croisées et une contre-relecture, sans réserve bloquante restante.
 
 | Mandats consultés | Constats et traitement |

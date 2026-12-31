@@ -85,6 +85,7 @@ Ils seront créés avec le premier code, jamais vides.
 
 ```text
 contenu/fr/          lecons/ quiz/ exercices/ parcours/ projets/ glossaire/ ressources/
+                     figures/ et catalogue.yaml (DEC-061)
 textes/fr/           textes du site : boutons, messages, erreurs
 licences/            fiches des éléments repris et textes des licences
 outils/              contrôle des contenus, index, liste hors connexion
@@ -221,14 +222,13 @@ DEC-054).
 | Réglages | localStorage, **une entrée par réglage** | Taille du texte, animations |
 | « Demande de garder les données déjà faite » | localStorage, entrée à part | Oui ou non. « Rétablir » les réglages n'y touche pas |
 | État de l'onglet | sessionStorage et historique | Réglage non enregistré ; origine de la page |
-| Note de passage | sessionStorage pour un clic simple ; localStorage pour un nouvel onglet, une entrée par ouverture | Chemin visé, protégée ou non, heure. Jamais exportée. Effacée à la lecture, sinon à la prochaine ouverture du site |
+| Note de passage | sessionStorage pour un clic simple ; localStorage pour un nouvel onglet, une entrée par ouverture | Chemin visé, protégée ou non, heure et repère d'effacement (DEC-061). Jamais exportée. Effacée à la lecture, sinon à la prochaine ouverture du site |
 | Version du site à ouvrir | Autre base IndexedDB, propre au hors connexion | Version active, version à éviter, version en préparation, leçons et projets complets |
 | Fichiers du site | Cache du navigateur | Pages, images, données des activités |
 
 **Pourquoi un seul document ?** Chaque enregistrement lit le document, le contrôle, ajoute la réussite et le
 récrit **dans une seule opération**. Deux onglets passent l'un après l'autre. La même forme sert à l'export. La
-progression du lancement reste petite. La taille maximale sera fixée en phase 5 : elle limite l'export et
-l'import, mais n'empêche jamais d'enregistrer une réussite.
+progression du lancement reste petite. La taille maximale est de 10 Mo (DEC-061) : elle limite l'export et l'import, mais n'empêche jamais d'enregistrer une réussite.
 
 - **Annoncé seulement après confirmation.** Le site attend la fin de l'opération. Il demande aussi au navigateur
   d'attendre l'écriture sur le disque (mode « strict »). C'est une demande, pas une garantie : elle sera essayée.
@@ -393,10 +393,10 @@ phrases ont été ajoutées telles que proposées.
 
 ## Passation
 
-- **Phase documentaire 5 (données) :** format des leçons, quiz, exercices, catalogue, sauvegarde et liste hors
+- **Phase documentaire 5 (données), faite (DEC-061) :** format des leçons, quiz, exercices, catalogue, sauvegarde et liste hors
   connexion. Taille et nombre maximal d'éléments, et ce qui se passe près de la limite. Absence de la marque du
   site dans le téléchargement de données illisibles.
-- **Phase documentaire 6 (laboratoires) :** règles du terminal et des visualisations ; limites de la simulation.
+- **Phase documentaire 6 (laboratoires), faite (DEC-061) :** règles du terminal et des visualisations ; limites de la simulation.
   Ligne très longue, grande sortie et grand nombre de fichiers (`LAB-001-F05`).
 - **Phase documentaire 8 :** ordre des tâches du premier lot.
 - **Report de DEC-060 :** fait dans les fiches (liste dans l'[audit](../00_PROJECT_AUDIT.md)). Avec le premier

@@ -15,7 +15,7 @@ protocole de son essai. Il ne s'agit ni de 32 leçons rédigées ni d'un catalog
 Lot principal `EDU-002-F01` / `EDU-002-US01`, dépendant de `EDU-001-F02/F04` sans changer leur périmètre.
 DEC-006 fixe la liste ; DEC-007 rend les prérequis non bloquants. Le catalogue et le format éditorial complet
 restent proposés. Les décisions acceptées sur quiz, exercices, correction et ordre d'affichage restent prioritaires.
-Les formats de fichiers de phase 5 ne sont pas validés par ce référentiel.
+Les formats de fichiers de phase 5 sont acceptés (DEC-061).
 
 ## 1. Partir de la production, pas du titre
 
@@ -146,7 +146,7 @@ Une leçon conseillée non publiée ne devient pas un lien cassé ; aucun besoin
 
 Le [témoin `intro-chemin-temperature`](../02_FUNCTIONAL_SPECIFICATIONS/exemples/lecture-temperature.md)
 reste un document de conception, non publié. Ses balises de présentation ne sont pas une permission de HTML dans
-les futurs contenus (DEC-060). La conversion dans les formats de phase 5 attend leur accord et le lot de code.
+les futurs contenus (DEC-060). La conversion dans les formats de phase 5 (DEC-061) attend le lot de code.
 
 | Point examiné | Constat documentaire et portée |
 | --- | --- |

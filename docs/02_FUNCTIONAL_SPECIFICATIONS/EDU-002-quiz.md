@@ -49,8 +49,7 @@ Ce quiz a trois questions. Il en faut donc trois justes pour atteindre 80 %.
 **Contenu.** Un quiz a un identifiant stable et une version. Chaque question et chaque réponse proposée ont
 aussi un
 identifiant écrit par l'auteur, qui ne dépend ni de leur place, ni de leur texte, et ne resert jamais pour une
-autre (DEC-048). Un quiz compte au moins
-trois questions. Chaque question indique l'objectif qu'elle évalue, et chaque
+autre (DEC-048). Un quiz compte de trois à vingt questions (DEC-061). Une question peut montrer un tableau ou un extrait avant ses choix. Chaque question indique l'objectif qu'elle évalue, et chaque
 objectif de la leçon est évalué au moins une fois. Au MVP, trois formes suffisent : choix unique, valeur numérique et
 association. Une réponse libre n'est jamais notée ; elle peut seulement être
 proposée comme réflexion personnelle.
@@ -155,6 +154,8 @@ débutants ou un lot suivant montre un besoin.
 | Un seul seuil pour tout le site | Une règle unique à expliquer et à ajuster après l'essai. | Un seuil par parcours ou par quiz. |
 | Trois formes de question au MVP | Elles couvrent la leçon témoin et restent utilisables au clavier. | Ajouter le choix multiple ou la remise en ordre. |
 | Réponses détaillées non transmises. **Modifié par DEC-051 :** les identifiants des questions fausses le sont, dès le lancement | Moins de données à conserver sur l'appareil, mais de quoi dire quel objectif revoir ([USER-002-F02](USER-002-historique-revisions.md)). | Garder les réponses données. |
+
+**Précisé ensuite (DEC-061) :** vingt questions au plus, pour éviter une page trop longue (TEST-OPS-001-52).
 
 **Ajouté avec l'exercice (DEC-011) :** une valeur peut s'écrire en hexadécimal, pour
 qu'une même réponse soit traitée de la même façon dans le quiz et dans l'exercice.

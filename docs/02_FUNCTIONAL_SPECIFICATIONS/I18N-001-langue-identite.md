@@ -10,8 +10,8 @@ autre langue arrive, pour ne rien refaire, et entendre chaque texte dans sa lang
 **I18N-001-US02.** En tant qu'auteur, je veux écrire et corriger les textes sans toucher aux règles du site, pour
 ne rien casser.
 
-**Prérequis.** Des identifiants stables ([EDU-001](EDU-001-catalogue.md), DEC-030). Le format des fichiers sera
-choisi avec le modèle de données (phase documentaire 5).
+**Prérequis.** Des identifiants stables ([EDU-001](EDU-001-catalogue.md), DEC-030). Le format des fichiers est
+dans [Les contenus](../05_DATA_MODEL/contenus.md) (DEC-061).
 **Déclencheur.** Un texte est écrit, corrigé ou affiché.
 **Données.** Identifiants, textes français, langue de chaque texte.
 
@@ -175,9 +175,9 @@ relecture.
 
 ## Passation
 
-- **Phase documentaire 5 (données) :** format des textes par langue ; identifiants des parties ; une seule ligne
-  par identifiant, un état par langue, une ligne par adresse `en/` ; dire si corriger une seule traduction change
-  le numéro de version.
+- **Report de DEC-061 :** une traduction ne contient que des textes ; elle ne peut pas changer une correction et ne
+  change pas le numéro de version. Seule exception : les mots acceptés dans une réponse de forme
+  `texte`. Indices, résumé, sources, points à retrouver et connaissances conseillées sont traduits d'après leur rang.
 - **Architecture (DEC-059) :** textes du site dans des fichiers de données. Reste à fixer : comportement d'une
   page traduite par le navigateur, formes du nombre et langue inventée.
 - **`OPS-001-F03`, report fait (DEC-048) :** ces refus sont dans le tableau des contrôles ; une relecture et une

@@ -140,8 +140,8 @@ téléphone. Si la règle n'est pas réalisable partout, la limite sera à accep
 et le bouton Retour ; `ela-exigences`, la limite entre choix fixés et ouverts. Ces avis ne
 valent pas validation humaine.
 
-**Passation à l'architecture :** fixer une limite pour une ligne très longue, une très
-grande sortie ou un très grand nombre de fichiers.
+**Passation à l'architecture, faite (DEC-061) :** les limites d'une ligne, d'une sortie
+et du nombre de fichiers sont dans le [contrat du terminal](../06_LABS/terminal-simule.md).
 
 **Suite :** les cinq fonctions de `LAB-001` sont rédigées et
 acceptées (DEC-013, DEC-014 et DEC-016). Domaine suivant :
