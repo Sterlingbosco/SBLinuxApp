@@ -66,6 +66,7 @@ ni de déploiement Pages.
 | Préparer les huit leçons Commandes Linux, sans les publier | [Plans détaillés proposés](docs/07_PEDAGOGIE/plans-commandes.md) |
 | Préparer les sept leçons Architecture Kernel, sans les publier | [Plans détaillés proposés](docs/07_PEDAGOGIE/plans-kernel.md) |
 | Préparer les six leçons Démarrage, sans les publier | [Plans détaillés proposés](docs/07_PEDAGOGIE/plans-demarrage.md) |
+| Préparer les cinq leçons Device Tree, sans les publier | [Plans détaillés proposés](docs/07_PEDAGOGIE/plans-device-tree.md) |
 | Trouver un spécialiste avant de lancer une tâche | [Catalogue des agents de conseil](docs/AGENT_CATALOG.md) |
 
 **Prochaine tâche :** chaque fonctionnalité de la WBS a sa fiche. Les choix des fiches sont acceptés (DEC-006 à DEC-060), sauf
@@ -82,10 +83,10 @@ La phase 7 commence avec le [référentiel pédagogique](docs/07_PEDAGOGIE/refer
 la relecture documentaire du témoin et le protocole de son essai humain, encore à réaliser.
 Les plans des modules [Introduction](docs/07_PEDAGOGIE/plans-introduction.md),
 [Commandes Linux](docs/07_PEDAGOGIE/plans-commandes.md),
-[Architecture Kernel](docs/07_PEDAGOGIE/plans-kernel.md) et
-[Démarrage](docs/07_PEDAGOGIE/plans-demarrage.md) sont proposés. Prochain lot : les plans du module
-Device Tree, leçons 28 à 32,
-avant le plan de développement (8),
+[Architecture Kernel](docs/07_PEDAGOGIE/plans-kernel.md),
+[Démarrage](docs/07_PEDAGOGIE/plans-demarrage.md) et
+[Device Tree](docs/07_PEDAGOGIE/plans-device-tree.md) sont proposés : les 32 leçons ont leur plan.
+L'essai humain de la leçon témoin reste à faire avant d'écrire les cours. Prochain lot : le plan de développement (8), puis
 les tests (9), la feuille de route (10) et la préparation au code (11).
 Restent soumis à validation : le
 [catalogue](docs/02_FUNCTIONAL_SPECIFICATIONS/EDU-001-catalogue.md) (`EDU-001`) et le

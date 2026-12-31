@@ -39,6 +39,7 @@ Total proposé : **105 minutes**, dans la fourchette 90–120 du référentiel. 
   dans chaque leçon : « D'autres cartes démarrent autrement. »
 - **Exercices protégés :** la leçon 22 ne reprend pas les six titres de la figure ; l'extrait de la leçon 27 ne s'arrête
   pas à `Starting kernel ...` (`LAB-002-F01`).
+- **Associations :** les choix ne s'affichent pas dans l'ordre des réponses.
 - **Accès :** listes et boutons nommés, sans glisser-déposer obligatoire ; extraits longs dans un cadre qui défile ;
   page lisible à 360 px, avec un texte agrandi et au clavier.
 - Panne, corrigé, rechargement et sauvegarde refusée suivent `EDU-002`. Une panne n'est jamais une mauvaise réponse.
@@ -171,7 +172,7 @@ c'est-à-dire la première partie du stockage. `zImage` est l'image du noyau. Le
 
 | Question | Réponse | Erreur prévue |
 | --- | --- | --- |
-| Associez `zImage`, `boitier.dtb` et la valeur de `bootargs` à leur rôle. Choix : programme à lancer, description du matériel, réglages en texte, archive de fichiers. | Programme ; description ; réglages | `boitier.dtb` pris pour le programme : nombre de paires à revoir, puis « Un seul de ces éléments est exécuté. Les autres sont lus. » |
+| Associez `zImage`, `boitier.dtb` et la valeur de `bootargs` à leur rôle. Choix : réglages en texte, archive de fichiers, programme à lancer, description du matériel. | Programme ; description ; réglages | `boitier.dtb` pris pour le programme : nombre de paires à revoir, puis « Un seul de ces éléments est exécuté. Les autres sont lus. » |
 | Cochez la ligne qui lance le noyau. | La ligne `bootz` | La ligne `zImage` : « Cette ligne copie un fichier en RAM. Est-il déjà exécuté ? » |
 | Cette commande `bootz` reçoit-elle un initramfs ? Choix : oui, non. | Non | Oui : « Relisez les trois places après `bootz`. » |
 
@@ -217,7 +218,7 @@ console=ttyS1,115200 root=/dev/mmcblk1p3 rootwait
 
 | Question | Réponse | Erreur prévue |
 | --- | --- | --- |
-| Associez `console=` et `root=` à leur effet. Choix : où vont les messages du noyau ; où se trouve le système racine ; quel programme lancer en premier. | Messages ; système racine | Les deux inversés : nombre de paires à revoir, puis « Relisez la valeur écrite après chaque signe `=`. De quel matériel s'agit-il ? » |
+| Associez `console=` et `root=` à leur effet. Choix : où se trouve le système racine ; quel programme lancer en premier ; où vont les messages du noyau. | Messages ; système racine | Les deux inversés : nombre de paires à revoir, puis « Relisez la valeur écrite après chaque signe `=`. De quel matériel s'agit-il ? » |
 | Sur quelle partition se trouve le système racine ? Écrivez son nom comme dans la ligne. (texte) | `/dev/mmcblk1p3` ou `mmcblk1p3` | `ttyS1` ou `/dev/ttyS1` : « C'est un port série. Quel réglage désigne le système racine ? » `/dev/mmcblk1` ou `mmcblk1` : « C'est le stockage entier. Quelle partie de ce stockage ? » |
 
 **Indice :** « Découpez la ligne aux espaces, puis chaque réglage au signe `=`. »
@@ -250,7 +251,7 @@ publiée. Cette leçon est conseillée avant le projet Device Tree.
    utilisable, il le lance avec le PID 1. Ce programme prépare l'accès au stockage, par exemple en chargeant un
    module, puis passe au système racine. « `/init` et `/sbin/init` sont deux fichiers différents, malgré leurs noms
    proches. Le premier prépare, le second lance les services. »
-6. Dire que `/init` est alors **remplacé** par `/sbin/init` dans le même processus : le PID reste 1. 
+6. Dire que `/init` est alors **remplacé** par `/sbin/init` dans le même processus : le PID reste 1.
 7. Écarter un mot : l'**initrd** est un procédé plus ancien. Des outils emploient encore ce nom pour un initramfs.
 8. Dire la limite : un système peut aussi rester sur ses fichiers en RAM, sans passer au stockage.
 
@@ -392,4 +393,4 @@ Aucun point bloquant ne reste.
 
 Ces avis ne valident ni les durées, ni les cours à écrire. Aucun ne vaut validation humaine.
 
-**Suite documentaire :** plans du module Device Tree, leçons 28 à 32.
+**Suite documentaire :** [plans du module Device Tree](plans-device-tree.md), leçons 28 à 32.

@@ -38,6 +38,7 @@ Total proposé : **120 minutes**, dans la fourchette 105–140 du référentiel.
 - **Version :** Linux 6.12. Tous les relevés sont inventés et le disent, à l'écran et au lecteur d'écran.
 - **Exemples protégés :** les exercices ne reprennent ni le capteur LM75, ni le contrôleur I²C, ni `/sys`, employés par
   les figures de `LAB-002-F03`.
+- **Associations :** les choix ne s'affichent pas dans l'ordre des réponses.
 - **Accès :** listes et boutons nommés, sans glisser-déposer obligatoire ; relevés longs dans un cadre qui défile ; page
   lisible à 360 px, avec un texte agrandi et au clavier.
 - Panne, corrigé, rechargement et sauvegarde refusée suivent `EDU-002`. Une panne n'est jamais une mauvaise réponse.
