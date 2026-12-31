@@ -59,19 +59,22 @@ Un trait pointillé est un simple identifiant gardé sur l'appareil de l'élève
 
 | Lien | Combien | Où il est écrit |
 | --- | --- | --- |
-| Parcours → modules | 1 ou plus, dans l'ordre | Fichier du parcours |
+| Parcours → modules | 1 ou plus, dans l'ordre. Un module est dans un seul parcours | Fichier du parcours |
 | Module → leçons | 1 ou plus, dans l'ordre. Une leçon est dans un seul module | Fichier du parcours |
 | Leçon → quiz | Exactement 1. Un quiz sert à une seule leçon | Leçon |
 | Leçon → exercice | Exactement 1. Un exercice sert à une seule leçon | Leçon |
 | Leçon → objectifs | 1 ou plus | Leçon |
 | Question → objectif | Exactement 1. Chaque objectif a au moins une question | Quiz |
 | Leçon → leçons conseillées avant | 0 ou plus, sans boucle | Leçon |
-| Parcours → projets | 0 ou plus, chacun après une leçon | Fichier du parcours |
+| Parcours → projets | 0 ou plus, chacun après une leçon de ce parcours. Un projet est dans un seul parcours | Fichier du parcours |
 | Projet → étapes | 1 ou plus, dans l'ordre | Projet |
+| Projet → leçons conseillées | 1 ou plus | Projet |
 | Leçon ou projet → sources | 1 ou plus | Leçon ou projet |
 | Source → ressource | Exactement 1 | Source |
 | Notion → leçons | 0 ou plus. La première est celle qui l'explique | Notion |
 | Badge → module | Exactement 1 | Badge |
+
+**Sur l'appareil :** 0 ou 1 réussite par contenu, 0 ou 1 date par badge, autant d'essais que voulu par quiz.
 
 **Chaque lien est écrit à un seul endroit.** Les outils calculent l'autre sens, par exemple « les leçons qui citent
 cette ressource ». Deux listes à tenir à jour finiraient par se contredire.
@@ -81,8 +84,10 @@ cette ressource ». Deux listes à tenir à jour finiraient par se contredire.
 - **Écriture (DEC-030) :** minuscules sans accent, chiffres et tirets ; 60 caractères au plus.
 - **Unique dans tout le site,** quelle que soit la nature du contenu. Une leçon et un projet ne portent donc jamais
   le même. Cela évite les confusions dans une sauvegarde ou une relecture.
-- **Les petites parties** (question, réponse, critère, objectif, passage) ont un identifiant unique **dans leur
-  fichier**.
+- **Une question, un critère, un objectif ou un passage** a un identifiant unique **dans son fichier**. Celui d'une
+  question ne sert jamais une deuxième fois.
+- **Une réponse, une paire, une étape à ordonner, une ligne ou une erreur prévue** a un identifiant unique **dans sa
+  question ou son critère**. Une traduction les retrouve avec les deux identifiants.
 - **Jamais réutilisé** pour un autre contenu (DEC-023).
 - **La liste des identifiants** est un seul fichier, décrit dans [Les contenus](contenus.md).
 
@@ -128,8 +133,8 @@ conversions restent dans le code, même anciennes : un élève peut revenir apr�
 
 | Donnée | Où elle ira | Ce qui est déjà prêt |
 | --- | --- | --- |
-| Notes, favoris et marques | Leur propre base (DEC-060) | Les identifiants |
-| Révisions et régularité | Calculées | Date, jour local et questions fausses, gardés dès le premier jour |
+| Notes, favoris et marques | Leur propre base (DEC-060) | Les identifiants. **Reporté :** limites, export et date de chaque favori |
+| Révisions et régularité | Calculées. Les choix « Plus tard », « Ne plus proposer » et « C'est revu » seront enregistrés avec leur date, dans un nouveau format | Date, jour local et questions fausses, gardés dès le premier jour |
 | Compte et synchronisation | Un service séparé | Un identifiant par essai de quiz. Le repère d'effacement au hasard ne suffira pas : `USER-003-F02` demande une marque numérotée |
 | Défis et TP réussis | Nouveaux acquis, donc nouveau format avant leur ouverture | Leurs identifiants ; ajouter ensemble sauvegarde, export, points et historique. Décider explicitement si un TP compte pour la régularité |
 | Essais écartés par la synchronisation | Données distinctes des essais qui comptent, dans un nouveau format | Le conflit strict d'un import MVP ne change pas ; préciser leur réimport avant d'ouvrir les comptes (DEC-053) |
@@ -139,7 +144,7 @@ Aucun champ vide n'est ajouté « au cas où ».
 
 ## Ce que les essais ont montré
 
-Deux essais jetables, le 28 décembre 2026, sous Windows. Leur code reste hors du dépôt.
+Trois essais jetables, les 28 et 31 décembre 2026, sous Windows. Leur code reste hors du dépôt.
 
 **1. Écrire un quiz en YAML.** YAML est une façon d'écrire des données dans un fichier texte. Le quiz de la
 [leçon témoin](../02_FUNCTIONAL_SPECIFICATIONS/exemples/lecture-temperature.md) a été écrit et relu avec le paquet
@@ -168,6 +173,18 @@ Le document unique de DEC-060 convient donc. **Pas essayés :** un vrai téléph
 Ces mesures sont consignées dans le travail repris avant l'interruption ; elles n'ont pas été rejouées lors de
 cette revue. Au premier code, conserver des jeux fictifs versionnés pour rendre ces mesures reproductibles.
 
+**3. Écrire les exercices et les projets déjà acceptés.** Le premier format ne le permettait pas : rien
+n'accueillait les documents à lire, la production d'un projet ni les essais de l'auteur. Le format a été complété,
+puis essayé :
+
+| Cas repris des fiches | Résultat |
+| --- | --- |
+| Projet Device Tree : modèle et trois parties | Le fichier de départ et le fichier terminé sont recomposés à l'identique |
+| Étape 5 : 23 lignes numérotées, dont des vides | Les numéros tombent juste |
+| Leçon 10 : droits `640`, `660`, `600`, `777` | Les messages de `LAB-001-F04`. Pour `650`, aucun message faux |
+
+L'essai lit les données et compare des textes. Il n'exécute ni terminal, ni page du site.
+
 ## À arbitrer
 
 | Choix proposé | Pourquoi | Alternative |
@@ -192,6 +209,17 @@ Six relectures croisées en lecture seule et leurs contre-relectures ont couvert
 | `ela-defis-revision`, `ela-espace-personnel`, `ela-comptes-sync`, `ela-environnements-labs`, `ela-exploitation` | Natures défi/TP et essais écartés renvoyés à un nouveau format avant leur ouverture ; participation d'un TP à la régularité à décider ensemble. Les seuils de niveau déjà acceptés ne sont pas changés : les points ne certifient pas une compétence. |
 | `ela-device-tree` | Cohérence des visualisations intégrées relue. Réserve sur le cache de température LM75 retirée après vérification du code 6.12 : registre déclaré volatile, ancien cache logiciel absent. Pas de modification inutile de la fiche. |
 
+**Complément du 31 décembre 2026.** Deux avis de la première relecture étaient arrivés après la fusion.
+
+| Profils | Constats et traitement |
+| --- | --- |
+| `ela-exercices` | **Bloquant :** documents à lire, production d'un projet et essais de l'auteur sans place ; constats sans nom ni précision. Champs ajoutés dans [Les contenus](contenus.md). |
+| `ela-donnees` | **Bloquant :** erreurs prévues sans identifiant, contraire à DEC-048 ; phrases de recherche et commandes sans place ; parcours d'un contenu retiré perdu. Corrigé, avec dix autres précisions. |
+| `ela-projets-guides` | Documents communs, code pris pour du Markdown, place des documents. Corrigé. |
+| `ela-pedagogie` | **Bloquant :** la leçon témoin ne s'écrivait pas en entier. Exemples complets, encadré « À retenir », description d'un schéma en texte, prérequis d'un parcours et mots expliqués ajoutés. |
+| `ela-quiz` | Reconnaissance d'une association imprécise, erreur prévue non exigée, règle de version incomplète, aucun extrait possible dans une question. Corrigé ; le dernier point est à arbitrer. |
+| Contre-relecture | `ela-exercices` : aucun bloquant, cinq remarques reprises, puis `\|2` pour un relevé décalé, essayé. `ela-donnees` : bloquants levés ; trois contradictions restantes (`dans`, `meme-sens`, identifiants des réponses) corrigées avec ses formulations. `ela-quiz` : favorable, deux oublis mineurs repris. |
+
 Le comptage de la méthode est confirmé : 25 entités, regroupées en 19 lignes. Aucun point bloquant restant sur
 la proposition de phase 5. **Aucun de ces avis ne vaut validation humaine**, ni essai sur l'application.
 
@@ -211,7 +239,8 @@ la proposition de phase 5. **Aucun de ces avis ne vaut validation humaine**, ni 
   forme proposée ici, après arbitrage du modèle. Les exercices réels restent hors du MVP.
 - **Phase documentaire 7 (pédagogie) :** plan de chaque leçon, avec les champs de cette page.
 - **Phase documentaire 8 :** outils de contrôle des contenus, une tâche par nature.
-- **Après accord :** noter la décision ; mettre à jour `EDU-001`, `EDU-002-F01` à `F05`, `USER-001-F02` et `F03`,
+- **Après accord :** noter la décision ; retirer les chapitres d'`UI-001-F01`, d'`UI-001-F02` et des maquettes ;
+  mettre à jour `EDU-001`, `EDU-002-F01` à `F05`, `PROJ-001-F03`, `LAB-001-F01`, `USER-001-F02` et `F03`,
   `I18N-001-F01`, `OPS-001-F03`, `OSS-001-F01`, `OSS-001-F02` et la liste des dossiers de l'architecture.
 
 ## Sources
