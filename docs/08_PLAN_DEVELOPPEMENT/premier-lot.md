@@ -84,7 +84,7 @@ des [illustrations](../06_LABS/visualisations.md).
 | **1.23** Démarrer une activité | Charger ses données, afficher, placer le focus, réessayer. Sans script, le cours reste lisible. | `src/activites/` | 1.5, 1.10 | M | Critique |
 | **1.24** Afficher un quiz | Choix et valeurs, envoi, correction, nouvelle tentative, au clavier et au lecteur d'écran. | `src/activites/` | 1.12, 1.23 | M | Haute |
 | **1.25** Associer des éléments | Au clavier et au toucher, sans glisser-déposer obligatoire. Marche sur une page traduite par le navigateur. | `src/activites/` | 1.24 | M | Haute |
-| **1.26** Afficher le terminal | Saisie, sortie, bilan annoncé une fois, collage refusé expliqué. Aucune commande n'atteint l'ordinateur. | `src/activites/` | 1.15, 1.16, 1.23 | L | Critique |
+| **1.26** Afficher le terminal | Saisie, sortie, bilan annoncé une fois, collage refusé expliqué. Aucune commande n'atteint l'ordinateur. La taille du départ (P14) est aussi contrôlée à la fabrication. | `src/activites/`, `outils/` ◆ | 1.15, 1.16, 1.23 | L | Critique |
 | **1.27** Rappeler, compléter, aider | Historique de l'essai, noms de commandes, aide. Rien n'est gardé après l'essai. | `src/activites/` | 1.26 | M | Normale |
 | **1.28** Vérifier et recommencer un exercice | Bilan, indices, corrigé, confirmation avant d'effacer un travail. À couper : 1.28a vérifier ; 1.28b indices, corrigé, recommencer. | `src/activites/` | 1.17, 1.26 | L | Critique |
 | **1.29** Relier l'activité à la progression | Réussite, leçon terminée et points annoncés après l'écriture. En cas de refus, « Réessayer » ne compte pas deux fois. | `src/activites/` | 1.20, 1.24, 1.28 | M | Critique |
@@ -135,7 +135,7 @@ des [illustrations](../06_LABS/visualisations.md).
 | 1.10 | EDU-001-T01 | Partielle. Même contenu fabriqué deux fois → mêmes empreintes ; un mot changé → autre nom de fichier |
 | 1.11 | EDU-002-T06, T11 | **partiels :** TEST-EDU-002-08 (fin en 1.12) |
 | 1.12 | EDU-002-T06, T18 | TEST-EDU-002-07, 08, 14, 36, 37, 39 ; **partiels :** TEST-EDU-002-38, 43 (fin en 1.28) ; TEST-EDU-002-44 (fin en 4.1) |
-| 1.13 | LAB-001-T06, T07, T08, T22 | TEST-LAB-001-03 ; contrat du terminal, P01, 03, 14 ; **partiels :** TEST-LAB-001-04 (fin en 1.15) ; TEST-LAB-001-05, 54 (fin en 1.16) ; TEST-LAB-001-02, 06, 08 (fin en 1.28) ; TEST-LAB-001-07 (fin en 1.35) |
+| 1.13 | LAB-001-T06, T07, T08, T22 | TEST-LAB-001-03 ; contrat du terminal, P03 ; **partiels :** TEST-LAB-001-04 (fin en 1.15) ; TEST-LAB-001-05, 54 (fin en 1.16) ; contrat du terminal, P01, 14 (fin en 1.26) ; TEST-LAB-001-02, 06, 08 (fin en 1.28) ; TEST-LAB-001-07 (fin en 1.35) |
 | 1.14 | LAB-001-T23, T24 | **partiels :** contrat du terminal, P05 (fin en 1.26) ; contrat du terminal, P02 (fin en 4.14) |
 | 1.15 | LAB-001-T01, T10 | TEST-LAB-001-01, 04 |
 | 1.16 | LAB-001-T09 | Partielle. Déroulé de la leçon 8, sans l'écran ni `cat` ; TEST-LAB-001-05, 54 ; contrat du terminal, P04, 06 ; **partiels :** TEST-LAB-001-10 (fin en 1.26) |
@@ -148,7 +148,7 @@ des [illustrations](../06_LABS/visualisations.md).
 | 1.23 | EDU-002-T04, UI-001-T07, T12 | **partiels :** TEST-EDU-002-05 (fin en 4.2) |
 | 1.24 | EDU-002-T07, T08, T09 | TEST-EDU-002-09 à 11, 16 ; **partiels :** TEST-EDU-002-13 (fin en 1.35) ; TEST-EDU-002-15 (fin en 1.37) |
 | 1.25 | EDU-002-T08, I18N-001-T02 | TEST-EDU-002-12 ; **partiels :** TEST-I18N-001-06 (fin en 2.10) |
-| 1.26 | LAB-001-T11, T12, T25 | contrat du terminal, P05, 08, 09 ; TEST-LAB-001-10, 18, 23, 55, 56 ; **partiels :** TEST-LAB-001-28 (fin en 1.27) ; TEST-LAB-001-16 (fin en 4.14) |
+| 1.26 | LAB-001-T11, T12, T25 | contrat du terminal, P01, 05, 08, 09, 14 ; TEST-LAB-001-10, 18, 23, 55, 56 ; **partiels :** TEST-LAB-001-28 (fin en 1.27) ; TEST-LAB-001-16 (fin en 4.14) |
 | 1.27 | LAB-001-T13, T14 | TEST-LAB-001-19 à 22, 24 à 28 |
 | 1.28 | EDU-002-T12, T13, LAB-001-T17, T19, T20, T21, T26 | TEST-UI-001-16, 18 ; TEST-EDU-002-23 à 26, 33, 38, 43, 64 ; TEST-LAB-001-02, 06, 08, 30, 33, 37, 42, 44, 46 à 49, 51, 52 ; contrat du terminal, P10 ; **partiels :** TEST-LAB-001-38, 50 (fin en 1.35) ; TEST-LAB-001-45 ; TEST-EDU-002-32 (fin en 1.37) ; TEST-I18N-001-06 (fin en 2.10) ; TEST-LAB-001-43 (fin en 4.15) |
 | 1.29 | EDU-002-T24, GAME-001-T05, UI-001-T13 | TEST-EDU-002-45, 46, 50, 54, 55, 58 ; TEST-GAME-001-09, 13, 15, 17, 18, 22 ; TEST-USER-001-17, 19, 22 à 24 ; TEST-UI-001-35, 38, 39, 42 ; **partiels :** TEST-GAME-001-14 ; TEST-UI-001-41 (fin en 3.7) |
