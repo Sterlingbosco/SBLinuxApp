@@ -230,7 +230,7 @@ NFR-06 ; cahier §§11.2 et 16. **Aucun de ces essais n'est encore exécuté.**
 | --- | --- | --- |
 | OPS-001-T04 : contrôler un contenu | TEST-OPS-001-18 | Brouillon sans quiz → contrôler → vert, « À compléter : quiz » ; rien de lui dans les fichiers du site. Le passer « à publier » → refus. Image sans licence ou script dans un brouillon → refus, rien d'exécuté. Leçon publiée repassée en brouillon → page d'explication seule. |
 | OPS-001-T04 | TEST-OPS-001-19 | Pour chaque règle des fiches citées, un exemple juste et un faux → contrôler → juste accepté, faux refusé avec contenu, règle et endroit. Règle sans exemple faux → listée comme non contrôlée. Ancien contenu dont le délai est passé → livraison refusée. |
-| OPS-001-T04 | TEST-OPS-001-20 | Trois défauts dans deux leçons → contrôler → trois messages groupés par leçon. Secret factice dans un fichier → fichier et ligne donnés, valeur absente du rapport. |
+| OPS-001-T04 | TEST-OPS-001-20 | Trois défauts dans deux leçons → contrôler → trois messages groupés par leçon. Secret factice dans un fichier → fichier et ligne donnés, valeur absente du rapport ; contrôle en échec. |
 | OPS-001-T05 : garder les identifiants | TEST-OPS-001-21 | Identifiant modifié sans confirmation, ligne supprimée, identifiant retiré donné à un autre contenu, même identifiant dans deux PR → refus dans les quatre cas. Changement confirmé → accepté. Contenu « à publier » noté « jamais publié » → refus. |
 | OPS-001-T05 | TEST-OPS-001-22 | Leçon retirée encore citée comme prérequis → refus avec la liste des contenus à corriger. Leçon retirée citée seulement par une définition → accepté. |
 | OPS-001-T06 : noter la relecture | TEST-OPS-001-23 | Leçon publiée et relue → changer un mot, puis seulement une réponse, dans une PR → refus ; une autre leçon est livrée normalement, l'ancien texte reste en ligne. Fin de ligne ou date de vérification d'une source seule → relecture valable. « Forme seulement » → accepté, puis refus au changement suivant ; refus pour une définition. |
@@ -249,6 +249,9 @@ NFR-06 ; cahier §§11.2 et 16. **Aucun de ces essais n'est encore exécuté.**
 | OPS-001-T04 | TEST-OPS-001-55 | Question `valeur` ou `association` sans erreur prévue, deux erreurs du même critère sous le même `id`, exercice de lecture sans réponse type, corrigé du terminal dont une commande est refusée, `{champ:…}` ou `{partie:…}` sans correspondance → refus. Attendu `"8,5"` → `8,5` juste en français, `8.5` juste en anglais (DEC-061). |
 | OPS-001-T08 | TEST-OPS-001-49 | Pages fabriquées → chercher la règle du navigateur, les scripts, les styles et les liens → règle présente avant tout script ou style, aucun script ni style écrit dans la page. Lien vers un autre site sans `rel="noopener noreferrer"`, ou relié à l'onglet de départ, ou page sans règle → refus. |
 | OPS-001-T07 | TEST-OPS-001-50 | Faille grave dans un outil de fabrication → mêmes refus que pour une bibliothèque du site. Correction imposée sans raison notée → refus. |
+| OPS-001-T08 | TEST-OPS-001-56 | Leçon d'essai avec quiz et terminal → mesurer ses scripts compressés, scripts communs compris → 60 ko ou moins : acceptée ; au-delà : refus avec le poids et la leçon (DEC-059). |
+| OPS-001-T08 | TEST-OPS-001-57 | Page fabriquée d'essai à laquelle on ajoute un script d'un autre site → l'ouvrir dans les trois moteurs → script non exécuté dans chacun, refus noté (DEC-047). |
+| OPS-001-T04 | TEST-OPS-001-59 | Ajouter une leçon d'essai complète → comparer les fichiers changés → seuls des fichiers de `contenu/` changent ; dans un site d'essai local, brouillons compris, la leçon apparaît dans le plan et la recherche (NFR-08, DEC-060). |
 
 ## Décisions et hypothèses
 

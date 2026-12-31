@@ -213,6 +213,7 @@ se font dans un dépôt d'essai avec les mêmes réglages.
 | OPS-001-T03 | TEST-OPS-001-15 | PR verte avec une définition fausse et un test seulement prévu → demander au mainteneur ce que le vert prouve → il ne conclut ni que le contenu est juste, ni que le test a réussi. |
 | OPS-001-T01 | TEST-OPS-001-16 | Lien vers `../../`, lien symbolique qui sort du dépôt, fichier de plus de 1 Mo, nom contenant `::error::` → erreur claire ; rien lu hors du dépôt, rien exécuté. |
 | OPS-001-T03 | TEST-OPS-001-17 | Lot de documentation sous accord permanent auquel s'ajoute un fichier sensible → l'assistant ne fusionne pas et demande la lecture du mainteneur. |
+| OPS-001-T02 | TEST-OPS-001-58 | Fichier d'essai où une partie du code en appelle une que l'architecture interdit → lancer les contrôles → refus qui nomme le fichier et la règle ; sans cet appel, vert (DEC-060). |
 
 ## Décisions
 
