@@ -35,7 +35,8 @@ Le [référentiel pédagogique proposé](07_PEDAGOGIE/referentiel-mvp.md), phase
 du témoin sans compter ces plans comme des contenus publiés.
 Les [plans Introduction](07_PEDAGOGIE/plans-introduction.md) détaillent les six premiers repères sous le même
 `EDU-002-F01` ; ils ne remplacent ni les cours ni l'essai humain du témoin. Les
-[plans Commandes Linux](07_PEDAGOGIE/plans-commandes.md) poursuivent ce travail pour les repères 7 à 14.
+[plans Commandes Linux](07_PEDAGOGIE/plans-commandes.md) poursuivent ce travail pour les repères 7 à 14, et les
+[plans Architecture Kernel](07_PEDAGOGIE/plans-kernel.md) pour les repères 15 à 21.
 
 ## Ordre de spécification
 
