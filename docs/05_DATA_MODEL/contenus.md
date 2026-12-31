@@ -612,7 +612,11 @@ contenu à publier sans parent, ou avec deux ; projet placé après une leçon d
 réutilisée ; version qui diminue ; deux erreurs du même critère ou de la même question
 sous le même `id` ; étape, leçon, module ou projet
 retiré sans `dans` ; question de quiz `valeur` ou `association` sans erreur prévue ;
-leçon sans « À retenir » ou schéma sans description ; traduction avec un indice de moins.
+leçon sans « À retenir » ou schéma sans description ; figure SVG avec contenu actif, ressource ou
+référence extérieure (TEST-OPS-001-60) ; traduction avec un indice de moins.
 
 **À essayer au premier lot de code :** la leçon témoin écrite dans ce format, avec le nouveau moteur Markdown
 d'Astro 7. Les noms de passage et les liens courts demandent une petite extension ; elle n'a pas été essayée.
+
+**À arbitrer, signalé à la relecture de ce modèle, pas décidé :** l'en-tête contrôlé et celui que la page emploie
+viendraient de la même lecture ; sinon le contrôle pourrait accepter ce que le site lit autrement.

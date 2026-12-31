@@ -18,7 +18,7 @@ Les cas eux-mêmes sont dans les fiches ; la [matrice](matrice-de-tracabilite.md
 | Niveau | Ce qui l'exécute | Où est le test | Quand | Cas |
 | --- | --- | --- | --- | ---: |
 | **Règle** | Vitest, sans navigateur | À côté de la règle, dans `src/regles/` | Chaque PR | 44 |
-| **Fabrication** | Vitest sur des fichiers d'exemple, justes et faux | Avec les outils, dans `outils/` | Chaque PR | 55 |
+| **Fabrication** | Vitest sur des fichiers d'exemple, justes et faux | Avec les outils, dans `outils/` | Chaque PR | 56 |
 | **Navigateur** | Playwright, avec axe | `essais/` | Chaque PR | 347 |
 | **Dépôt** | GitHub, ou un dépôt temporaire | Fiches `OPS-001` et `OSS-001` | Quand le réglage change, et avant une livraison | 49 |
 | **Personne seule** | Recette à la main | Compte rendu | À la tâche indiquée, et avant une livraison | 36 |
@@ -37,7 +37,7 @@ partie automatique ne suffit pas. La [matrice](matrice-de-tracabilite.md#répart
 | **Écrans (*responsive*)** | 360, 768, 1024 et 1440 px, les trois tailles de texte, puis 320 px et zoom 400 % | Playwright ; un vrai téléphone avant une livraison | TEST-UI-001-27 : rien ne déborde |
 | **Application et hors ligne** | Garder une leçon, rouvrir sans réseau, changer de version, réparer | Playwright avec un serveur d'essai ; installation, iPhone et Android à la main | TEST-CORE-001-09 à 54 |
 | **Accessibilité** | Clavier, focus, annonces, contrastes ; objectif WCAG 2.2 AA | axe à chaque PR ; à la main, avec les trois lecteurs d'écran (DEC-063) : NVDA avec Firefox et Chrome sous Windows, VoiceOver avec Safari sur iPhone, TalkBack avec Chrome sur Android, pour la leçon, le quiz et le terminal (TEST-LAB-001-28) ; contraste élevé de Windows (TEST-UI-001-61) | TEST-UI-001-31 : finir un quiz au clavier |
-| **Sécurité** | Aucun secret, aucun chargement d'un autre site, HTML refusé, import sans effet s'il est invalide, failles des paquets | Fabrication et Navigateur ; `npm audit` | TEST-OPS-001-48 à 50, 57 ; TEST-USER-001-36 (import) ; TEST-EDU-001-10 (requêtes) |
+| **Sécurité** | Aucun secret, aucun chargement d'un autre site, HTML refusé, import sans effet s'il est invalide, failles des paquets | Fabrication et Navigateur ; `npm audit` | TEST-OPS-001-48 à 50, 57, 60 ; TEST-USER-001-36 (import) ; TEST-EDU-001-10 (requêtes) |
 | **Performance** | Au plus 60 ko de scripts compressés par leçon (DEC-059) ; attente annoncée | Mesure à la fabrication ; essai avec réseau lent | TEST-UI-001-33 : réseau retardé |
 | **Contenus** | Fichiers valides ; corrigé rejoué ; sources ; relecture Linux ; un débutant | Fabrication, puis Personne | TEST-LAB-001-39 ; TEST-EDU-002-41 |
 
@@ -157,5 +157,7 @@ Ces avis ne valent pas validation humaine. Les niveaux sont proposés ; aucun te
 majeure. Avec « les deux dernières versions majeures », chaque nouvelle version en sort une de la liste. Proposition : ce
 glissement normal ne change pas le numéro majeur.
 
-**Suite documentaire :** corrections du modèle de données signalées par les relecteurs (identifiants des cas de
-sauvegarde, SVG piégé, lecture de l'en-tête des leçons), puis la feuille de route (10) et la préparation au code (11).
+**Fait ensuite :** les corrections du modèle de données (cas de sauvegarde, figures SVG avec TEST-OPS-001-60, en-tête
+des leçons).
+
+**Suite documentaire :** la feuille de route (10), puis la préparation au code (11).
