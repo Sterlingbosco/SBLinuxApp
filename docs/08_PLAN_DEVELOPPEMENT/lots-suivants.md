@@ -1,6 +1,6 @@
 # Lots 2 à 6 : du premier essai à la version 1.0.0
 
-Phase documentaire 8 · **Proposé le 31 décembre 2026, rien n'est développé** · Suite du
+Phase documentaire 8 · **Accepté le 31 décembre 2026 (DEC-062), rien n'est développé** · Suite du
 [plan de développement](plan-de-developpement.md), qui explique les colonnes et la règle « fini », et des
 [lots 0 et 1](premier-lot.md).
 
@@ -123,7 +123,7 @@ Ces tâches seront relues après le bilan de la preuve (1.44) : ce que la preuve
 | 4.11 | LAB-002-T17, T18, T20, UI-001-T16, T19 | contrat des illustrations, P01, 03, 04, 07, 08 ; TEST-UI-001-46 à 48, 54, 55 |
 | 4.12 | LAB-002-T03, T04, UI-001-T18 | TEST-UI-001-52, 53, 58, 65 ; contrat des illustrations, P02 ; TEST-LAB-002-06 à 10 |
 | 4.13 | LAB-002-T07, T09, T15 | contrat des illustrations, P10 ; TEST-LAB-002-14 à 16, 18, 21, 22, 36 à 38 |
-| 4.14 | LAB-001-T10, T24 | contrat du terminal, P02, 07 ; TEST-LAB-001-12, 13, 16 |
+| 4.14 | LAB-001-T10, T24 | contrat du terminal, P02, 07 ; TEST-LAB-001-12, 13, 16, 57 |
 | 4.15 | LAB-001-T09, T10, T23 | contrat du terminal, P13 ; TEST-LAB-001-09, 11, 14, 15, 17, 31, 36, 43, 53 |
 
 ## Lot 5 — Écrire les cours

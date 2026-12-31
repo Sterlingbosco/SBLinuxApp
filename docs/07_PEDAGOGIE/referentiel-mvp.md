@@ -209,7 +209,7 @@ P01 à P08 sont des preuves locales proposées, non des tests applicatifs exécu
 
 Les contrôles de liens, nombres et présence ne remplacent pas la justesse du contenu, l'essai débutant,
 la relecture Linux ni les futurs essais du site. Les liens de ressources hors de ce témoin restent à vérifier
-selon leur propre passation ; deux pages ouvertes ne valident pas l'ensemble des treize ressources.
+selon leur propre passation ; deux pages ouvertes ne valident pas l'ensemble des quatorze ressources.
 
 ## 9. Arbitrages, relectures et suite
 

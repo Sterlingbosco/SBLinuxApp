@@ -413,4 +413,5 @@ reprises.
 
 Ces avis ne valident ni les durées, ni les cours à écrire. Aucun ne vaut validation humaine.
 
-**Suite documentaire :** les plans des 32 leçons existent. Vient ensuite la phase 8, le plan de développement.
+**Suite documentaire :** les plans des 32 leçons existent. La phase 8, le plan de développement, est acceptée
+(DEC-062). Vient ensuite la phase 9, la stratégie de test.

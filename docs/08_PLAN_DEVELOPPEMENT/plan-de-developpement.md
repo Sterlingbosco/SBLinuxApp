@@ -1,6 +1,6 @@
 # Plan de développement
 
-Phase documentaire 8 · **Proposé le 31 décembre 2026, rien n'est développé** · Du premier fichier de code à la
+Phase documentaire 8 · **Accepté le 31 décembre 2026 (DEC-062), rien n'est développé** · Du premier fichier de code à la
 version `1.0.0`.
 
 Ce document explique l'ordre du travail. Les 107 tâches sont dans deux tableaux :
@@ -132,17 +132,22 @@ régularité (`GAME-003`), notes et révisions (`USER-002`), compte (`USER-003`)
 traduction (`I18N-001-T04` à `T06`) et service distant (`OPS-001-T09` à `T12`). Leur ordre relève de la feuille de route,
 phase 10. Aucun code n'est préparé pour elles pendant les lots 1 à 6.
 
+## Choix acceptés (DEC-062)
+
+| Choix retenu | Raison | Alternative écartée |
+| --- | --- | --- |
+| 1. Sept lots, la preuve d'abord | Un mauvais choix se voit avant 32 leçons | Finir chaque domaine l'un après l'autre |
+| 2. La preuve emploie la leçon 8, et la leçon témoin en plus. **Précise DEC-059**, qui prévoyait une seule leçon complète | Terminal pour l'une, association pour l'autre | La leçon 8 seule, sans essai de l'association |
+| 3. `cat`, `grep`, `find`, `chmod` et `ps` viennent après la preuve | La leçon 8 n'en a pas besoin | Les dix commandes dès le lot 1 |
+| 4. Pas de durée ni de date | Aucune mesure n'existe encore | Estimer en jours, sans base |
+| 5. Une PR par tâche, et une par leçon au lot 5 | Relecture courte, retour en arrière facile | Une PR par lot |
+| 7. Une nouvelle leçon n'est écrite qu'après 0.5 et 1.44 ; les deux leçons d'essai restent en brouillon | L'essai peut changer le format | Écrire les cours dès maintenant |
+
 ## À arbitrer
 
 | Choix proposé | Raison | Autre possibilité |
 | --- | --- | --- |
-| 1. Sept lots, la preuve d'abord | Un mauvais choix se voit avant 32 leçons | Finir chaque domaine l'un après l'autre |
-| 2. La preuve emploie la leçon 8, et la leçon témoin en plus. **Écart à DEC-059**, qui prévoit une seule leçon complète | Terminal pour l'une, association pour l'autre | La leçon 8 seule, sans essai de l'association |
-| 3. `cat`, `grep`, `find`, `chmod` et `ps` viennent après la preuve | La leçon 8 n'en a pas besoin | Les dix commandes dès le lot 1 |
-| 4. Pas de durée ni de date | Aucune mesure n'existe encore | Estimer en jours, sans base |
-| 5. Une PR par tâche, et une par leçon au lot 5 | Relecture courte, retour en arrière facile | Une PR par lot |
 | 6. L'accord permanent s'étend aux PR de code **sans** fichier ◆, relues par les spécialistes et vertes. Celles avec ◆ attendent la lecture du mainteneur. **Étendrait DEC-043** | Le travail avance ; les protections restent lues par une personne | Lire chaque PR de code |
-| 7. Une nouvelle leçon n'est écrite qu'après 0.5 et 1.44 ; les deux leçons d'essai restent en brouillon | L'essai peut changer le format | Écrire les cours dès maintenant |
 
 Sans accord sur le choix 6, chaque PR de code attend le mainteneur : DEC-043 ne couvre que la documentation. Même avec cet
 accord, chaque PR de cours attend sa lecture : elle modifie deux listes sensibles, les identifiants et les relectures.

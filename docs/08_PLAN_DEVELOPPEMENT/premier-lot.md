@@ -1,6 +1,6 @@
 # Lots 0 et 1 : préparer, puis prouver
 
-Phase documentaire 8 · **Proposé le 31 décembre 2026, rien n'est développé** · Suite du
+Phase documentaire 8 · **Accepté le 31 décembre 2026 (DEC-062), rien n'est développé** · Suite du
 [plan de développement](plan-de-developpement.md), qui explique les colonnes et la règle « fini ».
 
 **◆** : le fichier est sensible, le mainteneur lit la PR avant la fusion.
@@ -17,7 +17,7 @@ des [illustrations](../06_LABS/visualisations.md).
 | --- | --- | --- | --- | --- | --- |
 | **0.1** Fusionner les contrôles des documents | PR nº 39 lue par le mainteneur, remise à jour, fusionnée ; contrôle « Documents » obligatoire. Rien d'autre dans cette PR. | `scripts/`, `.github/` ◆ | — | M | **Personne** |
 | **0.2** Décider du catalogue et du format de leçon | `EDU-001` et `EDU-002-F01` acceptés, ou corrigés. Le code en dépend directement. | les deux fiches | — | S | **Personne** |
-| **0.3** Trancher les deux précisions du terminal | Retour à la ligne final d'un collage ; fins de ligne dans la limite d'une sortie. Décision écrite dans `LAB-001-F02` et `F03`. | les deux fiches | — | S | **Personne** |
+| **0.3** Trancher les deux précisions du terminal | **Fait (DEC-062).** Retour à la ligne final d'un collage ; fins de ligne dans la limite d'une sortie. Écrit dans `LAB-001-F02` et `F03`. | les deux fiches | — | S | **Personne** |
 | **0.4** Autoriser le début du code | Accord écrit du mainteneur : l'accord permanent (DEC-043) ne couvre que la documentation. Phases documentaires 9 à 11 finies. Dire qui lit les PR de code. | audit | 0.2 | S | **Personne** |
 | **0.5** Faire essayer la leçon témoin | Un débutant suit la leçon ; une personne qui connaît Linux la relit. Bloque le lot 5, pas le lot 1. | compte rendu sans donnée personnelle | 0.2 | M | **Personne** |
 
@@ -27,7 +27,7 @@ des [illustrations](../06_LABS/visualisations.md).
 | --- | --- | --- |
 | 0.1 | OPS-001-T01, T03 | TEST-OPS-001-01 à 05, 09 à 13, 15 à 17 |
 | 0.2 | EDU-001, EDU-002-F01 | Deux lignes d'audit : décision, date, et ce que le mainteneur a changé |
-| 0.3 | LAB-001-F02, F03 | Un cas de recette par précision, ajouté aux fiches avant le code |
+| 0.3 | LAB-001-F02, F03 | Fait : TEST-LAB-001-56 et 57 écrits dans les fiches ; joués en 1.26 et 4.14 |
 | 0.4 | DEC-043 | Une ligne d'audit : accord, et règle de fusion des PR de code |
 | 0.5 | EDU-002-T20 | Compte rendu du [protocole d'essai](../07_PEDAGOGIE/referentiel-mvp.md) ; corrections notées avant la tâche 5.1 |
 
@@ -148,7 +148,7 @@ des [illustrations](../06_LABS/visualisations.md).
 | 1.23 | EDU-002-T04, UI-001-T07, T12 | **partiels :** TEST-EDU-002-05 (fin en 4.2) |
 | 1.24 | EDU-002-T07, T08, T09 | TEST-EDU-002-09 à 11, 16 ; **partiels :** TEST-EDU-002-13 (fin en 1.35) ; TEST-EDU-002-15 (fin en 1.37) |
 | 1.25 | EDU-002-T08, I18N-001-T02 | TEST-EDU-002-12 ; **partiels :** TEST-I18N-001-06 (fin en 2.10) |
-| 1.26 | LAB-001-T11, T12, T25 | contrat du terminal, P05, 08, 09 ; TEST-LAB-001-10, 18, 23, 55 ; **partiels :** TEST-LAB-001-28 (fin en 1.27) ; TEST-LAB-001-16 (fin en 4.14) |
+| 1.26 | LAB-001-T11, T12, T25 | contrat du terminal, P05, 08, 09 ; TEST-LAB-001-10, 18, 23, 55, 56 ; **partiels :** TEST-LAB-001-28 (fin en 1.27) ; TEST-LAB-001-16 (fin en 4.14) |
 | 1.27 | LAB-001-T13, T14 | TEST-LAB-001-19 à 22, 24 à 28 |
 | 1.28 | EDU-002-T12, T13, LAB-001-T17, T19, T20, T21, T26 | TEST-UI-001-16, 18 ; TEST-EDU-002-23 à 26, 33, 38, 43, 64 ; TEST-LAB-001-02, 06, 08, 30, 33, 37, 42, 44, 46 à 49, 51, 52 ; contrat du terminal, P10 ; **partiels :** TEST-LAB-001-38, 50 (fin en 1.35) ; TEST-LAB-001-45 ; TEST-EDU-002-32 (fin en 1.37) ; TEST-I18N-001-06 (fin en 2.10) ; TEST-LAB-001-43 (fin en 4.15) |
 | 1.29 | EDU-002-T24, GAME-001-T05, UI-001-T13 | TEST-EDU-002-45, 46, 50, 54, 55, 58 ; TEST-GAME-001-09, 13, 15, 17, 18, 22 ; TEST-USER-001-17, 19, 22 à 24 ; TEST-UI-001-35, 38, 39, 42 ; **partiels :** TEST-GAME-001-14 ; TEST-UI-001-41 (fin en 3.7) |

@@ -224,7 +224,8 @@ le navigateur. L'accord donné se limite à cet usage (`OSS-001-F01`).
 
 Le premier lot se limite à **une leçon complète, avec quiz et terminal**, et à quelques pages d'essai sans vrai
 cours : autres leçons, recherche, glossaire, étape de projet. Ces pages ne sont jamais publiées. Le lot doit
-montrer ceci **avant** d'écrire les leçons suivantes :
+montrer ceci **avant** d'écrire les leçons suivantes (**précisé par DEC-062 :** la preuve emploie la leçon 8, et la
+leçon témoin en plus) :
 
 | À prouver | Tests | Si cela échoue |
 | --- | --- | --- |

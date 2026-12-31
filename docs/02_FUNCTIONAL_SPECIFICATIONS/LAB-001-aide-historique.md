@@ -39,6 +39,10 @@ la liste des lignes déjà envoyées dans cet essai.
   un message, annoncé une fois, dit que c'est une limite de ce site, pas de Linux.
   Rien n'entre dans l'historique. Un collage de plusieurs lignes est aussi refusé en
   entier, avec sa propre raison : « Ici, collez une seule commande à la fois. »
+  Une seule ligne suivie de son retour à la ligne n'est pas refusée (DEC-062) : ce
+  retour est retiré avant l'insertion, la limite se compte ensuite et rien n'est
+  envoyé. Un retour collé seul ne change rien, sans message (précision à confirmer). Un collage de plusieurs
+  lignes, même trop long, donne la raison « une seule commande ».
   Message d'une ligne trop longue : « Ici, une ligne compte au plus 4 096 caractères.
   C'est une limite de ce site, pas de Linux. Rien n'a été ajouté. » Le message est
   affiché sous le champ et lié à lui : il est relu quand on revient au champ. Il
@@ -100,6 +104,7 @@ la liste des lignes déjà envoyées dans cet essai.
 | --- | --- | --- |
 | Entrée dans le champ | Reste dans le champ | Le bilan de F02, sans seconde annonce de l'invite |
 | Saisie ou collage refusé (DEC-061) | Reste dans le champ, texte et curseur inchangés | La raison, aussi affichée et liée au champ |
+| Collage accepté, retour final retiré ou non (DEC-062) | Reste dans le champ, curseur après le texte collé | Aucune du site |
 | Bouton « Envoyer » | Reste sur le bouton | Le même bilan |
 | Rappel par bouton | Reste sur le bouton, pour pouvoir continuer | « Commande 1 sur 2 : pwd », la 1 étant la plus ancienne, puis « Brouillon : ca » ou « Brouillon vide » |
 | Rappel par Haut ou Bas | Reste dans le champ, curseur en fin de ligne | La même |
@@ -159,6 +164,7 @@ n'est pas encore développé.
 | LAB-001-T14 | TEST-LAB-001-27 | `notes` existe → envoyer `man grep`, `help`, puis `grep --help` → trois entrées, fichiers inchangés, bouton « Aide » nommé dans chaque bilan. |
 | LAB-001-T12 | TEST-LAB-001-28 | À 360 px, au toucher, avec lecteur d'écran et un chemin long → envoyer deux commandes, les rappeler par les boutons, compléter puis annuler → les annonces du tableau, chacune une seule fois ; annuler ramène au bouton sans autre message ; le rappel n'ouvre pas le clavier de l'écran, page non élargie. Saisir `gr` → pas de majuscule ajoutée (noter le clavier utilisé). Compléter, puis appuyer sur `grep` → champ `grep` suivi d'un espace, focus dans le champ, aucun envoi. |
 | LAB-001-T12 | TEST-LAB-001-55 | `ls` dans le champ → coller un texte qui porte la ligne à 4 097 caractères, puis un texte de deux lignes → deux refus, chacun avec sa raison et annoncé une fois ; `ls` intact, historique vide, focus dans le champ. `ls` suivi de 4 094 espaces (4 096 caractères) → envoyer → liste affichée, une entrée. Ligne de 4 096 caractères contenant des émojis → collage non refusé pour sa longueur. Dans une ligne de 4 096 caractères, taper trois lettres de suite → rien n'est ajouté, une seule annonce. Quitter le champ, y revenir → raison lue avec lui. Effacer un caractère → message retiré (DEC-061). |
+| LAB-001-T12 | TEST-LAB-001-56 | Champ vide → coller `pwd` suivi d'un retour à la ligne, essayé avec les fins de ligne Unix, Windows et ancienne Mac → champ `pwd`, aucun envoi, historique vide, focus dans le champ. Coller `pwd` suivi de deux retours, puis `pwd`, retour, `ls` → deux refus « Ici, collez une seule commande à la fois. », champ inchangé. Champ vide → coller un retour seul → rien ne change, aucun message. Coller 4 096 caractères suivis d'un retour → 4 096 dans le champ, aucun envoi ; champ vidé, coller 4 097 caractères suivis d'un retour → refus pour longueur, champ inchangé. Champ `ls /projet`, curseur après `ls` → coller ` -l` suivi d'un retour → `ls -l /projet`, curseur après `-l`. Après un refus affiché, coller `pwd` suivi d'un retour → raison retirée. Refaire le premier collage au clavier avec un lecteur d'écran, puis au toucher à 360 px → aucune annonce du site, aucun envoi, champ relu `pwd` (DEC-062). |
 
 ## Décisions et hypothèses
 

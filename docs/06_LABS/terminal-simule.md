@@ -160,12 +160,14 @@ commande est invalide sous Linux. Le champ reste utilisable et garde le focus ; 
 suivent [F03](../02_FUNCTIONAL_SPECIFICATIONS/LAB-001-aide-historique.md).
 Un collage multiligne est aussi refusé avant insertion : ne pas laisser le champ joindre silencieusement les
 lignes avant que l'analyse puisse les contrôler. Le moteur refuse lui-même les retours à la ligne en appel direct.
-**À préciser avant le code du terminal :** une seule ligne copiée avec son retour à la ligne final est-elle refusée ?
-Lu strictement, oui. Deux propositions, à arbitrer : garder ce refus, avec
-le message « Ici, collez une seule commande à la fois. » ; ou retirer ce seul retour final, sans rien envoyer (conseillé par
-`ela-accessibilite` : une ligne copiée d'une leçon en contient souvent un).
-**À préciser aussi :** les fins de ligne comptent-elles dans les 65 536 caractères d'une sortie ? Proposition : oui,
-chacune pour un caractère.
+**Une seule ligne avec son retour à la ligne final (DEC-062) :** une ligne copiée d'une leçon en porte souvent un. Ce
+seul retour final est retiré, le reste entre dans le champ et rien n'est envoyé. La limite de 4 096 caractères se compte
+après ce retrait. Deux retours, ou un retour au milieu du texte, sont refusés comme un collage multiligne. Les deux
+caractères d'une fin de ligne Windows comptent pour un seul retour. C'est l'activité qui fait ce retrait : en appel
+direct, le moteur refuse tout retour, même final.
+
+**Fins de ligne d'une sortie (DEC-062) :** elles comptent dans les 65 536 caractères, chacune pour un caractère. Une
+liste ou un résultat de recherche termine chaque ligne, la dernière comprise ; `cat` rend le texte du fichier tel quel.
 
 Pas de retrait automatique d'anciennes commandes ou sorties : DEC-013 les conserve dans l'essai.
 Le coût mémoire d'un long historique reste à mesurer ; si un plafond devient nécessaire, il demandera un
@@ -223,7 +225,7 @@ Le terminal ne modélise ni signaux, ni services, ni accès matériels réels, n
 ## 7. Traçabilité et preuves à réaliser
 
 Exigence `LAB-001` → F01 à F05 → histoires US01 à US05 → tâches techniques ci-dessous.
-Les cas `TEST-LAB-001-01` à `TEST-LAB-001-55` restent définis dans les fiches fonctionnelles.
+Les cas `TEST-LAB-001-01` à `TEST-LAB-001-57` restent définis dans les fiches fonctionnelles.
 Les preuves P01 à P14 sont locales à ce document, **proposées et non exécutées** ; elles ne sont ni de nouvelles
 fonctionnalités WBS, ni des tests applicatifs livrés.
 
@@ -233,9 +235,9 @@ fonctionnalités WBS, ni des tests applicatifs livrés.
 | LAB-001-T23 : analyser puis appliquer | P02 : départ de la leçon 8 → `mkdir a -p b`, puis `mkdir a logs b` avec un fichier `logs` → aucun effet du premier ; `a` et `b` créés par le second, `logs` intact ; `find . -name -notes` → refus du nom nu | F02, TEST-LAB-001-10 |
 | LAB-001-T23 | P03 : `logs` existe → chercher via `absent/../logs` et `fichier/..` → deux refus sans simplification anticipée ; `../../..` ne sort pas de la racine | F01, TEST-LAB-001-04 |
 | LAB-001-T23 | P04 : `eleve`, membre de `capteurs`, propriétaire d'un parent `eleve:capteurs` en `575` → créer dedans → refus sans cumul ; fichier du propriétaire en `444` → `touch` réussit sans changer le texte ; deux départs distincts avec fichier d'autrui en `666` ou `444` → succès ou refus | F02, TEST-LAB-001-11 |
-| LAB-001-T24 : borner sans tronquer | P05 : ligne de 4 096 points de code → admise à l'analyse ; insertion qui ferait 4 097 → insertion refusée entière, brouillon antérieur et fichiers intacts ; appel direct à l'analyse avec 4 097 → refus sans action ; même essai avec caractères hors du plan de base | F03, TEST-LAB-001-55 |
+| LAB-001-T24 : borner sans tronquer | P05 : ligne de 4 096 points de code → admise à l'analyse ; insertion qui ferait 4 097 → insertion refusée entière, brouillon antérieur et fichiers intacts ; appel direct à l'analyse avec 4 097, ou avec `pwd` suivi d'un retour → refus sans action ; même essai avec caractères hors du plan de base | F03, TEST-LAB-001-55 et TEST-LAB-001-56 |
 | LAB-001-T24 | P06 : 1 023 entrées et deux créations → première atteint 1 024, suivante refusée ; recommencer → départ inchangé ; profondeur 32 acceptée, 33 refusée | F01/F02, TEST-LAB-001-54 |
-| LAB-001-T24 | P07 : lecture produisant exactement 65 536 points de code puis un de plus → sortie complète puis refus explicite, jamais « aucune correspondance » ; aucun fichier changé | F02, TEST-LAB-001-53 |
+| LAB-001-T24 | P07 : lecture produisant exactement 65 536 points de code puis un de plus → sortie complète puis refus explicite, jamais « aucune correspondance » ; aucun fichier changé | F02, TEST-LAB-001-53 et TEST-LAB-001-57 |
 | LAB-001-T25 : relier activité et règles | P08 : `pwd`, `touch` d'un fichier existant puis création → historique complet ; ancien bilan marqué dépassé seulement après le vrai changement ; suggestions, aide et composition ne soumettent rien | F03/F04, TEST-LAB-001-23 et TEST-LAB-001-37 |
 | LAB-001-T25 | P09 : état complet, brouillon non envoyé → vérifier deux fois → même bilan, aucun effet ; leçon 8 : autre démarche juste → même réussite | F04, TEST-LAB-001-29 et TEST-LAB-001-30 |
 | LAB-001-T26 : remettre au départ | P10 : deux onglets modifiés, indice ouvert et réussite non enregistrée → recommencer dans un onglet → seul son essai est remplacé ; indice et réussite en attente conservés, quiz intact ; échec du reset → travail intact | F05, TEST-LAB-001-44 et TEST-LAB-001-48 |
@@ -258,7 +260,7 @@ champs remplis. Le code et les jeux fictifs seront versionnés au premier lot d'
 | Limites de la section 4 et refus sans troncature | Préserver l'appareil et ne pas mentir sur une sortie partielle | Autres seuils après mesure mobile |
 | Refus d'insertion trop longue avant envoi ; précision à F03 | Préserver le texte antérieur sans conserver une ligne géante dans l'historique | Refuser seulement à l'envoi, avec le texte complet conservé dans le champ |
 
-Report fait dans F01, F02 et F03 (TEST-LAB-001-53 à 55). Ne pas modifier les règles
+Report fait dans F01, F02 et F03 (TEST-LAB-001-53 à 57). Ne pas modifier les règles
 fonctionnelles silencieusement à l'implémentation.
 
 **Relectures :** quatre lectures croisées et quatre contre-relectures du résultat, sans réserve bloquante restante.
