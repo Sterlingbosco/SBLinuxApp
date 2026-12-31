@@ -398,7 +398,8 @@ phrases ont été ajoutées telles que proposées.
   site dans le téléchargement de données illisibles.
 - **Phase documentaire 6 (laboratoires), faite (DEC-061) :** règles du terminal et des visualisations ; limites de la simulation.
   Ligne très longue, grande sortie et grand nombre de fichiers (`LAB-001-F05`).
-- **Phase documentaire 8 :** ordre des tâches du premier lot.
+- **Phase documentaire 8, faite (DEC-062) :** ordre des tâches du premier lot, dans le
+  [plan de développement](../08_PLAN_DEVELOPPEMENT/plan-de-developpement.md).
 - **Report de DEC-060 :** fait dans les fiches (liste dans l'[audit](../00_PROJECT_AUDIT.md)). Avec le premier
   code, mettre aussi dans `CODEOWNERS` les fichiers sensibles : `outils/`, `src/gabarits/`, `src/hors-connexion/`,
   réglages d'Astro, de TypeScript, d'ESLint et des essais.

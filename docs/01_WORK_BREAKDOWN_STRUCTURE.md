@@ -39,7 +39,7 @@ Les [plans Introduction](07_PEDAGOGIE/plans-introduction.md) détaillent les six
 [plans Architecture Kernel](07_PEDAGOGIE/plans-kernel.md) pour les repères 15 à 21, les
 [plans Démarrage](07_PEDAGOGIE/plans-demarrage.md) pour les repères 22 à 27 et les
 [plans Device Tree](07_PEDAGOGIE/plans-device-tree.md) pour les repères 28 à 32.
-Le [plan de développement proposé](08_PLAN_DEVELOPPEMENT/plan-de-developpement.md), phase 8, range les tâches
+Le [plan de développement](08_PLAN_DEVELOPPEMENT/plan-de-developpement.md) accepté (DEC-062), phase 8, range les tâches
 fonctionnelles du lancement en 107 tâches de travail. Leurs numéros (`1.13`) servent à ce plan seulement et ne
 remplacent aucun identifiant de cette WBS.
 

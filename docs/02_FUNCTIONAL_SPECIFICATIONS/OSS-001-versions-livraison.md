@@ -172,7 +172,7 @@ un domaine propre, [réglages de sécurité](CORE-001-adresses.md) faits ; conta
 - minima du cahier §16 comptés sur les contenus réels, avec au moins un module validable dans chacun des
   quatre parcours ; recette du §15 passée hors points reportés ;
 - toutes les leçons, définitions et projets relus par une personne qui connaît Linux ; définitions
-  sourcées ; les treize ressources
+  sourcées ; les quatorze ressources
   ouvertes par une personne, le fichier du projet 2 contrôlé avec `dt-validate` ;
 - parcours complet sur téléphone, au clavier, avec un lecteur d'écran et hors ligne ;
   contrastes et niveau AA des règles d'accessibilité WCAG 2.2 vérifiés ;

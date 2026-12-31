@@ -343,11 +343,11 @@ sauf mention contraire. Aucune fiche de ressource n'est créée ni approuvée da
 | [Manuel Bash](https://www.gnu.org/software/bash/manual/bash.html) | `cd`, scripts, variables en 07 et 12 | Délai dépassé ; à ouvrir |
 | [GNU Findutils](https://www.gnu.org/software/findutils/manual/html_mono/find.html) et [GNU Grep](https://www.gnu.org/software/grep/manual/grep.html) | `find -name`, `grep -F` en 09 et 14 | Délai dépassé pour les deux ; à ouvrir |
 | [Pages de manuel : `ps`](https://man7.org/linux/man-pages/man1/ps.1.html), [signaux](https://man7.org/linux/man-pages/man7/signal.7.html), [`/proc`](https://man7.org/linux/man-pages/man5/proc.5.html) | Processus, signaux, `/proc` en 11 et 13 | Réponse automatique HTTP 200 ; contenu à relire par une personne |
-| [Documentation systemd, format du journal](https://systemd.io/JOURNAL_FILE_FORMAT/) | Journal en 14, si un système d'init nommé est cité | Réponse automatique HTTP 200 ; ressource absente des treize fiches : à ajouter avec l'accord du mainteneur |
+| [Manuel `systemd`](https://www.freedesktop.org/software/systemd/man/263/systemd.html) | En 14 : `systemd` comme système d'init, avec le PID 1 | Lu par un outil le 31 décembre 2026, systemd 263 ; ressource ajoutée par DEC-062, à ouvrir par une personne |
 
-Constats automatiques du **28 décembre 2026**, pas contrôles humains. Les pages de manuel ne sont pas figées
+Constats automatiques du **28 décembre 2026**, sauf systemd (31 décembre), pas contrôles humains. Les pages de manuel ne sont pas figées
 par version : noter la date de consultation avant publication. Ne pas présenter ces lectures comme une
-vérification des treize ressources. Les textes des leçons seront originaux ; aucun extrait de manuel,
+vérification des quatorze ressources. Les textes des leçons seront originaux ; aucun extrait de manuel,
 de journal réel ou de visuel tiers n'est repris.
 
 ## Traçabilité et preuves futures
@@ -371,7 +371,7 @@ n'est exécuté sur un cours publié, un terminal simulé ou avec un participant
 ## Relectures, arbitrages et passation
 
 Scénarios, objectifs et durées sont proposés. Aucun identifiant, format de données ou barème n'est accepté ici. Le
-contenu de la leçon 8 reprend les fiches acceptées sans changement. La ressource systemd reste à arbitrer. Un champ
+contenu de la leçon 8 reprend les fiches acceptées sans changement. La ressource systemd est ajoutée (DEC-062). Un champ
 de réponse en leçon 7 supposerait d'ajouter cette leçon au contrat de vérification ; ce choix n'est pas fait ici.
 **Relectures :** six lectures croisées, puis quatre contre-relectures ciblées ; aucun blocage documentaire restant.
 

@@ -108,7 +108,7 @@ reste la bonne pour les leçons qui la citent.
   cours, celui vers la dernière version s'il existe, puis les leçons et projets qui la citent.
 - **« Reprendre ».** Une leçon ouverte depuis cette page compte, sauf si la fiche a été ouverte depuis
   une recherche lancée dans une leçon ou une étape (DEC-027).
-- **Pas de filtre :** treize fiches se lisent d'un coup d'œil.
+- **Pas de filtre :** quatorze fiches se lisent d'un coup d'œil.
 - **Noms et marques.** Les noms servent seulement à désigner la documentation. Aucun logo sans
   vérifier les conditions de son propriétaire. En bas de page : « Ces documents appartiennent à leurs
   auteurs et gardent leurs licences. Les marques citées appartiennent à leurs propriétaires. Ce site
@@ -116,16 +116,18 @@ reste la bonne pour les leçons qui la citent.
 
 ### Ressources du lancement
 
-Le 27 décembre 2026, un outil a obtenu une réponse de toutes ces adresses, sauf celle des manuels
+Le 27 décembre 2026, un outil a obtenu une réponse de toutes les adresses de DEC-029, sauf celle des manuels
 GNU, injoignable depuis le poste utilisé ; celle d'Arm a ensuite refusé la lecture automatique. **Une
 personne doit encore les ouvrir** avant publication : cette date ne vaut pas « dernière
-vérification ». Toutes sont à présenter comme étant en anglais, ce qui reste à confirmer pour Bootlin. Le groupe est provisoire : il suivra les sources des leçons.
+vérification ». Les manuels systemd, ajoutés par DEC-062, ont été lus par un outil le 31 décembre 2026 (version affichée :
+systemd 263). Toutes sont à présenter comme étant en anglais, ce qui reste à confirmer pour Bootlin. Le groupe est provisoire : il suivra les sources des leçons.
 
 | Ressource · organisme | Ce que l'on y trouve | Version des cours | Groupe prévu |
 | --- | --- | --- | --- |
 | [Documentation du noyau Linux](https://docs.kernel.org/6.12/) · projet du noyau Linux | Fonctionnement et réglages du noyau, description des pilotes. | 6.12 | Cours |
 | [Guide de l'API des pilotes](https://docs.kernel.org/6.12/driver-api/index.html) · projet du noyau Linux | Écrire un pilote : modèle, bus, GPIO, interruptions. | 6.12 | Cours |
 | [Pages de manuel Linux](https://man7.org/linux/man-pages/) · projet Linux man-pages, publié par man7.org | Appels système, fichiers et bibliothèque C. | Non figée | Cours |
+| [Manuels systemd](https://www.freedesktop.org/software/systemd/man/263/) · projet systemd, publié par freedesktop.org | Système d'init, services et journal. | 263 | Cours |
 | [Manuels GNU](https://www.gnu.org/manual/) · projet GNU | Commandes de base, recherche dans les fichiers et shell Bash. | Selon le document | Cours |
 | [Devicetree Specification](https://github.com/devicetree-org/devicetree-specification/releases/tag/v0.4) · devicetree.org | Syntaxe et propriétés standard d'un Device Tree. | 0.4 | Cours |
 | [Documentation U-Boot](https://docs.u-boot-project.org/en/v2024.10/) · projet U-Boot | Démarrage d'une carte, variables et commandes du bootloader. | 2024.10 | Cours |
@@ -138,7 +140,7 @@ vérification ». Toutes sont à présenter comme étant en anglais, ce qui rest
 | [Supports de formation Bootlin](https://bootlin.com/docs/) · Bootlin, entreprise de formation et de services | Cours complets de Linux embarqué. Ce n'est pas une documentation officielle. | Non figée | Plus loin |
 
 - Elles couvrent les huit familles du §9.1 et les dix références du §17 du cahier. D'autres
-  s'ajouteront si une leçon en a besoin, par exemple pour les services.
+  s'ajouteront si une leçon en a besoin.
 - **Noyau et guide des pilotes.** Le guide fait partie de la documentation du noyau ; il a sa fiche
   parce que le cahier le demande. Une page sous `driver-api/` relève du guide, les autres et le code
   source, de la première fiche. Les deux changent de version ensemble.
@@ -237,7 +239,8 @@ l'adresse réseau de l'élève.
 Une ressource est trouvée par son titre, son organisme et son sujet (DEC-027). L'essai des
 [recherches de référence](EDU-003-recherche.md) a été refait avec ces treize fiches, par le même
 script jetable : aucun résultat du tableau ne change. Deux recherches s'y ajoutent, car aucune
-définition n'y répond : `buildroot` et `gdb`, dont le premier résultat est la fiche.
+définition n'y répond : `buildroot` et `gdb`, dont le premier résultat est la fiche. La fiche des manuels systemd,
+ajoutée ensuite (DEC-062), n'a pas été essayée : refaire l'essai avec elle avant la publication.
 
 ## Recette future
 
@@ -246,7 +249,7 @@ référencées et maintenues. Aucun de ces cas n'est encore développé ni exéc
 
 | Tâche | Test | État initial → action → résultat attendu |
 | --- | --- | --- |
-| EDU-001-T08 : afficher les ressources | TEST-EDU-001-08 | Clavier, lecteur d'écran, 360 px, « Très grande » → ouvrir « Ressources » depuis les parcours → focus sur le titre, deux groupes, treize fiches atteintes par leurs titres. Chercher « buildroot », ouvrir le premier résultat → focus sur sa fiche, « Pas encore citée par une leçon ni un projet ». Fiche avec dernière version → deux liens au texte différent. Page jamais élargie. Accueil, « Ressources », fiche Linux, leçon 9 → « Reprendre » vise la leçon 9. Leçon 10, « Rechercher (nouvel onglet) », fiche Linux, leçon 9 → « Reprendre » vise toujours la leçon 10. |
+| EDU-001-T08 : afficher les ressources | TEST-EDU-001-08 | Clavier, lecteur d'écran, 360 px, « Très grande » → ouvrir « Ressources » depuis les parcours → focus sur le titre, deux groupes, quatorze fiches atteintes par leurs titres. Chercher « buildroot », ouvrir le premier résultat → focus sur sa fiche, « Pas encore citée par une leçon ni un projet ». Fiche avec dernière version → deux liens au texte différent. Page jamais élargie. Accueil, « Ressources », fiche Linux, leçon 9 → « Reprendre » vise la leçon 9. Leçon 10, « Rechercher (nouvel onglet) », fiche Linux, leçon 9 → « Reprendre » vise toujours la leçon 10. |
 | EDU-001-T08 | TEST-EDU-001-09 | Leçon témoin, exercice commencé → ouvrir une source → nouvel onglet, page de la version 6.12. Lien lu avec titre, version, langue, « site externe » et « nouvel onglet » ; titre anglais lu en anglais. Revenir → travail intact, focus sur le lien. Source d'une ressource non figée → date de consultation affichée et lue. Source d'une autre version → raison affichée. Ressource non officielle → sa fiche le dit. Source demandant un compte, puis payante → « compte demandé », puis « payant », lu avec le lien. Lien retiré → titre, version et « Lien retiré, remplacement en cours » affichés, sans lien. Élément repris → crédit complet affiché à côté. |
 | EDU-001-T08 | TEST-EDU-001-10 | Observer les requêtes → afficher « Ressources », une leçon et un projet → aucune vers un site externe. Ouvrir un lien depuis chacun → le site ouvert ne reçoit pas l'adresse d'origine et n'a pas accès à l'onglet de départ. « Signaler un lien » → avertissement lu avant l'ouverture, nouvel onglet, aucune donnée de l'élève. Trois liens ouverts → ni point, ni donnée enregistrée. |
 | EDU-001-T08 | TEST-EDU-001-11 | Catalogue en cache, réseau coupé → fiches lisibles, « Connexion nécessaire » lu avec chaque lien externe. Attente prolongée → annoncée une fois. Liste illisible → focus sur le message, lu une fois ; « Réessayer », nouvel échec → focus sur le bouton, erreur annoncée une fois ; réussite → focus sur la fiche demandée, sinon sur « Ressources ». Fiche retirée, puis inconnue → message propre à chaque cas, focus dessus, liste présente. |
@@ -265,7 +268,7 @@ lancement (DEC-001).
 
 | Choix retenu | Pourquoi | Alternative écartée |
 | --- | --- | --- |
-| Treize ressources, même celles qu'aucune leçon ne cite encore | Couvre les §§9.1 et 17 du cahier. | Seulement celles des cours. |
+| Treize ressources (quatorze depuis DEC-062), même celles qu'aucune leçon ne cite encore | Couvre les §§9.1 et 17 du cahier. | Seulement celles des cours. |
 | Deux groupes, sans filtre | Distingue ce que les cours utilisent. | Un classement par famille. |
 | Une version de référence par ressource | Des leçons cohérentes entre elles. | Chaque auteur choisit. |
 | Linux 6.12, U-Boot 2024.10, Devicetree Specification 0.4, GCC 14.2.0 et Yocto 5.0 | Déjà lues pour les leçons, projets et définitions, sauf Yocto. D'après la page [Releases](https://www.kernel.org/category/releases.html) de kernel.org, consultée le 27 décembre 2026, le suivi de Linux 6.12 est annoncé jusqu'à décembre 2028. | Des versions plus récentes, avec relecture de l'existant. |
@@ -279,6 +282,8 @@ lancement (DEC-001).
 | Liens externes toujours dans un nouvel onglet | L'essai en cours n'est pas perdu. | Le même onglet hors des leçons. |
 | « Signaler un lien » par GitHub | Aucun serveur ni adresse e-mail à gérer. Un élève sans compte ne peut pas l'utiliser. | Un formulaire. |
 | Deux recherches de référence de plus, `buildroot` et `gdb`, **ce qui complète DEC-027** | Vérifie que les fiches sont trouvées. | Laisser le tableau tel quel. |
+
+**Ajouté par DEC-062 :** une quatorzième ressource, les manuels systemd, pour la leçon 14.
 
 **Revue spécialisée.** `ela-ressources`, `ela-exigences`, `ela-accessibilite`,
 `ela-securite-plateforme`, `ela-licences` et `ela-ci-pages` n'ont rien relevé de bloquant. Ils ont fait ajouter les
